@@ -6,9 +6,11 @@ It runs in a browser. There is no account, no server and no charge, and your wor
 
 ## Start
 
-**The quickest way.** Open `Historiograph.html` in a current version of Chrome, Edge, Firefox or Safari. Everything is in that one file, and it works offline. Choose *Open the demonstration* to see a finished project, or *Start a project* to begin your own.
+**Online.** Use it at <https://raosaiwrong-beep.github.io/historiograph/>. Your projects are still stored only in your own browser.
 
-**On a website.** Copy the contents of `dist/` to any static host. Paths are relative, so a subfolder works. No server code or database is needed.
+**As a file.** Download [`Historiograph.html`](https://raosaiwrong-beep.github.io/historiograph/Historiograph.html) and open it in a current version of Chrome, Edge, Firefox or Safari. Everything is in that one file, and it works offline. Choose *Open the demonstration* to see a finished project, or *Start a project* to begin your own.
+
+**On your own website.** Copy the contents of `dist/` to any static host. Paths are relative, so a subfolder works. No server code or database is needed. In this repository, `.github/workflows/pages.yml` does this for GitHub Pages on every push to `main`.
 
 **From source.** You need Node.js 22.13 or later.
 
