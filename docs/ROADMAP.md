@@ -1,0 +1,39 @@
+# Roadmap
+
+This is a proposed order, not a set of commitments. User research with working scholars should come first and may change it.
+
+## 1.1: Trust and daily use
+- Usability sessions with historians, classicists and graduate students.
+- Tests in Firefox and Safari, and with screen readers.
+- Zotero connection through its web API, reusing the `Registry` interface, with collections and tags.
+- Citation styles (Chicago, MLA, APA) through Citation Style Language.
+- Reminders to back up, and automatic saving of the project file to a chosen folder where the browser allows it.
+- Optional PDFs inside project files.
+
+## 1.2: Harder sources
+- Text recognition for scans, run locally and labelled as recognized text.
+- Better reading order for columns, footnotes and critical apparatus.
+- Quotations in the original beside a translation, including right-to-left scripts.
+- Parallel editions: match one claim against several texts and show the variants.
+
+## 1.3: Scale
+- Bundled lines and collapsed groups for genealogies of several hundred claims.
+- Merge publications, concepts and projects, with a review of differences.
+- Saved filters and views.
+
+## 2.0: Working together
+- Synchronization with end-to-end encryption as another `StorageAdapter`.
+- Shared projects that record who verified what, and show disagreement between readers.
+- Read-only publication of a project with stable links to claims.
+
+## Institutions
+- Single sign-on, administration and retention settings for libraries.
+- A server-side gateway for language models, so that an institution's key never reaches the browser.
+- Export to TEI and linked data for digital humanities projects.
+- A formal accessibility audit and conformance report.
+
+## Commercial groundwork
+No payment or account code exists in this release, as intended. Before selling:
+- choose a licence for the code;
+- test willingness to pay for synchronization, collaboration and institutional support, while the local version stays free;
+- prepare privacy terms for any hosted service.

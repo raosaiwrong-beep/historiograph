@@ -1,0 +1,90 @@
+# Historiograph
+
+Historiograph is a research workbench for intellectual history and related fields. Its unit is the **scholarly claim**, not the publication. You record what an author asserts in the author's own words, check it against the source, relate it to other claims, and see where the evidence runs out.
+
+It runs in a browser. There is no account, no server and no charge, and your work stays on your computer.
+
+## Start
+
+**The quickest way.** Open `Historiograph.html` in a current version of Chrome, Edge, Firefox or Safari. Everything is in that one file, and it works offline. Choose *Open the demonstration* to see a finished project, or *Start a project* to begin your own.
+
+**On a website.** Copy the contents of `dist/` to any static host. Paths are relative, so a subfolder works. No server code or database is needed.
+
+**From source.** You need Node.js 22.13 or later.
+
+```bash
+npm install
+npm run dev          # development server
+npm run build:all    # builds dist/ and dist-standalone/index.html
+npm run package      # builds and writes the release files to release/
+```
+
+### Where your work is kept
+
+Projects are stored in the browser's own database (IndexedDB), separately for each browser and each address. If you move `Historiograph.html` to another folder or open it in another browser, the projects may not appear there.
+
+Browsers can clear this storage, for instance when you delete site data. **Download a project file from Export regularly.** You can restore it under Projects, on any computer.
+
+## A first hour
+
+1. **Start a project** and write down the question your sources disagree about.
+2. **Library › Add publications.** Drop in PDF, TXT, Markdown, BibTeX or RIS files, or look up a DOI. A PDF or text file becomes a source you can read and quote; complete its bibliographic record before citing it.
+3. **Open a publication and select a passage.** Choose *Record claim*. The quotation is copied exactly. Restate it in one neutral sentence and add the concepts, the period discussed and the evidence offered.
+   *Find claims* lists sentences whose wording often introduces a claim. It copies and does not interpret.
+4. **Verification.** The source and the extracted claim appear side by side, with any difference marked word by word. Record your own judgement.
+5. **Genealogy › Add relation.** Say how one claim answers another, and whether a source states the connection or you infer it.
+6. **Controversies › Organize from relations.** Opposing claims are sorted into draft positions for you to correct and name.
+7. **Research gaps** lists questions raised by the shape of your records, each with its reasoning and its limits.
+8. **Export** a report, tables, a bibliography, the graph or the whole project.
+
+Press Ctrl K (⌘ K on a Mac) to search.
+
+## Rules the program enforces
+
+| Rule | What it means in practice |
+|---|---|
+| No invented quotations | Quotations are copied from your sources or typed by you. A model's proposed quotation is dropped if it is not in the source word for word, and the stored text is always the source's. |
+| No invented page numbers | A page number is filled in only from page labels inside the file. Otherwise the position is described as a position in the file. |
+| Only a person verifies | Software can mark a claim *Source located*. Only you can mark it *Manually verified*. Editing the quotation or the restatement withdraws the review. |
+| Influence needs a document | *Influences* cannot be saved without the words that state it and the work they come from. A resemblance is recorded as *Conceptually similar to* and is always marked as inferred. |
+| Consensus is not proof | A controversy has a separate note on what any agreement rests on. |
+| No automatic equivalence | Terms from different traditions stay *Not assessed* until you compare them and give reasons. |
+| Gaps are prompts | Every suggested gap says that it describes your records, not the state of the field. |
+
+### Verification statuses
+
+- **Unverified**: the quotation has not been matched to a source.
+- **Source located**: software found the wording in the attached text. No one has judged the reading.
+- **Manually verified**: you compared the claim with the source.
+- **Disputed**: the wording or the reading is contested.
+- **Insufficient evidence**: it was checked, but the source does not settle it.
+
+## Services on the internet
+
+Nothing is sent anywhere unless you use one of these.
+
+- **DOI lookup** sends the DOI to Crossref and, if Crossref has no record, to OpenAlex. If neither answers, the program says so and offers a record marked *incomplete*. It never fills in guesses.
+- **Language model (optional).** Under Preferences you can use Anthropic with your own API key, or a server that follows the OpenAI format, including a local one such as Ollama. It can propose claims and relations, which are labelled as AI-generated and are not saved until you review them. The passages you choose are sent to that provider, and the provider may charge you.
+  - No key is included with the program. Yours is forgotten when you close the page unless you ask for it to be remembered. If you do, it is stored unencrypted in that browser. It is never exported.
+  - The default model, Claude Opus 5.6, needs an account with 30-day data retention. If a request is declined, Anthropic may answer with another of its models, because the app turns that option on.
+
+## Known limits
+
+- Automated tests ran in Chromium only. Firefox and Safari should work in current versions but have not been tested.
+- Scanned PDFs without recognized text can be stored but not quoted or checked. Run them through text recognition first.
+- PDFs with several columns, footnotes or complex scripts may give text in the wrong order. Compare with *Page image* in Verification.
+- Project files contain the extracted text but not the original PDFs.
+- Zotero is supported through its BibTeX and RIS exports. There is no direct connection yet.
+- There is no shared editing. To work with someone else, exchange project files.
+- In the downward graph, which phones use by default, a line can pass behind a claim it does not concern. Select the line to see which claims it joins, or use the list view.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Feature checklist](docs/FEATURES.md)
+- [Test report](docs/TEST_REPORT.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Sources of the demonstration](docs/DEMO_SOURCES.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+No licence has been chosen for Historiograph's own code. Decide on one before distributing it.

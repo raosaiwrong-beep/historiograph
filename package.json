@@ -1,0 +1,43 @@
+{
+  "name": "historiograph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An evidence-first research workbench for intellectual history: claims, genealogies and controversies, traceable to their sources.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "build:standalone": "vite build --mode standalone",
+    "build:all": "npm run build && npm run build:standalone",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "verify:demo": "node scripts/verify-demo.mjs",
+    "package": "sh scripts/package.sh"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "idb": "^8.0.4",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
