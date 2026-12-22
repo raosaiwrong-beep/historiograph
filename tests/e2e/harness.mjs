@@ -3,7 +3,7 @@
 import { createRequire } from 'node:module';
 import { execSync } from 'node:child_process';
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { cpus } from 'node:os';
 import path from 'node:path';
@@ -13,6 +13,8 @@ const require = createRequire(import.meta.url);
 let playwright;
 try { playwright = require('playwright'); } catch { playwright = require(path.join(execSync('npm root -g').toString().trim(), 'playwright')); }
 
+/** chromium, firefox or webkit (the engine of Safari). */
+export const BROWSER = process.env.BROWSER || 'chromium';
 const PORT = 4187;
 export const HOSTED = `http://localhost:${PORT}/`;
 export const STANDALONE = pathToFileURL(path.join(root, 'dist-standalone/index.html')).href;
@@ -65,6 +67,18 @@ export async function newProject(page, url, title = 'Test project') {
 export const visit = async (page, view) => { await page.evaluate((v) => { location.hash = v; }, view); await page.waitForTimeout(80); };
 export const upload = (page, ...files) => page.getByTestId('file-input').setInputFiles(files.map(([name, body]) => ({ name, mimeType: 'application/octet-stream', buffer: Buffer.isBuffer(body) ? body : Buffer.from(body) })));
 
+/** What the page looked like when a test failed: a picture in test-results/ and its key state. */
+async function describeFailure(page, name, problems) {
+  const dir = path.join(root, 'test-results');
+  await mkdir(dir, { recursive: true });
+  await page.screenshot({ path: path.join(dir, `${BROWSER}-${name.replace(/[^a-z0-9]+/gi, '-').slice(0, 90)}.png`), timeout: 5000 });
+  const state = await page.evaluate(() => ({
+    hash: location.hash, focus: document.activeElement?.outerHTML.slice(0, 160), dialog: document.querySelector('dialog')?.innerText.slice(0, 500),
+    notices: [...document.querySelectorAll('[role=alert], [role=status], .notice')].map((n) => n.textContent.slice(0, 200)),
+  }));
+  console.log(`        state: ${JSON.stringify({ ...state, problems })}`);
+}
+
 export async function run(filter) {
   const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml' };
   const dist = path.join(root, 'dist');
@@ -74,14 +88,19 @@ export async function run(filter) {
     catch { res.writeHead(404).end(); }
   });
   await new Promise((done, fail) => server.once('error', fail).listen(PORT, done));
-  const browser = await playwright.chromium.launch();
+  // Firefox pages that share a process take the keyboard focus from one another, and typed text gets
+  // lost (33 of 60 tries with a shared process, 0 of 80 with separate ones), so each worker has its own.
+  const launch = () => playwright[BROWSER].launch();
+  const shared = await launch();
   const queue = cases.filter((c) => !filter || c.name.includes(filter));
   const results = [];
-  const worker = async () => {
+  const worker = async (_, i) => {
+    const browser = BROWSER === 'firefox' && i > 0 ? await launch() : shared;
     for (let c; (c = queue.shift());) {
       const phone = c.options.phone;
       const context = await browser.newContext({
-        viewport: phone ? { width: 390, height: 844 } : { width: 1380, height: 860 }, isMobile: !!phone, hasTouch: !!phone,
+        viewport: phone ? { width: 390, height: 844 } : { width: 1380, height: 860 }, // Firefox has no phone emulation; there the phone cases use the size and touch only.
+        ...(BROWSER === 'firefox' ? {} : { isMobile: !!phone }), hasTouch: !!phone,
         colorScheme: c.options.dark ? 'dark' : 'light', acceptDownloads: true, permissions: [],
       });
       const page = await context.newPage();
@@ -101,14 +120,17 @@ export async function run(filter) {
       } catch (e) {
         results.push({ name: c.name, ok: false });
         console.log(`  FAIL  ${c.name}\n        ${String(e.message).split('\n').slice(0, 12).join('\n        ')}`);
+        await describeFailure(page, c.name, problems).catch(() => undefined);
       }
       await context.close();
     }
+    if (browser !== shared) await browser.close();
   };
   await Promise.all(Array.from({ length: Math.min(4, Math.max(2, cpus().length)) }, worker));
-  await browser.close();
+  const version = shared.version();
+  await shared.close();
   server.close();
   const bad = results.filter((r) => !r.ok).length;
-  console.log(`\n${results.length - bad} passed, ${bad} failed`);
+  console.log(`\n${BROWSER} ${version}: ${results.length - bad} passed, ${bad} failed`);
   process.exit(bad ? 1 : 0);
 }

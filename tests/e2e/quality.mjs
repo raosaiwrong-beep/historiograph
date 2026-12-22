@@ -48,9 +48,14 @@ test('theme preference is applied and remembered', async ({ page, url }) => {
   await page.getByRole('button', { name: 'Dark', exact: true }).click();
   const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
   equal(await bg(), 'rgb(19, 21, 23)', 'dark');
+  await page.waitForTimeout(150);
+  // Watch every colour the page passes through while it loads: it must never flash white.
+  await page.addInitScript(() => { window.colours = new Set(); const look = () => { if (document.querySelector('#root')?.childElementCount) window.colours.add(getComputedStyle(document.body).backgroundColor); requestAnimationFrame(look); }; look(); });
   await page.reload();
   await page.locator('.switch').first().waitFor();
   equal(await bg(), 'rgb(19, 21, 23)', 'after reload');
+  await page.waitForTimeout(100);
+  equal(await page.evaluate(() => [...window.colours]), ['rgb(19, 21, 23)'], 'colours while loading');
 });
 
 test('empty project: every view explains itself', async ({ page, url }) => {

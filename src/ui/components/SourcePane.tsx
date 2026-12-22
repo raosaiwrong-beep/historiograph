@@ -59,6 +59,8 @@ export function SourcePane({ meta, pages, highlights = [], activeId, actions }: 
       setPicked({ start: a, end: b, pageIndex, x: Math.min(Math.max(8, r.left - box.left), box.width - 220), y: r.bottom - box.top + el.scrollTop + 8 });
     };
     document.addEventListener('selectionchange', read);
+    // A passage may already be selected when the text becomes ready.
+    if (window.getSelection()?.isCollapsed === false) read();
     return () => document.removeEventListener('selectionchange', read);
   }, [actions, bases]);
 

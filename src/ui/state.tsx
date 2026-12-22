@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react';
 import type { Claim, Concept, ID, ProjectData, Publication, SourceMeta, SourceText } from '../domain/types';
 import { byId, newId, now } from '../domain/util';
 import { fold } from '../domain/util';
@@ -70,25 +70,40 @@ const DEFAULTS: Preferences = { theme: 'system', ai: DEFAULT_AI, rememberKey: fa
 interface PreferenceState { prefs: Preferences; aiKey: string; aiReady: boolean; save(patch: Partial<Preferences>): void; setKey(key: string, remember: boolean): void }
 const PreferenceContext = createContext<PreferenceState | null>(null);
 
+// The theme is also kept where it can be read at once, so that the page never flashes
+// in the wrong colours while the stored preferences load.
+const THEME_KEY = 'historiograph-theme';
+const hostTheme = typeof document === 'undefined' ? null : document.documentElement.getAttribute('data-theme');
+function applyTheme(theme: string | null) {
+  const root = document.documentElement;
+  if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+  else if (hostTheme) root.setAttribute('data-theme', hostTheme);
+  else root.removeAttribute('data-theme');
+}
+export function applyRememberedTheme() { try { applyTheme(localStorage.getItem(THEME_KEY)); } catch { /* No quick storage here; the theme follows a moment later. */ } }
+
 export function PreferenceProvider({ children }: { children: ReactNode }) {
   const store = useStore();
   const [prefs, setPrefs] = useState<Preferences>(DEFAULTS);
+  // Nothing is shown before the preferences are known: an early change would overwrite the stored ones.
+  const [ready, setReady] = useState(false);
   // The key is held here for the session. It reaches storage only if the user asks.
   const [aiKey, setAiKey] = useState('');
   useEffect(() => {
     void (async () => {
-      const saved = await store.getSetting<Partial<Preferences>>('preferences');
-      if (saved) setPrefs({ ...DEFAULTS, ...saved, ai: { ...DEFAULT_AI, ...saved.ai } });
-      if (saved?.rememberKey) setAiKey((await store.getSetting<string>('ai-key')) ?? '');
+      try {
+        const saved = await store.getSetting<Partial<Preferences>>('preferences');
+        if (saved) setPrefs({ ...DEFAULTS, ...saved, ai: { ...DEFAULT_AI, ...saved.ai } });
+        if (saved?.rememberKey) setAiKey((await store.getSetting<string>('ai-key')) ?? '');
+      } catch (e) { console.error(e); }
+      setReady(true);
     })();
   }, [store]);
-  const hostTheme = useRef(document.documentElement.getAttribute('data-theme'));
-  useEffect(() => {
-    const root = document.documentElement;
-    if (prefs.theme !== 'system') root.setAttribute('data-theme', prefs.theme);
-    else if (hostTheme.current) root.setAttribute('data-theme', hostTheme.current);
-    else root.removeAttribute('data-theme');
-  }, [prefs.theme]);
+  useLayoutEffect(() => {
+    if (!ready) return;
+    applyTheme(prefs.theme);
+    try { localStorage.setItem(THEME_KEY, prefs.theme); } catch { /* The stored preferences still hold it. */ }
+  }, [prefs.theme, ready]);
   const value = useMemo<PreferenceState>(() => ({
     prefs, aiKey, aiReady: isConfigured(prefs.ai, aiKey),
     save: (patch) => { const next = { ...prefs, ...patch }; setPrefs(next); void store.setSetting('preferences', next); },
@@ -100,7 +115,7 @@ export function PreferenceProvider({ children }: { children: ReactNode }) {
       void store.setSetting('ai-key', remember ? key : '');
     },
   }), [prefs, aiKey, store]);
-  return <PreferenceContext.Provider value={value}>{children}</PreferenceContext.Provider>;
+  return ready ? <PreferenceContext.Provider value={value}>{children}</PreferenceContext.Provider> : null;
 }
 export function usePreferences(): PreferenceState {
   const p = useContext(PreferenceContext);

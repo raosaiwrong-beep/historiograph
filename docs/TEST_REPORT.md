@@ -1,18 +1,18 @@
 # Test report
 
-Release 1.0.0, 21 December 2026. Tested in Chromium on Linux, using the built files.
+Release 1.0.1, 22 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
 | Unit tests | `npm test` | 79 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 43 passed, 0 failed |
+| Browser tests | `npm run test:e2e` | 43 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6, three rounds each |
 | Demonstration sources | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
 | Type check | `npm run typecheck` | No errors |
 | Known vulnerabilities in shipped packages | `npm audit --omit=dev` | None reported |
 
-The browser tests need Playwright with Chromium installed globally, and a build (`npm run build:all`) first.
+The browser tests need Playwright installed globally with its browsers, and a build (`npm run build:all`) first. Set `BROWSER=firefox` or `BROWSER=webkit` to change the browser. `.github/workflows/browser-tests.yml` runs all three on every push.
 
 ## What the browser tests cover
 
@@ -39,7 +39,7 @@ The live test found that Crossref sometimes returns an error that a browser cann
 
 ## Not tested
 
-- Firefox, Safari and real phones. Phone results come from Chromium's emulation.
+- Safari itself and real phones. WebKit on Linux shares Safari's engine but is not the same product, and phone results come from emulation. Firefox offers no phone emulation, so there only the screen size and touch were tested.
 - Screen readers. Automated accessibility rules do not replace a test with people who use them.
 - Use by working scholars. The reviews from a researcher's and a designer's point of view were made by the developer, an AI assistant.
 - PDFs in right-to-left or vertical scripts, and very large PDFs.
@@ -52,4 +52,6 @@ The live test found that Crossref sometimes returns an error that a browser cann
 - The verification view did not scroll to the quotation on phones.
 - The report did not count disputed claims in its summary.
 - Messages covered the export buttons.
+- A chosen dark theme flashed white while the page loaded, and a setting changed in that moment could have replaced the stored ones.
+- A passage selected before the source view was ready was not noticed.
 - Some forms closed before a save had finished, so a failed save would have lost the text just typed. A test now covers this.

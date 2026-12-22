@@ -1,6 +1,6 @@
 {
   "name": "historiograph",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "An evidence-first research workbench for intellectual history: claims, genealogies and controversies, traceable to their sources.",
   "type": "module",

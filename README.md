@@ -72,7 +72,7 @@ Nothing is sent anywhere unless you use one of these.
 
 ## Known limits
 
-- Automated tests ran in Chromium only. Firefox and Safari should work in current versions but have not been tested.
+- The browser tests run in Chromium, Firefox and WebKit (the engine of Safari), on Linux. Safari itself and real phones have not been tested.
 - Scanned PDFs without recognized text can be stored but not quoted or checked. Run them through text recognition first.
 - PDFs with several columns, footnotes or complex scripts may give text in the wrong order. Compare with *Page image* in Verification.
 - Project files contain the extracted text but not the original PDFs.

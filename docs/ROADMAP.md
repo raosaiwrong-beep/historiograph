@@ -4,7 +4,7 @@ This is a proposed order, not a set of commitments. User research with working s
 
 ## 1.1: Trust and daily use
 - Usability sessions with historians, classicists and graduate students.
-- Tests in Firefox and Safari, and with screen readers.
+- Tests in Safari itself, on real phones, and with screen readers.
 - Zotero connection through its web API, reusing the `Registry` interface, with collections and tags.
 - Citation styles (Chicago, MLA, APA) through Citation Style Language.
 - Reminders to back up, and automatic saving of the project file to a chosen folder where the browser allows it.

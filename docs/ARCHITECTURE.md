@@ -87,4 +87,4 @@ Styles are plain CSS in `src/ui/styles/app.css`, with colours as custom properti
 
 ## Browser support
 
-The styles rely on `light-dark()`, available from Chrome and Edge 123, Firefox 120 and Safari 17.5. Automated tests run in Chromium only.
+The styles rely on `light-dark()`, available from Chrome and Edge 123, Firefox 120 and Safari 17.5. Automated tests run in Chromium, Firefox and WebKit.
