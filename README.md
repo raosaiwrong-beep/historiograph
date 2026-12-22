@@ -89,4 +89,6 @@ Nothing is sent anywhere unless you use one of these.
 - [Sources of the demonstration](docs/DEMO_SOURCES.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-No licence has been chosen for Historiograph's own code. Decide on one before distributing it.
+## Licence
+
+Historiograph's own code is available under the [MIT License](LICENSE). The libraries and fonts in the built files keep their own licences, listed in the [third-party notices](THIRD_PARTY_NOTICES.md).

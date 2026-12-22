@@ -34,6 +34,5 @@ This is a proposed order, not a set of commitments. User research with working s
 
 ## Commercial groundwork
 No payment or account code exists in this release, as intended. Before selling:
-- choose a licence for the code;
 - test willingness to pay for synchronization, collaboration and institutional support, while the local version stays free;
 - prepare privacy terms for any hosted service.
