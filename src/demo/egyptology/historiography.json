@@ -34,7 +34,7 @@
     {
      "id": "hgh5",
      "text": "Whose work do we see when we search a digital corpus?",
-     "status": "investigating",
+     "status": "partial",
      "note": "The first case counts editors, dates and places."
     },
     {
@@ -3451,7 +3451,7 @@
       ]
      }
     ],
-    "reading": "The verb is found in {q} texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.",
+    "reading": "The verb is found in 241 texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.",
     "limits": "The greeting is centuries later than Rawer. The corpus often gives “life, prosperity, health” as one entry of its own, so the count of the verb is too low.",
     "known": "The meaning of the word is not in dispute.",
     "examples": [

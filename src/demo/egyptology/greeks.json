@@ -33,7 +33,7 @@
     {
      "id": "gkh5",
      "text": "Did a test for fertility travel from Egypt to Greece?",
-     "status": "investigating",
+     "status": "partial",
      "note": "Egyptian papyri of the Twelfth and Nineteenth Dynasties and two Hippocratic books use the same bulb, the same night and the same sign. See the case “The garlic test”."
     },
     {
@@ -4462,7 +4462,8 @@
     },
     "label": "is shared by",
     "standing": "disputed",
-    "argument": "The three verdicts look like prognoses. Breasted denies it: they say what the surgeon will undertake.",
+    "argument": "Each of the three verdicts announces, before the treatment, what is to be expected of the case.",
+    "against": "Breasted denies that they are prognoses: they declare what the surgeon himself will do, and are not so much statements about the case.",
     "refs": [
      {
       "publicationId": "gkpedwinsmith",

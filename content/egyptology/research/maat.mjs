@@ -1,8 +1,8 @@
 // Research part of the project on Maat: how the word is used, and who served the goddess.
 export default {
   questions: [
-    ['Does the use of Maat change between the Old and the New Kingdom, or does the record change?', 'investigating', 'The counts in the first case separate the word from the kinds of text that carry it.'],
-    ['Was the “priest of Maat” a judge?', 'investigating', 'The title stands beside legal titles in most of the 62 texts that have it.'],
+    ['Does the use of Maat change between the Old and the New Kingdom, or does the record change?', 'partial', 'The counts in the first case separate the word from the kinds of text that carry it.'],
+    ['Was the “priest of Maat” a judge?', 'partial', 'The title stands beside legal titles in most of the 62 texts that have it.'],
   ],
   concepts: {
     maat: { terms: [

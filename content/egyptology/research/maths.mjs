@@ -1,7 +1,7 @@
 // Research part of the project on mathematics: accounts and letters beside the school problems.
 export default {
   questions: [
-    ['Do the sums in real letters and accounts come out right?', 'investigating', 'Three letters are recomputed here figure by figure. See the case “Did the boatmen steal the grain?”.'],
+    ['Do the sums in real letters and accounts come out right?', 'partial', 'Three letters are recomputed here figure by figure. See the case “Did the boatmen steal the grain?”.'],
     ['Were the building problems of Papyrus Anastasi I meant to be solved?', 'open', 'Gardiner thought all the data were there, and that a modern builder could hardly do it.'],
   ],
   sources: {
@@ -163,7 +163,7 @@ export default {
     ['source:anastasi', 'sets tasks like those of', 'source:rhind', 'inferred', 'Both ask for the bricks, grain or labour that a work needs. The satirical letter gives no answers and no method.', { against: 'No problem of the letter is found in a mathematical papyrus.', on: ['anastasi/ramp'], refs: [['hieratictexts', 'pp. 31*–34*']] }],
     ['source:heqanakht', 'adds up as in', 'source:kahun', 'inferred', 'Both come from the Middle Kingdom and reckon grain. The letters show the skills in private use.', { against: 'Nothing shows where Heqanakht or his scribe was trained.', on: ['heqanakht/rations', 'heqanakht/emmer'] }],
     ['name:henuttawip', 'checks the measure in', 'source:henuttawi', 'attested', 'She says so herself: “I went out myself.” Wente translates that she appraised the oipe measures.', { on: ['henuttawi/first'], refs: [['wente', 'p. 72']] }],
-    ['name:hori', 'was a real scribe who wrote', 'source:anastasi', 'hypothetical', 'The letter names its writer and his titles. It is a literary work, and nothing outside it confirms that he lived.', { refs: [['hieratictexts', 'p. 16*']], on: ['anastasi'] }],
+    ['name:hori', 'was a real scribe who wrote', 'source:anastasi', 'hypothetical', 'The letter names its writer and gives his titles.', { against: 'It is a literary work, and no source outside it was found that confirms that he lived.', refs: [['hieratictexts', 'p. 16*']], on: ['anastasi'] }],
     ['concept:practical', 'is tested by', 'source:henuttawi', 'supported', 'The letter needs a ratio, a conversion and a difference. It shows what practical reckoning had to do in a dispute.', { on: ['henuttawi/first', 'henuttawi/second'], claims: ['c04'] }],
   ],
   comparisons: [

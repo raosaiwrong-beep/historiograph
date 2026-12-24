@@ -33,7 +33,7 @@
     {
      "id": "mth5",
      "text": "Do the sums in real letters and accounts come out right?",
-     "status": "investigating",
+     "status": "partial",
      "note": "Three letters are recomputed here figure by figure. See the case “Did the boatmen steal the grain?”."
     },
     {
@@ -4716,7 +4716,8 @@
     },
     "label": "was a real scribe who wrote",
     "standing": "hypothetical",
-    "argument": "The letter names its writer and his titles. It is a literary work, and nothing outside it confirms that he lived.",
+    "argument": "The letter names its writer and gives his titles.",
+    "against": "It is a literary work, and no source outside it was found that confirms that he lived.",
     "refs": [
      {
       "publicationId": "mtphieratictexts",

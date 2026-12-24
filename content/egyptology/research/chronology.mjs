@@ -1,7 +1,7 @@
 // Research part of the project on chronology: how reigns are added up in the Twelfth Dynasty.
 export default {
   questions: [
-    ['Did the kings of the Twelfth Dynasty share the throne?', 'investigating', 'Three stelae with two dates each are the main evidence. See the first case.'],
+    ['Did the kings of the Twelfth Dynasty share the throne?', 'open', 'Three stelae with two dates each are the main evidence. See the first case.'],
     ['Did Sesostris III reign for 19 or for 39 years?', 'open', 'The answer moves the whole dynasty. See the second case.'],
   ],
   concepts: {

@@ -46,6 +46,9 @@ describe.each(all)('Egyptology project: $title', ({ id, title, question, data, t
     known(vocab.EVIDENCE_KINDS, [...data.ancientSources.flatMap((s) => s.evidence), ...data.names.flatMap((n) => n.roles.map((r) => r.basis)), ...data.ancientSources.flatMap((s) => s.passages.flatMap((p) => p.commentary.map((c) => c.kind)))]);
     known(vocab.CRUX_KINDS, data.ancientSources.flatMap((s) => s.passages.flatMap((p) => p.cruxes.map((c) => c.kind))));
     known(vocab.NAME_KINDS, data.names.map((n) => n.kind)); known(vocab.EVENT_KINDS, data.ancientSources.flatMap((s) => s.events.map((e) => e.kind)));
+    known(vocab.QUESTION_STATES, data.project.questions.map((q) => q.status)); known(vocab.GAP_STATES, data.gaps.flatMap((g) => g.state ?? []));
+    known(vocab.STANDINGS, [...data.connections.map((c) => c.standing), ...data.tables.flatMap((t) => t.cells.flatMap((c) => c.standing ?? []))]); known(vocab.SHIFT_CAUSES, data.cases.flatMap((c) => c.history.map((s) => s.cause)));
+    known(vocab.RATINGS, data.cases.flatMap((c) => c.evidence.flatMap((e) => Object.values(e.ratings)))); known(vocab.EVIDENCE_KINDS, data.cases.flatMap((c) => c.evidence.map((e) => e.kind)));
     known(vocab.EQUIVALENCES, data.concepts.flatMap((k) => k.comparisons.map((c) => c.judgement)));
   });
   it('has no broken references', () => {
@@ -80,7 +83,7 @@ describe.each(all)('Egyptology project: $title', ({ id, title, question, data, t
   });
   it('survives a project file, and a copy points only at itself', () => {
     const b = parseBackup(JSON.stringify(makeBackup(data, texts)));
-    expect(b.version).toBe(2);
+    expect(b.version).toBe(3);
     for (const s of RECORD_STORES.filter((x) => x !== 'sources')) expect(b.data[s]).toEqual(data[s]);
     const copy = JSON.stringify(cloneWithNewIds(b));
     const left = RECORD_STORES.flatMap((s) => data[s].map((r) => r.id)).filter((x) => copy.includes(`"${x}"`) || copy.includes(`claim:${x}]`));
@@ -99,7 +102,7 @@ describe('points corrected in the Egyptological review', () => {
   const marks = (x?: string) => (x?.match(/ \[…\] /g) ?? []).length;
   it('marks sentences that are left out, in the signs, the transliteration and every translation of the corpus text', () => {
     const cut = passages.filter(({ g }) => g.versions.some((v) => v.kind === 'transliteration' && marks(v.text)));
-    expect(cut.length).toBe(9);
+    expect(cut.length).toBe(16);
     for (const { key, g } of cut) {
       const n = marks(g.versions.find((v) => v.kind === 'transliteration')!.text);
       if (g.signs) expect([key, marks(g.signs)]).toEqual([key, n]);

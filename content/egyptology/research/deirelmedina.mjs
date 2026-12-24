@@ -1,7 +1,7 @@
 // Research part of the project on Deir el-Medina: the last scribes, hunger as word and as fact, women who managed grain.
 export default {
   questions: [
-    ['Did the last scribes of the necropolis open old tombs on the orders of General Piankh?', 'investigating', 'Two letters of the reign of Ramesses XI are laid out in the first case.'],
+    ['Did the last scribes of the necropolis open old tombs on the orders of General Piankh?', 'open', 'Two letters of the reign of Ramesses XI are laid out in the first case.'],
     ['Did women of the community manage grain in their own name?', 'partial', 'Letters of the late Twentieth Dynasty show Henuttawi and Hereret doing so. Both have temple titles.'],
   ],
   sources: {

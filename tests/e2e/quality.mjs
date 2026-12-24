@@ -31,7 +31,7 @@ for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark
     ok(await page.evaluate(() => { const d = document.querySelector('dialog').getBoundingClientRect(); return d.left >= 0 && d.right <= innerWidth && d.bottom <= innerHeight + 1; }), 'dialog fits');
   });
 
-const ANCIENT = ['overview', 'sources', 'sources-exowenamun', 'names', 'names-exnkush', 'interpretations', 'interpretations-exowenamun', 'reigns', 'reigns-18', 'signs', 'claims-exc06', 'projects'];
+const ANCIENT = ['overview', 'sources', 'sources-exowenamun', 'names', 'names-exnkush', 'interpretations', 'interpretations-exowenamun', 'reigns', 'reigns-18', 'signs', 'claims-exc06', 'cases', 'cases-exb1', 'comparisons', 'connections', 'connections-exosepedher', 'corpus', 'corpus-exfwretched', 'corpus-search', 'gaps', 'projects'];
 for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark: true }], ['phone, light', { phone: true }], ['phone, dark', { phone: true, dark: true }]])
   test(`accessibility and overflow in the Egyptology views [${label}]`, options, async ({ page, url }) => {
     await page.addInitScript(axe);

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Project, ResearchQuestion } from '../../domain/types';
 import { newId, plural } from '../../domain/util';
-import { gapStateLabel, MODULES, STATUSES } from '../../domain/vocab';
+import { gapStateLabel, MODULES, QUESTION_STATES, STATUSES } from '../../domain/vocab';
 import { reviewQueue } from '../../domain/rules';
 import { useAct, useData, useIndex, useStore } from '../state';
 import { href } from '../router';
@@ -66,8 +66,6 @@ const Start = () => {
   </ol>;
 };
 
-const Q_STATUS = [{ value: 'open', label: 'Open' }, { value: 'partial', label: 'Partly answered' }, { value: 'resolved', label: 'Resolved' }] as const;
-
 function Questions({ project }: { project: Project }) {
   const store = useStore();
   const act = useAct();
@@ -77,12 +75,12 @@ function Questions({ project }: { project: Project }) {
   const add = () => { if (text.trim()) { void save([...project.questions, { id: newId('q'), text: text.trim(), status: 'open' }]).then((saved) => { if (saved) setText(''); }); } };
   return (
     <>
-      <ol className="questions">{project.questions.map((q) => <li key={q.id}><div><p>{q.text}</p>{q.note && <p className="hint">{q.note}</p>}</div><span className="meta"><span>{Q_STATUS.find((s) => s.value === q.status)!.label}</span><Button kind="quiet" onClick={() => setEditing(q)} aria-label={`Edit question: ${q.text}`}>Edit</Button></span></li>)}</ol>
+      <ol className="questions">{project.questions.map((q) => <li key={q.id}><div><p>{q.text}</p>{q.note && <p className="hint">{q.note}</p>}</div><span className="meta"><span>{QUESTION_STATES.find((s) => s.value === q.status)?.label}</span><Button kind="quiet" onClick={() => setEditing(q)} aria-label={`Edit question: ${q.text}`}>Edit</Button></span></li>)}</ol>
       <form className="inline-form" onSubmit={(e) => { e.preventDefault(); add(); }}><input aria-label="New research question" placeholder="Add a research question" value={text} onChange={(e) => setText(e.target.value)} /><Button type="submit" disabled={!text.trim()}>Add</Button></form>
       {editing && <Dialog title="Edit question" onClose={() => setEditing(null)} onSubmit={() => { if (!editing.text.trim()) return; void save(project.questions.map((q) => (q.id === editing.id ? editing : q))).then((saved) => { if (saved) setEditing(null); }); }}
         footer={<><Button kind="danger" onClick={() => { void save(project.questions.filter((q) => q.id !== editing.id)).then((saved) => { if (saved) setEditing(null); }); }}>Delete</Button><Button onClick={() => setEditing(null)}>Cancel</Button><Button type="submit" kind="primary">Save</Button></>}>
         <Field label="Question">{(p) => <textarea {...p} rows={3} value={editing.text} onChange={(e) => setEditing({ ...editing, text: e.target.value })} />}</Field>
-        <Field label="State">{(p) => <select {...p} value={editing.status} onChange={(e) => setEditing({ ...editing, status: e.target.value as ResearchQuestion['status'] })}>{Q_STATUS.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}</select>}</Field>
+        <Field label="State">{(p) => <select {...p} value={editing.status} onChange={(e) => setEditing({ ...editing, status: e.target.value as ResearchQuestion['status'] })}>{QUESTION_STATES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}</select>}</Field>
         <Field label="What is known so far">{(p) => <textarea {...p} rows={3} value={editing.note ?? ''} onChange={(e) => setEditing({ ...editing, note: e.target.value || undefined })} />}</Field>
       </Dialog>}
     </>

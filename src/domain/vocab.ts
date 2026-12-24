@@ -1,5 +1,6 @@
 import type {
   Certainty, ClaimType, Confidence, CruxKind, Equivalence, EvidenceKind, Gap, GapKind, ModuleId, NameKind, Origin, PublicationType, Rating, RelationType, ShiftCause, SourceCategory, Standing, SourceEvent, TextVersionKind, VerificationStatus,
+  ResearchQuestion,
 } from './types';
 
 export interface Term<T extends string> { value: T; label: string; description: string }
@@ -163,6 +164,12 @@ export const STANDINGS: Term<Standing>[] = [
   { value: 'inferred', label: 'Inferred', description: 'A conclusion from one observation or from analogy.' },
   { value: 'disputed', label: 'Disputed', description: 'Specialists disagree, and each side has evidence.' },
   { value: 'hypothetical', label: 'Hypothetical', description: 'Proposed as possible. Nothing yet supports it, or the support has fallen away.' },
+];
+
+export const QUESTION_STATES: Term<ResearchQuestion['status']>[] = [
+  { value: 'open', label: 'Open', description: 'Nothing recorded here settles it.' },
+  { value: 'partial', label: 'Partly answered', description: 'Some of it can be answered; the rest is open.' },
+  { value: 'resolved', label: 'Resolved', description: 'Answered to your satisfaction.' },
 ];
 
 export const RATINGS: Term<Rating>[] = [

@@ -1,8 +1,8 @@
 // Research part of the project on religion: one god, and what became of the others.
 export default {
   questions: [
-    ['Was the phrase “sole god” new under Akhenaten?', 'investigating', 'It is not. The case asks what was new.'],
-    ['Did Osiris disappear under Akhenaten?', 'investigating', 'Breasted said that nobody dared to speak his name. The corpus has three texts of the reign that do.'],
+    ['Was the phrase “sole god” new under Akhenaten?', 'partial', 'It is not. The case asks what was new.'],
+    ['Did Osiris disappear under Akhenaten?', 'partial', 'Breasted said that nobody dared to speak his name. The corpus has three texts of the reign that do.'],
   ],
   concepts: {
     monotheism: { terms: [

@@ -1,7 +1,7 @@
 // Research part of the project on writing: what the first inscriptions were for, and when texts begin.
 export default {
   questions: [
-    ['Why are there no continuous texts for more than five centuries after the first writing?', 'investigating', 'The corpus shows how rare they still are in the Fourth Dynasty.'],
+    ['Why are there no continuous texts for more than five centuries after the first writing?', 'open', 'The corpus shows how rare they still are in the Fourth Dynasty.'],
     ['Do the decoration and the making of the labels from tomb U-j speak against an administrative purpose?', 'open', 'Stauder argues that they do. See the first case.'],
   ],
   concepts: {

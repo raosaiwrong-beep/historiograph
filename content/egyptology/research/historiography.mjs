@@ -1,7 +1,7 @@
 // Research part of the project on Egyptology itself: what the corpus owes to whom, and one text read in several ways.
 export default {
   questions: [
-    ['Whose work do we see when we search a digital corpus?', 'investigating', 'The first case counts editors, dates and places.'],
+    ['Whose work do we see when we search a digital corpus?', 'partial', 'The first case counts editors, dates and places.'],
     ['Did the king’s sceptre endanger Rawer, or did he only stumble?', 'open', 'One short text of the Fifth Dynasty has been read in opposite ways. See the second case.'],
     ['Was Egyptology a European science?', 'partial', 'Schools in Cairo trained Egyptians from 1865. Selim Hassan’s editions are among the most cited in the corpus.'],
   ],
@@ -57,7 +57,7 @@ export default {
     },
     wedja: {
       title: '“Unharmed”: the king’s word to Rawer', question: 'Is wḏꜣ a word of ritual or of everyday courtesy?', queries: [['to be sound, unharmed (wḏꜣ)', ['wḏꜣ#52090']]],
-      reading: 'The verb is found in {q} texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.',
+      reading: 'The verb is found in {0} texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.',
       limits: 'The greeting is centuries later than Rawer. The corpus often gives “life, prosperity, health” as one entry of its own, so the count of the verb is too low.',
       known: 'The meaning of the word is not in dispute.', examples: [['806', 'The king to Rawer.'], ['852', 'Neferhotep’s letter: “in life, prosperity and health”.']], on: ['rawer/incident'],
     },

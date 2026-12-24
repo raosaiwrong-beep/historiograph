@@ -12,7 +12,7 @@ export function Gaps() {
   const data = useData();
   const store = useStore();
   const act = useAct();
-  const [tab, setTab] = useState<'suggested' | 'pursuing' | 'dismissed'>('suggested');
+  const [tab, setTab] = useState<'suggested' | 'pursuing' | 'dismissed'>(() => (data.gaps.some((g) => g.state && g.status === 'pursuing') ? 'pursuing' : 'suggested'));
   const [kind, setKind] = useState('');
   const [edit, setEdit] = useState<Gap | 'new' | null>(null);
   const suggested = useMemo(() => { const known = new Set(data.gaps.map((g) => g.key)); return findGaps(data).filter((g) => !known.has(g.key)); }, [data]);
@@ -24,7 +24,7 @@ export function Gaps() {
   return (
     <div className="view">
       <PageHeader title="Research gaps" lead="Questions raised by the shape of your records." actions={<Button onClick={() => setEdit('new')}>Record a gap</Button>} />
-      <p className="notice">These prompts describe what this project contains, not the state of the field. None of them shows that a question is new. Search the literature before treating one as a gap in scholarship.</p>
+      <p className="notice">{tab === 'pursuing' ? 'How far a question has been studied is judged only from the works that were read for this project. That does not prove that a question is new. Search the literature before treating one as a gap in scholarship.' : 'These prompts describe what this project contains, not the state of the field. None of them shows that a question is new. Search the literature before treating one as a gap in scholarship.'}</p>
       <div className="filters filters-row">
         <Switch label="Status" value={tab} onChange={(t) => { setTab(t); setKind(''); }} options={[{ value: 'suggested', label: `Suggested ${suggested.length}` }, { value: 'pursuing', label: `Pursuing ${lists.pursuing.length}` }, { value: 'dismissed', label: `Dismissed ${lists.dismissed.length}` }]} />
         {kinds.length > 1 && <select aria-label="Kind" value={kind} onChange={(e) => setKind(e.target.value)}><option value="">Any kind</option>{kinds.map((k) => <option key={k} value={k}>{GAP_KINDS[k]}</option>)}</select>}

@@ -1,7 +1,7 @@
 // Research part of the project on Egypt and Greece: tests that can be compared text by text.
 export default {
   questions: [
-    ['Did a test for fertility travel from Egypt to Greece?', 'investigating', 'Egyptian papyri of the Twelfth and Nineteenth Dynasties and two Hippocratic books use the same bulb, the same night and the same sign. See the case “The garlic test”.'],
+    ['Did a test for fertility travel from Egypt to Greece?', 'partial', 'Egyptian papyri of the Twelfth and Nineteenth Dynasties and two Hippocratic books use the same bulb, the same night and the same sign. See the case “The garlic test”.'],
     ['What would Egyptian sources show if Greeks had studied in the temples?', 'open', 'The answer decides how much their silence is worth.'],
   ],
   concepts: {
@@ -149,7 +149,7 @@ export default {
     ['source:berlin3038', 'shares the grain test with', 'source:carlsberg8', 'supported', 'Barley and emmer in bags, moistened with urine: the same instruction on two papyri of the Ramesside period.', { against: 'Much of the Carlsberg text is restored from the Berlin one.', on: ['berlin3038/grain', 'carlsberg8'] }],
     ['source:edwinsmithp', 'influenced the case histories of', 'source:hippocratic', 'hypothetical', 'Both describe single cases in order. The forms differ: the Egyptian text instructs what to do in a type of case, the Hippocratic Epidemics tell what happened to named patients.', { against: 'Breasted compares them without claiming a loan.', refs: [['edwinsmith', 'p. 72']], on: ['edwinsmithp/verdict'] }],
     ['name:pythagoras', 'was taught in', 'name:heliopolis', 'hypothetical', 'Late writers send him to Egyptian priests. The oldest witness, Isocrates, names no city.', { against: 'Herodotus, who compares his followers with the Egyptians, does not say that he went there.', refs: [['burnet', 'pp. 94, 142']], claims: ['c07'] }],
-    ['concept:prognosis', 'is shared by', 'source:edwinsmithp', 'disputed', 'The three verdicts look like prognoses. Breasted denies it: they say what the surgeon will undertake.', { refs: [['edwinsmith', 'p. 46']], on: ['edwinsmithp/verdict'] }],
+    ['concept:prognosis', 'is shared by', 'source:edwinsmithp', 'disputed', 'Each of the three verdicts announces, before the treatment, what is to be expected of the case.', { against: 'Breasted denies that they are prognoses: they declare what the surgeon himself will do, and are not so much statements about the case.', refs: [['edwinsmith', 'p. 46']], on: ['edwinsmithp/verdict'] }],
   ],
   comparisons: [
     {

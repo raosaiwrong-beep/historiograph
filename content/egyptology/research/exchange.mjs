@@ -1,8 +1,8 @@
 // Research part of the project on exchange: what "wretched" says, where Punt was, and Egyptians in the service of Kush.
 export default {
   questions: [
-    ['Does “wretched Kush” express contempt, or is it a formula for any enemy?', 'investigating', 'The corpus allows a count. See the first case.'],
-    ['On which side of the Red Sea was Punt?', 'investigating', 'See the second case. The animal remains point to Africa.'],
+    ['Does “wretched Kush” express contempt, or is it a formula for any enemy?', 'partial', 'The corpus allows a count. See the first case.'],
+    ['On which side of the Red Sea was Punt?', 'partial', 'See the second case. The animal remains point to Africa.'],
     ['Did Egyptians serve the ruler of Kush?', 'partial', 'Sepedher of Buhen says so on his stela. How many did, is open.'],
   ],
   concepts: {

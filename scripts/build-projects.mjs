@@ -179,7 +179,7 @@ function build(spec, code) {
     if (f.table && !TABLES[f.table]) bad(W(where), `no table ${f.table}`);
     for (const [n] of f.examples ?? []) if (!corpus.texts.some((t) => t.oraec === String(n))) bad(W(where), `no text ${n} in the corpus`);
     // Counts named in the prose are written {query.period} or {query} and filled in from the index.
-    const fill = (t) => t?.replace(/\{(\d+)(?:\.(\d+))?\}/g, (_, q, p) => { const c = queries[q]?.counts; if (!c) { bad(W(where), `no search ${q}`); return '?'; } return String(p === undefined ? c.reduce((a, b) => a + b, 0) : c[p]); });
+    const fill = (t) => t?.replace(/\{(\d+)(?:\.(\d+))?\}/g, (_, q, p) => { const c = queries[q]?.counts; if (!c) { bad(W(where), `no search ${q}`); return '?'; } return String(p === undefined ? c.reduce((a, b) => a + b, 0) : c[p]); })?.replace(/\{\w[^}]*\}/, (x) => { bad(W(where), `placeholder ${x} was not filled in`); return x; });
     return { id: id('f', k), ...base, title: f.title, question: f.question, queries, table: TABLES[f.table], reading: fill(f.reading), limits: fill(f.limits), known: f.known, examples: (f.examples ?? []).map(([n, note]) => ({ oraec: String(n), note })), ...grounds(f, where), origin: 'demo', ...stamps };
   });
   const findingRef = (k, where) => { if (!spec.findings?.[k]) bad(W(where), `unknown finding ${k}`); return id('f', k); };
@@ -200,6 +200,7 @@ function build(spec, code) {
   });
   const END = { name: ['names', 'n'], source: ['sources', 'o'], concept: ['concepts', 'k'] };
   const endpoint = (x, where) => { const [kind, k] = x.split(':'); if (kind === 'claim') return { kind, id: claimRef(k, where) }; if (!END[kind]) { bad(W(where), `unknown end ${x}`); return { kind, id: '' }; } return { kind, id: id(END[kind][1], need(END[kind][0], k, where, kind)) }; };
+  for (const [from, label, to, standing, , x] of spec.connections ?? []) if (['inferred', 'disputed', 'hypothetical'].includes(standing) && !x?.against) bad(W('connections'), `${from} ${label} ${to}: ${standing}, but nothing is said against it`);
   const connections = (spec.connections ?? []).map(([from, label, to, standing, argument, x = {}], i) => ({ id: id('y', i + 1), ...base, from: endpoint(from, `connection ${i + 1}`), to: endpoint(to, `connection ${i + 1}`), label, standing, argument, against: x.against, periodLabel: x.period, ...grounded(grounds(x, `connection ${i + 1}`), `connection ${i + 1} (${from} ${label} ${to})`), origin: 'demo', ...stamps }));
   const tables = (spec.comparisons ?? []).map((t, n) => {
     const k = `${n + 1}`, where = `comparison ${k}`;
@@ -261,6 +262,7 @@ function build(spec, code) {
 
   // Every classification must be one the application knows.
   const known = (list, value, where) => { if (!vocab[list].some((t) => t.value === value)) bad(W(where), `“${value}” is not in ${list}`); };
+  for (const x of spec.questions) known('QUESTION_STATES', x[1], `question “${x[0]}”`);
   for (const x of claims) { known('CLAIM_TYPES', x.type, `claim ${x.id}`); known('CONFIDENCES', x.confidence, `claim ${x.id}`); for (const e of x.evidence) known('EVIDENCE_KINDS', e.kind ?? 'textual', `claim ${x.id}`); }
   for (const x of relations) { known('RELATIONS', x.type, `relation ${x.id}`); if (x.type === 'influences' && x.basis !== 'documented') bad(W(`relation ${x.id}`), 'influence is asserted without a document'); }
   for (const x of publications) known('PUBLICATION_TYPES', x.type, `publication ${x.id}`);

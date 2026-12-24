@@ -50,9 +50,9 @@ test('a primary source shows signs, transliteration, translations, commentary an
 test('sources are filtered by kind and by the evidence they offer', async ({ page, url }) => {
   await openEgyptology(page, url, RELIGION);
   await visit(page, 'sources');
-  await page.getByText('6 sources').waitFor();
+  await page.getByText('12 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('papyrus');
-  await page.getByText('3 sources').waitFor();
+  await page.getByText('5 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('');
   await page.getByLabel('Evidence it offers').selectOption('archaeological');
   await page.getByRole('link', { name: /Cult objects/ }).waitFor();
@@ -176,14 +176,14 @@ test('an Egyptology project survives export and restore with its sources and nam
   await visit(page, 'export');
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /project file|Historiograph/i }).first().click()]);
   const body = await (await import('node:fs/promises')).readFile(await download.path(), 'utf8');
-  equal(JSON.parse(body).version, 2, 'format');
+  equal(JSON.parse(body).version, 3, 'format');
   await visit(page, 'projects');
   const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.getByRole('button', { name: 'Restore from a file' }).click()]);
   await chooser.setFiles({ name: 'copy.json', mimeType: 'application/json', buffer: Buffer.from(body) });
   await page.getByRole('heading', { level: 1, name: `${RELIGION} (copy)` }).waitFor();
   await page.waitForFunction(() => location.hash === '#overview');
   await visit(page, 'sources');
-  await page.getByText('6 sources').waitFor();
+  await page.getByText('12 sources').waitFor();
 });
 
 test('the general demonstration shows no Egyptology tools', async ({ page, url }) => {
@@ -200,4 +200,71 @@ test('two published translations of one papyrus are compared word by word', asyn
   const title = page.getByRole('article', { name: 'Passage Title' });
   ok(/Peet/.test(await title.innerText()) && /Chace/.test(await title.innerText()), 'both translators');
   ok(await title.locator('u, mark, ins, .only').count() > 1, 'differences are marked');
+});
+
+const EXCHANGE = 'Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean';
+
+test('a case weighs evidence against rival answers and keeps the reader’s own judgement', async ({ page, url }) => {
+  await openEgyptology(page, url, EXCHANGE);
+  await visit(page, 'cases');
+  equal(await page.locator('.index li').count(), 2, 'cases');
+  await page.locator('.index a').first().click();
+  await page.getByRole('heading', { name: 'Rival answers' }).waitFor();
+  const totals = () => page.locator('.weigh tfoot td').allTextContents();
+  const recorded = await totals();
+  await page.getByRole('button', { name: 'Your judgement' }).click();
+  const cell = page.getByRole('combobox', { name: /^Answer A, evidence/ }).first();
+  await cell.selectOption('against');
+  await page.getByText('You have judged 1 cell.').waitFor();
+  await page.getByLabel('Your conclusion').fill('Open for me.');
+  await page.getByRole('button', { name: 'Save conclusion' }).click();
+  await page.getByText('Conclusion saved.').waitFor();
+  await page.reload();
+  await page.getByText('You have judged 1 cell.').waitFor();
+  equal(await page.getByLabel('Your conclusion').inputValue(), 'Open for me.');
+  equal(await totals(), recorded, 'the recorded judgement is not changed by the reader’s');
+});
+
+test('the corpus is searched by word, and a result is kept as a finding with its limits', async ({ page, url }) => {
+  await openEgyptology(page, url, EXCHANGE);
+  await visit(page, 'corpus-exfwretched');
+  await page.getByText('These counts were compared with the word index just now and agree.').waitFor();
+  await visit(page, 'corpus-search');
+  await page.getByRole('searchbox', { name: 'Word' }).fill('Punt');
+  await page.locator('.picker button').first().click();
+  await page.getByRole('heading', { name: 'Companions' }).waitFor();
+  ok(/^\d+ texts with/.test(await page.locator('.view [role=status]').filter({ hasText: 'texts with' }).textContent()), 'number of texts');
+  await page.getByRole('button', { name: 'Keep as a finding' }).click();
+  await page.getByLabel('Finding', { exact: true }).fill('Texts that name Punt');
+  await page.getByLabel('What it shows').fill('Few.');
+  await page.locator('dialog button[type=submit]').click();
+  await page.getByText('A finding needs a title, a reading, and its limits.').waitFor();
+  await page.getByLabel('How far it carries').fill('Only what the corpus holds.');
+  await page.locator('dialog button[type=submit]').click(); await saved(page);
+  await page.getByRole('heading', { level: 1, name: 'Texts that name Punt' }).waitFor();
+});
+
+test('connections are sorted by how they are known and can be centred on one record', async ({ page, url }) => {
+  await openEgyptology(page, url, EXCHANGE);
+  await visit(page, 'connections');
+  const count = async () => parseInt(await page.locator('.count').textContent(), 10);
+  const whole = await count();
+  await page.getByLabel('How it is known').selectOption('attested');
+  const attested = await count();
+  ok(attested > 0 && attested < whole, `attested ${attested} of ${whole}`);
+  await page.getByLabel('How it is known').selectOption('');
+  await page.getByLabel('Centre on').selectOption('exosepedher');
+  await page.waitForFunction(() => location.hash === '#connections-exosepedher');
+  ok(await count() > 0 && await count() < whole, 'only the ties of one record');
+});
+
+test('comparisons and graded research openings are shown, and the case table is exported', async ({ page, url }) => {
+  await openEgyptology(page, url, EXCHANGE);
+  await visit(page, 'comparisons');
+  await page.getByRole('heading', { name: 'What it cannot show' }).waitFor();
+  await visit(page, 'gaps');
+  await page.getByRole('heading', { name: 'What is known already' }).first().waitFor();
+  await visit(page, 'export');
+  const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download Case studies as CSV' }).click()]);
+  ok(/\.csv$/.test(file.suggestedFilename()), file.suggestedFilename());
 });
