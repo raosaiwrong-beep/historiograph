@@ -46,4 +46,4 @@ Each item was checked against the original brief. **Done** means it works in the
 | Comparing publications on the same source, object, event or concept | Done | *Interpretations*, and *Publications that argue from it* on each source |
 | Tracing how an interpretation arose, was adopted or challenged, and what discoveries changed | Done | From the relations and events recorded in the project |
 | Integrations with databases | Partial | Texts from ORAEC and dates from the TLA. Trismegistos, Digital Egypt and the Griffith Institute are links only. [Reasons](EGYPTOLOGY_RESOURCES.md) |
-| Nine demonstration projects | Done | 170 claims. Recent works through their abstracts only. Checked against their sources by an AI assistant ([report](EGYPTOLOGICAL_REVIEW.md)), not reviewed by an Egyptologist |
+| Nine demonstration projects | Done | 174 claims. Most recent works through their abstracts only. Checked against sources and specialist studies by an AI assistant ([report](EGYPTOLOGICAL_REVIEW.md), [certainty of the statements](EGYPTOLOGY_CERTAINTY.md)), not reviewed by an Egyptologist |

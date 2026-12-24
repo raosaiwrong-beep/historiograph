@@ -4,15 +4,15 @@ Written by `scripts/build-projects.mjs`. Do not edit by hand.
 
 | Project | Claims | Publications | of them read in abstract only | Relations | of them documented | Primary sources | Names |
 |---|---|---|---|---|---|---|---|
-| Which year was it? Competing chronologies of ancient Egypt | 16 | 14 | 9 | 16 | 1 | 8 | 10 |
-| The workmen of Deir el-Medina | 16 | 12 | 9 | 18 | 1 | 8 | 11 |
-| Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 18 | 17 | 10 | 15 | 0 | 8 | 13 |
-| What did the Greeks learn in Egypt? | 22 | 14 | 4 | 20 | 4 | 8 | 7 |
-| Who made Egyptology? Rival schools, methods and aims | 16 | 15 | 7 | 15 | 1 | 4 | 10 |
-| Maat: truth, justice and the balance | 18 | 10 | 3 | 17 | 2 | 4 | 5 |
-| Was Egyptian mathematics only practical? | 25 | 8 | 4 | 19 | 4 | 4 | 4 |
-| One god or many? Gods whose roles changed | 20 | 16 | 8 | 16 | 1 | 6 | 8 |
-| How did hieroglyphic writing begin? | 19 | 15 | 7 | 16 | 1 | 6 | 6 |
+| Which year was it? Competing chronologies of ancient Egypt | 18 | 20 | 11 | 21 | 1 | 8 | 10 |
+| The workmen of Deir el-Medina | 16 | 15 | 9 | 18 | 1 | 8 | 11 |
+| Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 20 | 22 | 12 | 17 | 1 | 8 | 13 |
+| What did the Greeks learn in Egypt? | 22 | 16 | 5 | 20 | 4 | 8 | 7 |
+| Who made Egyptology? Rival schools, methods and aims | 16 | 18 | 7 | 15 | 1 | 4 | 12 |
+| Maat: truth, justice and the balance | 18 | 13 | 3 | 17 | 2 | 4 | 5 |
+| Was Egyptian mathematics only practical? | 25 | 12 | 4 | 19 | 4 | 4 | 4 |
+| One god or many? Gods whose roles changed | 20 | 20 | 8 | 16 | 1 | 6 | 8 |
+| How did hieroglyphic writing begin? | 19 | 16 | 7 | 16 | 1 | 6 | 6 |
 
 ## Books quoted from the text
 
@@ -57,7 +57,7 @@ Quotations were matched word for word against the transcription or scan. "Year" 
 
 ## Recent works quoted from their abstracts only
 
-The bibliographic records come from Crossref. The works themselves were not read, so no page is given and no claim goes beyond the abstract.
+The bibliographic records come from Crossref. Quotations and claims come from the abstract, so no page is given. The works were not read, except those marked “open”, whose full text was also consulted for the source review.
 
 | Year | Author | Work | DOI | Claims |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ The bibliographic records come from Crossref. The works themselves were not read
 | 2007 | Baines | Writing and society in early Egypt | [10.1093/oso/9780198152507.003.0005](https://doi.org/10.1093/oso/9780198152507.003.0005) | 2 |
 | 2009 | Weiss | Personal Religious Practice: House Altars at Deir El-Medina * | [10.1177/030751330909500111](https://doi.org/10.1177/030751330909500111) | 2 |
 | 2010 | Cole | The Wall Paintings of Tell el-Dab’a: Potential Aegean Connections | [10.7290/pur1kgnx](https://doi.org/10.7290/pur1kgnx) | 1 |
+| 2012 | Miatello | A Debated but Little Examined Mathematical Text: Papyrus Berlin 6619 | [10.1524/zaes.2012.0016](https://doi.org/10.1524/zaes.2012.0016) | 0 |
 | 2012 | Dodson | Akhenaten (Amenhotep IV) | [10.1002/9781444338386.wbeah15023](https://doi.org/10.1002/9781444338386.wbeah15023) | 1 |
 | 2012 | Bednarski | Egyptology | [10.1002/9781444338386.wbeah15139](https://doi.org/10.1002/9781444338386.wbeah15139) | 1 |
 | 2012 | Ikram | Maat | [10.1002/9781444338386.wbeah15249](https://doi.org/10.1002/9781444338386.wbeah15249) | 1 |
@@ -99,6 +100,7 @@ The bibliographic records come from Crossref. The works themselves were not read
 | 2020 | Wengrow | Egyptology and cognate disciplines | [10.1093/oxfordhb/9780199271870.013.3](https://doi.org/10.1093/oxfordhb/9780199271870.013.3) | 1 |
 | 2020 | Vernus | Form, Layout, and Specific Potentialities of the Ancient Egyptian Hieroglyphic Script | [10.1093/oxfordhb/9780190604653.013.1](https://doi.org/10.1093/oxfordhb/9780190604653.013.1) | 2 |
 | 2020 | Iamarino | Límites del culto estatal y alcances del culto popular en el-Amarna (Egipto) | [10.31048/1852.4826.v13.n3.26296](https://doi.org/10.31048/1852.4826.v13.n3.26296) | 1 |
+| 2020 | Dominy, Ikram, Moritz, Wheatley, Christensen, Chipman, Koch | Mummified baboons reveal the far reach of early Egyptian mariners (open) | [10.7554/elife.60860](https://doi.org/10.7554/elife.60860) | 1 |
 | 2020 | Richards | The Ancient Egyptian Conception of God: From the Predynastic Through the Old Kingdom (ca. 3800–2135 B.C.E.) | [10.25159/2663-6573/7244](https://doi.org/10.25159/2663-6573/7244) | 1 |
 | 2021 | Shaw | 4. Writing | [10.1093/actrade/9780198845461.003.0004](https://doi.org/10.1093/actrade/9780198845461.003.0004) | 1 |
 | 2021 | edited volume | A History of World Egyptology | [10.1017/9781107477360](https://doi.org/10.1017/9781107477360) | 1 |
@@ -106,15 +108,18 @@ The bibliographic records come from Crossref. The works themselves were not read
 | 2021 | Williams | Kush in the Wider World During the Kerma Period | [10.1093/oxfordhb/9780190496272.013.62](https://doi.org/10.1093/oxfordhb/9780190496272.013.62) | 1 |
 | 2021 | Moreno García, Pines | Maat and Tianxia: Building World Orders in Ancient Egypt and China | [10.1163/18741665-12340067](https://doi.org/10.1163/18741665-12340067) | 1 |
 | 2021 | Bonnet | The Cities of Kerma and Pnubs-Dokki Gel | [10.1093/oxfordhb/9780190496272.013.11](https://doi.org/10.1093/oxfordhb/9780190496272.013.11) | 1 |
-| 2022 | Manning | Second Intermediate Period date for the Thera (Santorini) eruption and historical implications | [10.1371/journal.pone.0274835](https://doi.org/10.1371/journal.pone.0274835) | 1 |
+| 2022 | Manning | Second Intermediate Period date for the Thera (Santorini) eruption and historical implications (open) | [10.1371/journal.pone.0274835](https://doi.org/10.1371/journal.pone.0274835) | 1 |
+| 2023 | Grathwol, Roos, Zinner, Hume, Porcier, Berthet, Cuisin, Merker, Ottoni, Van Neer, Dominy, Kopp | Adulis and the transshipment of baboons during classical antiquity (open) | [10.7554/elife.87513](https://doi.org/10.7554/elife.87513) | 1 |
 | 2023 | Quiles, Sowada, Kanawati | DATING THE END OF THE EGYPTIAN OLD KINGDOM: NEW CONTEXTUALIZED DATES FROM THE REIGN OF KING PEPY II | [10.1017/rdc.2023.94](https://doi.org/10.1017/rdc.2023.94) | 1 |
 | 2023 | Moreno García | Egyptology and African History | [10.1093/acrefore/9780190277734.013.1280](https://doi.org/10.1093/acrefore/9780190277734.013.1280) | 1 |
+| 2023 | Pearson, Sbonias, Tzachili, Heaton | Olive shrub buried on Therasia supports a mid-16th century BCE date for the Thera eruption (open) | [10.1038/s41598-023-33696-w](https://doi.org/10.1038/s41598-023-33696-w) | 1 |
 | 2023 | Quiles, Tristant | RADIOCARBON-BASED MODELING OF THE REIGN OF KING DEN (1ST DYNASTY, EGYPT) AND THE START OF THE OLD KINGDOM | [10.1017/rdc.2023.15](https://doi.org/10.1017/rdc.2023.15) | 1 |
 | 2024 | Quiles, Vymazalová, Bárta, Megahed | Dating the Egyptian Old Kingdom: The reign of Djedkare (5th dynasty) | [10.1017/rdc.2024.100](https://doi.org/10.1017/rdc.2024.100) | 1 |
 | 2024 | Lazaridis | Ethics | [10.5070/g9.4323](https://doi.org/10.5070/g9.4323) | 2 |
 | 2024 | Smith | Foodways and cultural entanglements in New Kingdom Nubia | [10.13173/9783447121378.173](https://doi.org/10.13173/9783447121378.173) | 1 |
 | 2024 | Imhausen | mathematics, Egyptian (relations to Greek) | [10.1093/acrefore/9780199381135.013.8586](https://doi.org/10.1093/acrefore/9780199381135.013.8586) | 2 |
 | 2024 | Reggiani | The Rational Roots of Medical Science Between Greece and Egypt | [10.30687/978-88-6969-776-0/007](https://doi.org/10.30687/978-88-6969-776-0/007) | 1 |
+| 2025 | Erdil, Webster, Kuitems, Knoblauch, Bestock, Höflmayer, Beeckman, Fuller, Manning, Dee | Resolution of the High versus Low debate for Old and Middle Kingdom Egypt (open) | [10.1371/journal.pone.0314612](https://doi.org/10.1371/journal.pone.0314612) | 1 |
 | 2025 | Bruins, van der Plicht | The Minoan Thera eruption predates Pharaoh Ahmose: Radiocarbon dating of Egyptian 17th to early 18th Dynasty museum objects | [10.1371/journal.pone.0330702](https://doi.org/10.1371/journal.pone.0330702) | 1 |
 | 2025 | Thijs | The Strength of the Deir el Medina Workforce in the Years Following the Ramesside Renaissance | [10.1515/zaes-2024-0008](https://doi.org/10.1515/zaes-2024-0008) | 1 |
 | 2025 | Peterková Hlouchová, Krejčí | Towards the Origins of the Pyramid Texts | [10.1163/15692124-12341347](https://doi.org/10.1163/15692124-12341347) | 1 |
@@ -122,6 +127,37 @@ The bibliographic records come from Crossref. The works themselves were not read
 | 2026 | Campagno | Pyramid Texts and Social Logics in Ancient Egypt | [10.3390/rel17121416](https://doi.org/10.3390/rel17121416) | 1 |
 | 2026 | Farout, Madrigal | Young et les frères Champollion | [10.54641/journals/bseg.2026.e2767](https://doi.org/10.54641/journals/bseg.2026.e2767) | 1 |
 | not in the record | Lefkowitz | Egyptian philosophy: influence on ancient Greek thought | [10.4324/9780415249126-z015-1](https://doi.org/10.4324/9780415249126-z015-1) | 2 |
+
+## Specialist studies consulted for the source review
+
+These were consulted in December 2026 to check particular points. They are cited with a page where a project uses them and are not quoted. The last column says how much of each was read.
+
+| Year | Author | Work | Read |
+|---|---|---|---|
+| early 4th century BCE | Isocrates | [Busiris (Oration 11)](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0144:speech=11:section=28) | section 28, in the Perseus Digital Library |
+| 1917 | Sayce | [The Discovery of the Tel El-Amarna Tablets](https://archive.org/details/jstor-528273), The American Journal of Semitic Languages and Literatures 33 | whole article |
+| 1923 | Gunn | [Notes on the Aten and His Names](https://doi.org/10.2307/3854036), The Journal of Egyptian Archaeology 9 | whole article |
+| 1923 | Hall | [Notice of E. A. Wallis Budge, Tutankhamen, Amenism, Atenism, and Egyptian Monotheism](https://archive.org/details/in.ernet.dli.2015.70982), The Journal of Egyptian Archaeology 9 | pp. 257–258 |
+| 1923 | Gardiner | [The Eloquent Peasant](https://doi.org/10.1177/030751332300900102), The Journal of Egyptian Archaeology 9 | pp. 5–16, with the notes |
+| 1926 | Gunn | Review of T. Eric Peet, The Rhind Mathematical Papyrus, The Journal of Egyptian Archaeology 12 | pp. 132–134 |
+| 1929 | Gunn, Peet | [Four Geometrical Problems from the Moscow Mathematical Papyrus](https://doi.org/10.2307/3854111), The Journal of Egyptian Archaeology 15 | pp. 167–177 |
+| 1934 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings IV: Lower and Middle Egypt](https://www.griffith.ox.ac.uk/topbib/pdf/pm4.pdf) | pp. 228–230 |
+| 1951 | de Buck | [The Egyptian Coffin Texts IV: Texts of Spells 268–354](https://isac-assets.s3.amazonaws.com/isac-publications/oip67.pdf) | pp. ix–xiv, the lists of copies and of corresponding spells; the hieroglyphic text of spell 335 (pp. 184 ff.) was located and not read |
+| 1952 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings VII: Nubia, the Deserts, and Outside Egypt](https://www.griffith.ox.ac.uk/topbib/pdf/pm7.pdf) | pp. 143 and 151 |
+| 1966 | Théodoridès | Le « testament » de Naunakhte, Revue internationale des droits de l’Antiquité 13 | pp. 38–43 and the conclusion |
+| 1972 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings II: Theban Temples](https://www.griffith.ox.ac.uk/topbib/pdf/pm2.pdf) | pp. 11–13 |
+| 1976 | Parker | [The Sothic Dating of the Twelfth and Eighteenth Dynasties](https://isac-assets.s3.amazonaws.com/isac-publications/saoc39.pdf), Studies in Honor of George R. Hughes | pp. 177–186 |
+| 1980 | Eyre | [Employment and Labour Relations in the Theban Necropolis in the Ramesside Period](https://doi.org/10.5287/ora-9gx7bvqxq) | pp. 21, 193–210, 244–246 |
+| 1997 | Teeter | [The Presentation of Maat: Ritual and Legitimacy in Ancient Egypt](https://isac.uchicago.edu/research/publications/saoc/saoc-57-presentation-maat-ritual-and-legitimacy-ancient-egypt) | pp. 1–10 |
+| 2002 | Sass | Wenamun and His Levant: 1075 BC or 925 BC?, Ägypten und Levante 12 | whole article |
+| 2010 | MacArthur | [The Conception and Development of the Egyptian Writing System](https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and), Visible Language: Inventions of Writing in the Ancient Middle East and Beyond | pp. 115–121 |
+| 2011 | Baines, Frood | Piety, Change and Display in the New Kingdom, Ramesside Studies in Honour of K. A. Kitchen | whole chapter |
+| 2012 | Aston | Radiocarbon, Wine Jars and New Kingdom Chronology, Ägypten und Levante 22 | pp. 289–293, 309–310 |
+| 2013 | Dee, Wengrow, Shortland, Stevenson, Brock, Girdland Flink, Bronk Ramsey | [An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling](https://doi.org/10.1098/rspa.2013.0395), Proceedings of the Royal Society A 469 | whole article |
+| 2017 | Yehia | [Educational Institutions of Egyptology in Egypt the 1865 – 1928](https://doi.org/10.21608/thalexu.2017.48783), Scientific Journal of the Faculty of Tourism and Hotels, Alexandria University 14 | abstract only, in OpenAlex |
+| 2020 | Mohamed, Yehia, Abd El-Maksoud | [Egyptology Schools in Egypt during the Nineteenth Century](https://doi.org/10.21608/mjthr.2020.139587), Minia Journal of Tourism and Hospitality Research 9 | abstract only, in OpenAlex |
+| 2023 | Hollings, Parkinson | [Contrasting aims and approaches in the study of ancient Egyptian mathematics in the 1920s](https://doi.org/10.24033/rhm.240), Revue d’histoire des mathématiques | the authors’ copy; the sections on the papyri and on Struve |
+| 2025 | Hollings, Parkinson | [Triangulating Ancient Egyptian Mathematics](https://doi.org/10.1090/noti3139), Notices of the American Mathematical Society 72 | the authors’ copy, whole article; pages are those of the copy |
 
 ## Egyptian texts
 

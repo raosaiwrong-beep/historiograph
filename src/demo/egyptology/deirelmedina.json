@@ -124,6 +124,51 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "dmptheodorides",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Théodoridès",
+      "given": "Aristide"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Le « testament » de Naunakhte",
+    "year": 1966,
+    "containerTitle": "Revue internationale des droits de l’Antiquité",
+    "volume": "13",
+    "pages": "31–70",
+    "language": "French",
+    "notes": "Consulted for the source review of December 2026: pp. 38–43 and the conclusion. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpeyre",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Eyre",
+      "given": "Christopher J."
+     }
+    ],
+    "tags": [],
+    "type": "thesis",
+    "title": "Employment and Labour Relations in the Theban Necropolis in the Ramesside Period",
+    "year": 1980,
+    "publisher": "University of Oxford",
+    "place": "Oxford",
+    "language": "English",
+    "doi": "10.5287/ora-9gx7bvqxq",
+    "url": "https://doi.org/10.5287/ora-9gx7bvqxq",
+    "notes": "Consulted for the source review of December 2026: pp. 21, 193–210, 244–246. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "dmpdm1",
     "projectId": "pdmdemo",
     "type": "article",
@@ -250,6 +295,43 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpbainesfrood",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Baines",
+      "given": "John"
+     },
+     {
+      "family": "Frood",
+      "given": "Elizabeth"
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "Piety, Change and Display in the New Kingdom",
+    "editors": [
+     {
+      "family": "Collier",
+      "given": "Mark"
+     },
+     {
+      "family": "Snape",
+      "given": "Steven"
+     }
+    ],
+    "year": 2011,
+    "containerTitle": "Ramesside Studies in Honour of K. A. Kitchen",
+    "pages": "1–17",
+    "publisher": "Rutherford Press",
+    "place": "Bolton",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: whole chapter. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -1661,6 +1743,14 @@
     "body": "The vizier Khay orders that nothing be held back. In the reign of Ramesses III the scribe Neferhotep tells the vizier To that everything has been held back.\n\nThe pair shows the same system from above and from below. It does not show a trend: two letters are not a series.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmz2",
+    "projectId": "pdmdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).\n- Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) [[claim:dmc11]].\n- Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him [[claim:dmc05]] (Baines and Frood 2011, pp. 1, 11–12).\n\n#### Widely accepted interpretation\n\n- The number eighteen in the strike papyrus counts days of the month and not days of hunger (Eyre 1980, pp. 193–194, 246). Erman had read it as eighteen days of starving.\n- The letter to the vizier To speaks of one and a half khar of grain, the usual monthly ration of barley (Eyre 1980, p. 203).\n- The letter resembles the model letters with which scribes learned to write to the vizier about grain (Eyre 1980, pp. 209, 244).\n\n#### Disputed\n\n- How much land the workmen farmed, and whether it was theirs [[claim:dmc06]] [[claim:dmc07]].\n- Whether the platforms in the front rooms were altars [[claim:dmc13]] or beds.\n- Whether “we are already dying” reports hunger or belongs to the style of a petition.\n- Whether a tattooed woman held a recognised part in healing and worship [[claim:dmc15]]. The tattoos are certain, the office is inferred.\n\n#### Without sufficient support\n\n- That the men went hungry because the wealth of the state had passed to the temples [[claim:dmc02]]. The papyri quoted here report late deliveries and do not name this cause.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "ancientSources": [
@@ -1740,6 +1830,14 @@
         "publicationId": "dmplife",
         "locator": "Chapter VI, pp. 124–126",
         "origin": "demo"
+       },
+       {
+        "id": "dmmlettertosupplies2",
+        "text": "Eyre calls it a “model” letter and thinks that it may be connected with the troubles of year 29, when the vizier To denied having confiscated the rations. The connection is possible, not proved.",
+        "kind": "interpretation",
+        "publicationId": "dmpeyre",
+        "locator": "p. 209",
+        "origin": "demo"
        }
       ],
       "cruxes": [
@@ -1764,8 +1862,10 @@
          {
           "id": "dmxlettertosupplies0o1",
           "text": "The strong language of a petition",
-          "proposedBy": "Editorial alternative",
-          "argument": "The same writer says that he never tires. Letters to superiors have their own conventions."
+          "proposedBy": "Follows from Eyre’s description of the text as a “model” letter",
+          "argument": "Letters of this kind were used in teaching scribes and regularly speak of the supply of rations. They could still describe real events.",
+          "publicationId": "dmpeyre",
+          "locator": "pp. 209, 244"
          }
         ]
        },
@@ -1785,9 +1885,9 @@
          },
          {
           "id": "dmxlettertosupplies1o1",
-          "text": "Dirt or rubbish",
-          "proposedBy": "Editorial alternative",
-          "argument": "The exact sense depends on the word jwt.w. No other edition was available for comparison."
+          "text": "Earth or dirt",
+          "proposedBy": "Lemma of the corpus",
+          "argument": "The corpus enters jwt.w under jwtn, “ground, earth” (lemma 33120). Either way it is something worthless in the measure of the grain. The edition by Wente (Journal of Near Eastern Studies 20, 1961, 252–257), named by Eyre, could not be read."
          }
         ]
        },
@@ -1804,7 +1904,9 @@
           "id": "dmxlettertosupplies2o0",
           "text": "One and a half khar, measured by the oipe",
           "proposedBy": "Rendering used here",
-          "argument": "The figure follows the word khar. A khar of this period holds four oipe, so the amount would be six oipe (the value is added in review from general knowledge)."
+          "argument": "The figure follows the word khar. It is exactly the barley that an ordinary workman received in a month, beside four khar of emmer.",
+          "publicationId": "dmpeyre",
+          "locator": "p. 203"
          },
          {
           "id": "dmxlettertosupplies2o1",
@@ -1960,10 +2062,18 @@
        },
        {
         "id": "dmmstrikewalls1",
-        "text": "Erman dates the day to the 10th of the month Mechir in year 29.",
+        "text": "Erman dates the day to the 10th of the month Mechir in year 29. Eyre gives the same day as the 10th of the second month of peret.",
         "kind": "textual",
         "publicationId": "dmplife",
         "locator": "Chapter VI, p. 125",
+        "origin": "demo"
+       },
+       {
+        "id": "dmmstrikewalls2",
+        "text": "The first complaint of that year came earlier, on day 21 of the second month of akhet, when the grain was twenty days overdue. It was met without a strike.",
+        "kind": "textual",
+        "publicationId": "dmpeyre",
+        "locator": "p. 246",
         "origin": "demo"
        }
       ],
@@ -1975,6 +2085,7 @@
         "question": "Had the men starved for eighteen days, or is the number a date in the month of supply?",
         "certainty": "probable",
         "settled": false,
+        "note": "Late payment is the accepted sense. The number 18 on a day dated to the 10th remains unexplained. The editions by Gardiner (Ramesside Administrative Documents, 1948, 49 and 52) and Edgerton (Journal of Near Eastern Studies 10, 1951, 137–145), named by Eyre, could not be read.",
         "origin": "demo",
         "options": [
          {
@@ -1987,15 +2098,17 @@
          {
           "id": "dmxstrikewalls0o1",
           "text": "They were hungry, and eighteen days of the month had already passed",
-          "proposedBy": "Usual later translation; added in review from general knowledge",
-          "argument": "It makes the complaint one of late payment. How the number fits a protest dated to the 10th is not explained in the works read here. W. F. Edgerton’s article on the strikes (Journal of Near Eastern Studies, 1951) was not read, and the papyrus is not in the corpus used here."
+          "proposedBy": "Eyre (1980)",
+          "argument": "It makes the complaint one of late payment. The day is the 10th, so eighteen days of the month cannot have passed; Eyre prints “18 (sic)” and leaves the number unexplained.",
+          "publicationId": "dmpeyre",
+          "locator": "pp. 193–194, 246"
          }
         ]
        }
       ]
      }
     ],
-    "provenance": "Read only in Erman’s account (1885, English 1894) and in Breasted’s summary. The papyrus itself is not quoted.",
+    "provenance": "Read in Erman’s account (1885, English 1894), in Breasted’s summary and in Eyre’s study of 1980. The papyrus itself is not quoted. The inventory number is Cat. 1880.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2009,18 +2122,20 @@
     "evidence": [
      "textual"
     ],
+    "siglum": "probably BM EA 5634",
     "language": "Late Egyptian",
     "script": "Hieratic",
     "genre": "Account",
     "holding": "British Museum, London",
-    "dateLabel": "Ramesside Period",
-    "dateNotBefore": -1292,
-    "dateNotAfter": -1077,
+    "dynasty": "19",
+    "dateLabel": "Year 40 of Ramesses II, if rightly identified",
+    "dateNotBefore": -1240,
+    "dateNotAfter": -1239,
     "description": "Names of forty-three men with the days they missed and, in red ink, the reasons.",
     "ids": {},
     "events": [],
     "passages": [],
-    "provenance": "Described from Erman, Life in Ancient Egypt, Chapter VI. It is probably the ostracon BM EA 5634, of year 40 of Ramesses II (this identification is added in review from general knowledge).",
+    "provenance": "Described from Erman, Life in Ancient Egypt, Chapter VI. It is very probably the ostracon BM EA 5634: Eyre (1980, p. 21) describes a large ostracon in the British Museum of the same kind, with the absences of year 40 of Ramesses II and the reasons in red. The museum’s own record is reported to count forty workmen, not forty-three; the difference has not been explained.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2036,11 +2151,13 @@
     "evidence": [
      "textual"
     ],
+    "siglum": "Turin Cat. 1593 (CGT 50058)",
     "language": "Late Egyptian",
     "script": "Hieroglyphs",
     "genre": "Votive inscription",
     "findspot": "Deir el-Medina",
     "holding": "Museo Egizio, Turin",
+    "dynasty": "19",
     "dateLabel": "Nineteenth Dynasty",
     "dateNotBefore": -1292,
     "dateNotAfter": -1191,
@@ -2072,12 +2189,20 @@
         "publicationId": "dmphandbook",
         "locator": "p. 78",
         "origin": "demo"
+       },
+       {
+        "id": "dmmneferabustelaconfession1",
+        "text": "Baines and Frood hold that the misfortunes told on such stelae may well have happened, but that they were shaped by the conventions of the genre. They explain the new texts by a change in what could be displayed, and not only by a change in belief.",
+        "kind": "interpretation",
+        "publicationId": "dmpbainesfrood",
+        "locator": "pp. 1, 11–12",
+        "origin": "demo"
        }
       ],
       "cruxes": []
      }
     ],
-    "provenance": "Read in Erman’s translation. The date entered is that commonly given and is not from Erman.",
+    "provenance": "Read in Erman’s translation. Inventory number and date from Baines and Frood (2011).",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2102,11 +2227,11 @@
     "dateLabel": "1154 BCE, as given by Donker van Heel",
     "dateNotBefore": -1154,
     "dateNotAfter": -1154,
-    "description": "Statement in court about an inheritance, naming eight surviving children, four of them daughters. She leaves nothing of her own to those who did not look after her in old age (the last point is added in review from general knowledge).",
+    "description": "Statement in court about an inheritance, naming eight surviving children, four of them daughters. She shuts four of them out of her own property and of the third she had from the marriage, because they did not look after her in old age. They still inherit from their father’s two thirds.",
     "ids": {},
     "events": [],
     "passages": [],
-    "provenance": "Described from the abstract of Donker van Heel (2016). His date is some years earlier than the reign list used in this program would give.",
+    "provenance": "Described from the abstract of Donker van Heel (2016) and from the study of Théodoridès (1966, pp. 40–43), which follows the edition of Černý (Journal of Egyptian Archaeology 31, 1945, 29–53). Donker van Heel’s date is some years earlier than the reign list used in this program would give.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2135,7 +2260,7 @@
       "kind": "found",
       "year": 1922,
       "label": "Excavations of the French Institute, mainly under Bernard Bruyère",
-      "note": "The abstract says “since the early 20th century”. The year marks the start of Bruyère’s seasons as commonly given and was not checked against his reports.",
+      "note": "The abstract says “since the early 20th century”. Bruyère’s first preliminary report covers 1922–1923; it is listed in the bibliography of Eyre (1980) and was not itself read.",
       "publicationId": "dmpdm8",
       "origin": "demo"
      }
@@ -2260,7 +2385,7 @@
     "projectId": "pdmdemo",
     "kind": "person",
     "name": "Khay",
-    "transliteration": "Ḫꜥj",
+    "transliteration": "Ḫꜥi̯=j",
     "variants": [],
     "start": -1279,
     "end": -1213,
@@ -2392,6 +2517,19 @@
       "claimIds": [
        "dmc11"
       ],
+      "origin": "demo"
+     },
+     {
+      "id": "dmrnaunakhte1",
+      "periodLabel": "1154 BCE",
+      "start": -1154,
+      "end": -1154,
+      "role": "Mother who excludes four of eight children from her own property, but not from their father’s",
+      "basis": "textual",
+      "sourceId": "dmowill",
+      "publicationId": "dmptheodorides",
+      "locator": "pp. 40–43",
+      "claimIds": [],
       "origin": "demo"
      }
     ],

@@ -11,7 +11,7 @@
      "id": "gkh1",
      "text": "Did Egyptian surveyors know that a triangle of 3, 4 and 5 has a right angle?",
      "status": "partial",
-     "note": "Heath had no doubt that they did. Peet found nothing in the papyri. Neither cites a text that settles it. Demotic problems of the Ptolemaic period use such triangles, but they are later than Pythagoras (added in review from general knowledge)."
+     "note": "Heath had no doubt that they did. Peet found nothing in the papyri. Neither cites a text that settles it. Demotic problems of the Ptolemaic period are reported to use such triangles (R. A. Parker, Demotic Mathematical Papyri, 1972, pp. 35–37, which could not be read); they are later than Pythagoras."
     },
     {
      "id": "gkh2",
@@ -62,6 +62,35 @@
     "language": "English",
     "originalLanguage": "Ancient Greek",
     "url": "https://www.gutenberg.org/ebooks/2131",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpbusiris",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Isocrates"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "Busiris (Oration 11)",
+    "translators": [
+     {
+      "family": "Van Hook",
+      "given": "Larue"
+     }
+    ],
+    "year": -390,
+    "yearLabel": "early 4th century BCE",
+    "editionYear": 1945,
+    "publisher": "Harvard University Press",
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0144:speech=11:section=28",
+    "notes": "Consulted for the source review of December 2026: section 28, in the Perseus Digital Library. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -285,6 +314,33 @@
     "language": "English",
     "url": "https://archive.org/details/TheRhindPapyrusVolume1",
     "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpmiatello",
+    "projectId": "pgkdemo",
+    "type": "article",
+    "title": "A Debated but Little Examined Mathematical Text: Papyrus Berlin 6619",
+    "authors": [
+     {
+      "family": "Miatello",
+      "given": "Luca"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "Zeitschrift für Ägyptische Sprache und Altertumskunde",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "139",
+    "issue": "2",
+    "pages": "158–170",
+    "doi": "10.1524/zaes.2012.0016",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -937,9 +993,18 @@
      {
       "id": "gkvc191",
       "stance": "against",
-      "text": "Burnet notes elsewhere that Isocrates, Busiris 28, already connects Pythagoras with Egypt. The passage says that he brought philosophy from there (its content is added in review from general knowledge).",
+      "text": "Burnet notes elsewhere that Isocrates, Busiris 28, already connects Pythagoras with Egypt.",
       "publicationId": "gkpburnet",
       "locator": "p. 142, note",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc192",
+      "stance": "against",
+      "text": "Isocrates says that Pythagoras became a student of the religion of the Egyptians and “was first to bring to the Greeks all philosophy”.",
+      "publicationId": "gkpbusiris",
+      "locator": "section 28",
       "kind": "textual",
       "origin": "demo"
      }
@@ -1241,7 +1306,9 @@
      {
       "id": "gkvc120",
       "stance": "against",
-      "text": "Papyrus Berlin 6619, of the Middle Kingdom, has a problem whose numbers satisfy 6² + 8² = 10². It concerns squares and does not mention a triangle (added in review from general knowledge; no source was checked)",
+      "text": "Papyrus Berlin 6619, of the Middle Kingdom, has a problem whose numbers satisfy 6² + 8² = 10². It does not mention a triangle. The problem was long read as the search for the sides of two squares; Miatello argues that it asks for two sides of a rectangle, which would come nearer to the relation.",
+      "publicationId": "gkpmiatello",
+      "locator": "abstract",
       "kind": "textual",
       "origin": "demo"
      }
@@ -2019,7 +2086,7 @@
      "What can one Greek word say about an Egyptian profession?"
     ],
     "unresolved": [
-     "No text that would decide the matter is quoted in this project.",
+     "No text that would decide the matter is quoted in this project. Papyrus Berlin 6619 comes nearest, and its reading is disputed.",
      "Demotic problems with such triangles would show Egyptian knowledge in the Ptolemaic period, not in that of Thales."
     ],
     "consensusNote": "The first position is still often repeated in popular books. Peet’s objection of 1923 shows that wide repetition is not evidence.",
@@ -2103,7 +2170,7 @@
     "kind": "custom",
     "title": "Demotic mathematics is missing from the argument",
     "reasoning": "The authors quoted here compare the Rhind Papyrus with Greek writers a thousand years later. Texts from the centuries when Greeks actually lived in Egypt are not discussed.",
-    "limitations": "Only a few abstracts and older books are quoted. Demotic mathematical papyri have been published and studied, first of all by Richard Parker; this project does not cover them.",
+    "limitations": "Only a few abstracts and older books are quoted. Demotic mathematical papyri were published by Richard Parker (Demotic Mathematical Papyri, 1972). The book could not be read for this project.",
     "nextStep": "Search for editions of the demotic mathematical papyri and add those with problems that also occur in Greek texts.",
     "claimIds": [
      "gkc14",
@@ -2132,6 +2199,14 @@
     "projectId": "pgkdemo",
     "title": "Works named but not consulted",
     "body": "George G. M. James, *Stolen Legacy*, and Martin Bernal, *Black Athena*, are central to the modern dispute. They are under copyright and were not read for this demonstration, so no claim is attributed to them. The same holds for Mary Lefkowitz’s *Not Out of Africa*; only the abstract of her encyclopedia entry is quoted.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkz3",
+    "projectId": "pgkdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Greek authors from Herodotus on say that geometry came from Egypt [[claim:gkc01]] [[claim:gkc03]].\n- Burnet’s statement that no classical writer brings philosophy from Egypt [[claim:gkc19]] has an exception: Isocrates, Busiris 28.\n- Strabo travelled in Egypt with the prefect Aelius Gallus and found the learned priests of Heliopolis gone (Geography 17, Hamilton and Falconer, p. 246).\n\n#### Widely accepted interpretation\n\n- The rope-stretchers were surveyors [[claim:gkc13]].\n- Egyptian texts, once they could be read, showed no system of mysteries that trained philosophers [[claim:gkc20]].\n- Greek mathematics developed from Egyptian and Mesopotamian knowledge [[claim:gkc15]].\n\n#### Disputed\n\n- Whether the Egyptians knew the right angle in the triangle of 3, 4 and 5 [[claim:gkc11]] [[claim:gkc12]]. Papyrus Berlin 6619 has the numbers 6, 8 and 10. It was read as a problem about two squares; Miatello (2012) takes it to be about a rectangle.\n- Which king Herodotus meant by Sesostris.\n- How much Thales and Pythagoras learned in Egypt [[claim:gkc05]] [[claim:gkc10]]. The witnesses wrote centuries later.\n\n#### Without sufficient support\n\n- That Pythagoras learned Egyptian [[claim:gkc06]]. No Egyptian document is known here that mentions him.\n- That the priests hid the greater part of their astronomy from Plato and Eudoxus [[claim:gkc04]]. It is a story told to Strabo more than three centuries after the event.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2866,10 +2941,10 @@
     "roles": [
      {
       "id": "gkrheliopolis0",
-      "periodLabel": "Strabo’s visit, about 25 BCE",
+      "periodLabel": "Strabo’s visit, between about 26 and 24 BCE",
       "start": -26,
       "end": -24,
-      "role": "Former seat of learned priests, deserted when Strabo saw it (year of the visit added in review from general knowledge)",
+      "role": "Former seat of learned priests, deserted when Strabo saw it. The year follows from his journey with the prefect Aelius Gallus",
       "basis": "textual",
       "publicationId": "gkpstrabo",
       "locator": "pp. 245–246",

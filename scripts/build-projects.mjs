@@ -10,12 +10,14 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { execFileSync } from 'node:child_process';
 import { createServer } from 'vite';
 import { loadPages, urlOf } from './source-texts.mjs';
-import { BOOKS, MODERN } from '../content/egyptology/library.mjs';
+import { BOOKS, MODERN, OPENED, STUDIES } from '../content/egyptology/library.mjs';
+import { CERTAINTY, LEVELS } from '../content/egyptology/certainty.mjs';
 
 const AT = '2026-12-22T09:00:00.000Z';
 const DIR = process.env.SOURCES ?? '.sources';
 const OUT = new URL('../src/demo/egyptology/', import.meta.url);
 const args = process.argv.slice(2), check = args.includes('--check'), wanted = args.filter((a) => a[0] !== '-');
+const CONSULTED = 'Consulted for the source review of December 2026: ';
 const problems = [];
 const bad = (where, what) => { problems.push(`${where}: ${what}`); };
 
@@ -49,6 +51,7 @@ function locate(where, key, quote, at) {
     if (m.kind !== 'exact') { bad(where, `not in the abstract of ${key}: “${quote.slice(0, 70)}…” (${m.kind})`); return null; }
     return { label: 'Abstract', order: 0, text, start: m.start, end: m.end, context: false };
   }
+  if (STUDIES[key]) { bad(where, `${key} is cited with a page and not quoted; quotations need a text that can be searched`); return null; }
   if (!BOOKS[key]) { bad(where, `unknown publication ${key}`); return null; }
   const pages = pagesOf(key);
   const i = pages.findIndex((p) => matchQuotation(quote, p.text).kind === 'exact');
@@ -64,7 +67,7 @@ function build(spec, code) {
   const W = (x) => `${code} ${x}`;
   const need = (table, key, where, what) => { if (!spec[table]?.[key]) bad(W(where), `unknown ${what} “${key}”`); return key; };
   const used = new Set();
-  const pub = (key, where) => { if (!key) return undefined; if (!BOOKS[key] && !MODERN[key]) bad(W(where), `unknown publication ${key}`); used.add(key); return id('p', key); };
+  const pub = (key, where) => { if (!key) return undefined; if (!BOOKS[key] && !MODERN[key] && !STUDIES[key]) bad(W(where), `unknown publication ${key}`); used.add(key); return id('p', key); };
   const refs = (list, where) => (list ?? []).map((r) => { const [s, p] = r.split('/'); need('sources', s, where, 'source'); if (p && !spec.sources[s]?.passages?.some((x) => x.key === p)) bad(W(where), `unknown passage ${r}`); return { sourceId: id('o', s), ...(p && { passageId: id('g', s + p) }) }; });
   const eventRef = (r, where) => { const [s, e] = r.split('/'); if (!spec.sources?.[s]?.events?.some((x) => x[0] === e)) bad(W(where), `unknown event ${r}`); return { sourceId: id('o', s), eventId: id('e', s + e) }; };
 
@@ -153,7 +156,10 @@ function build(spec, code) {
     return { id: id('t', i + 1), ...base, from: claimRef(from, 'relation'), to: claimRef(to, 'relation'), type, basis: doc ? 'documented' : 'inferred', rationale, ...(doc && { evidenceQuote: doc.q, evidencePublicationId: pub(doc.src, 'relation'), evidenceLocator: f ? (f.printed ? `p. ${f.label}` : f.label) : undefined }), ...(prompted && { promptedBy: eventRef(prompted, `relation ${from}→${to}`) }), origin: 'demo', createdAt: AT };
   });
   const gaps = (spec.gaps ?? []).map((g, i) => ({ id: id('u', i + 1), ...base, key: `demo-${code}-${i + 1}`, kind: 'custom', title: g.title, reasoning: g.why, limitations: g.limits, nextStep: g.next, claimIds: (g.claims ?? []).map((c) => claimRef(c, 'gap')), conceptIds: (g.concepts ?? []).map((c) => id('k', need('concepts', c, 'gap', 'concept'))), publicationIds: [], status: 'pursuing', origin: 'demo', createdAt: AT }));
-  const notes = (spec.notes ?? []).map((n, i) => ({ id: id('z', i + 1), ...base, title: n.title, body: n.body.replace(/\[@(\w+)\]/g, (_, c) => `[[claim:${claimRef(c, "note")}]]`), ...stamps }));
+  const levels = CERTAINTY[spec.key];
+  if (!levels) bad(code, "has no entry in certainty.mjs");
+  const firmness = { title: 'How firm is the ground?', body: `Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n${LEVELS.map(([k, label]) => `#### ${label}\n\n${levels[k].map((x) => `- ${x}`).join('\n')}`).join('\n\n')}` };
+  const notes = [...(spec.notes ?? []), firmness].map((n, i) => ({ id: id('z', i + 1), ...base, title: n.title, body: n.body.replace(/\[@(\w+)\]/g, (_, c) => `[[claim:${claimRef(c, "note")}]]`), ...stamps }));
 
   // Stored passages: overlapping stretches of the same page are merged.
   const texts = [], sources = [];
@@ -170,7 +176,7 @@ function build(spec, code) {
     sources.push({
       id: sid, ...base, publicationId: id('p', key), name: modern ? 'Abstract (quoted sentences only)' : 'Excerpts', kind: 'excerpt', pageCount: pages.length, charCount: pages.reduce((n, p) => n + p.text.length, 0),
       labelKind: printed ? 'printed' : 'section', hasFile: false, addedAt: AT,
-      provenance: modern ? 'Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number.'
+      provenance: modern ? `Sentences quoted from the abstract that the publisher deposited with Crossref. ${OPENED.includes(key) ? 'The open full text was consulted as well, but it is not quoted' : 'The work itself was not consulted'}, so nothing here has a page number.`
         : book.text[0] === 'g' ? `Selected passages from the Project Gutenberg edition, ${urlOf(book.text)}. Lines were reflowed.${printed ? ' Page numbers are those the edition marks for the printed book.' : ' The edition does not give reliable page numbers for every passage, so sections are named instead.'}`
           : `Selected passages from the machine-read text of the scan at the Internet Archive, ${`https://archive.org/details/${book.text.slice(2)}`}. Lines were reflowed; misread characters may remain outside the quotations.${printed ? ' Page numbers were read from the running heads and checked against the pages before and after.' : ''}`,
     });
@@ -188,16 +194,17 @@ function build(spec, code) {
       id: id('c', c.id.slice(1)), ...base, publicationId: pub(key, `claim ${c.id}`), quotation: c.q ?? '', anchor: m ? { sourceId: text.id, start: m.start, end: m.end } : undefined,
       normalized: c.say, normalizedOrigin: 'demo', attributedTo: c.by, ...(f && (f.printed ? { page: f.label } : { locator: f.label })), type: c.t, discipline: c.disc ?? spec.discipline,
       periodStart: c.period?.[0] ?? null, periodEnd: c.period?.[1] ?? null, periodLabel: c.period?.[2], conceptIds: c.k.map((k) => id('k', k)), sourceRefs: refs(c.on, `claim ${c.id}`), nameIds: (c.n ?? []).map((n) => id('n', need('names', n, `claim ${c.id}`, 'name'))),
-      evidence: evidence(c), confidence: c.conf ?? 'moderate', status: 'located', history: [{ status: 'located', at: AT, by: 'system', note: MODERN[key] ? 'The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted.' : 'The quotation was matched word for word in the attached excerpt.' }],
+      evidence: evidence(c), confidence: c.conf ?? 'moderate', status: 'located', history: [{ status: 'located', at: AT, by: 'system', note: MODERN[key] ? `The quotation was matched word for word in the publisher’s abstract. ${OPENED.includes(key) ? 'The open full text was consulted as well.' : 'The work itself was not consulted.'}` : 'The quotation was matched word for word in the attached excerpt.' }],
       origin: 'demo', notes: c.note, ...stamps,
     };
   });
 
   const publications = [...used].map((key) => {
     if (BOOKS[key]) { const { text, ...b } = BOOKS[key]; return { id: id('p', key), ...base, authors: [], tags: [], ...b, url: b.url ?? (text[0] === 'g' ? `https://www.gutenberg.org/ebooks/${text.slice(2)}` : `https://archive.org/details/${text.slice(2)}`), recordSource: 'demo', ...stamps }; }
+    if (STUDIES[key]) { const { read, url, ...b } = STUDIES[key]; return { id: id('p', key), ...base, authors: [], tags: [], ...b, url: url ?? (b.doi && `https://doi.org/${b.doi}`), notes: `${CONSULTED}${read}. Cited for particular points, not quoted.`, recordSource: 'demo', ...stamps }; }
     // The abstract itself belongs to its publisher; only quoted sentences are kept.
     const { abstract, ...w } = workOf(key);
-    return { id: id('p', key), ...base, ...w, recordSource: 'crossref', notes: 'Bibliographic record from Crossref. Quoted from the publisher’s abstract only.', ...stamps };
+    return { id: id('p', key), ...base, ...w, recordSource: 'crossref', notes: `Bibliographic record from Crossref. Quoted from the publisher’s abstract only.${OPENED.includes(key) ? ' The open full text was consulted for the source review of December 2026.' : ''}`, ...stamps };
   }).sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.id.localeCompare(b.id));
 
   // Every classification must be one the application knows.
@@ -213,6 +220,11 @@ function build(spec, code) {
     for (const e of x.events) known('EVENT_KINDS', e.kind, `source ${x.id}`);
     for (const g of x.passages) { for (const v of g.versions) known('VERSION_KINDS', v.kind, `passage ${g.id}`); for (const c of g.commentary) known('EVIDENCE_KINDS', c.kind, `passage ${g.id}`); for (const c of g.cruxes) { known('CRUX_KINDS', c.kind, `passage ${g.id}`); known('CERTAINTIES', c.certainty, `passage ${g.id}`); } }
   }
+
+  // A study is cited for a point, so the place must be named.
+  const cited = new Set(publications.filter((p) => p.notes?.startsWith(CONSULTED)).map((p) => p.id));
+  const placeless = (x) => { if (Array.isArray(x)) x.forEach(placeless); else if (x && typeof x === 'object') { if (cited.has(x.publicationId) && !x.locator) bad(W(x.id), 'cites a study without a page'); Object.values(x).forEach(placeless); } };
+  placeless([claims, concepts, ancientSources, names]);
 
   // Everything that has an id must have its own.
   const seen = new Set();
@@ -234,10 +246,10 @@ function listOfSources(projects) {
   const cell = (x) => String(x ?? '').replace(/\|/g, '\\|'), who = (p) => p.authors.map((a) => a.family).join(', ');
   const all = new Map(), corpus = new Map(), used = new Map();
   for (const d of projects) {
-    for (const p of d.publications) { const k = p.doi ?? p.url, n = d.claims.filter((c) => c.publicationId === p.id).length; all.set(k, p); used.set(k, (used.get(k) ?? 0) + n); }
+    for (const p of d.publications) { const k = p.doi ?? p.url ?? p.title, n = d.claims.filter((c) => c.publicationId === p.id).length; all.set(k, p); used.set(k, (used.get(k) ?? 0) + n); }
     for (const s of d.ancientSources) if (s.ids.oraec) corpus.set(`${s.ids.oraec} ${s.title}`, [s, s.passages.flatMap((g) => g.versions).find((v) => v.licence?.startsWith('CC'))?.credit]);
   }
-  const rows = [...all].sort(([, a], [, b]) => (a.year ?? 9999) - (b.year ?? 9999) || a.title.localeCompare(b.title)), old = rows.filter(([, p]) => p.recordSource !== 'crossref'), modern = rows.filter(([, p]) => p.recordSource === 'crossref');
+  const rows = [...all].sort(([, a], [, b]) => (a.year ?? 9999) - (b.year ?? 9999) || a.title.localeCompare(b.title)), studies = rows.filter(([, p]) => p.notes?.startsWith(CONSULTED)), old = rows.filter(([, p]) => p.recordSource !== 'crossref' && !p.notes?.startsWith(CONSULTED)), modern = rows.filter(([, p]) => p.recordSource === 'crossref');
   return `# Sources of the Egyptology projects
 
 Written by \`scripts/build-projects.mjs\`. Do not edit by hand.
@@ -256,11 +268,19 @@ ${old.map(([k, p]) => `| ${cell(p.yearLabel ?? p.year)} | ${cell(who(p))} | *${c
 
 ## Recent works quoted from their abstracts only
 
-The bibliographic records come from Crossref. The works themselves were not read, so no page is given and no claim goes beyond the abstract.
+The bibliographic records come from Crossref. Quotations and claims come from the abstract, so no page is given. The works were not read, except those marked “open”, whose full text was also consulted for the source review.
 
 | Year | Author | Work | DOI | Claims |
 |---|---|---|---|---|
-${modern.map(([k, p]) => `| ${cell(p.year ?? 'not in the record')} | ${cell(who(p) || 'edited volume')} | ${cell(p.title)} | [${cell(p.doi)}](https://doi.org/${encodeURI(p.doi)}) | ${used.get(k)} |`).join('\n')}
+${modern.map(([k, p]) => `| ${cell(p.year ?? 'not in the record')} | ${cell(who(p) || 'edited volume')} | ${cell(p.title)}${/open full text/.test(p.notes) ? ' (open)' : ''} | [${cell(p.doi)}](https://doi.org/${encodeURI(p.doi)}) | ${used.get(k)} |`).join('\n')}
+
+## Specialist studies consulted for the source review
+
+These were consulted in December 2026 to check particular points. They are cited with a page where a project uses them and are not quoted. The last column says how much of each was read.
+
+| Year | Author | Work | Read |
+|---|---|---|---|
+${studies.map(([, p]) => `| ${cell(p.yearLabel ?? p.year)} | ${cell(who(p))} | ${p.url ? `[${cell(p.title)}](${p.url})` : cell(p.title)}${p.containerTitle ? `, ${cell(p.containerTitle)}${p.volume ? ` ${p.volume}` : ''}` : ''} | ${cell(p.notes.slice(CONSULTED.length).replace(/\. Cited for.*$/, ''))} |`).join('\n')}
 
 ## Egyptian texts
 
@@ -272,9 +292,30 @@ ${[...corpus.values()].map(([s, credit]) => `| ${cell(s.title)} | [${s.ids.oraec
 `;
 }
 
+/** The same four levels as in the note of each project, with the claims written out. */
+function listOfCertainty(built) {
+  return `# How firm is the ground?
+
+Main statements of the nine Egyptology projects, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist. This file is written by \`npm run build:projects\` from [\`content/egyptology/certainty.mjs\`](../content/egyptology/certainty.mjs); each project carries the same text as a note.
+
+- **Established**: shown by a text, an object or a count that can be looked up.
+- **Widely accepted interpretation**: shared by most of the specialists quoted here. It could still change.
+- **Disputed**: specialists disagree, and both sides have evidence.
+- **Without sufficient support**: stated in the literature quoted, but without evidence that carries it, or contradicted by it.
+
+What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURCES.md). Corrections are listed in [EGYPTOLOGICAL_REVIEW.md](EGYPTOLOGICAL_REVIEW.md).
+
+${built.map(([s, { data }]) => {
+    const pubs = new Map(data.publications.map((p) => [p.id, p]));
+    const cite = (_, c) => { const x = data.claims.find((y) => y.id === `demo${s.code}c${c}`) ?? data.claims[Number(c) - 1], p = pubs.get(x.publicationId), a = p.authors.length ? p.authors : p.editors ?? []; return `(${a.length ? `${a[0].family}${a.length > 1 ? ' and others' : ''} ` : ''}${p.yearLabel ?? p.year ?? ''}${x.page ? `, p. ${x.page}` : x.locator ? `, ${x.locator.replace(/^Abstract/, 'abstract')}` : ''})`; };
+    return `## ${s.title}\n\n${LEVELS.map(([k, label]) => `**${label}**\n\n${CERTAINTY[s.key][k].map((x) => `- ${x.replace(/\[@c(\d+)\]/g, cite)}`).join('\n')}`).join('\n\n')}`;
+  }).join('\n\n')}
+`;
+}
+
 const folder = new URL('../content/egyptology/', import.meta.url);
 const specs = [];
-for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && n !== 'library.mjs').sort()) { const m = await import(new URL(f, folder)); if (!wanted.length || wanted.includes(m.default.key)) specs.push(m.default); }
+for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && !['library.mjs', 'certainty.mjs'].includes(n)).sort()) { const m = await import(new URL(f, folder)); if (!wanted.length || wanted.includes(m.default.key)) specs.push(m.default); }
 const built = specs.map((s) => [s, build(s, s.code)]);
 if (problems.length) console.error(`\n${problems.length} problems:\n  ${problems.join('\n  ')}`);
 else for (const [s, project] of built) {
@@ -282,11 +323,11 @@ else for (const [s, project] of built) {
   if (check) { if (!existsSync(file) || readFileSync(file, 'utf8') !== text) problems.push(`${s.key}.json differs from what the sources give`), console.error(`FAIL  ${s.key}.json differs from what the sources give`); else console.log(`ok    ${s.key}.json`); }
   else { mkdirSync(OUT, { recursive: true }); writeFileSync(file, text); }
 }
-// The list of works for readers of the repository, only when every project was built.
-if (!problems.length && !wanted.length) {
-  const file = new URL('../docs/EGYPTOLOGY_SOURCES.md', import.meta.url), text = listOfSources(built.map(([, p]) => p.data));
+// Two lists for readers of the repository, only when every project was built.
+if (!problems.length && !wanted.length) for (const [name, text] of [['EGYPTOLOGY_SOURCES.md', listOfSources(built.map(([, p]) => p.data))], ['EGYPTOLOGY_CERTAINTY.md', listOfCertainty(built)]]) {
+  const file = new URL(`../docs/${name}`, import.meta.url);
   if (!check) writeFileSync(file, text);
-  else if (!existsSync(file) || readFileSync(file, 'utf8') !== text) problems.push('list'), console.error('FAIL  docs/EGYPTOLOGY_SOURCES.md is out of date'); else console.log('ok    EGYPTOLOGY_SOURCES.md');
+  else if (!existsSync(file) || readFileSync(file, 'utf8') !== text) problems.push('list'), console.error(`FAIL  docs/${name} is out of date`); else console.log(`ok    ${name}`);
 }
 await vite.close();
 process.exit(problems.length ? 1 : 0);

@@ -190,6 +190,55 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "expsayce1917",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Sayce",
+      "given": "Archibald Henry"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "The Discovery of the Tel El-Amarna Tablets",
+    "year": 1917,
+    "containerTitle": "The American Journal of Semitic Languages and Literatures",
+    "volume": "33",
+    "pages": "89–90",
+    "language": "English",
+    "url": "https://archive.org/details/jstor-528273",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exppm7",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Porter",
+      "given": "Bertha"
+     },
+     {
+      "family": "Moss",
+      "given": "Rosalind L. B."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings VII: Nubia, the Deserts, and Outside Egypt",
+    "year": 1952,
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "url": "https://www.griffith.ox.ac.uk/topbib/pdf/pm7.pdf",
+    "notes": "Consulted for the source review of December 2026: pp. 143 and 151. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "expcline",
     "projectId": "pexdemo",
     "type": "article",
@@ -211,6 +260,28 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expsass",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Sass",
+      "given": "Benjamin"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Wenamun and His Levant: 1075 BC or 925 BC?",
+    "year": 2002,
+    "containerTitle": "Ägypten und Levante",
+    "volume": "12",
+    "pages": "247–255",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -341,6 +412,55 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "expdominy",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "Mummified baboons reveal the far reach of early Egyptian mariners",
+    "authors": [
+     {
+      "family": "Dominy",
+      "given": "Nathaniel J"
+     },
+     {
+      "family": "Ikram",
+      "given": "Salima"
+     },
+     {
+      "family": "Moritz",
+      "given": "Gillian L"
+     },
+     {
+      "family": "Wheatley",
+      "given": "Patrick V"
+     },
+     {
+      "family": "Christensen",
+      "given": "John N"
+     },
+     {
+      "family": "Chipman",
+      "given": "Jonathan W"
+     },
+     {
+      "family": "Koch",
+      "given": "Paul L"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2020,
+    "containerTitle": "eLife",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "volume": "9",
+    "doi": "10.7554/elife.60860",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only. The open full text was consulted for the source review of December 2026.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "expbonnet",
     "projectId": "pexdemo",
     "type": "chapter",
@@ -412,6 +532,75 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expgrathwol",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "Adulis and the transshipment of baboons during classical antiquity",
+    "authors": [
+     {
+      "family": "Grathwol",
+      "given": "Franziska"
+     },
+     {
+      "family": "Roos",
+      "given": "Christian"
+     },
+     {
+      "family": "Zinner",
+      "given": "Dietmar"
+     },
+     {
+      "family": "Hume",
+      "given": "Benjamin"
+     },
+     {
+      "family": "Porcier",
+      "given": "Stéphanie M"
+     },
+     {
+      "family": "Berthet",
+      "given": "Didier"
+     },
+     {
+      "family": "Cuisin",
+      "given": "Jacques"
+     },
+     {
+      "family": "Merker",
+      "given": "Stefan"
+     },
+     {
+      "family": "Ottoni",
+      "given": "Claudio"
+     },
+     {
+      "family": "Van Neer",
+      "given": "Wim"
+     },
+     {
+      "family": "Dominy",
+      "given": "Nathaniel J"
+     },
+     {
+      "family": "Kopp",
+      "given": "Gisela H"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "containerTitle": "eLife",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "volume": "12",
+    "doi": "10.7554/elife.87513",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only. The open full text was consulted for the source review of December 2026.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -662,6 +851,32 @@
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
     "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsdominy",
+    "projectId": "pexdemo",
+    "publicationId": "expdominy",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 171,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The open full text was consulted as well, but it is not quoted, so nothing here has a page number."
+   },
+   {
+    "id": "exsgrathwol",
+    "projectId": "pexdemo",
+    "publicationId": "expgrathwol",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 240,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The open full text was consulted as well, but it is not quoted, so nothing here has a page number."
    }
   ],
   "annotations": [],
@@ -1449,6 +1664,123 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc19",
+    "projectId": "pexdemo",
+    "publicationId": "expdominy",
+    "quotation": "were sourced to a region that encompasses much of present-day Ethiopia, Eritrea, and Djibouti, and portions of Somalia and Yemen",
+    "anchor": {
+     "sourceId": "exsdominy",
+     "start": 42,
+     "end": 170
+    },
+    "normalized": "Two baboons mummified in the New Kingdom had lived in the region of the southern Red Sea, where most scholars look for Punt.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "exkdiffusion"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "exnpuntland"
+    ],
+    "evidence": [
+     {
+      "id": "exvc190",
+      "stance": "for",
+      "text": "Strontium and oxygen isotopes, compared with 155 baboons from 77 places.",
+      "publicationId": "expdominy",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     },
+     {
+      "id": "exvc191",
+      "stance": "against",
+      "text": "The region found includes part of Yemen, so the result does not exclude the Arabian side.",
+      "locator": "abstract",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The open full text was consulted as well."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The measurement tells where two animals lived. That they came from Punt is inferred from texts and pictures.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc20",
+    "projectId": "pexdemo",
+    "publicationId": "expgrathwol",
+    "quotation": "giving weight to speculation that Punt and Adulis were essentially the same trading centres separated by a thousand years of history",
+    "anchor": {
+     "sourceId": "exsgrathwol",
+     "start": 107,
+     "end": 239
+    },
+    "normalized": "The genome of a baboon of the Late Period points to Eritrea and makes it more likely that Punt lay where Adulis later stood.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": -800,
+    "periodEnd": -540,
+    "periodLabel": "c. 800–540 BCE",
+    "conceptIds": [
+     "exkdiffusion"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "exnpuntland"
+    ],
+    "evidence": [
+     {
+      "id": "exvc200",
+      "stance": "for",
+      "text": "The mitochondrial genome belongs with modern baboons of Eritrea, Ethiopia and eastern Sudan.",
+      "publicationId": "expgrathwol",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     },
+     {
+      "id": "exvc201",
+      "stance": "against",
+      "text": "One animal, centuries later than the New Kingdom voyages. The authors themselves speak of speculation.",
+      "locator": "abstract",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The open full text was consulted as well."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -1612,6 +1944,31 @@
    },
    {
     "id": "ext15",
+    "projectId": "pexdemo",
+    "from": "exc19",
+    "to": "exc18",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "Isotopes and the study of texts point to the same region, although that of the isotopes is wider.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext16",
+    "projectId": "pexdemo",
+    "from": "exc20",
+    "to": "exc19",
+    "type": "extends",
+    "basis": "documented",
+    "rationale": "From isotopes to genomes and from a region to a harbour.",
+    "evidenceQuote": "It also establishes geographic continuity with baboons from the fabled Land of Punt (Dominy et al., 2020)",
+    "evidencePublicationId": "expgrathwol",
+    "evidenceLocator": "Abstract",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext17",
     "projectId": "pexdemo",
     "from": "exc05",
     "to": "exc08",
@@ -1821,6 +2178,34 @@
       ]
      }
     ]
+   },
+   {
+    "id": "exw3",
+    "projectId": "pexdemo",
+    "title": "Where was Punt?",
+    "centralQuestion": "On which side of the Red Sea did Egyptian ships find Punt?",
+    "methodological": [
+     "Does the home of an animal show the home of the traders who sold it?",
+     "Did the name keep the same meaning for more than a thousand years?"
+    ],
+    "unresolved": [
+     "The view that Punt was, or included, the coast of Arabia (Meeks 2003, Tallet 2013) is known here only through Dominy and colleagues. It has no claim of its own in this project until those works are read."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "exw3p0",
+      "label": "In north-east Africa",
+      "summary": "Texts, animals and plants point to the region from eastern Sudan to the Horn.",
+      "claimIds": [
+       "exc18",
+       "exc19",
+       "exc20"
+      ]
+     }
+    ]
    }
   ],
   "gaps": [
@@ -1855,6 +2240,14 @@
     "body": "Senwosret III says of the Nubians that they are “not people to be respected”. Two centuries and a half later a king in Avaris writes to the ruler of Kush and offers to divide Egypt with him. Later still, a prince of Byblos in an Egyptian story grants that all skill came from Egypt and asks for payment all the same.\n\nThe modern works start from these texts and come to different ideas of the neighbours [[claim:exc13]] [[claim:exc09]] [[claim:exc11]].",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exz2",
+    "projectId": "pexdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Senwosret III set up boundary stelae in year 16 at Semna and at Uronarti (Porter and Moss VII, 1952, pp. 143, 151).\n- The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.\n- The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).\n- Two baboons of the New Kingdom had lived in the region of the southern Red Sea [[claim:exc19]].\n\n#### Widely accepted interpretation\n\n- Punt lay on the African side of the Red Sea [[claim:exc18]]. Meeks (2003) and Tallet (2013) disagree, as Dominy and colleagues report.\n- Kush was a power in its own right before the Egyptian conquest [[claim:exc09]].\n- The abuse of foreigners in royal texts is a convention [[claim:exc13]].\n- Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).\n\n#### Disputed\n\n- The date and the painters of the Aegean-style frescoes at Tell el-Dab‘a [[claim:exc15]] [[claim:exc16]].\n- How Egyptian Nubia became under Egyptian rule [[claim:exc06]] [[claim:exc10]] [[claim:exc11]].\n- Whether Punt was the later Adulis [[claim:exc20]].\n- When Wenamun was composed (Sass 2002, pp. 247–248).\n\n#### Without sufficient support\n\n- That conquerors from Babylonia founded the Egyptian state [[claim:exc01]]. The authors themselves call the early connection “very problematical”.\n- That one culture carried embalming round the world [[claim:exc04]].\n- That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "ancientSources": [
@@ -1886,7 +2279,17 @@
      "oraec": "oraec1091",
      "tla": "TXWYS7CRGBA25KZOWNAQLNPGJU"
     },
-    "events": [],
+    "events": [
+     {
+      "id": "exesemnauronarti",
+      "kind": "published",
+      "year": 1952,
+      "label": "Listed with a second stela of the same year, found at Uronarti and now Khartoum 451",
+      "publicationId": "exppm7",
+      "locator": "pp. 143, 151",
+      "origin": "demo"
+     }
+    ],
     "passages": [
      {
       "id": "exgsemnanubians",
@@ -1923,12 +2326,20 @@
       "commentary": [
        {
         "id": "exmsemnanubians0",
+        "text": "A second boundary stela of year 16 was set up at the fortress of Uronarti. The proclamation was thus displayed in more than one place.",
+        "kind": "archaeological",
+        "publicationId": "exppm7",
+        "locator": "pp. 143, 151",
+        "origin": "demo"
+       },
+       {
+        "id": "exmsemnanubians1",
         "text": "The insult stands in the same text as the order to hold a fortified border. A harmless neighbour would not need one.",
         "kind": "interpretation",
         "origin": "demo"
        },
        {
-        "id": "exmsemnanubians1",
+        "id": "exmsemnanubians2",
         "text": "Williams calls Kush the proximate cause of the great fortresses at the Second Cataract.",
         "kind": "interpretation",
         "publicationId": "expwilliams",
@@ -1957,8 +2368,8 @@
          {
           "id": "exxsemnanubians0o1",
           "text": "Report: the king claims to have seen it himself",
-          "proposedBy": "Editorial alternative",
-          "argument": "The next lines say “My Majesty has seen it” and “It is no false statement”."
+          "proposedBy": "The text itself",
+          "argument": "The next lines say “My Majesty has seen it” and “It is no false statement”. Such assurances are themselves part of royal style, so they do not decide the matter."
          }
         ]
        }
@@ -2039,7 +2450,7 @@
        },
        {
         "id": "exmkamosestelaletter1",
-        "text": "Khent-hen-nefer is a name for Nubia south of the Egyptian border (added in review from general knowledge; no source was checked)",
+        "text": "Khent-hen-nefer is a land in Nubia. The corpus used here has the name in three other texts, all Ramesside; one of them sets it in the south against the shores of the sea in the north (ORAEC 35). How far it reached is not known.",
         "kind": "textual",
         "origin": "demo"
        },
@@ -2088,7 +2499,9 @@
       "kind": "found",
       "year": 1887,
       "label": "Tablets found at Tell el-Amarna",
-      "note": "The year commonly given. It was not checked against a report of the find.",
+      "note": "1887 is the year commonly given. Sayce, who was in Egypt soon afterwards, puts the discovery toward the end of October before the winter season, and says that the tablets were carried to dealers in bags.",
+      "publicationId": "expsayce1917",
+      "locator": "pp. 89–90",
       "origin": "demo"
      }
     ],
@@ -2141,7 +2554,7 @@
     "language": "Late Egyptian",
     "script": "Hieratic",
     "genre": "Tale or report",
-    "findspot": "el-Hiba",
+    "findspot": "el-Hiba (reputedly; from an illicit excavation)",
     "holding": "Pushkin Museum, Moscow",
     "dynasty": "21",
     "dateLabel": "Twenty-First to Twenty-Third Dynasty",
@@ -2152,7 +2565,17 @@
      "oraec": "oraec47",
      "tla": "HSPTIJABEREHFI6HCEUABYSFGE"
     },
-    "events": [],
+    "events": [
+     {
+      "id": "exewenamunbought",
+      "kind": "found",
+      "year": 1891,
+      "label": "Bought by Golenishchev in Cairo in the winter of 1891–92",
+      "publicationId": "expsass",
+      "locator": "p. 247",
+      "origin": "demo"
+     }
+    ],
     "passages": [
      {
       "id": "exgwenamuncrafts",
@@ -2214,14 +2637,18 @@
          {
           "id": "exxwenamuncrafts0o0",
           "text": "Yes, as the memory of a real negotiation",
-          "proposedBy": "Reading as a report",
-          "argument": "Names, prices and places are exact."
+          "proposedBy": "Golenishchev and, for other reasons, Černý (1952), as reported by Sass",
+          "argument": "Černý pointed to the language, which is not literary, and to writing across the fibres, as in documents.",
+          "publicationId": "expsass",
+          "locator": "pp. 247–248"
          },
          {
           "id": "exxwenamuncrafts0o1",
-          "text": "No, it is an Egyptian author’s irony",
-          "proposedBy": "Reading as literature",
-          "argument": "The manuscript is later than the events and the envoy is made to look foolish."
+          "text": "No, it is the speech of a character in a work of literature",
+          "proposedBy": "Most authors since Müller (1900), as reported by Sass",
+          "argument": "They see a literary reworking of a report, or fiction. The date of composition is disputed as well.",
+          "publicationId": "expsass",
+          "locator": "pp. 247–248"
          }
         ]
        }
@@ -2374,7 +2801,7 @@
     "projectId": "pexdemo",
     "kind": "ruler",
     "name": "Kamose",
-    "transliteration": "Kꜣ-ms",
+    "transliteration": "Kꜣ-ms.w",
     "variants": [],
     "start": -1548,
     "end": -1539,
@@ -2540,7 +2967,7 @@
     "start": -1390,
     "end": -1336,
     "dateLabel": "Time of Amenhotep III and Akhenaten",
-    "description": "Daughter of Tushratta, sent to Egypt as a bride. Petrie identified her with Nefertiti, which is no longer accepted (the last point is added in review from general knowledge).",
+    "description": "Daughter of Tushratta, sent to Egypt as a bride. Petrie identified her with Nefertiti. The identification is not accepted today. Ay’s wife Tiy was called “great nurse of the great royal wife Nefertiti” in their tomb at Amarna, which points to a childhood in Egypt.",
     "ids": {},
     "sourceIds": [
      "exoamarna"
@@ -2554,6 +2981,18 @@
       "role": "Bride in a diplomatic marriage",
       "basis": "textual",
       "sourceId": "exoamarna",
+      "publicationId": "expamarnaletters",
+      "locator": "p. 33",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "exrtadukhipa1",
+      "periodLabel": "In the scholarship of 1898",
+      "start": 1898,
+      "end": 1898,
+      "role": "Taken by Petrie for the same person as Nefertiti",
+      "basis": "interpretation",
       "publicationId": "expamarnaletters",
       "locator": "p. 33",
       "claimIds": [],
@@ -2629,7 +3068,7 @@
     "variants": [],
     "start": null,
     "end": null,
-    "description": "Land of incense in the south-east, known from Egyptian texts.",
+    "description": "Land of incense in the south-east, known from Egyptian texts. Most scholars look for it on the African side of the Red Sea; Meeks (2003) and Tallet (2013), reported by Dominy and colleagues, have argued for the Arabian side or for both.",
     "ids": {
      "tla": "59790"
     },
@@ -2689,9 +3128,10 @@
     "projectId": "pexdemo",
     "kind": "place",
     "name": "Byblos",
-    "transliteration": "Kpn",
+    "transliteration": "Kbnj",
     "variants": [
-     "Kbn"
+     "Kbn",
+     "Kpn"
     ],
     "start": null,
     "end": null,
@@ -2880,6 +3320,26 @@
     {
      "label": "Abstract",
      "text": "Abstract The exotic land par excellence for Egyptians, Punt was probably situated in a zone including eastern Sudan, Eritrea, and northern and western Ethiopia."
+    }
+   ]
+  },
+  {
+   "id": "exsdominy",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Two New Kingdom specimens of P. hamadryas were sourced to a region that encompasses much of present-day Ethiopia, Eritrea, and Djibouti, and portions of Somalia and Yemen."
+    }
+   ]
+  },
+  {
+   "id": "exsgrathwol",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It also establishes geographic continuity with baboons from the fabled Land of Punt (Dominy et al., 2020), giving weight to speculation that Punt and Adulis were essentially the same trading centres separated by a thousand years of history."
     }
    ]
   }

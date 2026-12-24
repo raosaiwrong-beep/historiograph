@@ -85,7 +85,7 @@ Nothing is sent anywhere unless you use one of these.
 
 ## Known limits
 
-- The Egyptology projects quote recent scholarship from abstracts only, and no Egyptologist has reviewed them. An AI assistant checked them against their sources and [listed what it corrected and what it could not decide](docs/EGYPTOLOGICAL_REVIEW.md).
+- The Egyptology projects quote recent scholarship from abstracts, and no Egyptologist has reviewed them. An AI assistant checked them against sources and specialist studies. It [listed its corrections and the unresolved questions](docs/EGYPTOLOGICAL_REVIEW.md) and [sorted the main statements by how firm they are](docs/EGYPTOLOGY_CERTAINTY.md).
 - Once a newer version has opened your projects, version 1.0 can no longer show them at the same address. [Details](docs/EGYPTOLOGY.md#compatibility-with-version-10).
 - The browser tests run in Chromium, Firefox and WebKit (the engine of Safari), on Linux. Safari itself and real phones have not been tested.
 - Scanned PDFs without recognized text can be stored but not quoted or checked. Run them through text recognition first.
@@ -102,7 +102,7 @@ Nothing is sent anywhere unless you use one of these.
 - [Test report](docs/TEST_REPORT.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Sources of the demonstration](docs/DEMO_SOURCES.md)
-- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
+- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), the [certainty of their statements](docs/EGYPTOLOGY_CERTAINTY.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Licence

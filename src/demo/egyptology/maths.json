@@ -16,8 +16,8 @@
     {
      "id": "mth2",
      "text": "Does mryt mean the side or the height of a triangle?",
-     "status": "open",
-     "note": "Five scholars quoted here gave three answers between 1877 and 1927. Later work has mostly taken the word as the height (added in review from general knowledge). Gunn and Peet returned to the subject in 1929 in the Journal of Egyptian Archaeology 15; the article was not read for this project."
+     "status": "partial",
+     "note": "Five scholars quoted here gave three answers between 1877 and 1927. In 1929 Gunn and Peet showed from Problem 17 of the Moscow papyrus that the height is probably meant. Hollings and Parkinson (2025) point out that the word itself elsewhere means a river bank, so the argument rests on the arithmetic and the figures."
     },
     {
      "id": "mth3",
@@ -115,6 +115,28 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "mtpgunnreview",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Gunn",
+      "given": "Battiscombe"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Review of T. Eric Peet, The Rhind Mathematical Papyrus",
+    "year": 1926,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "12",
+    "pages": "123–137",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: pp. 132–134. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "mtpchace",
     "projectId": "pmtdemo",
     "authors": [
@@ -132,6 +154,34 @@
     "place": "Oberlin, Ohio",
     "language": "English",
     "url": "https://archive.org/details/TheRhindPapyrusVolume1",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpgunnpeet",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Gunn",
+      "given": "Battiscombe"
+     },
+     {
+      "family": "Peet",
+      "given": "T. Eric"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Four Geometrical Problems from the Moscow Mathematical Papyrus",
+    "year": 1929,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "15",
+    "pages": "167–185",
+    "doi": "10.2307/3854111",
+    "language": "English",
+    "url": "https://doi.org/10.2307/3854111",
+    "notes": "Consulted for the source review of December 2026: pp. 167–177. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -208,6 +258,60 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtphollings",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Hollings",
+      "given": "Christopher D."
+     },
+     {
+      "family": "Parkinson",
+      "given": "R. B."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Contrasting aims and approaches in the study of ancient Egyptian mathematics in the 1920s",
+    "year": 2023,
+    "containerTitle": "Revue d’histoire des mathématiques",
+    "doi": "10.24033/rhm.240",
+    "language": "English",
+    "url": "https://doi.org/10.24033/rhm.240",
+    "notes": "Consulted for the source review of December 2026: the authors’ copy; the sections on the papyri and on Struve. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtptriangulating",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Hollings",
+      "given": "Christopher D."
+     },
+     {
+      "family": "Parkinson",
+      "given": "R. B."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Triangulating Ancient Egyptian Mathematics",
+    "year": 2025,
+    "containerTitle": "Notices of the American Mathematical Society",
+    "volume": "72",
+    "issue": "4",
+    "doi": "10.1090/noti3139",
+    "language": "English",
+    "url": "https://doi.org/10.1090/noti3139",
+    "notes": "Consulted for the source review of December 2026: the authors’ copy, whole article; pages are those of the copy. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -922,6 +1026,15 @@
      },
      {
       "id": "mtvc121",
+      "stance": "for",
+      "text": "In Problem 17 of the Moscow papyrus the same construction can only concern the perpendicular height.",
+      "publicationId": "mtpgunnpeet",
+      "locator": "pp. 172–173, 176",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc122",
       "stance": "against",
       "text": "The word mryt means a bank or quay, which suggests an edge.",
       "publicationId": "mtpchace",
@@ -1029,6 +1142,15 @@
       "text": "In Problem 53 the number is written at the point of the triangle, not along a side.",
       "publicationId": "mtppeet",
       "locator": "p. 92",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc142",
+      "stance": "against",
+      "text": "Two years after Chace wrote, Gunn and Peet found nothing in the four known problems that limits the rule to isosceles triangles. The triangle drawn in Problem 17 of the Moscow papyrus has unequal sides.",
+      "publicationId": "mtpgunnpeet",
+      "locator": "p. 176",
       "kind": "textual",
       "origin": "demo"
      }
@@ -1540,7 +1662,7 @@
      }
     ],
     "origin": "demo",
-    "notes": "Peet writes “it would seem”. No mathematical text of that age is quoted. The Babylonian mathematical tablets known today are mostly of the Old Babylonian period, more than a thousand years later (added in review from general knowledge; no source was checked)",
+    "notes": "Peet writes “it would seem”. No mathematical text of that age is quoted. The oldest mathematical papyri copy texts of the Twelfth Dynasty, about a thousand years later, so the statement is an inference and not a finding.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1859,7 +1981,7 @@
     "id": "mtkfractions",
     "projectId": "pmtdemo",
     "name": "Unit fractions",
-    "scopeNote": "With the exception of 2/3, and of a rare sign for 3/4 (added in review from general knowledge), Egyptian scribes wrote fractions as sums of parts with the numerator 1.",
+    "scopeNote": "With the exception of 2/3, and of a rare sign for 3/4 (Gardiner, Egyptian Grammar, § 265), Egyptian scribes wrote fractions as sums of parts with the numerator 1.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "attestations": [
      {
@@ -2084,6 +2206,14 @@
     "projectId": "pmtdemo",
     "title": "Reading Sethe at second hand",
     "body": "The reply to Peet [[claim:mtc10]] is known here only through Chace’s footnote. Before relying on it, find the review in the *Jahresbericht der deutschen Mathematiker-Vereinigung* and compare the German.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtz3",
+    "projectId": "pmtdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).\n- Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 [[claim:mtc08]] (Gardiner, Egyptian Grammar, § 265).\n- The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).\n\n#### Widely accepted interpretation\n\n- The rule for the triangle is correct, whichever kind of triangle was meant [[claim:mtc12]].\n- mryt in Problem 51 is the height (Gunn 1926, p. 133; Gunn and Peet 1929, pp. 172–173, 176; Hollings and Parkinson 2025, pp. 8, 16–17). Chace read it as the side [[claim:mtc14]].\n- tp-ḥsb means correct reckoning or correct method [[claim:mtc16]].\n- Scribes learned mathematics in order to administer [[claim:mtc19]].\n\n#### Disputed\n\n- Whether some problems were set for their own sake: Chace says yes [[claim:mtc03]], and Katz allows it for some scribes [[claim:mtc21]]; Peet says no [[claim:mtc04]].\n- Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign [[claim:mtc09]] [[claim:mtc10]].\n- Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).\n\n#### Without sufficient support\n\n- That the Egyptians had no interest in any subject for its own sake [[claim:mtc05]] [[claim:mtc18]]. A few school texts cannot show it.\n- That the methods go back to the Old Kingdom [[claim:mtc20]]. It is possible, but no mathematical text of that age is quoted for it.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2364,9 +2494,9 @@
         "kind": "translation",
         "at": "mryt",
         "question": "Is the line of 10 khet the side or the height of the triangle?",
-        "certainty": "uncertain",
+        "certainty": "probable",
         "settled": false,
-        "note": "If it is the height, the rule is correct for every triangle. If it is the side, the rule is an approximation that serves only for tall, narrow, isosceles triangles.",
+        "note": "The height is the widely accepted reading. It is inferred from the calculations and the figures; no text defines the word. If it is the height, the rule is correct for every triangle. If it is the side, the rule is an approximation that serves only for tall, narrow, isosceles triangles.",
         "origin": "demo",
         "options": [
          {
@@ -2396,20 +2526,44 @@
          },
          {
           "id": "mtxrhindp510o3",
-          "text": "Two lines at right angles, one of them the height",
+          "text": "The height, perhaps pictured as two lines at right angles",
           "proposedBy": "Gunn, reviewing Peet",
-          "argument": "Suggested by the section of a quay and the bank below it.",
-          "publicationId": "mtpchace",
-          "locator": "p. 37, note"
+          "argument": "He sees “no reasonable doubt” that it is equivalent to our height, and explains the word by the section of a quay and the bank below it.",
+          "publicationId": "mtpgunnreview",
+          "locator": "p. 133"
          },
          {
           "id": "mtxrhindp510o4",
+          "text": "The height",
+          "proposedBy": "Gunn and Peet (1929)",
+          "argument": "Problem 17 of the Moscow papyrus can only be about the perpendicular height, and its figure is not an isosceles triangle.",
+          "publicationId": "mtpgunnpeet",
+          "locator": "pp. 172–173, 176"
+         },
+         {
+          "id": "mtxrhindp510o5",
           "text": "The side",
           "proposedBy": "Chace",
           "argument": "A bank or quay divides water from land, as a side divides a field from what lies outside it.",
           "publicationId": "mtpchace",
           "locator": "pp. 36–37",
           "claimId": "mtc14"
+         },
+         {
+          "id": "mtxrhindp510o6",
+          "text": "The height, in a triangle that is isosceles after all",
+          "proposedBy": "Struve (1930), as reported by Hollings and Parkinson",
+          "argument": "The mryt is then the “limit” between two equal halves. Peet answered that a bank is the edge of one thing, not the limit between two.",
+          "publicationId": "mtptriangulating",
+          "locator": "p. 17"
+         },
+         {
+          "id": "mtxrhindp510o7",
+          "text": "The height, although the word by itself means an edge",
+          "proposedBy": "Hollings and Parkinson (2025)",
+          "argument": "Everywhere else mryt is a river bank where boats moor, and here the number stands along the upper edge. Problem 17 of the Moscow papyrus, with its scalene triangle, leaves little choice but the height.",
+          "publicationId": "mtptriangulating",
+          "locator": "pp. 8, 16–17"
          }
         ]
        }
@@ -2489,16 +2643,26 @@
     "evidence": [
      "textual"
     ],
+    "siglum": "E 4676",
     "language": "Middle Egyptian",
     "script": "Hieratic",
     "genre": "Mathematical problems",
-    "holding": "Museum of Fine Arts, Moscow",
-    "dateLabel": "Twelfth or Thirteenth Dynasty",
+    "holding": "Pushkin State Museum of Fine Arts, Moscow",
+    "dateLabel": "Twelfth Dynasty",
     "dateNotBefore": -1939,
-    "dateNotAfter": -1630,
+    "dateNotAfter": -1760,
     "description": "Holds a problem on the volume of a truncated pyramid that is solved correctly if the measurement given is the vertical height.",
     "ids": {},
     "events": [
+     {
+      "id": "mtemoscowbought",
+      "kind": "found",
+      "year": 1893,
+      "label": "Bought by V. S. Golenishchev in Luxor between about 1892 and 1894",
+      "publicationId": "mtphollings",
+      "locator": "p. 17 of the authors’ copy",
+      "origin": "demo"
+     },
      {
       "id": "mtemoscowturaev",
       "kind": "published",
@@ -2513,12 +2677,14 @@
       "kind": "published",
       "year": 1930,
       "label": "W. W. Struve publishes the whole papyrus",
-      "note": "Added in review from general knowledge. The edition was not consulted.",
+      "note": "The edition itself was not consulted.",
+      "publicationId": "mtphollings",
+      "locator": "pp. 17 and 35 of the authors’ copy",
       "origin": "demo"
      }
     ],
     "passages": [],
-    "provenance": "Described from Peet’s edition of the Rhind Papyrus, pp. 6 and 93. Peet dates it to the Twelfth Dynasty. A date in the Thirteenth is now often given (added in review from general knowledge; no source was checked)",
+    "provenance": "Described from Peet’s edition of the Rhind Papyrus, pp. 6 and 93. Peet dates it to the Twelfth Dynasty, and Hollings and Parkinson (2023) call it a text of that dynasty. Reference works also give the Thirteenth for the copy, but no study that argues for this could be read.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2598,7 +2764,7 @@
     "projectId": "pmtdemo",
     "kind": "person",
     "name": "Ahmose, the copyist",
-    "transliteration": "Jꜥḥ-ms",
+    "transliteration": "Jꜥḥ-ms.w",
     "signs": "𓇹𓄟𓋴",
     "variants": [
      "Ahmes",

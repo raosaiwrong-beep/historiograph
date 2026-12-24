@@ -17,16 +17,22 @@
      "id": "cnh2",
      "text": "Did the eruption of Thera fall before the Eighteenth Dynasty?",
      "status": "partial",
-     "note": "Manning (2022) and Bruins and van der Plicht (2025) say so. Bietak objected in 2014 to the way the dates were used."
+     "note": "Manning (2022) and Bruins and van der Plicht (2025) say so. Pearson and colleagues (2023) find a date in the middle of the sixteenth century more probable, close to the beginning of the dynasty. Bietak objected in 2014 to the way the dates were used."
     },
     {
      "id": "cnh3",
      "text": "From which place was the rising of Sirius observed?",
      "status": "open",
-     "note": "The papyri name a day and no place, and the place of observation changes the date."
+     "note": "The papyri name a day and no place. For Papyrus Ebers the date is 1544–1537 BCE from Heliopolis and 1525–1517 from Thebes (Hornung, reported by Parker 1976, p. 186)."
     },
     {
      "id": "cnh4",
+     "text": "Is the high or the low chronology of the Old and Middle Kingdoms right?",
+     "status": "partial",
+     "note": "Erdil and colleagues (2025) find that radiocarbon no longer supports the low one. The dates shown in this program for the Twelfth Dynasty follow a low chronology."
+    },
+    {
+     "id": "cnh5",
      "text": "How long did the Second Intermediate Period last?",
      "status": "partial",
      "note": "A high Middle Kingdom and a low New Kingdom would leave more time between them."
@@ -170,6 +176,31 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "cnpparker",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Parker",
+      "given": "Richard A."
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "The Sothic Dating of the Twelfth and Eighteenth Dynasties",
+    "year": 1976,
+    "containerTitle": "Studies in Honor of George R. Hughes",
+    "edition": "Studies in Ancient Oriental Civilization 39",
+    "pages": "177–189",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc39.pdf",
+    "notes": "Consulted for the source review of December 2026: pp. 177–186. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "cnpbonani",
     "projectId": "pcndemo",
     "type": "article",
@@ -220,6 +251,59 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpmacarthur",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "MacArthur",
+      "given": "Elise V."
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "The Conception and Development of the Egyptian Writing System",
+    "editors": [
+     {
+      "family": "Woods",
+      "given": "Christopher"
+     }
+    ],
+    "year": 2010,
+    "containerTitle": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond",
+    "edition": "Oriental Institute Museum Publications 32",
+    "pages": "115–121",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and",
+    "notes": "Consulted for the source review of December 2026: pp. 115–121. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpaston",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Aston",
+      "given": "David A."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Radiocarbon, Wine Jars and New Kingdom Chronology",
+    "year": 2012,
+    "containerTitle": "Ägypten und Levante",
+    "volume": "22",
+    "pages": "289–315",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: pp. 289–293, 309–310. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -286,6 +370,53 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpdee",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Dee",
+      "given": "Michael"
+     },
+     {
+      "family": "Wengrow",
+      "given": "David"
+     },
+     {
+      "family": "Shortland",
+      "given": "Andrew"
+     },
+     {
+      "family": "Stevenson",
+      "given": "Alice"
+     },
+     {
+      "family": "Brock",
+      "given": "Fiona"
+     },
+     {
+      "family": "Girdland Flink",
+      "given": "Linus"
+     },
+     {
+      "family": "Bronk Ramsey",
+      "given": "Christopher"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling",
+    "year": 2013,
+    "containerTitle": "Proceedings of the Royal Society A",
+    "volume": "469",
+    "doi": "10.1098/rspa.2013.0395",
+    "language": "English",
+    "url": "https://doi.org/10.1098/rspa.2013.0395",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -398,9 +529,10 @@
     "issue": "9",
     "pages": "e0274835",
     "doi": "10.1371/journal.pone.0274835",
+    "language": "en",
     "tags": [],
     "recordSource": "crossref",
-    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only. The open full text was consulted for the source review of December 2026.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -465,6 +597,44 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnppearson",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Olive shrub buried on Therasia supports a mid-16th century BCE date for the Thera eruption",
+    "authors": [
+     {
+      "family": "Pearson",
+      "given": "Charlotte"
+     },
+     {
+      "family": "Sbonias",
+      "given": "Kostas"
+     },
+     {
+      "family": "Tzachili",
+      "given": "Iris"
+     },
+     {
+      "family": "Heaton",
+      "given": "Timothy J."
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "containerTitle": "Scientific Reports",
+    "publisher": "Springer Science and Business Media LLC",
+    "volume": "13",
+    "issue": "1",
+    "doi": "10.1038/s41598-023-33696-w",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only. The open full text was consulted for the source review of December 2026.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -538,6 +708,74 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnperdil",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Resolution of the High versus Low debate for Old and Middle Kingdom Egypt",
+    "authors": [
+     {
+      "family": "Erdil",
+      "given": "Pınar"
+     },
+     {
+      "family": "Webster",
+      "given": "Lyndelle"
+     },
+     {
+      "family": "Kuitems",
+      "given": "Margot"
+     },
+     {
+      "family": "Knoblauch",
+      "given": "Christian"
+     },
+     {
+      "family": "Bestock",
+      "given": "Laurel"
+     },
+     {
+      "family": "Höflmayer",
+      "given": "Felix"
+     },
+     {
+      "family": "Beeckman",
+      "given": "Hans"
+     },
+     {
+      "family": "Fuller",
+      "given": "Dorian Q."
+     },
+     {
+      "family": "Manning",
+      "given": "Sturt W."
+     },
+     {
+      "family": "Dee",
+      "given": "Michael W."
+     }
+    ],
+    "editors": [
+     {
+      "family": "Lösch",
+      "given": "Sandra"
+     }
+    ],
+    "translators": [],
+    "year": 2025,
+    "containerTitle": "PLOS One",
+    "publisher": "Public Library of Science (PLoS)",
+    "volume": "20",
+    "issue": "5",
+    "pages": "e0314612",
+    "doi": "10.1371/journal.pone.0314612",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only. The open full text was consulted for the source review of December 2026.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -658,7 +896,7 @@
     "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
-    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The open full text was consulted as well, but it is not quoted, so nothing here has a page number."
    },
    {
     "id": "cnsbruins",
@@ -711,6 +949,32 @@
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
     "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnserdil",
+    "projectId": "pcndemo",
+    "publicationId": "cnperdil",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 296,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The open full text was consulted as well, but it is not quoted, so nothing here has a page number."
+   },
+   {
+    "id": "cnspearson",
+    "projectId": "pcndemo",
+    "publicationId": "cnppearson",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 203,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The open full text was consulted as well, but it is not quoted, so nothing here has a page number."
    }
   ],
   "annotations": [],
@@ -935,8 +1199,19 @@
      {
       "id": "cnvc051",
       "stance": "against",
-      "text": "No text shows that the calendar and the star agreed at the start, and there is no Egyptian writing from so early a time (added in review from general knowledge; no source was checked)",
+      "text": "No text shows that the calendar and the star agreed at the start, and the oldest Egyptian writing known, from tomb U-j, is some nine centuries later.",
+      "publicationId": "cnpmacarthur",
+      "locator": "pp. 119–121",
       "kind": "interpretation",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc052",
+      "stance": "against",
+      "text": "The year depends on the length assumed for the cycle, which Eduard Meyer reckoned in 1904. Ingham’s calculation of 1969 puts the starts of the cycles in 4227 and 2769 BCE.",
+      "publicationId": "cnpparker",
+      "locator": "p. 182",
+      "kind": "scientific",
       "origin": "demo"
      }
     ],
@@ -1288,7 +1563,7 @@
       "status": "located",
       "at": "2026-12-22T09:00:00.000Z",
       "by": "system",
-      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+      "note": "The quotation was matched word for word in the publisher’s abstract. The open full text was consulted as well."
      }
     ],
     "origin": "demo",
@@ -1464,7 +1739,17 @@
     "nameIds": [
      "cnnden"
     ],
-    "evidence": [],
+    "evidence": [
+     {
+      "id": "cnvc160",
+      "stance": "against",
+      "text": "An earlier model by Dee and colleagues puts the accession of Den between 2928 and 2911 BCE (68%), at the late end of this range.",
+      "publicationId": "cnpdee",
+      "locator": "Table 1",
+      "kind": "scientific",
+      "origin": "demo"
+     }
+    ],
     "confidence": "moderate",
     "status": "located",
     "history": [
@@ -1473,6 +1758,143 @@
       "at": "2026-12-22T09:00:00.000Z",
       "by": "system",
       "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc17",
+    "projectId": "pcndemo",
+    "publicationId": "cnperdil",
+    "quotation": "the Low Chronology is no longer empirically supported for the Old and Middle Kingdoms",
+    "anchor": {
+     "sourceId": "cnserdil",
+     "start": 163,
+     "end": 248
+    },
+    "normalized": "Radiocarbon supports the high chronology of the Old and Middle Kingdoms and not the low one.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksothic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnosamples"
+     },
+     {
+      "sourceId": "cnoillahun"
+     }
+    ],
+    "nameIds": [
+     "cnnsenwosret3"
+    ],
+    "evidence": [
+     {
+      "id": "cnvc170",
+      "stance": "for",
+      "text": "48 new high-precision dates, joined with older measurements and with the lengths of reigns.",
+      "publicationId": "cnperdil",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc171",
+      "stance": "for",
+      "text": "Parker’s year for the rising of Sothis, 1872 BCE, was reckoned without radiocarbon.",
+      "publicationId": "cnpparker",
+      "locator": "p. 184",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc172",
+      "stance": "against",
+      "text": "The model uses the lengths of reigns proposed by historians, so it is not independent of them.",
+      "locator": "Results",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The open full text was consulted as well."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The reign list in this program begins the reign of Senwosret III in 1837, which belongs to a low chronology.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc18",
+    "projectId": "pcndemo",
+    "publicationId": "cnppearson",
+    "quotation": "Calibrated results and growth increment counts indicate increased probabilities for a mid-16th century BCE date for the eruption",
+    "anchor": {
+     "sourceId": "cnspearson",
+     "start": 0,
+     "end": 128
+    },
+    "normalized": "An olive shrub from Therasia makes an eruption in the middle of the sixteenth century more probable.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnothera"
+     }
+    ],
+    "nameIds": [
+     "cnntherap"
+    ],
+    "evidence": [
+     {
+      "id": "cnvc180",
+      "stance": "for",
+      "text": "The shrub was found carbonised under the deposits of the eruption and gives slightly younger dates than the olive branch from Thera.",
+      "publicationId": "cnppearson",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc181",
+      "stance": "against",
+      "text": "The authors say themselves that growth increments in olive wood need not be years.",
+      "locator": "Results",
+      "kind": "scientific",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The open full text was consulted as well."
      }
     ],
     "origin": "demo",
@@ -1675,6 +2097,61 @@
     },
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt17",
+    "projectId": "pcndemo",
+    "from": "cnc17",
+    "to": "cnc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "More dates of higher precision for the same two kingdoms, joined in one model.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt18",
+    "projectId": "pcndemo",
+    "from": "cnc17",
+    "to": "cnc04",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both place the Twelfth Dynasty near 2000 BCE, Breasted by the star and Erdil and colleagues by carbon.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt19",
+    "projectId": "pcndemo",
+    "from": "cnc18",
+    "to": "cnc12",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The two studies use the same calibration curve, whose flat stretch between about 1620 and 1540 lets small differences in the samples decide.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt20",
+    "projectId": "pcndemo",
+    "from": "cnc18",
+    "to": "cnc11",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The middle of the sixteenth century against the late seventeenth.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt21",
+    "projectId": "pcndemo",
+    "from": "cnc18",
+    "to": "cnc10",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "A younger eruption lessens the clash with archaeology that Bietak described. It does not remove it.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "concepts": [
@@ -1842,7 +2319,7 @@
      "What would count as a decisive sample?"
     ],
     "unresolved": [
-     "The full articles, with their tables, should be read before any position is taken. Only abstracts were used here."
+     "The full articles, with their tables, should be read before any position is taken. Of the works quoted here only Manning (2022) and Pearson and colleagues (2023) were read beyond the abstract."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -1868,6 +2345,14 @@
      },
      {
       "id": "cnw2p2",
+      "label": "A middle way",
+      "summary": "A date in the middle of the sixteenth century narrows the gap.",
+      "claimIds": [
+       "cnc18"
+      ]
+     },
+     {
+      "id": "cnw2p3",
       "label": "Unsolved",
       "summary": "Each method is strong by itself.",
       "claimIds": [
@@ -1885,8 +2370,8 @@
     "kind": "custom",
     "title": "One frame for Den, Djedkare and Pepi II",
     "reasoning": "Three studies in two years model three reigns separately. No work quoted here joins them in one model.",
-    "limitations": "The search was confined to a few recent articles. Such a model may exist; Bronk Ramsey and colleagues published one in 2010, cited by Kutschera.",
-    "nextStep": "Compare the intervals between the three modelled dates with the sums of the reigns known from the monuments.",
+    "limitations": "The search was confined to a few recent articles. Bronk Ramsey and colleagues published a model for the dynasties in 2010, and Erdil and colleagues [@c17] one for the Old and Middle Kingdoms in 2025. For the First Dynasty, Dee and colleagues (2013) place the accession of Aha between 3111 and 3045 BCE (68%).",
+    "nextStep": "Read the tables of Erdil and colleagues first. Then compare the intervals between the three modelled dates with the sums of the reigns known from the monuments.",
     "claimIds": [
      "cnc14",
      "cnc15",
@@ -1915,7 +2400,15 @@
     "id": "cnz2",
     "projectId": "pcndemo",
     "title": "Reading the comparison of chronologies",
-    "body": "The view “Dynasties and reigns” sets three schemes side by side. Two of them are more than a century old and must not be used for dating.\n\nThe current list is a convention as well. The radiocarbon dates for Djedkare [[claim:cnc15]] lie several decades earlier.",
+    "body": "The view “Dynasties and reigns” sets three schemes side by side. Two of them are more than a century old and must not be used for dating.\n\nThe current list is a convention as well. The radiocarbon dates for Djedkare [[claim:cnc15]] and for the Twelfth Dynasty [[claim:cnc17]] lie several decades earlier. For the New Kingdom, Aston (2012, pp. 290–291, 310) sets out why radiocarbon and wine dockets also speak for somewhat higher dates than the usual accession of Thutmose III in 1479 BCE.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnz3",
+    "projectId": "pcndemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.\n- The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).\n- Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a [[claim:cnc09]].\n\n#### Widely accepted interpretation\n\n- The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).\n- The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).\n- The long chronology, with a further cycle of 1,460 years, was an error [[claim:cnc06]].\n\n#### Disputed\n\n- The year of the Illahun rising: 1872 BCE (Parker 1976, p. 184) or 1830 BCE (Krauss 1985, reported by Erdil and colleagues 2025). Radiocarbon now favours the higher date [[claim:cnc17]].\n- The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).\n- The eruption of Thera: before 1560 BCE [[claim:cnc12]] [[claim:cnc13]] or in the middle of the sixteenth century [[claim:cnc18]]. Bietak rejects the method [[claim:cnc10]].\n- The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).\n\n#### Without sufficient support\n\n- That the calendar was introduced in 4241 BCE [[claim:cnc05]]. The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.\n- That foreign kings ruled Egypt for 511 years [[claim:cnc01]]. The number stands in Josephus and nowhere in an Egyptian text quoted here.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1993,8 +2486,10 @@
        },
        {
         "id": "cnmillahunrising1",
-        "text": "The letter names no reigning king and no year. It mentions the temple “Sekhem-Senwosret”, that of the dead Senwosret II. Year 7 of Senwosret III, on which the dating rests, is inferred from the temple journal (the last point is added in review from general knowledge).",
+        "text": "The letter names no reigning king and no year. It mentions the temple “Sekhem-Senwosret”, that of the dead Senwosret II. Year 7 of Senwosret III, on which the dating rests, is inferred. The temple’s papyri begin with this king, and Borchardt, Möller and Scharff recognised the handwriting of his years 5 to 9.",
         "kind": "textual",
+        "publicationId": "cnpparker",
+        "locator": "pp. 178–179",
         "origin": "demo"
        },
        {
@@ -2032,6 +2527,43 @@
           "publicationId": "cnpsinai",
           "locator": "pp. 173–175",
           "claimId": "cnc06"
+         }
+        ]
+       },
+       {
+        "id": "cnxillahunrising1",
+        "kind": "date",
+        "at": "sw 16",
+        "question": "Which year does the rising give, if the king is Senwosret III?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The difference comes from the place where the star is thought to have been watched, and from the lengths of the reigns. The reign dates in this program follow a low chronology and place year 7 near 1830.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxillahunrising1o0",
+          "text": "1872 BCE",
+          "proposedBy": "Parker (1950, again in 1976)",
+          "argument": "Lunar dates of Amenemhat III and the date of a feast fit this year only. Parker speaks of strong probability and not of certainty.",
+          "publicationId": "cnpparker",
+          "locator": "p. 184"
+         },
+         {
+          "id": "cnxillahunrising1o1",
+          "text": "1830 BCE",
+          "proposedBy": "Krauss (1985), as reported by Erdil and colleagues",
+          "argument": "He assumed another place of observation. His book was not consulted.",
+          "publicationId": "cnperdil",
+          "locator": "Introduction"
+         },
+         {
+          "id": "cnxillahunrising1o2",
+          "text": "Early nineteenth century BCE",
+          "proposedBy": "Erdil and colleagues (2025)",
+          "argument": "Radiocarbon dates, many of them from the king’s fortress at Uronarti.",
+          "publicationId": "cnperdil",
+          "locator": "Results and Fig. 3",
+          "claimId": "cnc17"
          }
         ]
        }
@@ -2107,8 +2639,10 @@
       "commentary": [
        {
         "id": "cnmebersyear90",
-        "text": "The king is given by the throne name Djeserkare, which is that of Amenhotep I.",
+        "text": "The king is given by the throne name Djeserkare, which is that of Amenhotep I. The reading of the name was settled by Erman in 1890.",
         "kind": "textual",
+        "publicationId": "cnpparker",
+        "locator": "p. 185",
         "origin": "demo"
        }
       ],
@@ -2130,9 +2664,19 @@
          },
          {
           "id": "cnxebersyear90o1",
-          "text": "A table for converting two calendars, without an observation",
-          "proposedBy": "Editorial alternative",
-          "argument": "Day 9 stands beside every month, and after the first line there is only a dot in place of the rising, perhaps for “ditto”. The star cannot have risen anew on day 9 of each month."
+          "text": "Both: a real rising heads the table, and the other “day nine” entries are reckoned from it",
+          "proposedBy": "Parker (1976)",
+          "argument": "The first column gives the months of a lunar year. The series of day nine was a guide for the physician, who had to know the lunar month.",
+          "publicationId": "cnpparker",
+          "locator": "pp. 185–186"
+         },
+         {
+          "id": "cnxebersyear90o2",
+          "text": "No Sothic date that can be relied on",
+          "proposedBy": "Long (1974), as reported by Parker",
+          "argument": "He thought king and year were not securely read. His article was not consulted.",
+          "publicationId": "cnpparker",
+          "locator": "p. 185"
          }
         ]
        }
@@ -2185,12 +2729,6 @@
         "id": "cnmmanethoshepherds0",
         "text": "The reign list used in this program allows the Hyksos kings 170 years.",
         "kind": "interpretation",
-        "origin": "demo"
-       },
-       {
-        "id": "cnmmanethoshepherds1",
-        "text": "The Turin king list, although broken, is read as giving about 108 years to six foreign rulers (added in review from general knowledge; no source was checked)",
-        "kind": "textual",
         "origin": "demo"
        }
       ],
@@ -2470,7 +3008,7 @@
     "projectId": "pcndemo",
     "kind": "ruler",
     "name": "Amenhotep I",
-    "transliteration": "Ḏsr-kꜣ-Rꜥ",
+    "transliteration": "Ḏsr-kꜣ-Rꜥw",
     "variants": [],
     "start": -1515,
     "end": -1494,
@@ -2491,7 +3029,7 @@
     "projectId": "pcndemo",
     "kind": "ruler",
     "name": "Ahmose",
-    "transliteration": "Jꜥḥ-ms",
+    "transliteration": "Jꜥḥ-ms.w",
     "signs": "𓇹𓄟𓋴",
     "variants": [],
     "start": -1539,
@@ -2502,7 +3040,22 @@
     "sourceIds": [
      "cnothera"
     ],
-    "roles": [],
+    "roles": [
+     {
+      "id": "cnrahmose0",
+      "periodLabel": "Accession, radiocarbon model of 2013 (95%)",
+      "start": -1564,
+      "end": -1528,
+      "role": "Founder of the dynasty, dated somewhat earlier by radiocarbon than in the usual lists",
+      "basis": "interpretation",
+      "publicationId": "cnpaston",
+      "locator": "p. 291",
+      "claimIds": [
+       "cnc13"
+      ],
+      "origin": "demo"
+     }
+    ],
     "links": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -2588,7 +3141,7 @@
     "projectId": "pcndemo",
     "kind": "person",
     "name": "Nebkaure",
-    "transliteration": "Nb-kꜣ.w-Rꜥ.w",
+    "transliteration": "Nb-kꜣ.w-Rꜥw",
     "variants": [],
     "start": -1837,
     "end": -1819,
@@ -2792,6 +3345,26 @@
     {
      "label": "Abstract",
      "text": "These results place King Den’s accession between 3104 and 2913 BCE (2σ), with the more likely date being 3011–2921 BCE (1σ)."
+    }
+   ]
+  },
+  {
+   "id": "cnserdil",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "By combining these new results with legacy radiocarbon data and with text records for reign lengths of kings within a Bayesian statistical framework, we show that the Low Chronology is no longer empirically supported for the Old and Middle Kingdoms, and resolve a long-standing historical schism."
+    }
+   ]
+  },
+  {
+   "id": "cnspearson",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Calibrated results and growth increment counts indicate increased probabilities for a mid-16th century BCE date for the eruption, overlapping with multiple volcanic sulfate markers from ice core records."
     }
    ]
   }

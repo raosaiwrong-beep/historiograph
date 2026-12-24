@@ -10,8 +10,8 @@
     {
      "id": "mmh1",
      "text": "Do the words for the balance and for Maat occur together before the Middle Kingdom?",
-     "status": "open",
-     "note": "The project quotes no Old Kingdom passage that joins them."
+     "status": "partial",
+     "note": "No Old Kingdom example is known to this project. In the corpus used here the oldest texts that have both the word for scales (mḫꜣ.t) and Maat are the Eloquent Peasant and the stela of Mentuhotep, Cairo CG 20539 (ORAEC 82), of the early Twelfth Dynasty. Gardiner names a line of the Coffin Texts, “that balance of Re in which he weighs justice”, as perhaps the first."
     },
     {
      "id": "mmh2",
@@ -28,7 +28,8 @@
     {
      "id": "mmh4",
      "text": "Did Maat serve the poor man’s complaint or the king’s authority?",
-     "status": "open"
+     "status": "open",
+     "note": "The peasant claims it from an official; the king presents it to the gods. Teeter (1997) treats the offering of Maat as a claim to legitimacy, first shown under Thutmose III."
     }
    ],
    "modules": [
@@ -176,6 +177,30 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "mmpgardinerpeasant",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "The Eloquent Peasant",
+    "year": 1923,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "9",
+    "pages": "5–25",
+    "doi": "10.1177/030751332300900102",
+    "language": "English",
+    "url": "https://doi.org/10.1177/030751332300900102",
+    "notes": "Consulted for the source review of December 2026: pp. 5–16, with the notes. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "mmppeet",
     "projectId": "pmmdemo",
     "authors": [
@@ -194,6 +219,56 @@
     "place": "Liverpool",
     "language": "English",
     "url": "https://archive.org/details/Peet_1923",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmppm2",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Porter",
+      "given": "Bertha"
+     },
+     {
+      "family": "Moss",
+      "given": "Rosalind L. B."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings II: Theban Temples",
+    "year": 1972,
+    "edition": "Second edition, revised",
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "url": "https://www.griffith.ox.ac.uk/topbib/pdf/pm2.pdf",
+    "notes": "Consulted for the source review of December 2026: pp. 11–13. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpteeter",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Teeter",
+      "given": "Emily"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Presentation of Maat: Ritual and Legitimacy in Ancient Egypt",
+    "year": 1997,
+    "edition": "Studies in Ancient Oriental Civilization 57",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-57-presentation-maat-ritual-and-legitimacy-ancient-egypt",
+    "notes": "Consulted for the source review of December 2026: pp. 1–10. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -821,7 +896,18 @@
      {
       "id": "mmvc092",
       "stance": "against",
-      "text": "A temple of Maat stood at Karnak, in the precinct of Montu (added in review from general knowledge; no source was checked)",
+      "text": "A temple of Maat stands at Karnak against the rear wall of the temple of Montu, probably begun by Amenhotep III and still in use under Nectanebo I. Stelae of priests of Maat were found there, one of year 7 of Ramesses IV.",
+      "publicationId": "mmppm2",
+      "locator": "pp. 11–13",
+      "kind": "archaeological",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc093",
+      "stance": "against",
+      "text": "Another temple of Maat once stood east of the Fifth Pylon at Karnak.",
+      "publicationId": "mmpteeter",
+      "locator": "p. 2",
       "kind": "archaeological",
       "origin": "demo"
      }
@@ -876,6 +962,15 @@
       "text": "The comparison is repeated through the peasant’s speeches and is used by nobles on their stelae.",
       "publicationId": "mmpdevelopment",
       "locator": "p. 221 and note 1",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc101",
+      "stance": "against",
+      "text": "Gardiner thought that the image appears first in the Coffin Texts, in “that balance of Re in which he weighs justice”. The peasant’s tale would then use an image that already existed.",
+      "publicationId": "mmpgardinerpeasant",
+      "locator": "p. 10, note 4",
       "kind": "textual",
       "origin": "demo"
      }
@@ -1650,7 +1745,7 @@
      "Do temple scenes and tales use the word in the same way?"
     ],
     "unresolved": [
-     "No royal text about Maat has been entered in this project."
+     "No royal text about Maat has been entered in this project. Teeter’s study of the offering scenes is the place to begin."
     ],
     "consensusNote": "The positions are not all exclusive. The dispute is mostly about which texts are taken as the starting point.",
     "origin": "demo",
@@ -1704,7 +1799,8 @@
      "Does the use of one word prove one concept?"
     ],
     "unresolved": [
-     "No author quoted here argues that Maat derives from measurement. That claim would need its own evidence."
+     "No author quoted here argues that Maat derives from measurement. That claim would need its own evidence.",
+     "If Gardiner is right about the Coffin Texts, the scales belonged to the sun god’s justice before they became an image for an official."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -1746,8 +1842,8 @@
     "kind": "custom",
     "title": "Accounts and Maat are seldom read together",
     "reasoning": "The words for correct reckoning link the mathematical papyri with moral literature, but among the works quoted here only Peet’s one paragraph of 1923 follows the link.",
-    "limitations": "Only ten works are quoted, and recent studies of Maat are known here only by abstract. The books of Jan Assmann (Ma’at), Emily Teeter (The Presentation of Maat) and Maulana Karenga (Maat, the Moral Ideal in Ancient Egypt) were not read. The connection may well have been studied elsewhere.",
-    "nextStep": "Collect every occurrence of tp-ḥsb and mꜣꜥ.t in the same document from the Thesaurus Linguae Aegyptiae and sort them by genre.",
+    "limitations": "Only ten works are quoted, and recent studies of Maat are known here only by abstract. Of Emily Teeter’s The Presentation of Maat only the introduction was read; the books of Jan Assmann (Ma’at) and Maulana Karenga (Maat, the Moral Ideal in Ancient Egypt) were not. The connection may well have been studied elsewhere.",
+    "nextStep": "Start from the corpus: eight of its texts contain tp-ḥsb, and in five of them Maat is named as well. All five are copies of the Eloquent Peasant and of Ptahhotep. The Rhind Papyrus is not in the corpus. Look for further examples in tomb biographies.",
     "claimIds": [
      "mmc11",
      "mmc10"
@@ -1778,6 +1874,14 @@
     "body": "The transliterations come from the ORAEC edition of the corpus of the Thesaurus Linguae Aegyptiae, with German translations by Peter Dils and Burkhard Backes. Where their wording is given in English here, it was translated for this project and is marked so.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmz3",
+    "projectId": "pmmdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Maat had priests and temples, against Petrie [[claim:mmc09]]. The title ḥm-nṯr Mꜣꜥ.t stands in 62 texts of the corpus used here, most of them of the Old Kingdom. Her temples at Karnak are recorded by Porter and Moss (II, 1972, pp. 11–13) and Teeter (1997, p. 2).\n- Kings are shown offering a figure of Maat from the later reign of Thutmose III on (Teeter 1997, p. 7).\n- The corpus has eight copies of the Instruction of Ptahhotep, the oldest of the Twelfth Dynasty.\n\n#### Widely accepted interpretation\n\n- The Instruction of Ptahhotep was composed in the Middle Kingdom and ascribed to an older vizier. Gunn (1906, p. 24) still took the date in the text at its word.\n- One Egyptian word covers truth, justice and right, and no English word does [[claim:mmc07]].\n- Maat served kings as a claim to legitimacy [[claim:mmc15]] (Teeter 1997, pp. 1–2).\n\n#### Disputed\n\n- What tp-ḥsb means when it is said of an official: sum, norm, rectitude or accuracy [[claim:mmc11]] (Gardiner 1923, p. 11, note 2).\n- Whether the scales as an image of justice begin with the Eloquent Peasant or in the Coffin Texts (Gardiner 1923, p. 10, note 4).\n- Whether the weighing asked for exact balance or for more [[claim:mmc13]].\n- Whether Maat was a law of the universe [[claim:mmc08]] or an idea made into a goddess [[claim:mmc05]].\n\n#### Without sufficient support\n\n- That the idea of Maat grew out of measuring. No author quoted here says so. The project shows a shared vocabulary and no more.\n- That it is the oldest abstract term of the ancient world [[claim:mmc06]]. Breasted compares no other language.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "ancientSources": [
@@ -1802,7 +1906,7 @@
     "dateLabel": "Twelfth Dynasty",
     "dateNotBefore": -1939,
     "dateNotAfter": -1760,
-    "description": "Advice to an official on conduct. The copy is of the Middle Kingdom. The text is set under King Isesi of the Fifth Dynasty; whether any of it is that old is disputed (added in review from general knowledge).",
+    "description": "Advice to an official on conduct. The copy is of the Middle Kingdom. The text is set under King Isesi of the Fifth Dynasty; that setting is not evidence of its age, since all eight copies in the corpus are of the Middle Kingdom or later and the language is Middle Egyptian.",
     "ids": {
      "oraec": "oraec36",
      "tla": "DKAFDVSXYFADJDS3Z3AOISAP4U"
@@ -1868,6 +1972,34 @@
       "cruxes": [
        {
         "id": "mmxptahhotepgreat0",
+        "kind": "date",
+        "at": "the king named in the prologue",
+        "question": "When was the instruction composed?",
+        "certainty": "probable",
+        "settled": false,
+        "note": "A Middle Kingdom date is the common view today. How early in the period, and whether older sayings were taken up, is still argued from the language. A review by Eyre of Andréas Stauder’s work on linguistic dating (Lingua Aegyptia 22, 2014, 321–326) is known here only from a search extract.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mmxptahhotepgreat0o0",
+          "text": "In the Fifth Dynasty, under Isesi",
+          "proposedBy": "Gunn (1906)",
+          "argument": "The opening lines say so.",
+          "publicationId": "mmpgunn",
+          "locator": "p. 24"
+         },
+         {
+          "id": "mmxptahhotepgreat0o1",
+          "text": "In the Middle Kingdom, and ascribed to a vizier of old",
+          "proposedBy": "Breasted (1912), as to the ascription; now the common view",
+          "argument": "The text “purports” to have been spoken by a vizier who lived some five hundred years before the copies. The corpus used here has eight copies, two of the Twelfth Dynasty and six later, and none of the Old Kingdom.",
+          "publicationId": "mmpdevelopment",
+          "locator": "pp. 229, 339"
+         }
+        ]
+       },
+       {
+        "id": "mmxptahhotepgreat1",
         "kind": "translation",
         "at": "mꜣꜥ.t",
         "question": "Which modern word fits here?",
@@ -1876,7 +2008,7 @@
         "origin": "demo",
         "options": [
          {
-          "id": "mmxptahhotepgreat0o0",
+          "id": "mmxptahhotepgreat1o0",
           "text": "Truth",
           "proposedBy": "Gunn",
           "publicationId": "mmpgunn",
@@ -1884,7 +2016,7 @@
           "claimId": "mmc01"
          },
          {
-          "id": "mmxptahhotepgreat0o1",
+          "id": "mmxptahhotepgreat1o1",
           "text": "Righteousness, truth, right, justice",
           "proposedBy": "Breasted",
           "argument": "The senses cannot be told apart in such a saying.",
@@ -1893,7 +2025,7 @@
           "claimId": "mmc07"
          },
          {
-          "id": "mmxptahhotepgreat0o2",
+          "id": "mmxptahhotepgreat1o2",
           "text": "Left as Maat",
           "proposedBy": "Peter Dils, in the German translation of the corpus",
           "argument": "The word is kept untranslated."
@@ -1901,7 +2033,7 @@
         ]
        },
        {
-        "id": "mmxptahhotepgreat1",
+        "id": "mmxptahhotepgreat2",
         "kind": "translation",
         "at": "wꜣḥ spd.t",
         "question": "What does the second clause say of Maat?",
@@ -1910,21 +2042,21 @@
         "origin": "demo",
         "options": [
          {
-          "id": "mmxptahhotepgreat1o0",
+          "id": "mmxptahhotepgreat2o0",
           "text": "It appoints a straight path",
           "proposedBy": "Gunn",
           "publicationId": "mmpgunn",
           "locator": "p. 43"
          },
          {
-          "id": "mmxptahhotepgreat1o1",
+          "id": "mmxptahhotepgreat2o1",
           "text": "It endures; the rest is left untranslated",
           "proposedBy": "Breasted",
           "publicationId": "mmpdevelopment",
           "locator": "p. 232"
          },
          {
-          "id": "mmxptahhotepgreat1o2",
+          "id": "mmxptahhotepgreat2o2",
           "text": "Its effectiveness is lasting",
           "proposedBy": "Peter Dils, translated from the German of the corpus"
          }
@@ -2094,6 +2226,14 @@
          },
          {
           "id": "mmxpeasantnorm0o2",
+          "text": "Rectitude; elsewhere “the norm of speech”",
+          "proposedBy": "Gardiner (1923)",
+          "argument": "tp-ḥsb is the standard in speaking, writing or calculation.",
+          "publicationId": "mmpgardinerpeasant",
+          "locator": "p. 11, note 2"
+         },
+         {
+          "id": "mmxpeasantnorm0o3",
           "text": "The norm",
           "proposedBy": "Peter Dils, translated from the German of the corpus"
          }
@@ -2311,6 +2451,20 @@
      },
      {
       "id": "mmrgoddess1",
+      "periodLabel": "Eighteenth to Twentieth Dynasty",
+      "start": -1390,
+      "end": -1150,
+      "role": "Mistress of a temple of her own at Karnak, with priests",
+      "basis": "archaeological",
+      "publicationId": "mmppm2",
+      "locator": "pp. 11–13",
+      "claimIds": [
+       "mmc09"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmrgoddess2",
       "periodLabel": "Eighteenth Dynasty",
       "start": -1539,
       "end": -1292,
@@ -2325,7 +2479,7 @@
       "origin": "demo"
      },
      {
-      "id": "mmrgoddess2",
+      "id": "mmrgoddess3",
       "periodLabel": "New Kingdom and later",
       "start": -1539,
       "end": -332,
@@ -2336,6 +2490,18 @@
       "claimIds": [
        "mmc09"
       ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmrgoddess4",
+      "periodLabel": "Later reign of Thutmose III",
+      "start": -1455,
+      "end": -1425,
+      "role": "Figure offered by the king: the earliest scenes known, in the Festival Hall at Karnak",
+      "basis": "archaeological",
+      "publicationId": "mmpteeter",
+      "locator": "p. 7",
+      "claimIds": [],
       "origin": "demo"
      }
     ],

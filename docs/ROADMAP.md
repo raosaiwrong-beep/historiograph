@@ -3,7 +3,7 @@
 This is a proposed order, not a set of commitments. User research with working scholars should come first and may change it.
 
 ## Egyptology
-- Review of the nine projects by Egyptologists, beginning with the [open points of the AI review](EGYPTOLOGICAL_REVIEW.md#what-an-egyptologist-should-decide).
+- Review of the nine projects by Egyptologists, beginning with the [points left for a specialist](EGYPTOLOGICAL_REVIEW.md#what-a-specialist-should-still-check).
 - Full texts of recent works, where a researcher has lawful access, in place of abstracts.
 - Trismegistos and the Topographical Bibliography, after reading their terms and asking their editors.
 - Quadrats, the extended sign block, Demotic and Coptic.

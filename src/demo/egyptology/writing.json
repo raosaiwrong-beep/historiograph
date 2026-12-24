@@ -11,13 +11,13 @@
      "id": "wrh1",
      "text": "Do the labels from tomb U-j record language, or only quantities and places?",
      "status": "open",
-     "note": "Imhausen states her conclusion conditionally. Look for the readings proposed by the excavators."
+     "note": "Dreyer read many signs as places and estates. Some readings have been corrected since: a pair once read as Abydos is now read as Elephantine (MacArthur 2010, p. 121 note 7). Imhausen states her conclusion conditionally."
     },
     {
      "id": "wrh2",
      "text": "Was the Egyptian script inspired by Mesopotamia?",
      "status": "partial",
-     "note": "The old assumption that cuneiform came much earlier has been weakened, according to Shaw. That does not by itself exclude contact."
+     "note": "The old assumption that cuneiform came much earlier has been weakened, according to Shaw. That does not by itself exclude contact. Cylinder seals came to Egypt from Mesopotamia before writing appears there (MacArthur 2010, p. 121 note 2)."
     },
     {
      "id": "wrh3",
@@ -259,6 +259,37 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpmacarthur",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "MacArthur",
+      "given": "Elise V."
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "The Conception and Development of the Egyptian Writing System",
+    "editors": [
+     {
+      "family": "Woods",
+      "given": "Christopher"
+     }
+    ],
+    "year": 2010,
+    "containerTitle": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond",
+    "edition": "Oriental Institute Museum Publications 32",
+    "pages": "115–121",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and",
+    "notes": "Consulted for the source review of December 2026: pp. 115–121. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -1920,6 +1951,14 @@
     "body": "Breasted [[claim:wrc07]] and Petrie [[claim:wrc08]] wrote in 1905 and 1912, long before tomb U-j was known. Its finds moved the beginning back and gave a context: labels in the tomb of a member of the elite [[claim:wrc13]].\n\nBaines [[claim:wrc12]] and Imhausen [[claim:wrc13]] agree that administration was there from the beginning. They differ on whether it came first.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrz2",
+    "projectId": "pwrdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).\n- Hieroglyphs were used for sounds long before the Greek period [[claim:wrc04]].\n- Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).\n\n#### Widely accepted interpretation\n\n- The labels give quantities and places, and at least some signs are used for their sound (MacArthur 2010, p. 120).\n- Early writing did not record connected language [[claim:wrc11]].\n- Some hieroglyphs are ancestors of the European alphabet, by way of the Proto-Sinaitic script [[claim:wrc17]].\n\n#### Disputed\n\n- The age of the tomb: about 3320 BCE by radiocarbon. Hendrickx (2006) doubted the measurements (MacArthur 2010, p. 121, note 4).\n- Whether writing began with administration [[claim:wrc13]] or served accounts and display from the start [[claim:wrc12]].\n- Whether the idea of writing reached Egypt from Mesopotamia [[claim:wrc14]].\n- How the two signs of King Narmer were pronounced in his own time.\n\n#### Without sufficient support\n\n- That writing grew from arbitrary marks [[claim:wrc08]] and that alphabets come from an early stock of such signs [[claim:wrc18]]. Petrie’s pot marks are real, but nothing shows that they were a script.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "ancientSources": [
@@ -2130,19 +2169,20 @@
     "script": "Early signs",
     "findspot": "Abydos, cemetery U",
     "dynasty": "0",
-    "dateLabel": "c. 3200 BCE; proposals differ by a century or more",
+    "dateLabel": "c. 3320 BCE by radiocarbon, c. 3200 BCE in other works",
     "dateNotBefore": -3350,
     "dateNotAfter": -3150,
-    "description": "Almost 200 small labels of bone, ivory or stone and inscribed jars, the oldest known group of Egyptian writing.",
+    "description": "Nearly 200 small labels, about 125 ink inscriptions on jars and some 250 fragments with seal impressions, the oldest known group of Egyptian writing. The date of about 3320 BCE rests on radiocarbon measurements of 1993, which Hendrickx questioned in 2006.",
     "ids": {},
     "events": [
      {
       "id": "wretombujexcavated",
       "kind": "found",
       "year": 1988,
-      "label": "Excavated by the German Archaeological Institute under Günter Dreyer; the finds undercut the assumed priority of cuneiform",
-      "note": "The year and the excavator are added in review from general knowledge. The abstract places the discoveries “during the 1990s”.",
-      "publicationId": "wrpwrintro",
+      "label": "Excavated by the German Archaeological Institute under Günter Dreyer",
+      "note": "MacArthur names the excavator and the institute, whose work in the cemetery began in the 1970s. The year 1988 is the one usually given for the tomb and was not found in the works read here. Shaw places the discoveries “during the 1990s”.",
+      "publicationId": "wrpmacarthur",
+      "locator": "pp. 119–121",
       "origin": "demo"
      },
      {
@@ -2150,12 +2190,14 @@
       "kind": "published",
       "year": 1998,
       "label": "Dreyer publishes the tomb and its inscriptions in Umm el-Qaab I",
-      "note": "The year is added in review from general knowledge. The book was not consulted.",
+      "note": "The book itself was not consulted.",
+      "publicationId": "wrpmacarthur",
+      "locator": "p. 121, note 4",
       "origin": "demo"
      }
     ],
     "passages": [],
-    "provenance": "Described from the abstracts of Imhausen (2016) and Shaw (2021).",
+    "provenance": "Described from MacArthur (2010), pp. 119–121, and from the abstracts of Imhausen (2016) and Shaw (2021).",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

@@ -29,7 +29,7 @@ Two are specific to Egyptology.
 
 ## The demonstration projects
 
-Nine projects show the tools on real debates. Their [sources](EGYPTOLOGY_SOURCES.md) are listed, and an [AI review](EGYPTOLOGICAL_REVIEW.md) records what was corrected and what an Egyptologist still has to decide. Statements marked “added in review from general knowledge” rest on no source that was checked.
+Nine projects show the tools on real debates. Their [sources](EGYPTOLOGY_SOURCES.md) are listed. An [AI review](EGYPTOLOGICAL_REVIEW.md) records every correction with its reference and the questions that remain open. Each project has a note, *How firm is the ground?*, that separates what is established, widely accepted, disputed and without sufficient support; [all nine are collected here](EGYPTOLOGY_CERTAINTY.md). 
 
 ## Limits
 

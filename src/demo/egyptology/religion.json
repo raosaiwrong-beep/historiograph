@@ -11,7 +11,7 @@
      "id": "rlh1",
      "text": "Was Osiris a local god of the Delta before he ruled the dead?",
      "status": "partial",
-     "note": "Sayce and Erman say so. Neither gives a text that shows Osiris without the dead."
+     "note": "Sayce and Erman say so. Neither gives a text that shows Osiris without the dead. In the corpus used here his name first appears in private tombs of the Fifth Dynasty, already in prayers for the dead."
     },
     {
      "id": "rlh2",
@@ -23,13 +23,13 @@
      "id": "rlh3",
      "text": "Was the worship of the Aten monotheism?",
      "status": "partial",
-     "note": "Compare the hymns with the finds of other cults in the city of Akhenaten."
+     "note": "The word is a modern one, and the answer depends on its definition. Compare the hymns with the finds of other cults in the city of Akhenaten."
     },
     {
      "id": "rlh4",
      "text": "Was Amenhotep III himself the first focus of the Aten cult?",
      "status": "open",
-     "note": "Johnson proposed it in 1996. The proposal depends on a joint reign, which Dodson thinks less likely."
+     "note": "Johnson proposed it in 1996. The proposal depends on a joint reign, which Dodson thinks less likely. Lull’s survey of the evidence in 2019 found no support for a long joint reign."
     }
    ],
    "modules": [
@@ -215,6 +215,102 @@
     "place": "New York",
     "language": "English",
     "url": "https://archive.org/details/developmentofrel00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpgunnaten",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Gunn",
+      "given": "Battiscombe"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Notes on the Aten and His Names",
+    "year": 1923,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "9",
+    "pages": "168–176",
+    "doi": "10.2307/3854036",
+    "language": "English",
+    "url": "https://doi.org/10.2307/3854036",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlphallreview",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Hall",
+      "given": "H. R."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Notice of E. A. Wallis Budge, Tutankhamen, Amenism, Atenism, and Egyptian Monotheism",
+    "year": 1923,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "9",
+    "pages": "257–258",
+    "language": "English",
+    "url": "https://archive.org/details/in.ernet.dli.2015.70982",
+    "notes": "Consulted for the source review of December 2026: pp. 257–258. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlppm4",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Porter",
+      "given": "Bertha"
+     },
+     {
+      "family": "Moss",
+      "given": "Rosalind L. B."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings IV: Lower and Middle Egypt",
+    "year": 1934,
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "url": "https://www.griffith.ox.ac.uk/topbib/pdf/pm4.pdf",
+    "notes": "Consulted for the source review of December 2026: pp. 228–230. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpdebuck",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "de Buck",
+      "given": "Adriaan"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Egyptian Coffin Texts IV: Texts of Spells 268–354",
+    "year": 1951,
+    "publisher": "University of Chicago Press",
+    "place": "Chicago",
+    "language": "English",
+    "edition": "Oriental Institute Publications 67",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip67.pdf",
+    "notes": "Consulted for the source review of December 2026: pp. ix–xiv, the lists of copies and of corresponding spells; the hieroglyphic text of spell 335 (pp. 184 ff.) was located and not read. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -1865,7 +1961,8 @@
      "Can images show a theological relation that no text states?"
     ],
     "unresolved": [
-     "Could the father have been the focus of the cult without a joint reign?"
+     "Could the father have been the focus of the cult without a joint reign?",
+     "Lull (2019, pp. 63, 79–80) lists Aldred and Johnson for a long joint reign and Redford, Campbell, Hornung and Dodson against it. A docket on the Amarna letter EA 27 is read as year 2 or year 12, and the choice bears on the question."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -1927,6 +2024,14 @@
     "projectId": "prldemo",
     "title": "Words of praise",
     "body": "Weigall [[claim:rlc20]] and Breasted [[claim:rlc04]] measured Akhenaten by the Bible. The later works quoted here ask how far his reform reached [[claim:rlc13]] [[claim:rlc14]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlz3",
+    "projectId": "prldemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Osiris is named in private tombs of the Fifth Dynasty, for example ORAEC 10795 and 11904, already as a god of the dead.\n- King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).\n- The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).\n- The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).\n\n#### Widely accepted interpretation\n\n- The cult of the Aten grew out of Egyptian worship of the sun (Hall 1923, p. 257; Gunn 1923, pp. 174–175).\n- Other gods were still worshipped at Amarna [[claim:rlc13]].\n- Amenhotep III and Akhenaten did not reign together for long [[claim:rlc12]]. Lull (2019, pp. 79–80) allows at most about two years, because the docket of the Amarna letter EA 27 is now read as year 2.\n\n#### Disputed\n\n- Whether the religion of Akhenaten should be called monotheism [[claim:rlc04]] [[claim:rlc14]].\n- Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).\n- Whether the first Aten was Amenhotep III [[claim:rlc11]].\n- Whether the fragments from Abusir are the oldest Pyramid Texts [[claim:rlc17]]. The authors say “may”.\n\n#### Without sufficient support\n\n- That Egyptian religion began with one god for each tribe [[claim:rlc01]]. There are no texts of that age.\n- That the reform came from Asia through the king’s mother [[claim:rlc19]]. The god’s own name is made of Egyptian gods.\n- That Osiris was a god of Busiris before he ruled the dead [[claim:rlc07]]. The oldest texts connect him with Busiris and with the dead at once.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2110,9 +2215,11 @@
          },
          {
           "id": "rlxbd17yesterday0o1",
-          "text": "Part of the text as the papyrus of Yuya presents it",
-          "proposedBy": "Editorial alternative",
-          "argument": "Nothing in this copy separates comment from statement except the question itself."
+          "text": "A fixed part of the text by the New Kingdom, whatever its origin",
+          "proposedBy": "Comparison of the copies in the corpus",
+          "argument": "The words jr sf Wsjr pw, “yesterday, that is Osiris”, stand unchanged in four papyri, from that of Nu (Amenhotep II, ORAEC 67) to one of the Ptolemaic Period (ORAEC 161). The spell itself is Coffin Texts spell 335; whether the coffins have this explanation was not checked.",
+          "publicationId": "rlpdebuck",
+          "locator": "p. xiv, for the equation of the spells"
          }
         ]
        }
@@ -2185,8 +2292,10 @@
       "commentary": [
        {
         "id": "rlmyuyaatumdisk0",
-        "text": "Under the next king the same word, jtn, names the god of the state. The phrase is no sign of a coming reform: the papyrus of Nu has it under Amenhotep II (ORAEC 67), and the spell goes back to the Coffin Texts, spell 335 (the last point is added in review from general knowledge).",
+        "text": "Under the next king the same word, jtn, names the god of the state. The phrase is no sign of a coming reform: the papyrus of Nu has it under Amenhotep II (ORAEC 67), and the spell itself is already found on coffins of the Middle Kingdom, as spell 335.",
         "kind": "interpretation",
+        "publicationId": "rlpdebuck",
+        "locator": "p. xiv",
         "origin": "demo"
        }
       ],
@@ -2222,7 +2331,17 @@
      "oraec": "oraec8338",
      "tla": "IZS6YZFIIFH3NPD2VGZU4CQBYE"
     },
-    "events": [],
+    "events": [
+     {
+      "id": "rleatenhymnpm",
+      "kind": "published",
+      "year": 1934,
+      "label": "Listed with earlier copies in the Topographical Bibliography, volume IV",
+      "publicationId": "rlppm4",
+      "locator": "pp. 228–230",
+      "origin": "demo"
+     }
+    ],
     "passages": [
      {
       "id": "rlgatenhymnopening",
@@ -2290,9 +2409,17 @@
          },
          {
           "id": "rlxatenhymnopening0o1",
-          "text": "Shu",
-          "proposedBy": "Editorial alternative",
-          "argument": "The two words are written with the same consonants. Johnson stresses that Akhenaten’s images show him as Shu, the first-born of Atum.",
+          "text": "Shu, a name of the sun god",
+          "proposedBy": "Gunn (1923)",
+          "argument": "He translates “Shu who is Aten” and takes the name as an equation of Aten, Shu, Harakhte and Re. He doubts, however, that this solar Shu is the Shu of the Ennead.",
+          "publicationId": "rlpgunnaten",
+          "locator": "pp. 174–175"
+         },
+         {
+          "id": "rlxatenhymnopening0o2",
+          "text": "Shu, son of Atum",
+          "proposedBy": "Johnson (1996), on the king’s images",
+          "argument": "Akhenaten’s images show him as Shu, the first-born of Atum. She does not discuss the word in the abstract.",
           "publicationId": "rlprl1",
           "locator": "abstract"
          }
@@ -2301,7 +2428,7 @@
       ]
      }
     ],
-    "provenance": "The corpus cites N. de G. Davies, The Rock Tombs of El Amarna VI, plates 24–27: east wall. This is the tomb of Ay, whose west wall has the Great Hymn (the owner is added in review from general knowledge).",
+    "provenance": "The corpus cites N. de G. Davies, The Rock Tombs of El Amarna VI, plates 24–27: east wall. This is the tomb of Ay, no. 25 at Amarna, in which the Great Hymn stands on the west thickness of the entrance (Porter and Moss IV, pp. 228–230).",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2674,7 +2801,7 @@
     "projectId": "prldemo",
     "kind": "deity",
     "name": "Re",
-    "transliteration": "Rꜥ.w",
+    "transliteration": "Rꜥw",
     "signs": "𓇳𓅆",
     "variants": [
      "Ra",
@@ -2749,7 +2876,7 @@
       "periodLabel": "Papyrus of Yuya",
       "start": -1390,
       "end": -1353,
-      "role": "The disk in which Atum is, in a phrase that the papyrus of Nu already has two reigns earlier. This passage does not treat the disk as a god of its own; other texts before Akhenaten do (the last point is added in review from general knowledge)",
+      "role": "The disk in which Atum is, in a phrase that the papyrus of Nu already has two reigns earlier. This passage does not treat the disk as a god of its own; other texts of the same reign do",
       "basis": "textual",
       "sourceId": "rlobd17",
       "claimIds": [],
@@ -2757,6 +2884,18 @@
      },
      {
       "id": "rlraten1",
+      "periodLabel": "Reign of Amenhotep III",
+      "start": -1390,
+      "end": -1353,
+      "role": "Addressed as a god: the stela of the brothers Suty and Hor, BM EA 826, calls Amun the “Sun-disk of the Day, creating mortals and making them to live”",
+      "basis": "textual",
+      "publicationId": "rlphallreview",
+      "locator": "p. 257",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlraten2",
       "periodLabel": "Reign of Akhenaten",
       "start": -1353,
       "end": -1336,

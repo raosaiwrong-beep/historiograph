@@ -196,6 +196,27 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "hgprosetta",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rosetta Stone",
+    "year": 1913,
+    "publisher": "British Museum",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/48649",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "hgpdubois",
     "projectId": "phgdemo",
     "authors": [
@@ -300,6 +321,31 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "hgpyehia",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Yehia",
+      "given": "Enas Fares"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Educational Institutions of Egyptology in Egypt the 1865 – 1928",
+    "year": 2017,
+    "containerTitle": "Scientific Journal of the Faculty of Tourism and Hotels, Alexandria University",
+    "volume": "14",
+    "issue": "14 - B",
+    "pages": "105–117",
+    "doi": "10.21608/thalexu.2017.48783",
+    "language": "English",
+    "url": "https://doi.org/10.21608/thalexu.2017.48783",
+    "notes": "Consulted for the source review of December 2026: abstract only, in OpenAlex. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "hgpvanhaarlem",
     "projectId": "phgdemo",
     "type": "article",
@@ -322,6 +368,39 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpegschools",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Mohamed",
+      "given": "Islam Abdel Moatamed"
+     },
+     {
+      "family": "Yehia",
+      "given": "Enas Fares"
+     },
+     {
+      "family": "Abd El-Maksoud",
+      "given": "Mohamed"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Egyptology Schools in Egypt during the Nineteenth Century",
+    "year": 2020,
+    "containerTitle": "Minia Journal of Tourism and Hospitality Research",
+    "volume": "9",
+    "issue": "1",
+    "pages": "35–64",
+    "doi": "10.21608/mjthr.2020.139587",
+    "language": "English",
+    "url": "https://doi.org/10.21608/mjthr.2020.139587",
+    "notes": "Consulted for the source review of December 2026: abstract only, in OpenAlex. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -1110,8 +1189,21 @@
      "hgknational"
     ],
     "sourceRefs": [],
-    "nameIds": [],
-    "evidence": [],
+    "nameIds": [
+     "hgnkamalp",
+     "hgnhassanp"
+    ],
+    "evidence": [
+     {
+      "id": "hgvc120",
+      "stance": "against",
+      "text": "Yehia calls the view that Egyptians had no interest in ancient Egypt a prevailing one and rejects it. A school of the ancient language was founded in Cairo in 1865.",
+      "publicationId": "hgpyehia",
+      "locator": "abstract",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
     "confidence": "moderate",
     "status": "located",
     "history": [
@@ -1656,7 +1748,7 @@
      "Whose opinion is missing from this list?"
     ],
     "unresolved": [
-     "No Egyptian author is quoted. See the gap below."
+     "No Egyptian author is quoted on this question. See the gap below."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -1697,9 +1789,9 @@
     "key": "demo-hg-1",
     "kind": "custom",
     "title": "Egyptian Egyptologists are missing here",
-    "reasoning": "All older authors in this project are Europeans or Americans. Petrie blames Arab overseers and names a helper, Ali Gabri, but no passage quoted here names an Egyptian colleague.",
+    "reasoning": "All older authors quoted in this project are Europeans or Americans. Petrie blames Arab overseers and names a helper, Ali Gabri, but no passage quoted here names an Egyptian colleague. Ahmed Kamal and Selim Hassan are entered as names, not as authors with claims.",
     "limitations": "This is a gap in the project and not a discovery. Histories of Egyptian Egyptology exist and should be read first.",
-    "nextStep": "Begin with the chapter on Egypt in A History of World Egyptology (2021), then add works by Egyptian scholars, such as Ahmad Kamal and Selim Hassan (names added in review from general knowledge), as publications with their own claims.",
+    "nextStep": "Begin with the chapter on Egypt in A History of World Egyptology (2021), and with the two articles on the Egyptian schools of Egyptology (Yehia 2017; Mohamed, Yehia and Abd El-Maksoud 2020), of which only the abstracts were read. Then add works by Ahmed Kamal and Selim Hassan as publications with their own claims.",
     "claimIds": [
      "hgc06",
      "hgc12",
@@ -1729,6 +1821,14 @@
     "projectId": "phgdemo",
     "title": "Before quoting older terms",
     "body": "Several authors use racial words that were common in their time. They are kept inside quotations because the wording is evidence [[claim:hgc10]] [[claim:hgc15]]. They are not used in the paraphrases.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgz3",
+    "projectId": "phgdemo",
+    "title": "How firm is the ground?",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.\n- Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).\n- Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).\n\n#### Widely accepted interpretation\n\n- Young prepared the ground, and Champollion took the decisive step [[claim:hgc01]] [[claim:hgc02]].\n- The history of the subject has been told mainly as a European one [[claim:hgc12]], and this is now being revised [[claim:hgc14]].\n- A find without a record is lost to knowledge [[claim:hgc05]].\n\n#### Disputed\n\n- Whether Egyptology has treated Egypt as an exception in Africa [[claim:hgc15]].\n- Whether the discipline can say what it is [[claim:hgc13]], and whether its ideas fit its evidence [[claim:hgc11]].\n- Where antiquities belong [[claim:hgc08]]. This is a question of value and not of fact.\n\n#### Without sufficient support\n\n- That all finds are lost when local overseers lead the work [[claim:hgc06]]. Petrie offers no comparison.\n- That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1796,7 +1896,9 @@
       "kind": "found",
       "year": 1799,
       "label": "Found by French soldiers at Rashid",
-      "note": "The commonly given year, not taken from the works in this project.",
+      "note": "Budge names the officer Boussard, or Bouchard, and gives August 1799. Modern reference works give the middle of July.",
+      "publicationId": "hgprosetta",
+      "locator": "p. 1",
       "origin": "demo"
      }
     ],
@@ -2059,6 +2161,82 @@
     "ids": {},
     "sourceIds": [],
     "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnkamalp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Ahmed Kamal",
+    "variants": [
+     "Ahmad Kamal",
+     "Ahmed Kamal Pasha"
+    ],
+    "start": 1851,
+    "end": 1923,
+    "dateLabel": "1851–1923",
+    "description": "Egyptian archaeologist, trained in Cairo.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "hgrkamalp0",
+      "periodLabel": "Nineteenth century",
+      "start": 1865,
+      "end": 1900,
+      "role": "Graduate of the School of Ancient Language in Cairo",
+      "basis": "interpretation",
+      "publicationId": "hgpegschools",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "hgrkamalp1",
+      "periodLabel": "From 1910",
+      "start": 1910,
+      "end": 1923,
+      "role": "Helped to set up the section of Egyptology in the Higher Teachers’ School, Cairo",
+      "basis": "interpretation",
+      "publicationId": "hgpegschools",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnhassanp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Selim Hassan",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Egyptian Egyptologist, named by Yehia (2017) with Ahmed Kamal and Ahmed Naguib among the first Egyptians in the field.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "hgrhassanp0",
+      "periodLabel": "Before 1928",
+      "start": 1900,
+      "end": 1928,
+      "role": "Among the early Egyptian scholars of ancient Egypt",
+      "basis": "interpretation",
+      "publicationId": "hgpyehia",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
     "links": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",

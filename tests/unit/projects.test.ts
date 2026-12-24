@@ -111,10 +111,31 @@ describe('points corrected in the Egyptological review', () => {
     for (const { data } of all) for (const n of data.names) if (n.signs) { const k = `${n.kind} ${n.name}`; if (seen.has(k) && seen.get(k) !== n.signs) different.push(k); seen.set(k, n.signs); }
     expect(different).toEqual([]);
   });
-  it('names no publication for a point that rests on general knowledge alone', () => {
-    const wrong: string[] = [];
-    for (const { data } of all) for (const s of data.ancientSources) for (const p of s.passages) for (const c of p.commentary) if (/general knowledge; no source was checked/.test(c.text) && c.publicationId) wrong.push(c.id);
-    for (const { data } of all) for (const c of data.claims) for (const e of c.evidence) if (/general knowledge; no source was checked/.test(e.text) && e.publicationId) wrong.push(e.id);
-    expect(wrong).toEqual([]);
+  it('rests no statement on general knowledge', () => {
+    for (const { data } of all) expect(JSON.stringify(data)).not.toMatch(/general knowledge|no source was checked/);
+  });
+  it('gives a place for every use of a study that is cited and not quoted, and says what was read of it', () => {
+    let uses = 0;
+    for (const { data } of all) {
+      const studies = new Map(data.publications.filter((p) => p.notes?.startsWith('Consulted for the source review')).map((p) => [p.id, p]));
+      for (const p of studies.values()) { expect(p.notes).toMatch(/review of December 2026: .{5,}\. Cited for particular points, not quoted\.$/); expect(p.authors.length, p.title).toBeGreaterThan(0); }
+      expect(data.claims.filter((c) => studies.has(c.publicationId))).toEqual([]);
+      const seen = (x: unknown, path: string): void => {
+        if (!x || typeof x !== 'object') return;
+        const o = x as Record<string, unknown>;
+        if (typeof o.publicationId === 'string' && studies.has(o.publicationId)) { uses++; expect(o.locator, `${path} cites ${studies.get(o.publicationId)!.title}`).toBeTruthy(); }
+        for (const [k, v] of Object.entries(o)) seen(v, `${path}/${k}`);
+      };
+      seen(data.claims, 'claims'); seen(data.ancientSources, 'sources'); seen(data.names, 'names');
+    }
+    expect(uses).toBeGreaterThan(40);
+  });
+  it('sorts the main statements of every project by how firm they are', () => {
+    for (const { data } of all) {
+      const note = data.notes.find((n) => n.title === 'How firm is the ground?');
+      const parts = note!.body.split(/^#### .+$/m).slice(1);
+      expect([data.project.title, note!.body.match(/^#### .+$/gm)]).toEqual([data.project.title, ['#### Established', '#### Widely accepted interpretation', '#### Disputed', '#### Without sufficient support']]);
+      for (const x of parts) expect(x).toMatch(/^\s*- /);
+    }
   });
 });

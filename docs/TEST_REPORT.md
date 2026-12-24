@@ -1,12 +1,12 @@
 # Test report
 
-Version 1.1.0-beta.1 (pre-release), 24 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review, 24 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Unit tests | `npm test` | 209 passed, 0 failed |
+| Unit tests | `npm test` | 211 passed, 0 failed |
 | Browser tests | `npm run test:e2e` | 60 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
 | General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
 | Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word |
@@ -55,7 +55,7 @@ The live test found that Crossref sometimes returns an error that a browser cann
 
 ## Not tested
 
-- The content of the Egyptology projects by an Egyptologist. The program checks that words are where they are said to be, not that a restatement is fair or a selection balanced. An AI assistant compared the projects with their sources; [its report](EGYPTOLOGICAL_REVIEW.md) lists the corrections and the open points.
+- The content of the Egyptology projects by an Egyptologist. The program checks that words are where they are said to be, not that a restatement is fair or a selection balanced. An AI assistant compared the projects with their sources and with specialist studies; [its report](EGYPTOLOGICAL_REVIEW.md) lists the corrections, their references and the open questions.
 - Safari itself and real phones. WebKit on Linux shares Safari's engine but is not the same product, and phone results come from emulation. Firefox offers no phone emulation, so there only the screen size and touch were tested.
 - Screen readers. Automated accessibility rules do not replace a test with people who use them.
 - Use by working scholars. The reviews from a researcher's and a designer's point of view were made by the developer, an AI assistant.
