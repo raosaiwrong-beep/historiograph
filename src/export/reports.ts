@@ -1,10 +1,11 @@
-import type { AncientSource, Claim, Controversy, Origin, ProjectData, Publication, Relation } from '../domain/types';
+import type { AncientSource, Claim, ComparisonTable, Controversy, Origin, ProjectData, Publication, Reference, Relation, ResearchCase, SourceRef } from '../domain/types';
 import { claimCitation, claimHolder, fullReference } from '../domain/citation';
 import { formatPeriod, formatYear, publicationYearLabel } from '../domain/dates';
 import { byId } from '../domain/util';
-import { categoryLabel, cruxKindLabel, eventKindLabel, evidenceKindLabel, nameKindLabel, STATUSES, claimTypeLabel, versionKindLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
+import { causeLabel, gapStateLabel, ratingLabel, standingLabel, categoryLabel, cruxKindLabel, eventKindLabel, evidenceKindLabel, nameKindLabel, STATUSES, claimTypeLabel, versionKindLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
 import { positionViews } from '../analysis/controversies';
 import { toCsv } from './csv';
+import { ratingOf, tally } from '../analysis/cases';
 
 const yearOf = (d: ProjectData) => { const p = byId(d.publications); return (c: Claim) => p.get(c.publicationId)?.year ?? 9999; };
 export const chronological = (d: ProjectData, claims = d.claims): Claim[] => { const y = yearOf(d); return [...claims].sort((a, b) => y(a) - y(b)); };
@@ -113,8 +114,62 @@ export function resolveNoteReferences(body: string, d: ProjectData): string {
   return body.replace(/\[\[claim:([a-z0-9]+)\]\]/gi, (_m, id: string) => { const c = claims.get(id); return c ? `(${claimCitation(c, pubs.get(c.publicationId))})` : '[reference to a deleted claim]'; });
 }
 
-export interface ReportOptions { sources: boolean; names: boolean; questions: boolean; claims: boolean; relations: boolean; controversies: boolean; concepts: boolean; gaps: boolean; notes: boolean; bibliography: boolean; onlyVerified: boolean }
-export const DEFAULT_REPORT: ReportOptions = { sources: true, names: true, questions: true, claims: true, relations: true, controversies: true, concepts: true, gaps: true, notes: true, bibliography: true, onlyVerified: false };
+/** Publications, primary sources, claims and findings on which a statement rests, in one line. */
+function groundsText(d: ProjectData, x: { refs?: Reference[]; sourceRefs?: SourceRef[]; claimIds?: string[]; findingIds?: string[] }): string {
+  const pubs = byId(d.publications), claims = byId(d.claims), sources = byId(d.ancientSources);
+  return [
+    ...(x.sourceRefs ?? []).map((r) => refText(sources.get(r.sourceId), r.passageId)),
+    ...(x.findingIds ?? []).map((i) => { const f = d.findings.find((y) => y.id === i); return f ? `corpus finding “${f.title}”` : ''; }),
+    ...(x.claimIds ?? []).map((i) => { const c = claims.get(i); return c ? claimCitation(c, pubs.get(c.publicationId)) : ''; }),
+    ...(x.refs ?? []).map((r) => { const p = r.publicationId ? pubs.get(r.publicationId) : undefined; return [p && claimHolderless(p), r.locator, r.note].filter(Boolean).join(', '); }),
+  ].filter(Boolean).join('; ');
+}
+const inBrackets = (s: string): string => (s ? ` (${s})` : '');
+
+const endText = (d: ProjectData, kind: string, id: string): string => {
+  if (kind === 'name') return d.names.find((x) => x.id === id)?.name ?? '';
+  if (kind === 'source') return d.ancientSources.find((x) => x.id === id)?.title ?? '';
+  if (kind === 'concept') return d.concepts.find((x) => x.id === id)?.name ?? '';
+  return d.claims.find((x) => x.id === id)?.normalized ?? '';
+};
+
+export const connectionsCsv = (d: ProjectData): string => toCsv(
+  ['from', 'from_kind', 'connection', 'to', 'to_kind', 'how_it_is_known', 'grounds', 'against', 'period', 'references', 'origin'],
+  d.connections.map((c) => [endText(d, c.from.kind, c.from.id), c.from.kind, c.label, endText(d, c.to.kind, c.to.id), c.to.kind, standingLabel(c.standing), c.argument, c.against, c.periodLabel, groundsText(d, c), ORIGIN_LABEL[c.origin]]),
+);
+
+/** One row for each piece of evidence and each answer. */
+export const casesCsv = (d: ProjectData): string => toCsv(
+  ['case', 'question', 'evidence', 'evidence_kind', 'answer', 'recorded_judgement', 'your_judgement', 'reasoning', 'references'],
+  d.cases.flatMap((c) => c.evidence.flatMap((e) => c.hypotheses.map((h) => [c.title, c.question, e.text, evidenceKindLabel(e.kind), h.label, ratingLabel(ratingOf(e, h.id, false)), e.own?.[h.id] && ratingLabel(e.own[h.id]!), e.why, groundsText(d, e)]))),
+);
+
+/** `periods` are the headings of the corpus index, in its order. */
+export const findingsCsv = (d: ProjectData, periods: string[]): string => toCsv(
+  ['finding', 'search', 'lemma_numbers', ...periods, 'reading', 'limits', 'references'],
+  d.findings.flatMap((f) => f.queries.map((q) => [f.title, q.label, q.all.map((g) => g.join(' or ')).join(' and '), ...periods.map((_, i) => q.counts[i] ?? 0), f.reading, f.limits, groundsText(d, f)])),
+);
+
+function caseMarkdown(c: ResearchCase, d: ProjectData): string[] {
+  const letter = (i: number) => String.fromCharCode(65 + i), out = [`### ${c.title}`, '', `*${c.question}*`, '', c.background, '', '**Rival answers**', ''];
+  c.hypotheses.forEach((h, i) => out.push(`- **${letter(i)}. ${h.label}.** ${h.summary}${h.heldBy ? ` ${h.heldBy}` : ''}${inBrackets(groundsText(d, h))}`));
+  out.push('', `| Evidence | ${c.hypotheses.map((_, i) => letter(i)).join(' | ')} |`, `|---|${c.hypotheses.map(() => '---').join('|')}|`);
+  for (const e of c.evidence) out.push(`| ${cellMd(e.text)}${e.why ? ` ${cellMd(e.why)}` : ''} [${evidenceKindLabel(e.kind).toLowerCase()}]${cellMd(inBrackets(groundsText(d, e)))} | ${c.hypotheses.map((h) => { const mine = e.own?.[h.id]; return `${ratingLabel(ratingOf(e, h.id, false))}${mine ? ` (you: ${ratingLabel(mine).toLowerCase()})` : ''}`; }).join(' | ')} |`);
+  out.push(`| **Against / in favour** | ${c.hypotheses.map((h) => { const t = tally(c, h.id, false); return `${t.against} / ${t.favours}`; }).join(' | ')} |`, '');
+  if (c.history.length) out.push('**How the answer has changed**', '', ...[...c.history].sort((a, b) => a.year - b.year).map((s) => `- ${s.yearLabel ?? formatYear(s.year)}, ${causeLabel(s.cause).toLowerCase()}: **${s.view}** ${s.why}${inBrackets(groundsText(d, s))}`), '');
+  if (c.assessment) out.push('**Where the question stands**', '', c.assessment, '');
+  for (const [title, list] of [['Unresolved', c.unresolved], ['What would decide it', c.decisive], ['Could not be consulted', c.inaccessible], ['Steps', c.steps.map((s) => `${s.done ? '(done) ' : ''}${s.text}`)]] as const) if (list.length) out.push(`**${title}**`, '', ...list.map((x) => `- ${x}`), '');
+  if (c.conclusion) out.push('**Your conclusion**', '', c.conclusion, '');
+  return out;
+}
+
+function tableMarkdown(t: ComparisonTable, d: ProjectData): string[] {
+  const cell = (u: string, a: string) => { const c = t.cells.find((x) => x.unitId === u && x.aspectId === a); return c ? cellMd(`${c.text}${c.standing ? ` [${standingLabel(c.standing).toLowerCase()}]` : ''}${inBrackets(groundsText(d, c))}`) : '—'; };
+  return [`### ${t.title}`, '', `*${t.question}*`, '', `| | ${t.units.map((u) => cellMd(u.label)).join(' | ')} |`, `|---|${t.units.map(() => '---').join('|')}|`, ...t.aspects.map((a) => `| **${cellMd(a.label)}** | ${t.units.map((u) => cell(u.id, a.id)).join(' | ')} |`), '', t.reading, '', `*Limits.* ${t.limits}`, ''];
+}
+
+export interface ReportOptions { cases: boolean; findings: boolean; connections: boolean; tables: boolean; sources: boolean; names: boolean; questions: boolean; claims: boolean; relations: boolean; controversies: boolean; concepts: boolean; gaps: boolean; notes: boolean; bibliography: boolean; onlyVerified: boolean }
+export const DEFAULT_REPORT: ReportOptions = { cases: true, findings: true, connections: true, tables: true, sources: true, names: true, questions: true, claims: true, relations: true, controversies: true, concepts: true, gaps: true, notes: true, bibliography: true, onlyVerified: false };
 
 export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date()): string {
   const pubs = byId(d.publications), claims = byId(d.claims), concepts = byId(d.concepts);
@@ -127,6 +182,7 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
   out.push(`Exported from Historiograph on ${date.toISOString().slice(0, 10)}. The project holds ${d.publications.length} publications and ${d.claims.length} claims. By status: ${STATUSES.filter((s) => count(s.value)).map((s) => `${s.label.toLowerCase()}, ${count(s.value)}`).join('; ')}. “Source located” means that software found the quotation in the attached text; no one has judged the reading.${o.onlyVerified ? ' Only manually verified claims are included below.' : ''}`, '');
   if (d.project.isDemo && !d.project.description) out.push('> This is the Historiograph demonstration project. Quotations come from public-domain texts; restatements, relations and assessments are illustrative editorial work.', '');
   if (o.questions && d.project.questions.length) out.push('## Research questions', '', ...d.project.questions.map((q) => `- **${q.status === 'open' ? 'Open' : q.status === 'partial' ? 'Partly answered' : 'Resolved'}.** ${q.text}${q.note ? ` ${q.note}` : ''}`), '');
+  if (o.cases && d.cases.length) out.push('## Case studies', '', ...d.cases.flatMap((c) => caseMarkdown(c, d)));
   if (o.claims) {
     out.push('## Claims in chronological order', '');
     for (const c of chosen) {
@@ -164,9 +220,19 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
       out.push('');
     }
   }
+  if (o.connections && d.connections.length) out.push('## Connections and how they are known', '', ...d.connections.map((c) => `- **${standingLabel(c.standing)}.** ${endText(d, c.from.kind, c.from.id)} – ${c.label} – ${endText(d, c.to.kind, c.to.id)}${c.periodLabel ? ` (${c.periodLabel})` : ''}. ${c.argument}${c.against ? ` *Against it, or limiting it:* ${c.against}` : ''}${inBrackets(groundsText(d, c))}`), '');
+  if (o.tables && d.tables.length) out.push('## Comparisons', '', ...d.tables.flatMap((t) => tableMarkdown(t, d)));
+  if (o.findings && d.findings.length) {
+    out.push('## Findings in the Egyptian corpus', '', 'Counts are numbers of texts in the ORAEC edition of the corpus of the Thesaurus Linguae Aegyptiae (CC BY-SA 4.0).', '');
+    for (const f of d.findings) {
+      out.push(`### ${f.title}`, '', `*${f.question}*`, '', ...f.queries.map((q) => `- ${q.label}: ${q.counts.reduce((a, b) => a + b, 0)} texts (lemma ${q.all.map((g) => g.join(' or ')).join(' with ')})`), '');
+      if (f.table) out.push(`| | ${f.table.columns.map(cellMd).join(' | ')} |`, `|---|${f.table.columns.map(() => '---').join('|')}|`, ...f.table.rows.map((r) => `| ${cellMd(r.label)} | ${r.cells.map(cellMd).join(' | ')} |`), '', `*${f.table.method}*`, '');
+      out.push(f.reading, '', `*Limits.* ${f.limits}`, '', ...(f.known ? [`*Known before.* ${f.known}`, ''] : []), ...(groundsText(d, f) ? [`Grounds: ${groundsText(d, f)}`, ''] : []));
+    }
+  }
   if (o.gaps) {
     const kept = d.gaps.filter((g) => g.status === 'pursuing');
-    if (kept.length) out.push('## Research gaps under pursuit', '', 'These prompts describe the records in this project. None is evidence of originality.', '', ...kept.flatMap((g) => [`### ${g.title}`, '', g.reasoning, '', `*Limitations.* ${g.limitations}`, '', `*Next step.* ${g.nextStep}`, ...(g.comment ? ['', g.comment] : []), '']));
+    if (kept.length) out.push('## Research gaps under pursuit', '', 'These prompts describe the records in this project. None is evidence of originality.', '', ...kept.flatMap((g) => [`### ${g.title}`, '', ...(g.state ? [`*${gapStateLabel(g.state)}.*`, ''] : []), g.reasoning, '', ...(g.known ? [`*Known already.* ${g.known}`, ''] : []), `*Limitations.* ${g.limitations}`, '', `*Next step.* ${g.nextStep}`, ...(g.comment ? ['', g.comment] : []), '']));
   }
   if (o.notes && d.notes.length) out.push('## Notes', '', ...d.notes.flatMap((n) => [`### ${n.title}`, '', resolveNoteReferences(n.body, d).replace(/^(#{1,3}) /gm, '###$1 '), '']));
   if (o.bibliography) out.push('## Bibliography', '', ...[...d.publications].map(fullReference).sort((a, b) => a.localeCompare(b)).map((r) => `- ${r}`), '');

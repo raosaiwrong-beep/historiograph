@@ -1,8 +1,8 @@
 import type {
-  Claim, Collection, CollectionRecord, Concept, Controversy, Gap, ID, Project, ProjectData, Publication, Relation, SourceText, StoredFile,
+  Claim, Collection, CollectionRecord, Concept, Connection, Controversy, Gap, ID, Project, ProjectData, Publication, Relation, SourceText, StoredFile,
 } from '../domain/types';
 import { newId, now } from '../domain/util';
-import { RECORD_STORES, type StorageAdapter, type StoreName, type StoredRecord, type WriteBatch } from './adapter';
+import { RECORD_STORES, RESEARCH_STORES, type StorageAdapter, type StoreName, type StoredRecord, type WriteBatch } from './adapter';
 
 export interface AppState {
   ready: boolean;
@@ -18,7 +18,7 @@ export type Change =
 const LAST_PROJECT = 'last-project';
 
 const emptyData = (project: Project): ProjectData => ({
-  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], ancientSources: [], names: [],
+  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], ancientSources: [], names: [], cases: [], findings: [], connections: [], tables: [],
 });
 
 /**
@@ -229,7 +229,31 @@ export class Store {
     return [
       ...d.ancientSources.filter(affected).map((v): Change => ({ op: 'put', in: 'ancientSources', value: clean(v) })),
       ...d.names.filter(affected).map((v): Change => ({ op: 'put', in: 'names', value: clean(v) })),
+      ...this.detachFromResearch([...goneClaims, ...gonePubs]),
     ];
+  }
+
+  /**
+   * Clears every reference to deleted records inside cases, findings, connections
+   * and comparisons. A connection that loses one of its two ends is deleted.
+   */
+  private detachFromResearch(ids: ID[]): Change[] {
+    const d = this.require(), gone = new Set(ids);
+    const scrub = (v: unknown): unknown => {
+      if (Array.isArray(v)) return v.filter((x) => !(typeof x === 'string' && gone.has(x)) && !(x && typeof x === 'object' && gone.has((x as { sourceId?: ID }).sourceId ?? ''))).map(scrub);
+      if (!v || typeof v !== 'object') return v;
+      return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, typeof x === 'string' && gone.has(x) ? undefined : scrub(x)]));
+    };
+    const affected = (r: unknown) => { const t = JSON.stringify(r); return ids.some((id) => t.includes(`"${id}"`)); };
+    return RESEARCH_STORES.flatMap((s) => (d[s] as StoredRecord[]).filter((r) => !gone.has(r.id) && affected(r)).map((r): Change => {
+      const ends = s === 'connections' ? [(r as Connection).from.id, (r as Connection).to.id] : [];
+      return ends.some((e) => gone.has(e)) ? { op: 'delete', in: s, id: r.id } : { op: 'put', in: s, value: scrub(r) } as Change;
+    }));
+  }
+
+  /** Deletes a case, a finding, a connection or a comparison. */
+  removeResearch(store: (typeof RESEARCH_STORES)[number], id: ID): Promise<() => Promise<void>> {
+    return this.commit([...this.detachFromResearch([id]), { op: 'delete', in: store, id }]);
   }
 
   removeAncientSource(id: ID): Promise<() => Promise<void>> {
@@ -239,6 +263,7 @@ export class Store {
       ...d.relations.filter((r) => r.promptedBy?.sourceId === id).map((r): Change => ({ op: 'put', in: 'relations', value: { ...r, promptedBy: undefined } })),
       ...d.names.filter((n) => n.sourceIds.includes(id) || n.roles.some((r) => r.sourceId === id))
         .map((n): Change => ({ op: 'put', in: 'names', value: { ...n, sourceIds: n.sourceIds.filter((x) => x !== id), roles: n.roles.map((r) => (r.sourceId === id ? { ...r, sourceId: undefined } : r)) } })),
+      ...this.detachFromResearch([id]),
       { op: 'delete', in: 'ancientSources', id },
     ]);
   }
@@ -248,6 +273,7 @@ export class Store {
     return this.commit([
       ...d.claims.filter((c) => c.nameIds?.includes(id)).map((c): Change => ({ op: 'put', in: 'claims', value: { ...c, nameIds: c.nameIds!.filter((x) => x !== id) } })),
       ...d.names.filter((n) => n.id !== id && n.links.some((l) => l.to === id)).map((n): Change => ({ op: 'put', in: 'names', value: { ...n, links: n.links.filter((l) => l.to !== id) } })),
+      ...this.detachFromResearch([id]),
       { op: 'delete', in: 'names', id },
     ]);
   }
@@ -272,6 +298,7 @@ export class Store {
     const d = this.require();
     return this.commit([
       ...d.claims.filter((c) => c.conceptIds.includes(id)).map((c): Change => ({ op: 'put', in: 'claims', value: { ...c, conceptIds: c.conceptIds.filter((x) => x !== id) } })),
+      ...this.detachFromResearch([id]),
       { op: 'delete', in: 'concepts', id },
     ]);
   }

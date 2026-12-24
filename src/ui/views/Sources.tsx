@@ -9,6 +9,7 @@ import { go, href } from '../router';
 import { Button, ClaimLine, Confirm, Empty, PageHeader, Switch } from '../components/basics';
 import { Cite, dateOf, Glyphs, KindTag, OutLinks, sourceLinks, Translit } from '../components/ancient';
 import { CruxEditor, EventEditor, PassageEditor, SourceEditor } from '../components/SourceEditors';
+import { ConnectionsOf } from '../components/research';
 import { OraecImport } from '../components/OraecImport';
 import type { Change } from '../../storage/store';
 
@@ -88,6 +89,7 @@ function SourceView({ s }: { s: AncientSource }) {
       <section className="block"><h2>Publications that argue from it</h2>
         {claims.length ? <Discussions claims={claims} source={s} /> : <p className="dim">No claim points to this source yet. Open a claim, choose Edit, and link the source.</p>}
       </section>
+      <ConnectionsOf id={s.id} />
       {names.length > 0 && <section className="block"><h2>Names</h2><p>{names.map((n, i) => <span key={n.id}>{i > 0 && ', '}<a href={href('names', n.id)}>{n.name}</a></span>)}</p></section>}
       <p><Button kind="danger" onClick={() => setDialog({ what: 'delete' })}>Delete source</Button></p>
 

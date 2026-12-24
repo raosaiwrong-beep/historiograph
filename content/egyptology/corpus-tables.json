@@ -1,0 +1,760 @@
+{
+ "fractions": {
+  "columns": [
+   "Medical texts (32)",
+   "Letters, accounts, monuments and other texts (42)"
+  ],
+  "rows": [
+   {
+    "label": "1/2, 1/4, 1/8",
+    "cells": [
+     "8",
+     "118"
+    ]
+   },
+   {
+    "label": "1/16, 1/32, 1/64",
+    "cells": [
+     "532",
+     "11"
+    ]
+   },
+   {
+    "label": "rꜣ-8, rꜣ-16, rꜣ-32, rꜣ-64 (parts of the measure dja)",
+    "cells": [
+     "944",
+     "2"
+    ]
+   },
+   {
+    "label": "Other parts written with rꜣ",
+    "cells": [
+     "10",
+     "7"
+    ]
+   },
+   {
+    "label": "Others: 2/3, 1/3, 1/6, 1/12, 1/160, and counts in quarters (2/4, 3/4, 4/4)",
+    "cells": [
+     "0",
+     "29"
+    ]
+   }
+  ],
+  "method": "Occurrences of written fractions, whole or partly damaged. The corpus holds no mathematical papyrus. The signs for 1/2 to 1/64 of the grain measure and ordinary fractions share these numbers in the transcription, so the table shows which parts were named, not which sign was used."
+ },
+ "sums": {
+  "columns": [
+   "Entries",
+   "Sum",
+   "Total written",
+   "Result"
+  ],
+  "rows": [
+   {
+    "label": "Letter II of Heqanakht, list of rations",
+    "cells": [
+     "8 + 8 + 8 + 8 + 8 + 7 + 4 + 4 + 4 + 5 + 3½ + 2",
+     "69½",
+     "79½",
+     "Ten less than the total written"
+    ]
+   },
+   {
+    "label": "Letter III of Heqanakht, emmer outstanding",
+    "cells": [
+     "15 + 20 + 3",
+     "38",
+     "38",
+     "Agrees"
+    ]
+   },
+   {
+    "label": "pAnastasi I, troops of the expedition",
+    "cells": [
+     "1900 + 520 + 1600 + 880",
+     "4900",
+     "5000",
+     "The figure for the Meshwesh is missing; 100 makes the total right"
+    ]
+   },
+   {
+    "label": "pBerlin 9784, year 3, price of two days’ service",
+    "cells": [
+     "2 + 1",
+     "3",
+     "4",
+     "Agrees, with the two halves written gs: 2½ + 1 + ½"
+    ]
+   },
+   {
+    "label": "pChester Beatty I verso, price of an ox",
+    "cells": [
+     "60 + 20 + 30",
+     "110",
+     "120",
+     "Agrees if the grain, which has no price of its own, is worth 10"
+    ]
+   },
+   {
+    "label": "The same, second payment",
+    "cells": [
+     "10",
+     "10",
+     "130",
+     "Agrees: 120 + 10"
+    ]
+   }
+  ],
+  "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column."
+ },
+ "maat": {
+  "columns": [
+   "Old Kingdom",
+   "Middle Kingdom",
+   "New Kingdom",
+   "Third Intermediate Period",
+   "Late Period and after"
+  ],
+  "rows": [
+   {
+    "label": "Do (jri̯)",
+    "cells": [
+     "21",
+     "20",
+     "25",
+     "4",
+     "4"
+    ]
+   },
+   {
+    "label": "Say (ḏd)",
+    "cells": [
+     "5",
+     "10",
+     "4",
+     "0",
+     "1"
+    ]
+   },
+   {
+    "label": "Live on, live by (ꜥnḫ m)",
+    "cells": [
+     "3",
+     "0",
+     "15",
+     "1",
+     "6"
+    ]
+   },
+   {
+    "label": "Give, raise up (rḏi̯, sjꜥr, sꜥr, ḥnk)",
+    "cells": [
+     "0",
+     "1",
+     "21",
+     "2",
+     "8"
+    ]
+   },
+   {
+    "label": "All occurrences of the noun",
+    "cells": [
+     "34",
+     "72",
+     "218",
+     "29",
+     "57"
+    ]
+   }
+  ],
+  "method": "How often the noun mꜣꜥ.t (lemma 66620) follows one of these verbs within three words, with no other noun between. The two Intermediate Periods before the New Kingdom are left out because their texts are few."
+ },
+ "years": {
+  "columns": [
+   "Dates found",
+   "Highest year",
+   "Text"
+  ],
+  "rows": [
+   {
+    "label": "Pepi I",
+    "cells": [
+     "1",
+     "25",
+     "ORAEC 6218"
+    ]
+   },
+   {
+    "label": "Pepi II",
+    "cells": [
+     "5",
+     "31",
+     "ORAEC 685"
+    ]
+   },
+   {
+    "label": "Mentuhotep II",
+    "cells": [
+     "2",
+     "46",
+     "ORAEC 638"
+    ]
+   },
+   {
+    "label": "Sesostris I",
+    "cells": [
+     "15",
+     "43",
+     "ORAEC 695"
+    ]
+   },
+   {
+    "label": "Amenemhat II",
+    "cells": [
+     "6",
+     "13",
+     "ORAEC 478"
+    ]
+   },
+   {
+    "label": "Sesostris II",
+    "cells": [
+     "4",
+     "6",
+     "ORAEC 2325"
+    ]
+   },
+   {
+    "label": "Sesostris III",
+    "cells": [
+     "5",
+     "16",
+     "ORAEC 1091"
+    ]
+   },
+   {
+    "label": "Amenemhat III",
+    "cells": [
+     "27",
+     "38",
+     "ORAEC 1013"
+    ]
+   },
+   {
+    "label": "Amenhotep II",
+    "cells": [
+     "2",
+     "23",
+     "ORAEC 342"
+    ]
+   },
+   {
+    "label": "Ramesses II",
+    "cells": [
+     "13",
+     "34",
+     "ORAEC 113"
+    ]
+   },
+   {
+    "label": "Ramesses III",
+    "cells": [
+     "1",
+     "26",
+     "ORAEC 1132"
+    ]
+   },
+   {
+    "label": "Ramesses XI",
+    "cells": [
+     "1",
+     "17",
+     "ORAEC 517"
+    ]
+   }
+  ],
+  "method": "Year dates (rnp.t-zp, lemma 850581, followed by a number) in texts that the corpus dates to one king alone. The number may belong to an event told in the text and not to its writing. For the Old Kingdom it counts the cattle census, not single years."
+ },
+ "prose": {
+  "columns": [
+   "Texts",
+   "Words",
+   "Words per sentence",
+   "Sentences of 20 words or more",
+   "Share of verbs",
+   "Texts with a verb"
+  ],
+  "rows": [
+   {
+    "label": "Third and Fourth Dynasties",
+    "cells": [
+     "334",
+     "4,915",
+     "6.0",
+     "28",
+     "4.6%",
+     "27.5%"
+    ]
+   },
+   {
+    "label": "Fifth Dynasty",
+    "cells": [
+     "2,356",
+     "36,827",
+     "5.2",
+     "269",
+     "5.3%",
+     "28.8%"
+    ]
+   },
+   {
+    "label": "Sixth Dynasty",
+    "cells": [
+     "4,029",
+     "59,358",
+     "6.1",
+     "384",
+     "6.3%",
+     "29.4%"
+    ]
+   }
+  ],
+  "method": "Old Kingdom texts without the Pyramid Texts, if the corpus dates them within one of the three groups. A “sentence” is a unit as divided by the editors, and lists of titles are divided into many short ones."
+ },
+ "editors": {
+  "columns": [
+   "Texts, all sites",
+   "Texts from Giza"
+  ],
+  "rows": [
+   {
+    "label": "Sethe",
+    "cells": [
+     "1,117",
+     "7"
+    ]
+   },
+   {
+    "label": "Kanawati",
+    "cells": [
+     "2,476",
+     "231"
+    ]
+   },
+   {
+    "label": "Selim Hassan",
+    "cells": [
+     "1,640",
+     "1,297"
+    ]
+   },
+   {
+    "label": "Junker",
+    "cells": [
+     "1,261",
+     "1,249"
+    ]
+   },
+   {
+    "label": "Allen",
+    "cells": [
+     "1,563",
+     "1"
+    ]
+   },
+   {
+    "label": "Posener-Kriéger",
+    "cells": [
+     "664",
+     "0"
+    ]
+   },
+   {
+    "label": "Edel",
+    "cells": [
+     "521",
+     "2"
+    ]
+   },
+   {
+    "label": "Reisner",
+    "cells": [
+     "18",
+     "2"
+    ]
+   },
+   {
+    "label": "Hawass",
+    "cells": [
+     "2",
+     "0"
+    ]
+   },
+   {
+    "label": "Fakhry",
+    "cells": [
+     "2",
+     "0"
+    ]
+   },
+   {
+    "label": "Abu-Bakr",
+    "cells": [
+     "0",
+     "0"
+    ]
+   },
+   {
+    "label": "Ahmed Kamal",
+    "cells": [
+     "0",
+     "0"
+    ]
+   },
+   {
+    "label": "All texts",
+    "cells": [
+     "13,026",
+     "3,369"
+    ]
+   },
+   {
+    "label": "Without any reference",
+    "cells": [
+     "138",
+     "1"
+    ]
+   }
+  ],
+  "method": "Texts whose bibliography in the corpus contains the name. One text can name several editors. A name shows that an edition is cited, not that the editor found the monument."
+ },
+ "decades": {
+  "columns": [
+   "Texts, all sites",
+   "Texts from Giza"
+  ],
+  "rows": [
+   {
+    "label": "Before 1880",
+    "cells": [
+     "535",
+     "0"
+    ]
+   },
+   {
+    "label": "1880–1899",
+    "cells": [
+     "363",
+     "0"
+    ]
+   },
+   {
+    "label": "1900–1919",
+    "cells": [
+     "2,689",
+     "50"
+    ]
+   },
+   {
+    "label": "1920–1939",
+    "cells": [
+     "2,645",
+     "1,420"
+    ]
+   },
+   {
+    "label": "1940–1959",
+    "cells": [
+     "1,210",
+     "871"
+    ]
+   },
+   {
+    "label": "1960–1979",
+    "cells": [
+     "2,018",
+     "310"
+    ]
+   },
+   {
+    "label": "1980–1999",
+    "cells": [
+     "1,737",
+     "305"
+    ]
+   },
+   {
+    "label": "2000 and later",
+    "cells": [
+     "1,496",
+     "335"
+    ]
+   },
+   {
+    "label": "No year in the bibliography",
+    "cells": [
+     "333",
+     "78"
+    ]
+   }
+  ],
+  "method": "The earliest year named in the bibliography of each text. It stands for the first publication cited, which need not be the first ever."
+ },
+ "encoders": {
+  "columns": [
+   "Texts",
+   "Share of the corpus"
+  ],
+  "rows": [
+   {
+    "label": "Stefan Grunert",
+    "cells": [
+     "6,677",
+     "51.3%"
+    ]
+   },
+   {
+    "label": "Doris Topmann",
+    "cells": [
+     "1,818",
+     "14.0%"
+    ]
+   },
+   {
+    "label": "Adelheid Burkhardt",
+    "cells": [
+     "1,077",
+     "8.3%"
+    ]
+   },
+   {
+    "label": "Ingelore Hafemann",
+    "cells": [
+     "851",
+     "6.5%"
+    ]
+   },
+   {
+    "label": "Burkhard Backes",
+    "cells": [
+     "512",
+     "3.9%"
+    ]
+   },
+   {
+    "label": "Stephan Seidlmayer",
+    "cells": [
+     "503",
+     "3.9%"
+    ]
+   },
+   {
+    "label": "Gunnar Sperveslage",
+    "cells": [
+     "425",
+     "3.3%"
+    ]
+   },
+   {
+    "label": "Peter Dils",
+    "cells": [
+     "349",
+     "2.7%"
+    ]
+   },
+   {
+    "label": "All others",
+    "cells": [
+     "814",
+     "6.2%"
+    ]
+   }
+  ],
+  "method": "The name given in the corpus as author of the entry: transliteration, analysis and usually translation."
+ },
+ "akhenaten": {
+  "columns": [
+   "Tell el-Amarna (267 texts)",
+   "Elsewhere (131 texts)"
+  ],
+  "rows": [
+   {
+    "label": "Aten (jtn)",
+    "cells": [
+     "145",
+     "36"
+    ]
+   },
+   {
+    "label": "Re-Horakhty, ruler of the horizon (later name)",
+    "cells": [
+     "67",
+     "2"
+    ]
+   },
+   {
+    "label": "Re",
+    "cells": [
+     "9",
+     "29"
+    ]
+   },
+   {
+    "label": "Maat, the goddess or the norm",
+    "cells": [
+     "14",
+     "5"
+    ]
+   },
+   {
+    "label": "Amun-Re",
+    "cells": [
+     "0",
+     "5"
+    ]
+   },
+   {
+    "label": "Amun",
+    "cells": [
+     "0",
+     "3"
+    ]
+   },
+   {
+    "label": "Osiris",
+    "cells": [
+     "0",
+     "3"
+    ]
+   },
+   {
+    "label": "Ptah",
+    "cells": [
+     "0",
+     "1"
+    ]
+   },
+   {
+    "label": "The plural “gods”",
+    "cells": [
+     "0",
+     "5"
+    ]
+   }
+  ],
+  "method": "Texts dated by the corpus to Amenhotep IV / Akhenaten alone. They include his first years, before the change of name and residence, and Thebes and Memphis. A name counts once for each text."
+ },
+ "wretched": {
+  "columns": [
+   "Texts with the name",
+   "Of these, with “wretched”",
+   "Where"
+  ],
+  "rows": [
+   {
+    "label": "Kush",
+    "cells": [
+     "43",
+     "6",
+     "ORAEC 85, ORAEC 92, ORAEC 123, ORAEC 695, ORAEC 1974, ORAEC 3039"
+    ]
+   },
+   {
+    "label": "Asiatics",
+    "cells": [
+     "53",
+     "7",
+     "ORAEC 48, ORAEC 81, ORAEC 112, ORAEC 126, ORAEC 183, ORAEC 192, ORAEC 635"
+    ]
+   },
+   {
+    "label": "Retjenu",
+    "cells": [
+     "30",
+     "5",
+     "ORAEC 126, ORAEC 393, ORAEC 1667, ORAEC 2229, ORAEC 2639"
+    ]
+   },
+   {
+    "label": "Naharina",
+    "cells": [
+     "27",
+     "1",
+     "ORAEC 287"
+    ]
+   },
+   {
+    "label": "Kadesh",
+    "cells": [
+     "22",
+     "1",
+     "ORAEC 1867"
+    ]
+   },
+   {
+    "label": "Wawat",
+    "cells": [
+     "6",
+     "0",
+     "–"
+    ]
+   },
+   {
+    "label": "Punt",
+    "cells": [
+     "30",
+     "0",
+     "–"
+    ]
+   },
+   {
+    "label": "Byblos",
+    "cells": [
+     "10",
+     "0",
+     "–"
+    ]
+   }
+  ],
+  "method": "The word ẖz or ẖzj, “wretched” or “weak”, within two words after the name."
+ },
+ "verdicts": {
+  "columns": [
+   "Edwin Smith, cases 1–27",
+   "Edwin Smith, cases 28–48",
+   "Papyrus Ebers",
+   "pBerlin 3038"
+  ],
+  "rows": [
+   {
+    "label": "An ailment that I will treat",
+    "cells": [
+     "14",
+     "14",
+     "16",
+     "2"
+    ]
+   },
+   {
+    "label": "An ailment with which I will contend",
+    "cells": [
+     "4",
+     "5",
+     "2",
+     "0"
+    ]
+   },
+   {
+    "label": "An ailment that cannot be treated",
+    "cells": [
+     "10",
+     "4",
+     "0",
+     "0"
+    ]
+   }
+  ],
+  "method": "Sentences with the formula, in the transcription of the corpus. One verdict of the Edwin Smith papyrus is too damaged to be counted: Breasted has 52 in all, this table 51."
+ }
+}

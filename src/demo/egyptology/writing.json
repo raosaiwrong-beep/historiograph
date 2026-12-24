@@ -30,6 +30,18 @@
      "text": "How much did Champollion owe to Young?",
      "status": "partial",
      "note": "Both gave their own account in 1823 and 1824. Compare them before reading later national histories."
+    },
+    {
+     "id": "wrh5",
+     "text": "Why are there no continuous texts for more than five centuries after the first writing?",
+     "status": "investigating",
+     "note": "The corpus shows how rare they still are in the Fourth Dynasty."
+    },
+    {
+     "id": "wrh6",
+     "text": "Do the decoration and the making of the labels from tomb U-j speak against an administrative purpose?",
+     "status": "open",
+     "note": "Stauder argues that they do. See the first case."
     }
    ],
    "modules": [
@@ -145,6 +157,27 @@
     "year": 1906,
     "language": "English",
     "url": "https://www.gutenberg.org/ebooks/17321",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrprecords1",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Ancient Records of Egypt I: The First to the Seventeenth Dynasties",
+    "year": 1906,
+    "publisher": "University of Chicago Press",
+    "place": "Chicago",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: §§ 210–211, pp. 94–95. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -289,6 +322,68 @@
     "language": "English",
     "url": "https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and",
     "notes": "Consulted for the source review of December 2026: pp. 115–121. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpstauder",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Stauder",
+      "given": "Andréas"
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "The Earliest Egyptian Writing",
+    "editors": [
+     {
+      "family": "Woods",
+      "given": "Christopher"
+     }
+    ],
+    "year": 2010,
+    "containerTitle": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond",
+    "edition": "Oriental Institute Museum Publications 32",
+    "pages": "137–147",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and",
+    "notes": "Consulted for the source review of December 2026: whole chapter. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwoods",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Woods",
+      "given": "Christopher"
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "Introduction. Visible Language: The Earliest Writing Systems",
+    "editors": [
+     {
+      "family": "Woods",
+      "given": "Christopher"
+     }
+    ],
+    "year": 2010,
+    "containerTitle": "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond",
+    "edition": "Oriental Institute Museum Publications 32",
+    "pages": "15–25",
+    "publisher": "The Oriental Institute",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and",
+    "notes": "Consulted for the source review of December 2026: p. 20. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -1829,6 +1924,55 @@
     "createdAt": "2026-12-22T09:00:00.000Z",
     "attestations": [],
     "comparisons": []
+   },
+   {
+    "id": "wrktext",
+    "projectId": "pwrdemo",
+    "name": "Continuous text",
+    "scopeNote": "A text in which clauses are joined into a discourse that can be understood without the object or picture beside it. Stauder and Woods both distinguish it from the writing of names, lists and captions.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "wratextlist",
+      "term": "List",
+      "language": "English",
+      "tradition": "Study of early writing",
+      "periodLabel": "Stauder, 2010",
+      "periodStart": 2010,
+      "periodEnd": 2010,
+      "meaning": "Names and things set directly beside each other: titles, offerings, goods.",
+      "context": "He places lists before clauses. In the corpus the longest texts of the Fourth Dynasty are offering lists.",
+      "publicationId": "wrpstauder",
+      "locator": "p. 145",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "wratextclause",
+      "term": "Clause",
+      "language": "English",
+      "tradition": "Study of early writing",
+      "periodLabel": "Stauder, 2010",
+      "periodStart": 2010,
+      "periodEnd": 2010,
+      "meaning": "A complete statement with a predicate, first found in the late Second Dynasty.",
+      "context": "The first examples say what the king does for the gods, or they for him.",
+      "publicationId": "wrpstauder",
+      "locator": "p. 145",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "wrqtext0",
+      "a": "wratextlist",
+      "b": "wratextclause",
+      "judgement": "distinct",
+      "reasoning": "A list can be long and need no verb. Length alone does not show that connected language was written.",
+      "origin": "demo"
+     }
+    ]
    }
   ],
   "controversies": [
@@ -1927,9 +2071,9 @@
     "key": "demo-wr-1",
     "kind": "custom",
     "title": "Pot marks between Petrie and tomb U-j",
-    "reasoning": "Petrie built his theory on marks on pottery; the recent works quoted here start from labels. None of their abstracts says how the two kinds of marks are related.",
-    "limitations": "Abstracts leave much out, and there is a separate literature on pot marks that was not searched.",
-    "nextStep": "Look for studies of Predynastic and Early Dynastic pot marks and compare their sign lists with the inscribed jars from tomb U-j.",
+    "reasoning": "Petrie built his theory on marks on pottery; the recent works quoted here start from labels. Stauder now supplies a link: pot marks follow rules, share some forms with writing and yet do not refer to language.",
+    "limitations": "His judgment is stated in one paragraph. The separate literature on pot marks, which he cites, was not read.",
+    "nextStep": "Compare the sign lists of Predynastic and Early Dynastic pot marks with the inscribed jars from tomb U-j, starting from the works named by Stauder.",
     "claimIds": [
      "wrc08",
      "wrc13"
@@ -1940,6 +2084,52 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "partly-studied",
+    "known": "Stauder 2010, p. 137, with references to work on marking systems.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wru2",
+    "projectId": "pwrdemo",
+    "key": "demo-wr-2",
+    "kind": "custom",
+    "title": "Verbs as a measure of the growth of texts",
+    "reasoning": "The share of texts with a verb stays below a third from the Fourth to the Sixth Dynasty. Grouped by place in the tomb, the count could show where connected language enters: door, architrave, wall or shaft.",
+    "limitations": "The corpus names the place in its titles, but not uniformly. Dates of Old Kingdom tombs are often disputed.",
+    "nextStep": "Sort the Giza texts with a verb by their place in the tomb.",
+    "claimIds": [
+     "wrc11"
+    ],
+    "conceptIds": [
+     "wrktext"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "Stauder describes the steps from names to lists to clauses for the first three dynasties. A count for the Old Kingdom was not found in the works read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wru3",
+    "projectId": "pwrdemo",
+    "key": "demo-wr-3",
+    "kind": "custom",
+    "title": "Signs for single consonants existed early",
+    "reasoning": "It is still sometimes presented as a surprise that Egypt had alphabetic signs.",
+    "limitations": "Kept as a reminder of what is settled.",
+    "nextStep": "Ask instead why grammatical endings were written so late.",
+    "claimIds": [
+     "wrc07"
+    ],
+    "conceptIds": [
+     "wrkphonetic"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "Stauder 2010, p. 145: nearly complete by the early or middle First Dynasty.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -1956,7 +2146,7 @@
     "id": "wrz2",
     "projectId": "pwrdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).\n- Hieroglyphs were used for sounds long before the Greek period [[claim:wrc04]].\n- Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).\n\n#### Widely accepted interpretation\n\n- The labels give quantities and places, and at least some signs are used for their sound (MacArthur 2010, p. 120).\n- Early writing did not record connected language [[claim:wrc11]].\n- Some hieroglyphs are ancestors of the European alphabet, by way of the Proto-Sinaitic script [[claim:wrc17]].\n\n#### Disputed\n\n- The age of the tomb: about 3320 BCE by radiocarbon. Hendrickx (2006) doubted the measurements (MacArthur 2010, p. 121, note 4).\n- Whether writing began with administration [[claim:wrc13]] or served accounts and display from the start [[claim:wrc12]].\n- Whether the idea of writing reached Egypt from Mesopotamia [[claim:wrc14]].\n- How the two signs of King Narmer were pronounced in his own time.\n\n#### Without sufficient support\n\n- That writing grew from arbitrary marks [[claim:wrc08]] and that alphabets come from an early stock of such signs [[claim:wrc18]]. Petrie’s pot marks are real, but nothing shows that they were a script.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).\n- Hieroglyphs were used for sounds long before the Greek period [[claim:wrc04]].\n- Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).\n- The labels from tomb U-j were cut apart after they had been inscribed (Stauder 2010, p. 143, after the excavation report).\n- Fewer than three in ten Old Kingdom texts outside the Pyramid Texts contain a verb (count over the corpus).\n\n#### Widely accepted interpretation\n\n- The labels give quantities and places, and at least some signs are used for their sound (MacArthur 2010, p. 120).\n- Early writing did not record connected language [[claim:wrc11]].\n- Some hieroglyphs are ancestors of the European alphabet, by way of the Proto-Sinaitic script [[claim:wrc17]].\n\n#### Disputed\n\n- The age of the tomb: about 3320 BCE by radiocarbon. Hendrickx (2006) doubted the measurements (MacArthur 2010, p. 121, note 4).\n- Whether writing began with administration [[claim:wrc13]] or served accounts and display from the start [[claim:wrc12]].\n- Whether the idea of writing reached Egypt from Mesopotamia [[claim:wrc14]].\n- How the two signs of King Narmer were pronounced in his own time.\n- Whether the first writing served administration or ceremony. Stauder argues for ceremony against the reading of the numerals as accounts.\n\n#### Without sufficient support\n\n- That writing grew from arbitrary marks [[claim:wrc08]] and that alphabets come from an early stock of such signs [[claim:wrc18]]. Petrie’s pot marks are real, but nothing shows that they were a script.\n- That continuous texts are missing because the script could not yet write them. Signs for nearly all consonants existed by the First Dynasty.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2323,6 +2513,200 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrosinai2",
+    "projectId": "pwrdemo",
+    "title": "Rock inscription of the reign of Djoser in Sinai",
+    "aliases": [
+     "Sinai no. 2"
+    ],
+    "category": "site",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Inscriptions of Sinai, no. 2",
+    "language": "Early Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Expedition record",
+    "findspot": "Wadi Maghara, Sinai",
+    "dynasty": "3",
+    "reign": "Netjerikhet (Djoser)",
+    "dateLabel": "Third Dynasty, reign of Djoser",
+    "dateNotBefore": -2700,
+    "dateNotAfter": -2640,
+    "description": "The king’s Horus name, the leader of the expedition with his titles, and short captions. One caption has a verb with subject and object.",
+    "ids": {
+     "oraec": "oraec1424",
+     "tla": "3OIRIV7AGZA2NP4LFNKD2JINSA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "wrgsinai2all",
+      "label": "The whole inscription, without the last line",
+      "versions": [
+       {
+        "id": "wrvsinai2allli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥrw Nṯrj-ẖ,t ḏ [wꜣs] ⸢ḏd⸣ ꜥnḫ ⸢ꜣw,t-jb⸣ ḏ,t jmj-rʾ-mšꜥ ꜥḏ-mr-ḫꜣs,t ꜥnḫ-n wp,t nsw,t ḥꜣt ẖr-tp _ ⸢snb⸣ nb ḏ=f n=f m ḏw pn",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1424)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvsinai2allla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Horus Netjerichet, dem Macht, Leben, Dauer und Herzensfreude gegeben ist ewiglich. Vorsteher der Expedition, der Verwalter des Wüstengebietes Ancheni(-jtj≡j ?). Königlicher Auftrag ...?... alle Gesundheit. Er gibt ihm von diesem Berge.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1424)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvsinai2allen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Horus Netjerikhet, to whom are given power, life, endurance and joy for ever. Overseer of the expedition, administrator of the desert, Ankhen. Royal command …(?)… all health. He gives to him from this mountain.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "wrmsinai2all0",
+        "text": "The sentence “he gives to him from this mountain” needs the picture and the place. Who gives, and to whom, is seen and not said.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrodebehen",
+    "projectId": "pwrdemo",
+    "title": "Biographical inscription of Debehen",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Giza, LG 90",
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Tomb biography",
+    "findspot": "Giza",
+    "dynasty": "4",
+    "reign": "Menkaure",
+    "dateLabel": "Reign of Menkaure or soon after",
+    "dateNotBefore": -2510,
+    "dateNotAfter": -2472,
+    "description": "Debehen tells how the king, on his way to inspect the pyramid, ordered fifty men to work on his tomb. With 272 preserved or restored words it is the longest text of the Fourth Dynasty in the corpus that is not a list.",
+    "ids": {
+     "oraec": "oraec174",
+     "tla": "3HPRAO6EOFBC3D6KBN2RIGPVGI"
+    },
+    "events": [
+     {
+      "id": "wredebehenbreasted",
+      "kind": "reread",
+      "year": 1906,
+      "label": "Translated by Breasted, who notes that the sculptor left the text unfinished",
+      "publicationId": "wrprecords1",
+      "locator": "§§ 210–212, pp. 94–95",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "wrgdebehenvisit",
+      "label": "Lines 1–4",
+      "versions": [
+       {
+        "id": "wrvdebehenvisitli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd=f jr jz pn jn nswt-bj,t Mn-kꜣ,w-Rꜥw ḏi̯ ꜥnḫ ḏ,t sk ḫpr [sḏꜣ.t] ⸢ḥr⸣ wꜣ,t r-gs ḥr,j r mꜣꜣ kꜣ,t r Nṯr,j-Mn-kꜣ,w-Rꜥw ⸢jw⸣ [jri̯] mḏḥ,w-qd,w-nswt ḥnꜥ wr-ḫrp-ḥmw,t.⸢du⸣ [...] [⸮_?].pl ꜥḥꜥ ḥr=f r mꜣꜣ kꜣ,t jrr![.t] [...] [sk] wꜣḥ rmṯ 50 r jri̯.t kꜣ,t jm=f rꜥw-nb ḥnꜥ šmm,t m h,w n wꜥb,t wḏ ḥm=f t⸢m⸣=⸢sn⸣ ⸢jṯi̯⸣ r wnw,t nb(.t) ḥꜣ,w jri̯.t kꜣ,t jm=f r ḥtp=f",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec174)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvdebehenvisitla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Er sagt bezüglich dieses Grabes: Als das [Gehen] geschah auf dem Weg neben dem Oberen (=Totentempel mit Pyramide) seitens des Königs von Ober- und Unterägypten Mykerinos, dem Leben ewiglich gegeben sei, um die Arbeit am 'Göttlich ist Mykerinos'(-Pyramidenkomplex) zu betrachten, da machten der Baumeister des Königs und die beiden Größten der Leiter der Handwerker ... [und die ?Handwerker?] ein Stehen auf ihm (= Meeting auf der Pyramidenbaustelle), um die Arbeit zu betrachten, die gemacht ... Da blieben 50 Mann um täglich die Arbeit zu machen an ihm (= Grab) und dem Weg zum Hof der Balsamierungsstätte. Seine Majestät befahl, dass sie zu keiner Arbeit herangezogen werden sollten außer um die Arbeit an ihm bis zu seiner Zufriedenheit zu machen.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec174)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvdebehenvisiten",
+        "kind": "translation",
+        "language": "English",
+        "text": "He says about this tomb: It was the king of Upper and Lower Egypt Menkaure, given life for ever, when it happened that [he was going] upon the road beside the upper one(?), to see the work at “Divine is Menkaure”, that the king’s master builder and the two greatest of the directors of craftsmen … stood upon it to see the work that was done … Fifty men were set to do the work on it every day, together with the way of the embalming place. His Majesty commanded that they should not be taken at any hour for anything beyond doing the work on it, until he was satisfied.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "wrmdebehenvisit0",
+        "text": "The text has a setting, a sequence of commands and reported speech. Several clauses depend on others. None of this is found in the inscriptions of the Third Dynasty in the corpus.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "wrmdebehenvisit1",
+        "text": "The inscription is badly damaged. Breasted explains why: the signs were drawn in ink and only partly cut.",
+        "kind": "textual",
+        "publicationId": "wrprecords1",
+        "locator": "p. 94, note a",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "wrxdebehenvisit0",
+        "kind": "translation",
+        "at": "r-gs ḥr,j",
+        "question": "What is “the upper one” beside the king’s road?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "wrxdebehenvisit0o0",
+          "text": "A pyramid called Hir",
+          "proposedBy": "Breasted (1906)",
+          "argument": "He takes the word as the name of a small pyramid beside that of Menkaure.",
+          "publicationId": "wrprecords1",
+          "locator": "p. 94, note c"
+         },
+         {
+          "id": "wrxdebehenvisit0o1",
+          "text": "The upper temple with the pyramid",
+          "proposedBy": "Stefan Grunert, in the corpus",
+          "argument": "The word is read as “upper”, in contrast to the valley temple."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Stefan Grunert), compared with Breasted’s translation of 1906.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -2505,6 +2889,984 @@
     ],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "wrb1",
+    "projectId": "pwrdemo",
+    "title": "Were the labels from tomb U-j written for administration?",
+    "question": "The labels were tied to goods, and some carry numbers. Does that make them records?",
+    "background": "Imhausen states the condition carefully: if the labels give quantities and origins, writing began with administration. Stauder accepts the numbers and doubts the conclusion. The two authors look at different sides of the same objects.",
+    "hypotheses": [
+     {
+      "id": "wrb1h0",
+      "label": "Yes, writing began as a tool of administration",
+      "summary": "Goods were counted, named by origin and controlled.",
+      "heldBy": "Imhausen, conditionally",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc13"
+      ]
+     },
+     {
+      "id": "wrb1h1",
+      "label": "No, the labels are ceremonial",
+      "summary": "They were made for the tomb, in series, with costly work. Marking goods was moved to the level of ritual.",
+      "heldBy": "Stauder",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 142–144"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb1h2",
+      "label": "Both from the start",
+      "summary": "Accounts and display cannot be separated.",
+      "heldBy": "Baines (2007), by the abstract",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc12"
+      ]
+     }
+    ],
+    "evidence": [
+     {
+      "id": "wrb1e0",
+      "text": "Some labels carry numerals.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 143–144"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb1h0": "favours",
+       "wrb1h1": "against",
+       "wrb1h2": "favours"
+      },
+      "why": "Stauder grants that they reflect real record-keeping. He adds that numerals form a system of their own and do not show that language was written for accounts.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb1e1",
+      "text": "The labels were cut from plates after the inscription had been made. Some signs run over from one label to the next.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 143"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb1h0": "against",
+       "wrb1h1": "favours",
+       "wrb1h2": "compatible"
+      },
+      "why": "They were made in one place, in series, and not at the place where the goods came from.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb1e2",
+      "text": "The incised signs were filled with paste, and the painted signs on the jars have elaborate details.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 143"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb1h0": "against",
+       "wrb1h1": "favours",
+       "wrb1h2": "compatible"
+      },
+      "why": "The effort adds nothing to the legibility.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb1e3",
+      "text": "Many signs seem to name places and prestigious beings.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 139–141"
+       },
+       {
+        "publicationId": "wrpmacarthur",
+        "locator": "p. 121"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb1h0": "favours",
+       "wrb1h1": "compatible",
+       "wrb1h2": "favours"
+      },
+      "why": "Origins of goods would suit accounts. Stauder stresses that every reading is hypothetical and that only “Elephantine” is supported by later spellings.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb1e4",
+      "text": "Almost all early writing comes from tombs. Settlements lie under the alluvium.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 142–143"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {},
+      "why": "The place where accounts would have been kept is not excavated. Neither view can appeal to what is missing.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb1e5",
+      "text": "References to written administration are found from the middle of the First Dynasty.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 144"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb1h0": "against",
+       "wrb1h1": "favours",
+       "wrb1h2": "compatible"
+      },
+      "why": "That is more than two centuries after the labels.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "wrb1s0",
+      "year": 1998,
+      "yearLabel": "1998",
+      "view": "Dreyer publishes the tomb and reads many signs as names of estates and places.",
+      "cause": "new-evidence",
+      "why": "The oldest known Egyptian writing is now attached to goods.",
+      "refs": [
+       {
+        "publicationId": "wrpmacarthur",
+        "locator": "pp. 118–121"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb1s1",
+      "year": 2001,
+      "yearLabel": "2001",
+      "view": "Kahl and others correct readings. A pair read as Abydos becomes Elephantine.",
+      "cause": "rereading",
+      "why": "Readings had been taken from later spellings.",
+      "refs": [
+       {
+        "publicationId": "wrpmacarthur",
+        "locator": "p. 121, note 7"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb1s2",
+      "year": 2010,
+      "yearLabel": "2010",
+      "view": "Stauder describes the making of the labels and calls their purpose ceremonial.",
+      "cause": "new-method",
+      "why": "He starts from material and workmanship before he asks for the reading.",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 137–147"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The labels prove that goods were counted and marked. They do not prove that writing was invented for that. Stauder’s observations on their making are hard to reconcile with working records. His own view cannot be proved either, because the places where other records would have lain are not excavated.",
+    "unresolved": [
+     "The readings of most labels.",
+     "Whether marks on perishable material existed outside the tomb."
+    ],
+    "steps": [
+     {
+      "id": "wrb1t0",
+      "text": "Separate the labels with numerals from those with signs."
+     },
+     {
+      "id": "wrb1t1",
+      "text": "Check for each reading whether it rests on a later spelling."
+     },
+     {
+      "id": "wrb1t2",
+      "text": "Compare the pot marks: Stauder says that shared signs had different values there."
+     }
+    ],
+    "decisive": [
+     "Inscribed labels of the same date from a settlement."
+    ],
+    "inaccessible": [
+     "Dreyer, Umm el-Qaab I (1998), is known only through MacArthur and Stauder."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrb2",
+    "projectId": "pwrdemo",
+    "title": "Why is there no continuous text before the Fourth Dynasty?",
+    "question": "Signs for almost all sounds existed by the First Dynasty. Narrative begins some five centuries later. What was missing?",
+    "background": "The question separates two things that are often taken for one: the ability of a script to write language, and the wish to write texts. The biographical inscription of Debehen is one of the first witnesses of the second.",
+    "hypotheses": [
+     {
+      "id": "wrb2h0",
+      "label": "The script was not ready",
+      "summary": "Grammar was hardly written, and signs for whole phrases had to develop first.",
+      "heldBy": "A technical explanation",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb2h1",
+      "label": "Nobody needed it",
+      "summary": "Names, titles and lists did what was asked of writing. Texts came with new occasions, such as the display of a career in a tomb.",
+      "heldBy": "Close to Woods and Stauder",
+      "refs": [
+       {
+        "publicationId": "wrpwoods",
+        "locator": "p. 20"
+       },
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 145"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb2h2",
+      "label": "It existed and is lost",
+      "summary": "Papyrus was in use, and only stone and bone survive.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "wrb2e0",
+      "text": "By the early or middle First Dynasty there were signs for nearly all consonants.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 145"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb2h0": "against",
+       "wrb2h1": "favours",
+       "wrb2h2": "compatible"
+      },
+      "why": "The means were there centuries before they were used for texts.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb2e1",
+      "text": "The first complete clauses come from the late Second Dynasty and concern the king and the gods.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 145"
+       },
+       {
+        "publicationId": "wrpmacarthur",
+        "locator": "p. 121",
+        "note": "the seal of Peribsen with “he has united”"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb2h0": "compatible",
+       "wrb2h1": "favours",
+       "wrb2h2": "against"
+      },
+      "why": "Clauses appear first where something new is to be said.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb2e2",
+      "text": "The Sinai inscription of Djoser has one sentence with a verb, and it needs the picture beside it.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "wrosinai2",
+        "passageId": "wrgsinai2all"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb2h0": "compatible",
+       "wrb2h1": "favours",
+       "wrb2h2": "compatible"
+      },
+      "why": "The verb is there, and the text is still a caption.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb2e3",
+      "text": "Debehen’s inscription has setting, commands and dependent clauses under Menkaure.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "wrodebehen",
+        "passageId": "wrgdebehenvisit"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb2h0": "compatible",
+       "wrb2h1": "favours",
+       "wrb2h2": "compatible"
+      },
+      "why": "It appears fully formed, in a new place: the wall of a private tomb.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb2e4",
+      "text": "Even in the Sixth Dynasty fewer than a third of the texts have a verb.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "wrfprose"
+      ],
+      "ratings": {
+       "wrb2h0": "against",
+       "wrb2h1": "favours"
+      },
+      "why": "When the script could write everything, most inscriptions still did not.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb2e5",
+      "text": "No inscribed papyrus older than the Fourth Dynasty was met in the corpus.",
+      "kind": "archaeological",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "wrfprose"
+      ],
+      "ratings": {
+       "wrb2h2": "compatible"
+      },
+      "why": "The absence of papyri is due to survival. It leaves the third answer open.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "wrb2s0",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Petrie derives writing from marks and does not ask when texts begin.",
+      "cause": "framing",
+      "why": "The origin of signs was the question of the time.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc08"
+      ]
+     },
+     {
+      "id": "wrb2s1",
+      "year": 2010,
+      "yearLabel": "2010",
+      "view": "Woods and Stauder distinguish the writing of names from the writing of speech.",
+      "cause": "framing",
+      "why": "Comparison with Mesopotamia and Mesoamerica showed that early scripts did not aim at speech.",
+      "refs": [
+       {
+        "publicationId": "wrpwoods",
+        "locator": "p. 20"
+       },
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 137, 145"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The technical explanation is the weakest: the means were there long before. The available evidence suits the second answer. The third cannot be excluded, but it would have to explain why the first long texts on stone look like a new departure.",
+    "unresolved": [
+     "Whether letters or reports on papyrus existed in the Third Dynasty.",
+     "Why the tomb biography begins when it does."
+    ],
+    "steps": [
+     {
+      "id": "wrb2t0",
+      "text": "Open the counts for the three groups of dynasties."
+     },
+     {
+      "id": "wrb2t1",
+      "text": "Read Debehen in the corpus with its gaps and mark the verbs."
+     },
+     {
+      "id": "wrb2t2",
+      "text": "Look for the first letters: the corpus has eighteen from the Old Kingdom."
+     },
+     {
+      "id": "wrb2t3",
+      "text": "Compare the length of titles and of sentences in one tomb."
+     }
+    ],
+    "decisive": [
+     "A papyrus of the Third Dynasty or earlier with connected text."
+    ],
+    "inaccessible": [
+     "The papyri from Wadi el-Jarf of the reign of Khufu were not examined. They are older than Debehen, and a log of daily work among them would show connected writing on papyrus earlier than on stone."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "wrfprose",
+    "projectId": "pwrdemo",
+    "title": "How much connected language do Old Kingdom inscriptions contain?",
+    "question": "If the Pyramid Texts are left out, how long are the texts and how many verbs do they have?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Texts",
+      "Words",
+      "Words per sentence",
+      "Sentences of 20 words or more",
+      "Share of verbs",
+      "Texts with a verb"
+     ],
+     "rows": [
+      {
+       "label": "Third and Fourth Dynasties",
+       "cells": [
+        "334",
+        "4,915",
+        "6.0",
+        "28",
+        "4.6%",
+        "27.5%"
+       ]
+      },
+      {
+       "label": "Fifth Dynasty",
+       "cells": [
+        "2,356",
+        "36,827",
+        "5.2",
+        "269",
+        "5.3%",
+        "28.8%"
+       ]
+      },
+      {
+       "label": "Sixth Dynasty",
+       "cells": [
+        "4,029",
+        "59,358",
+        "6.1",
+        "384",
+        "6.3%",
+        "29.4%"
+       ]
+      }
+     ],
+     "method": "Old Kingdom texts without the Pyramid Texts, if the corpus dates them within one of the three groups. A “sentence” is a unit as divided by the editors, and lists of titles are divided into many short ones."
+    },
+    "reading": "The number of texts rises steeply from the Fourth to the Sixth Dynasty. Their build hardly changes. Fewer than three texts in ten contain any verb, and the share of verbs among all words goes from 4.6 to 6.3 per cent. Long sentences exist from the Fourth Dynasty on, but most of them are lists: the longest Fourth Dynasty text is an offering list. The great biographies stand out against a mass of names, titles and formulas.",
+    "limits": "The editors’ division into sentences was used. Papyri are few, because few survive. The figures describe what was cut in stone, which need not be what could be written.",
+    "known": "That continuous texts begin in the Old Kingdom is stated by Stauder. The proportions were counted for this project.",
+    "examples": [
+     {
+      "oraec": "7797",
+      "note": "Offering list of the reign of Menkaure, 312 words."
+     },
+     {
+      "oraec": "174",
+      "note": "Debehen: the longest text of the Fourth Dynasty that is not a list."
+     },
+     {
+      "oraec": "1424",
+      "note": "Sinai, reign of Djoser."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 145"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrodebehen",
+      "passageId": "wrgdebehenvisit"
+     },
+     {
+      "sourceId": "wrosinai2",
+      "passageId": "wrgsinai2all"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrfscribes",
+    "projectId": "pwrdemo",
+    "title": "Scribes in the corpus",
+    "question": "When does the word “scribe” appear, and in what company?",
+    "queries": [
+     {
+      "id": "wrfscribesq0",
+      "label": "scribe (zẖꜣ.w)",
+      "all": [
+       [
+        "550055",
+        "855553"
+       ]
+      ],
+      "counts": [
+       144,
+       1,
+       21,
+       13,
+       232,
+       6,
+       15,
+       6
+      ]
+     }
+    ],
+    "reading": "The word is found in 438 texts, 144 of them from the Old Kingdom. The scribes of these inscriptions are officials who had a tomb. Their title names a rank and an office.",
+    "limits": "Only the simple word was counted. The compound titles, of which the corpus has more than eighty, are separate entries. Second Dynasty and earlier material is not in the corpus.",
+    "known": "The title is well studied.",
+    "examples": [
+     {
+      "oraec": "82",
+      "note": "Mentuhotep."
+     },
+     {
+      "oraec": "8027",
+      "note": "Amunnakht, scribe at Deir el-Medina."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "wry1",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "source",
+     "id": "wrotombuj"
+    },
+    "to": {
+     "kind": "source",
+     "id": "wropotmarks"
+    },
+    "label": "was written by the same system as",
+    "standing": "disputed",
+    "argument": "Both use marks on vessels and share some forms.",
+    "against": "Stauder says that shared forms had different values, that pot marks do not refer to language, and that they went on beside full writing.",
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 137"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "wrc08"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry2",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "source",
+     "id": "wrotombuj"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "wrkadministration"
+    },
+    "label": "serves",
+    "standing": "disputed",
+    "argument": "The labels were tied to goods and carry numbers.",
+    "against": "They were made in series for the tomb, with costly work.",
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "pp. 142–144"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "wrc13"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry3",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "source",
+     "id": "wrosinai2"
+    },
+    "to": {
+     "kind": "source",
+     "id": "wrodebehen"
+    },
+    "label": "has the form of a caption, unlike",
+    "standing": "attested",
+    "argument": "The first names and shows; the second tells.",
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 145"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrosinai2",
+      "passageId": "wrgsinai2all"
+     },
+     {
+      "sourceId": "wrodebehen",
+      "passageId": "wrgdebehenvisit"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry4",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "name",
+     "id": "wrnabydos"
+    },
+    "to": {
+     "kind": "source",
+     "id": "wrotombuj"
+    },
+    "label": "is named on labels from",
+    "standing": "disputed",
+    "argument": "A pair of signs was read as Abydos.",
+    "against": "Later readers take it as Elephantine, which later spellings support.",
+    "refs": [
+     {
+      "publicationId": "wrpmacarthur",
+      "locator": "p. 121, note 7"
+     },
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 141"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry5",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "name",
+     "id": "wrnnarmer"
+    },
+    "to": {
+     "kind": "source",
+     "id": "wropalette"
+    },
+    "label": "is identified by writing on",
+    "standing": "attested",
+    "argument": "The name ties a scene of kingship to one king. Stauder describes this as the main use of writing on ceremonial objects.",
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 144"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wropalette",
+      "passageId": "wrgpalettename"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "wrd1",
+    "projectId": "pwrdemo",
+    "title": "Early writing in Egypt and southern Mesopotamia",
+    "question": "What was written first in each region, and on what?",
+    "units": [
+     {
+      "id": "wrd1uegypt",
+      "label": "Egypt",
+      "note": "tomb U-j and Dynasty 0"
+     },
+     {
+      "id": "wrd1umeso",
+      "label": "Southern Mesopotamia",
+      "note": "proto-cuneiform"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "wrd1a0",
+      "label": "What is written"
+     },
+     {
+      "id": "wrd1a1",
+      "label": "Number of signs"
+     },
+     {
+      "id": "wrd1a2",
+      "label": "Setting"
+     },
+     {
+      "id": "wrd1a3",
+      "label": "Signs for sounds"
+     },
+     {
+      "id": "wrd1a4",
+      "label": "Connected speech"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "wrd1uegypt",
+      "aspectId": "wrd1a0",
+      "text": "Names of places and prestigious beings.",
+      "standing": "inferred",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 139–142"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1umeso",
+      "aspectId": "wrd1a0",
+      "text": "Goods and institutions.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 142"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1uegypt",
+      "aspectId": "wrd1a1",
+      "text": "A few dozen.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 141"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1umeso",
+      "aspectId": "wrd1a1",
+      "text": "A much larger single repertoire.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 141"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1uegypt",
+      "aspectId": "wrd1a2",
+      "text": "A royal tomb; settlements are hardly known.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "pp. 142–143"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1umeso",
+      "aspectId": "wrd1a2",
+      "text": "Complex administration with training of scribes.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 142"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1uegypt",
+      "aspectId": "wrd1a3",
+      "text": "Early and strong from the First Dynasty.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 145"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1umeso",
+      "aspectId": "wrd1a3",
+      "text": "Little until the early third millennium.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpwoods",
+        "locator": "p. 20"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1uegypt",
+      "aspectId": "wrd1a4",
+      "text": "Old Kingdom, over five centuries after the first writing.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpwoods",
+        "locator": "p. 20"
+       },
+       {
+        "publicationId": "wrpstauder",
+        "locator": "p. 145"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "wrd1umeso",
+      "aspectId": "wrd1a4",
+      "text": "Second half of the third millennium.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "wrpwoods",
+        "locator": "p. 20"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "reading": "The two scripts began with different subjects and grew in different directions. Both took centuries to reach connected speech. That is an argument against explaining the delay by a defect of one script.",
+    "limits": "The Mesopotamian column rests on two Egyptological and general chapters of 2010. No specialist work on proto-cuneiform was read.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

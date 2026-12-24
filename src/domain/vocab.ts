@@ -1,5 +1,5 @@
 import type {
-  Certainty, ClaimType, Confidence, CruxKind, Equivalence, EvidenceKind, GapKind, ModuleId, NameKind, Origin, PublicationType, RelationType, SourceCategory, SourceEvent, TextVersionKind, VerificationStatus,
+  Certainty, ClaimType, Confidence, CruxKind, Equivalence, EvidenceKind, Gap, GapKind, ModuleId, NameKind, Origin, PublicationType, Rating, RelationType, ShiftCause, SourceCategory, Standing, SourceEvent, TextVersionKind, VerificationStatus,
 } from './types';
 
 export interface Term<T extends string> { value: T; label: string; description: string }
@@ -157,6 +157,35 @@ export const EVENT_KINDS: Term<SourceEvent['kind']>[] = [
   { value: 'other', label: 'Other', description: '' },
 ];
 
+export const STANDINGS: Term<Standing>[] = [
+  { value: 'attested', label: 'Directly attested', description: 'A source of the time, or the author concerned, says so.' },
+  { value: 'supported', label: 'Indirectly supported', description: 'Several observations point to it. None of them states it.' },
+  { value: 'inferred', label: 'Inferred', description: 'A conclusion from one observation or from analogy.' },
+  { value: 'disputed', label: 'Disputed', description: 'Specialists disagree, and each side has evidence.' },
+  { value: 'hypothetical', label: 'Hypothetical', description: 'Proposed as possible. Nothing yet supports it, or the support has fallen away.' },
+];
+
+export const RATINGS: Term<Rating>[] = [
+  { value: 'favours', label: 'Favours', description: 'Easier to explain if this answer is right.' },
+  { value: 'compatible', label: 'Fits', description: 'Consistent with this answer, but does not single it out.' },
+  { value: 'against', label: 'Against', description: 'Hard to explain if this answer is right.' },
+  { value: 'silent', label: 'Silent', description: 'Does not bear on this answer.' },
+];
+
+export const SHIFT_CAUSES: Term<ShiftCause>[] = [
+  { value: 'new-evidence', label: 'New evidence', description: '' },
+  { value: 'new-method', label: 'New method', description: '' },
+  { value: 'rereading', label: 'Rereading', description: '' },
+  { value: 'criticism', label: 'Criticism', description: '' },
+  { value: 'framing', label: 'Different question', description: '' },
+];
+
+export const GAP_STATES: Term<NonNullable<Gap['state']>>[] = [
+  { value: 'promising', label: 'Promising', description: 'No study of this point was found in the literature consulted. That does not prove there is none.' },
+  { value: 'partly-studied', label: 'Partly studied', description: 'Specialists have worked on it, and a definite part is open.' },
+  { value: 'well-established', label: 'Already established', description: 'Worth checking as an exercise. Not a new result.' },
+];
+
 export const MODULES: (Term<ModuleId> & { discipline: RegExp })[] = [
   { value: 'egyptology', label: 'Egyptology', description: 'Reigns and competing chronologies, sign list, hieroglyphs and transliteration, and import of texts from ORAEC.', discipline: /egyptolog/i },
 ];
@@ -172,4 +201,8 @@ export const categoryLabel = (v: SourceCategory): string => find(SOURCE_CATEGORI
 export const nameKindLabel = (v: NameKind): string => find(NAME_KINDS, v);
 export const versionKindLabel = (v: TextVersionKind): string => find(VERSION_KINDS, v);
 export const cruxKindLabel = (v: CruxKind): string => find(CRUX_KINDS, v);
+export const standingLabel = (v: Standing): string => find(STANDINGS, v);
+export const ratingLabel = (v: Rating): string => find(RATINGS, v);
+export const causeLabel = (v: ShiftCause): string => find(SHIFT_CAUSES, v);
+export const gapStateLabel = (v: NonNullable<Gap['state']>): string => find(GAP_STATES, v);
 export const eventKindLabel = (v: SourceEvent['kind']): string => find(EVENT_KINDS, v);

@@ -30,6 +30,18 @@
      "text": "Did Maat serve the poor man’s complaint or the king’s authority?",
      "status": "open",
      "note": "The peasant claims it from an official; the king presents it to the gods. Teeter (1997) treats the offering of Maat as a claim to legitimacy, first shown under Thutmose III."
+    },
+    {
+     "id": "mmh5",
+     "text": "Does the use of Maat change between the Old and the New Kingdom, or does the record change?",
+     "status": "investigating",
+     "note": "The counts in the first case separate the word from the kinds of text that carry it."
+    },
+    {
+     "id": "mmh6",
+     "text": "Was the “priest of Maat” a judge?",
+     "status": "investigating",
+     "note": "The title stands beside legal titles in most of the 62 texts that have it."
     }
    ],
    "modules": [
@@ -1626,6 +1638,32 @@
        "mmc16"
       ],
       "origin": "demo"
+     },
+     {
+      "id": "mmamaatbiography",
+      "term": "ḏd.n=j mꜣꜥ.t jm jri̯.n=j mꜣꜥ.t jm",
+      "language": "Egyptian",
+      "tradition": "Tomb biographies",
+      "periodLabel": "Fifth and Sixth Dynasties",
+      "periodStart": -2450,
+      "periodEnd": -2200,
+      "meaning": "“I spoke maat there, I did maat there”",
+      "context": "Part of a fixed formula: the dead man says that he left his town and his district after speaking and doing what is right. Maat is conduct, without a goddess and without a balance.",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "mmamaatoutside",
+      "term": "rḏi̯.tw mꜣꜥ.t r-rw.tj",
+      "language": "Egyptian",
+      "tradition": "Literature of complaint",
+      "periodLabel": "Middle Kingdom text, Eighteenth Dynasty copy",
+      "periodStart": -1900,
+      "periodEnd": -1400,
+      "meaning": "“maat is put outside”",
+      "context": "Khakheperreseneb describes a land in disorder: maat is outside and wrong is inside the council hall. The image is one of place, not of weight.",
+      "claimIds": [],
+      "origin": "demo"
      }
     ],
     "comparisons": [
@@ -1651,6 +1689,14 @@
       "b": "mmamaatorder",
       "judgement": "partial",
       "reasoning": "The later phrase drops the word “law” but keeps the claim about the cosmos.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmqmaat3",
+      "a": "mmamaatbiography",
+      "b": "mmamaatoutside",
+      "judgement": "partial",
+      "reasoning": "In the biography one person has done maat. In the complaint maat is a state of the land that all have lost.",
       "origin": "demo"
      }
     ]
@@ -1842,7 +1888,7 @@
     "kind": "custom",
     "title": "Accounts and Maat are seldom read together",
     "reasoning": "The words for correct reckoning link the mathematical papyri with moral literature, but among the works quoted here only Peet’s one paragraph of 1923 follows the link.",
-    "limitations": "Only ten works are quoted, and recent studies of Maat are known here only by abstract. Of Emily Teeter’s The Presentation of Maat only the introduction was read; the books of Jan Assmann (Ma’at) and Maulana Karenga (Maat, the Moral Ideal in Ancient Egypt) were not. The connection may well have been studied elsewhere.",
+    "limitations": "Few works are quoted, and recent studies of Maat are known here only by abstract. Of Emily Teeter’s The Presentation of Maat only the introduction was read; the books of Jan Assmann (Ma’at) and Maulana Karenga (Maat, the Moral Ideal in Ancient Egypt) were not. The connection may well have been studied elsewhere.",
     "nextStep": "Start from the corpus: eight of its texts contain tp-ḥsb, and in five of them Maat is named as well. All five are copies of the Eloquent Peasant and of Ptahhotep. The Rhind Papyrus is not in the corpus. Look for further examples in tomb biographies.",
     "claimIds": [
      "mmc11",
@@ -1855,6 +1901,53 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "promising",
+    "known": "Peet collected the passages for the word. Whether anyone has followed the link since could not be established.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmu2",
+    "projectId": "pmmdemo",
+    "key": "demo-mm-2",
+    "kind": "custom",
+    "title": "Verbs of Maat within one genre",
+    "reasoning": "The counts show which verbs go with Maat in each period, but the periods differ in genre. A count within tomb biographies alone would separate the two.",
+    "limitations": "The corpus marks genres only in its titles. The texts would have to be sorted by hand, and the Eighteenth Dynasty biographies in it are few.",
+    "nextStep": "Take the Old Kingdom biographies with “I did maat” and compare them with the biographies of the early Eighteenth Dynasty.",
+    "claimIds": [
+     "mmc06",
+     "mmc08"
+    ],
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "Teeter has dated the ritual use. Biographical phrases have been collected in reference works that were not available.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmu3",
+    "projectId": "pmmdemo",
+    "key": "demo-mm-3",
+    "kind": "custom",
+    "title": "The legal setting of the priest of Maat",
+    "reasoning": "The accompanying titles in the corpus agree with the accepted view.",
+    "limitations": "The view is Strudwick’s, of 1985. The count adds numbers and no new conclusion.",
+    "nextStep": "Move from texts to persons, and compare officials with the same titles who are not priests of Maat.",
+    "claimIds": [
+     "mmc09"
+    ],
+    "conceptIds": [
+     "mmkkingship"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "See Teeter 1997, p. 2, with reference to Strudwick 1985.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -1879,7 +1972,7 @@
     "id": "mmz3",
     "projectId": "pmmdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Maat had priests and temples, against Petrie [[claim:mmc09]]. The title ḥm-nṯr Mꜣꜥ.t stands in 62 texts of the corpus used here, most of them of the Old Kingdom. Her temples at Karnak are recorded by Porter and Moss (II, 1972, pp. 11–13) and Teeter (1997, p. 2).\n- Kings are shown offering a figure of Maat from the later reign of Thutmose III on (Teeter 1997, p. 7).\n- The corpus has eight copies of the Instruction of Ptahhotep, the oldest of the Twelfth Dynasty.\n\n#### Widely accepted interpretation\n\n- The Instruction of Ptahhotep was composed in the Middle Kingdom and ascribed to an older vizier. Gunn (1906, p. 24) still took the date in the text at its word.\n- One Egyptian word covers truth, justice and right, and no English word does [[claim:mmc07]].\n- Maat served kings as a claim to legitimacy [[claim:mmc15]] (Teeter 1997, pp. 1–2).\n\n#### Disputed\n\n- What tp-ḥsb means when it is said of an official: sum, norm, rectitude or accuracy [[claim:mmc11]] (Gardiner 1923, p. 11, note 2).\n- Whether the scales as an image of justice begin with the Eloquent Peasant or in the Coffin Texts (Gardiner 1923, p. 10, note 4).\n- Whether the weighing asked for exact balance or for more [[claim:mmc13]].\n- Whether Maat was a law of the universe [[claim:mmc08]] or an idea made into a goddess [[claim:mmc05]].\n\n#### Without sufficient support\n\n- That the idea of Maat grew out of measuring. No author quoted here says so. The project shows a shared vocabulary and no more.\n- That it is the oldest abstract term of the ancient world [[claim:mmc06]]. Breasted compares no other language.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Maat had priests and temples, against Petrie [[claim:mmc09]]. The title ḥm-nṯr Mꜣꜥ.t stands in 62 texts of the corpus used here, most of them of the Old Kingdom. Her temples at Karnak are recorded by Porter and Moss (II, 1972, pp. 11–13) and Teeter (1997, p. 2).\n- Kings are shown offering a figure of Maat from the later reign of Thutmose III on (Teeter 1997, p. 7).\n- The corpus has eight copies of the Instruction of Ptahhotep, the oldest of the Twelfth Dynasty.\n- In the Old and Middle Kingdom the title “priest of Maat” stands with administrative and legal titles (62 texts of the corpus; Teeter 1997, p. 2).\n- Old Kingdom biographies use Maat of a person’s own speech and acts (ORAEC 884).\n\n#### Widely accepted interpretation\n\n- The Instruction of Ptahhotep was composed in the Middle Kingdom and ascribed to an older vizier. Gunn (1906, p. 24) still took the date in the text at its word.\n- One Egyptian word covers truth, justice and right, and no English word does [[claim:mmc07]].\n- Maat served kings as a claim to legitimacy [[claim:mmc15]] (Teeter 1997, pp. 1–2).\n\n#### Disputed\n\n- What tp-ḥsb means when it is said of an official: sum, norm, rectitude or accuracy [[claim:mmc11]] (Gardiner 1923, p. 11, note 2).\n- Whether the scales as an image of justice begin with the Eloquent Peasant or in the Coffin Texts (Gardiner 1923, p. 10, note 4).\n- Whether the weighing asked for exact balance or for more [[claim:mmc13]].\n- Whether Maat was a law of the universe [[claim:mmc08]] or an idea made into a goddess [[claim:mmc05]].\n- Whether the idea of Maat developed from conduct to cosmic order. Royal and private texts of the Old Kingdom already differ in their use.\n\n#### Without sufficient support\n\n- That the idea of Maat grew out of measuring. No author quoted here says so. The project shows a shared vocabulary and no more.\n- That it is the oldest abstract term of the ancient world [[claim:mmc06]]. Breasted compares no other language.\n- That every priest of Maat sat in a court. The titles show the setting and not the task.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2410,6 +2503,295 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmogizabio",
+    "projectId": "pmmdemo",
+    "title": "Biographical inscription on a north wall at Giza",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "ORAEC 884",
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Tomb biography",
+    "findspot": "Giza",
+    "dynasty": "5",
+    "dateLabel": "Fifth Dynasty",
+    "dateNotBefore": -2435,
+    "dateNotAfter": -2306,
+    "description": "A short example of the formula in which a tomb owner claims to have spoken and done what is right.",
+    "ids": {
+     "oraec": "oraec884",
+     "tla": "QO2UIMNP65HIPFOGRD636XNSRE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmggizabioformula",
+      "label": "Line 1",
+      "versions": [
+       {
+        "id": "mmvgizabioformulali",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pri̯=(j) m nʾ,t=(j) hꜣi̯.n=(j) m spꜣ,t=(j) ḏd.n=(j) mꜣꜥ,t jm jri̯.n=(j) mꜣꜥ,t jm",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec884)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvgizabioformulala",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich ging aus meiner Stadt und ich habe meinen Gau verlassen nachdem ich dort (nur) die Wahrheit sprach und ich dort (nur) die Gerechtigkeit ausübte.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec884)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvgizabioformulaen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I came forth from my town, I went down from my district, after I had spoken maat there and done maat there.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmgizabioformula0",
+        "text": "At least sixteen Old Kingdom texts of the corpus have the verb “to do” or “to say” directly with Maat in this kind of formula.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "mmmgizabioformula1",
+        "text": "The corpus renders the first as truth and the second as justice. The Egyptian uses one word for both.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Stefan Grunert), after Selim Hassan, Excavations at Gîza V (1944), pp. 240–242. The excavation report was not read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmokhakheper",
+    "projectId": "pmmdemo",
+    "title": "The words of Khakheperreseneb",
+    "aliases": [],
+    "category": "tablet",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "BM EA 5645",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Literary complaint",
+    "holding": "British Museum, London",
+    "dynasty": "18 (copy)",
+    "dateLabel": "Eighteenth Dynasty copy of a Middle Kingdom text",
+    "dateNotBefore": -1550,
+    "dateNotAfter": -1400,
+    "description": "A priest of Heliopolis looks for new words for the misery of the land.",
+    "ids": {
+     "oraec": "oraec267",
+     "tla": "ES5N6FKJQFCO5GTR4DVDAAUS6U"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgkhakheperoutside",
+      "label": "Recto 11",
+      "signs": "𓂋𓂝𓏏𓅱 𓌳𓐙𓂝𓏏𓆄𓏛𓏥 𓂋𓅱𓏏𓏭𓇯 𓇋𓋴𓆑𓏏𓅪𓏥 𓅓𓄚𓈖𓉐 𓉲𓏤𓉐",
+      "versions": [
+       {
+        "id": "mmvkhakheperoutsideli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "rḏi̯.tw mꜣꜥ,t ⟨r-⟩rw,tj jsf,t m-ẖn(w) zḥ",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvkhakheperoutsidela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Die Gerechtigkeit ist vor die Tür gesetzt worden; das Unrecht herrscht (wörtl.: ist) im Innern der Ratshalle.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvkhakheperoutsideen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Maat is put outside; wrong is within the council hall.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmkhakheperoutside0",
+        "text": "“Wrong” is jsf.t, the regular opposite of Maat. The pair stands in the Pyramid Texts already, where King Unas puts Maat in the place of wrong (Spell 249).",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus. Gardiner’s first edition (1909), Kadish’s article (1973) and Parkinson’s translation (1997) were not read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmomentuhotepst",
+    "projectId": "pmmdemo",
+    "title": "Stela of the vizier Mentuhotep",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Cairo CG 20539",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Biographical stela",
+    "findspot": "Abydos",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "12",
+    "reign": "Sesostris I",
+    "dateLabel": "Reign of Sesostris I",
+    "dateNotBefore": -1956,
+    "dateNotAfter": -1911,
+    "description": "The vizier lists his offices and his virtues. He is “speaker of Nekhen” and “priest of Maat”, gives laws, and is compared with a balance.",
+    "ids": {
+     "oraec": "oraec82",
+     "tla": "ZOLMMIAB2NHV7PSOSOOLAHN64U"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgmentuhotepstvizier",
+      "label": "Section I.b.2",
+      "signs": "𓂋𓊪𓂝 𓅷 𓃥 𓉪 𓂋𓊔𓊖 𓌳𓐙𓏏𓂝𓁦𓊹𓍛 𓏙𓏙 𓉔𓊪𓏛𓏥 𓋴𓏃𓈖𓏏 𓊑𓊑𓊑 𓋴𓏠𓈖𓏛 𓇋𓇩𓇩𓇩 𓏏𓍔𓈙𓄿⯑⯑⯑ […] 𓊃𓏤𓀀 𓈖 𓌳𓐙𓏏𓂝 𓏃𓈖𓏏 𓇾𓇾",
+      "versions": [
+       {
+        "id": "mmvmentuhotepstvizierli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "(j)r(,j)-pꜥ(,t) ṯꜣ,tj zꜣb tꜣ,tj r(ʾ)-Nḫn ḥm-nṯr-Mꜣꜥ,t ḏḏ hp.pl sḫnti̯ jꜣw,t.pl smn jz⟨,t⟩.pl tꜣš […] z n(,j) mꜣꜥ,t ḫnt tꜣ,du",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec82)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvmentuhotepstvizierla",
+        "kind": "translation",
+        "language": "English",
+        "text": "Count, vizier and judge, speaker of Nekhen, priest of Maat, who gives the laws, who advances the offices and makes the boundary stelae last, […] a man of justice before the two lands,",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec82)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and English translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmogurobcourt",
+    "projectId": "pmmdemo",
+    "title": "Record of a lawsuit of the reign of Akhenaten",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBerlin 9785",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Legal record",
+    "findspot": "Gurob",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten",
+    "dateNotBefore": -1350,
+    "dateNotAfter": -1334,
+    "description": "A dispute about payment ends with the verdict of a local court. Two priests and an officer sit as judges.",
+    "ids": {
+     "oraec": "oraec242",
+     "tla": "4KJYMGURTJHZ7LCBHWC6UNHFEI"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmggurobcourtverdict",
+      "label": "Line 17",
+      "signs": "[⯑] 𓄔𓅓𓇋𓇋𓀀𓏥 𓌳𓐙𓂝𓏏𓀗𓏛𓏥 𓄟𓋴𓅱𓀗𓐟𓏤𓇋𓄿𓀀 𓂝𓍑𓄿𓅱𓂡 𓄂𓏏𓏤𓀀",
+      "versions": [
+       {
+        "id": "mmvgurobcourtverdictli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd[.t.n] [qnb,t] sḏm.ypl mꜣꜥ Mss-jꜣ ꜥḏꜣ Ḥꜣ,t",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec242)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvgurobcourtverdictla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Was das Kollegium der Richter gesagt hat: Meses-ja ist im Recht und Hat ist im Unrecht.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec242)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvgurobcourtverdicten",
+        "kind": "translation",
+        "language": "English",
+        "text": "[Spoken by the court] of judges: Mesesia is right, Hat is wrong.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmgurobcourtverdict0",
+        "text": "The verdict uses the adjective from the same root as Maat, mꜣꜥ, “right”, against ꜥḏꜣ, “wrong”. The goddess is not mentioned.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -2616,6 +2998,1208 @@
     ],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "mmb1",
+    "projectId": "pmmdemo",
+    "title": "Did the idea of Maat change, or only the texts that survive?",
+    "question": "Maat is named in every period. The things done with it differ. Is that a history of an idea?",
+    "background": "Breasted wrote a history of conscience in which Maat grows from personal conduct to national and cosmic order. The corpus makes it possible to count uses. Counting, however, counts texts, and the kinds of text differ from period to period.",
+    "hypotheses": [
+     {
+      "id": "mmb1h0",
+      "label": "The idea developed",
+      "summary": "From personal conduct in the tombs to cosmic order and ritual.",
+      "heldBy": "Breasted",
+      "refs": [
+       {
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 166"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc06"
+      ]
+     },
+     {
+      "id": "mmb1h1",
+      "label": "The idea was there from the start",
+      "summary": "The Pyramid Texts already have Maat set in the place of wrong. Later texts say more about it.",
+      "heldBy": "Supported by Unas, Spell 249",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mmb1h2",
+      "label": "We see different kinds of text",
+      "summary": "Tombs speak of conduct, temples of offerings and literature of disorder, in each period in which they survive.",
+      "heldBy": "The reading that the counts suggest",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mmb1e0",
+      "text": "Old Kingdom biographies say “I spoke maat, I did maat”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogizabio",
+        "passageId": "mmggizabioformula"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mmfverbs"
+      ],
+      "ratings": {
+       "mmb1h0": "favours",
+       "mmb1h1": "compatible",
+       "mmb1h2": "favours"
+      },
+      "why": "Conduct comes first in the tombs. The genre is about conduct.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb1e1",
+      "text": "Unas puts Maat in the place of wrong in the Island of Fire.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 174, note 3",
+        "note": "Breasted on § 265 of the Pyramid Texts: “truth” and “falsehood”"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb1h0": "against",
+       "mmb1h1": "favours",
+       "mmb1h2": "compatible"
+      },
+      "why": "In a royal text of the late Fifth Dynasty Maat is already order against disorder.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb1e2",
+      "text": "The opposite word jsf.t is found in one Old Kingdom text, ten Middle Kingdom and thirty-seven New Kingdom texts.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfverbs"
+      ],
+      "ratings": {
+       "mmb1h0": "favours",
+       "mmb1h1": "against",
+       "mmb1h2": "favours"
+      },
+      "why": "The pair becomes common with literature and the Book of the Dead. The Old Kingdom part of the corpus is the largest, but its texts are short and formulaic.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb1e3",
+      "text": "“Giving” Maat to a god is almost only New Kingdom and later.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mmpteeter",
+        "locator": "p. 7"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfverbs"
+      ],
+      "ratings": {
+       "mmb1h0": "favours",
+       "mmb1h1": "against",
+       "mmb1h2": "compatible"
+      },
+      "why": "This is a real novelty in ritual. Teeter dates the scene to Thutmose III, after year 24.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb1e4",
+      "text": "Khakheperreseneb says that Maat has been put outside and wrong is in the council hall.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmokhakheper",
+        "passageId": "mmgkhakheperoutside"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb1h0": "favours",
+       "mmb1h1": "compatible",
+       "mmb1h2": "favours"
+      },
+      "why": "Social disorder is the theme of a genre that does not survive from the Old Kingdom.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb1e5",
+      "text": "A court of the reign of Akhenaten says “right” and “wrong” with the plain adjective.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogurobcourt",
+        "passageId": "mmggurobcourtverdict"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb1h0": "compatible",
+       "mmb1h2": "favours"
+      },
+      "why": "In a legal document the noun is not needed. What the word means depends on where it is written.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mmb1s0",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted places the birth of moral ideas in the tombs and the idea of justice in the Middle Kingdom.",
+      "cause": "framing",
+      "why": "He writes a development of religion and thought, period by period.",
+      "refs": [
+       {
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 166"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc06",
+       "mmc10"
+      ]
+     },
+     {
+      "id": "mmb1s1",
+      "year": 1997,
+      "yearLabel": "1997",
+      "view": "Teeter studies one ritual act, the presentation of Maat, from its first example.",
+      "cause": "new-method",
+      "why": "She collects scenes and dates them, instead of tracing an idea through literature.",
+      "refs": [
+       {
+        "publicationId": "mmpteeter",
+        "locator": "pp. 1–10"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc14"
+      ]
+     },
+     {
+      "id": "mmb1s2",
+      "year": 2020,
+      "yearLabel": "21st century",
+      "view": "Recent authors discuss Maat as ethics and as a justification of power beside other traditions.",
+      "cause": "framing",
+      "why": "The question becomes comparative.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc15",
+       "mmc16"
+      ]
+     }
+    ],
+    "assessment": "One change is real: the presentation of Maat by the king is a ritual of the New Kingdom. For the rest, the counts follow the kinds of text. A growth of the idea from private conduct to cosmic order cannot be shown, because royal and private texts of the Old Kingdom already use the word differently at the same time.",
+    "unresolved": [
+     "Whether a verb changes its share within one genre, for example within tomb biographies from the Sixth to the Eighteenth Dynasty.",
+     "Whether “living on maat” was ever said of a private person before the New Kingdom."
+    ],
+    "steps": [
+     {
+      "id": "mmb1t0",
+      "text": "Open the counts of verbs and choose one genre."
+     },
+     {
+      "id": "mmb1t1",
+      "text": "Compare tomb biographies of the Sixth and the Eighteenth Dynasty only."
+     },
+     {
+      "id": "mmb1t2",
+      "text": "Read the examples of “to live on” and note who the subject is."
+     },
+     {
+      "id": "mmb1t3",
+      "text": "Repeat the count with jsf.t."
+     }
+    ],
+    "decisive": [
+     "The same genre in both periods with a different use.",
+     "An Old Kingdom scene in which a king offers Maat."
+    ],
+    "inaccessible": [
+     "Assmann, Ma’at (1990), and Karenga, Maat, the Moral Ideal in Ancient Egypt (2004), were not available.",
+     "Of Teeter’s book only pp. 1–10 were read."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmb2",
+    "projectId": "pmmdemo",
+    "title": "Was the priest of Maat a judge?",
+    "question": "The title looks religious. The men who bore it were administrators. Was there a cult, a court, or only a title?",
+    "background": "Early books inferred a cult of the goddess from the title. The project quotes a claim that she had none. The corpus makes it possible to look at the other titles of the same men.",
+    "hypotheses": [
+     {
+      "id": "mmb2h0",
+      "label": "A priest in the proper sense",
+      "summary": "He served the goddess in a cult.",
+      "heldBy": "The literal meaning",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mmb2h1",
+      "label": "A title of judges",
+      "summary": "The goddess stands for the law, and the “priest” is an official of the courts.",
+      "heldBy": "Strudwick, as reported by Teeter",
+      "refs": [
+       {
+        "publicationId": "mmpteeter",
+        "locator": "p. 2"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mmb2h2",
+      "label": "A mark of rank",
+      "summary": "It came with a set of titles and did not name a task.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mmb2e0",
+      "text": "In 22 of 62 texts the man is also “senior administrator of the province”, in 20 “support of the people”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfpriests"
+      ],
+      "ratings": {
+       "mmb2h0": "against",
+       "mmb2h1": "favours",
+       "mmb2h2": "favours"
+      },
+      "why": "The title comes in a fixed group with administrative and legal titles. That suits a career of judges, and also a parcel of ranks.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb2e1",
+      "text": "Six texts add “keeper of the secrets of judgment”, and four “overseer of the great hall”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfpriests"
+      ],
+      "ratings": {
+       "mmb2h1": "favours",
+       "mmb2h2": "compatible"
+      },
+      "why": "These titles name courts directly. They are a minority.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb2e2",
+      "text": "In the Middle Kingdom the title follows “speaker of Nekhen”, for a vizier as well as for lesser officials.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmomentuhotepst",
+        "passageId": "mmgmentuhotepstvizier"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mmfpriests"
+      ],
+      "ratings": {
+       "mmb2h0": "against",
+       "mmb2h1": "favours",
+       "mmb2h2": "favours"
+      },
+      "why": "Mentuhotep “gives the laws”. The others are sent to collect taxes or to look after a temple.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb2e3",
+      "text": "No temple of Maat is known before the New Kingdom.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "mmppm2",
+        "locator": "pp. 11–13",
+        "note": "the temple at Karnak-North"
+       },
+       {
+        "publicationId": "mmpteeter",
+        "locator": "p. 2"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb2h0": "against",
+       "mmb2h1": "favours",
+       "mmb2h2": "favours"
+      },
+      "why": "A priest without a temple is unlikely, though a cult could have been held elsewhere.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb2e4",
+      "text": "In the New Kingdom there is a temple, and a wab priest of Maat is named in a Ramesside letter.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mmppm2",
+        "locator": "pp. 11–13"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfpriests"
+      ],
+      "ratings": {
+       "mmb2h0": "favours",
+       "mmb2h1": "against"
+      },
+      "why": "Now the title does belong to a cult. It is a different title and a different time.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb2e5",
+      "text": "The judges of a court under Akhenaten are two wab priests and an officer. None has a title of Maat.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogurobcourt"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb2h1": "against",
+       "mmb2h2": "compatible"
+      },
+      "why": "By then judging did not depend on that title.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mmb2s0",
+      "year": 1906,
+      "yearLabel": "1906",
+      "view": "Petrie says that Maat, though a goddess, had no cult of her own.",
+      "cause": "criticism",
+      "why": "He separates the figure in the scenes from a temple with a priesthood.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc09"
+      ]
+     },
+     {
+      "id": "mmb2s1",
+      "year": 1972,
+      "yearLabel": "1972",
+      "view": "Porter and Moss record the remains of a temple of Maat at Karnak-North, with work of Amenhotep III.",
+      "cause": "new-evidence",
+      "why": "The statement that she had no cult can no longer be general.",
+      "refs": [
+       {
+        "publicationId": "mmppm2",
+        "locator": "pp. 11–13"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mmb2s2",
+      "year": 1985,
+      "yearLabel": "1985",
+      "view": "Strudwick links the Old Kingdom title with legal officials.",
+      "cause": "new-method",
+      "why": "He studies series of titles instead of single words. Known here through Teeter.",
+      "refs": [
+       {
+        "publicationId": "mmpteeter",
+        "locator": "p. 2"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "For the Old and Middle Kingdom the legal and administrative setting is well supported. That the title named the work of a judge is likely for some and not shown for all. The New Kingdom cult is a separate matter and should not be read back.",
+    "unresolved": [
+     "How many persons stand behind the 62 texts.",
+     "What the men with the title did in court. No record of a trial names one of them in this function among the texts examined."
+    ],
+    "steps": [
+     {
+      "id": "mmb2t0",
+      "text": "Open the finding and sort the texts by place."
+     },
+     {
+      "id": "mmb2t1",
+      "text": "Count persons instead of texts."
+     },
+     {
+      "id": "mmb2t2",
+      "text": "Compare officials with the same group of titles but without “priest of Maat”."
+     },
+     {
+      "id": "mmb2t3",
+      "text": "Read Strudwick, The Administration of Egypt in the Old Kingdom (1985), on the judicial titles."
+     }
+    ],
+    "decisive": [
+     "A legal document that names a priest of Maat as judge.",
+     "An offering list or temple inventory for a cult of Maat in the Old Kingdom."
+    ],
+    "inaccessible": [
+     "Strudwick (1985) was not available and is quoted through Teeter."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "mmfverbs",
+    "projectId": "pmmdemo",
+    "title": "What people do with Maat",
+    "question": "Which verbs take Maat, and does that change from period to period?",
+    "queries": [
+     {
+      "id": "mmfverbsq0",
+      "label": "Maat",
+      "all": [
+       [
+        "66620"
+       ]
+      ],
+      "counts": [
+       28,
+       2,
+       24,
+       3,
+       118,
+       18,
+       35,
+       10
+      ]
+     },
+     {
+      "id": "mmfverbsq1",
+      "label": "wrong, jsf.t",
+      "all": [
+       [
+        "31500"
+       ]
+      ],
+      "counts": [
+       1,
+       0,
+       10,
+       0,
+       37,
+       6,
+       20,
+       2
+      ]
+     },
+     {
+      "id": "mmfverbsq2",
+      "label": "falsehood, grg",
+      "all": [
+       [
+        "168040"
+       ]
+      ],
+      "counts": [
+       1,
+       1,
+       10,
+       2,
+       39,
+       3,
+       9,
+       3
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Old Kingdom",
+      "Middle Kingdom",
+      "New Kingdom",
+      "Third Intermediate Period",
+      "Late Period and after"
+     ],
+     "rows": [
+      {
+       "label": "Do (jri̯)",
+       "cells": [
+        "21",
+        "20",
+        "25",
+        "4",
+        "4"
+       ]
+      },
+      {
+       "label": "Say (ḏd)",
+       "cells": [
+        "5",
+        "10",
+        "4",
+        "0",
+        "1"
+       ]
+      },
+      {
+       "label": "Live on, live by (ꜥnḫ m)",
+       "cells": [
+        "3",
+        "0",
+        "15",
+        "1",
+        "6"
+       ]
+      },
+      {
+       "label": "Give, raise up (rḏi̯, sjꜥr, sꜥr, ḥnk)",
+       "cells": [
+        "0",
+        "1",
+        "21",
+        "2",
+        "8"
+       ]
+      },
+      {
+       "label": "All occurrences of the noun",
+       "cells": [
+        "34",
+        "72",
+        "218",
+        "29",
+        "57"
+       ]
+      }
+     ],
+     "method": "How often the noun mꜣꜥ.t (lemma 66620) follows one of these verbs within three words, with no other noun between. The two Intermediate Periods before the New Kingdom are left out because their texts are few."
+    },
+    "reading": "“Doing maat” is common in every period. Two uses grow. In the Old Kingdom only kings and gods of the Pyramid Texts “live on maat”; in the New Kingdom the dead of the Book of the Dead and Akhenaten do so as well. “Giving” or “raising” Maat to a god is almost unknown before the New Kingdom, where it becomes a rite of the king. The two words for the opposite also spread late: 1 Old Kingdom text has jsf.t against 10 of the Middle and 37 of the New Kingdom.",
+    "limits": "The kinds of text change too. The New Kingdom part of the corpus is full of Books of the Dead and temple texts, the Old Kingdom part of tomb inscriptions with fixed titles. A verb was counted only when it stands directly before Maat, so other constructions are missed.",
+    "known": "Teeter dates the scene of presenting Maat to the reign of Thutmose III. The count of verbs was made for this project.",
+    "examples": [
+     {
+      "oraec": "884",
+      "note": "“I spoke maat there, I did maat there”, Giza, Fifth Dynasty."
+     },
+     {
+      "oraec": "1248",
+      "note": "Pyramid Texts, Spell 573: the sons of Horus “live on maat”."
+     },
+     {
+      "oraec": "82",
+      "note": "Mentuhotep: “in order to do justice for him”."
+     },
+     {
+      "oraec": "1405",
+      "note": "Hymn to Osiris in the Book of the Dead of Nebseni: “sole god who lives on maat”."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "mmpteeter",
+      "locator": "p. 7"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmogizabio",
+      "passageId": "mmggizabioformula"
+     },
+     {
+      "sourceId": "mmokhakheper",
+      "passageId": "mmgkhakheperoutside"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmfpriests",
+    "projectId": "pmmdemo",
+    "title": "Priests of Maat",
+    "question": "Who had the title “priest of Maat”, and what else did these men do?",
+    "queries": [
+     {
+      "id": "mmfpriestsq0",
+      "label": "priest of Maat (ḥm-nṯr)",
+      "all": [
+       [
+        "850020"
+       ]
+      ],
+      "counts": [
+       56,
+       0,
+       5,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "id": "mmfpriestsq1",
+      "label": "wab priest of Maat",
+      "all": [
+       [
+        "853149"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "reading": "The title stands in 62 texts, 56 of them from the Old Kingdom. The same people are “senior administrator of the province” in 22 texts, “support of the people” in 20, “pillar of Kenmut” in 18 and “great one of the ten of Upper Egypt” in 15. Six are keepers of the secrets of judgment. In all five Middle Kingdom texts “priest of Maat” follows directly on “speaker of Nekhen”, as if the two were one title.",
+    "limits": "Texts were counted and not persons: one false door may give three texts. The translation of several of these titles is uncertain.",
+    "known": "Teeter, following Strudwick, already says that the title belonged to legal officials. The list of accompanying titles from the whole corpus was made for this project.",
+    "examples": [
+     {
+      "oraec": "82",
+      "note": "The vizier Mentuhotep."
+     },
+     {
+      "oraec": "349",
+      "note": "Wepwawet-aa, under Sesostris I and Amenemhat II."
+     },
+     {
+      "oraec": "1335",
+      "note": "Hor, under Sesostris I, sent to collect taxes in Upper Egypt."
+     },
+     {
+      "oraec": "933",
+      "note": "A Ramesside letter in which people make fun of the wab priest of Maat."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "mmpteeter",
+      "locator": "p. 2"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmomentuhotepst",
+      "passageId": "mmgmentuhotepstvizier"
+     }
+    ],
+    "claimIds": [
+     "mmc09"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "mmy1",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "source",
+     "id": "mmomentuhotepst"
+    },
+    "to": {
+     "kind": "name",
+     "id": "mmngoddess"
+    },
+    "label": "joins law and the priesthood of",
+    "standing": "attested",
+    "argument": "“Priest of Maat, who gives the laws”: the two stand in one sequence.",
+    "against": "The sequence lists merits. It does not say that one follows from the other.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmomentuhotepst",
+      "passageId": "mmgmentuhotepstvizier"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmy2",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "source",
+     "id": "mmomentuhotepst"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "mmkbalance"
+    },
+    "label": "compares the good official with",
+    "standing": "supported",
+    "argument": "The same stela and the Eloquent Peasant use the balance for the just official.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmomentuhotepst"
+     },
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantbalance"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmy3",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "source",
+     "id": "mmokhakheper"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mmopeasant"
+    },
+    "label": "shares the pair Maat and wrong with",
+    "standing": "supported",
+    "argument": "Both are Middle Kingdom compositions in which Maat is missing from the place where judgment is given.",
+    "against": "The first survives only in an Eighteenth Dynasty copy.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmokhakheper",
+      "passageId": "mmgkhakheperoutside"
+     },
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantnorm"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmy4",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "source",
+     "id": "mmogizabio"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mmobd125"
+    },
+    "label": "is an earlier form of the declaration in",
+    "standing": "inferred",
+    "argument": "The tomb owner says what good he has done, and the Book of the Dead lets him say before the gods what wrong he has not done.",
+    "against": "No text shows the step from one to the other, and the setting is different: visitors to a tomb, gods in a hall.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmogizabio",
+      "passageId": "mmggizabioformula"
+     },
+     {
+      "sourceId": "mmobd125",
+      "passageId": "mmgbd125measures"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmy5",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "source",
+     "id": "mmogurobcourt"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "mmkmaat"
+    },
+    "label": "applies the word of",
+    "standing": "attested",
+    "argument": "The verdict “is right” uses the adjective from the same root.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmogurobcourt",
+      "passageId": "mmggurobcourtverdict"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmy6",
+    "projectId": "pmmdemo",
+    "from": {
+     "kind": "name",
+     "id": "mmnrensi"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "mmkkingship"
+    },
+    "label": "represents the office of the",
+    "standing": "inferred",
+    "argument": "He passes the peasant’s speeches to the king and keeps the petitioner waiting on the king’s order.",
+    "against": "The tale leaves open whether this is justice or its delay.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantbalance"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "mmd1",
+    "projectId": "pmmdemo",
+    "title": "Maat in five kinds of text",
+    "question": "What does the word refer to in each kind of text?",
+    "units": [
+     {
+      "id": "mmd1ubio",
+      "label": "Tomb biography",
+      "note": "Fifth Dynasty"
+     },
+     {
+      "id": "mmd1uwisdom",
+      "label": "Teaching and tale",
+      "note": "Middle Kingdom"
+     },
+     {
+      "id": "mmd1ulament",
+      "label": "Complaint",
+      "note": "Middle Kingdom"
+     },
+     {
+      "id": "mmd1ulaw",
+      "label": "Court record",
+      "note": "Eighteenth Dynasty"
+     },
+     {
+      "id": "mmd1udead",
+      "label": "Book of the Dead 125",
+      "note": "New Kingdom"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "mmd1a0",
+      "label": "Who has or does it"
+     },
+     {
+      "id": "mmd1a1",
+      "label": "Opposite"
+     },
+     {
+      "id": "mmd1a2",
+      "label": "Image"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "mmd1ubio",
+      "aspectId": "mmd1a0",
+      "text": "The tomb owner.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogizabio",
+        "passageId": "mmggizabioformula"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1uwisdom",
+      "aspectId": "mmd1a0",
+      "text": "The official, or he fails to.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmopeasant",
+        "passageId": "mmgpeasantbalance"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulament",
+      "aspectId": "mmd1a0",
+      "text": "Nobody; it is outside.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmokhakheper",
+        "passageId": "mmgkhakheperoutside"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulaw",
+      "aspectId": "mmd1a0",
+      "text": "The party that wins.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogurobcourt",
+        "passageId": "mmggurobcourtverdict"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1udead",
+      "aspectId": "mmd1a0",
+      "text": "The dead person, and the gods who live on it.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmobd125",
+        "passageId": "mmgbd125measures"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ubio",
+      "aspectId": "mmd1a1",
+      "text": "Not named in the formula.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogizabio",
+        "passageId": "mmggizabioformula"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1uwisdom",
+      "aspectId": "mmd1a1",
+      "text": "Falsehood and wrong.",
+      "standing": "supported",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmopeasant",
+        "passageId": "mmgpeasanteternity"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulament",
+      "aspectId": "mmd1a1",
+      "text": "Wrong, jsf.t.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmokhakheper",
+        "passageId": "mmgkhakheperoutside"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulaw",
+      "aspectId": "mmd1a1",
+      "text": "ꜥḏꜣ, “wrong”.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogurobcourt",
+        "passageId": "mmggurobcourtverdict"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1udead",
+      "aspectId": "mmd1a1",
+      "text": "jsf.t and false measures.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmobd125",
+        "passageId": "mmgbd125measures"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ubio",
+      "aspectId": "mmd1a2",
+      "text": "None.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogizabio",
+        "passageId": "mmggizabioformula"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1uwisdom",
+      "aspectId": "mmd1a2",
+      "text": "The balance and the plumb line.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmopeasant",
+        "passageId": "mmgpeasantbalance"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulament",
+      "aspectId": "mmd1a2",
+      "text": "Inside and outside.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmokhakheper",
+        "passageId": "mmgkhakheperoutside"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1ulaw",
+      "aspectId": "mmd1a2",
+      "text": "None.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmogurobcourt",
+        "passageId": "mmggurobcourtverdict"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mmd1udead",
+      "aspectId": "mmd1a2",
+      "text": "The weighing of the heart.",
+      "standing": "supported",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmobd125"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "reading": "The image of the balance belongs to literature and to the judgment of the dead. The biography and the court, where right conduct is claimed or decided, do without it. General accounts of Maat that begin with the balance therefore begin with a literary image.",
+    "limits": "One text stands for each kind. The choice follows what could be read in full.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

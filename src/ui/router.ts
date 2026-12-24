@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 
 /** Routes live in the hash as "#view" or "#view-id" so that the app runs from any path or from a file. */
-export const VIEWS = ['overview', 'library', 'claims', 'verification', 'genealogy', 'timeline', 'controversies', 'concepts', 'interpretations', 'gaps', 'sources', 'names', 'reigns', 'signs', 'notebook', 'export', 'preferences', 'projects'] as const;
+export const VIEWS = ['overview', 'library', 'claims', 'verification', 'genealogy', 'timeline', 'controversies', 'concepts', 'interpretations', 'gaps', 'cases', 'comparisons', 'sources', 'names', 'connections', 'corpus', 'reigns', 'signs', 'notebook', 'export', 'preferences', 'projects'] as const;
 export type View = (typeof VIEWS)[number];
 export interface Route { view: View; id?: string }
 

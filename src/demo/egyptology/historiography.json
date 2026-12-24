@@ -30,6 +30,24 @@
      "text": "How did African history come to be left out?",
      "status": "partial",
      "note": "Moreno García traces it to exceptionalism. Du Bois had objected in 1915."
+    },
+    {
+     "id": "hgh5",
+     "text": "Whose work do we see when we search a digital corpus?",
+     "status": "investigating",
+     "note": "The first case counts editors, dates and places."
+    },
+    {
+     "id": "hgh6",
+     "text": "Did the king’s sceptre endanger Rawer, or did he only stumble?",
+     "status": "open",
+     "note": "One short text of the Fifth Dynasty has been read in opposite ways. See the second case."
+    },
+    {
+     "id": "hgh7",
+     "text": "Was Egyptology a European science?",
+     "status": "partial",
+     "note": "Schools in Cairo trained Egyptians from 1865. Selim Hassan’s editions are among the most cited in the corpus."
     }
    ],
    "modules": [
@@ -317,6 +335,31 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpreid",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Reid",
+      "given": "Donald Malcolm"
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "Egyptian Egyptology and Pharaonism in the Wake of Tutankhamun, 1922–1930",
+    "year": 2015,
+    "containerTitle": "Contesting Antiquity in Egypt",
+    "publisher": "American University in Cairo Press",
+    "place": "Cairo",
+    "pages": "109–134",
+    "doi": "10.2307/j.ctv2ks70j9.13",
+    "language": "English",
+    "url": "https://doi.org/10.2307/j.ctv2ks70j9.13",
+    "notes": "Consulted for the source review of December 2026: abstract only, in OpenAlex. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -1686,6 +1729,55 @@
     "createdAt": "2026-12-22T09:00:00.000Z",
     "attestations": [],
     "comparisons": []
+   },
+   {
+    "id": "hgkcorpus",
+    "projectId": "phgdemo",
+    "name": "The corpus",
+    "scopeNote": "A body of texts chosen and prepared by someone. It is often used as if it were ancient Egypt itself.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "hgacorpuscopy",
+      "term": "the original monument itself",
+      "language": "English",
+      "tradition": "Breasted",
+      "periodLabel": "1905",
+      "periodStart": 1905,
+      "periodEnd": 1905,
+      "meaning": "Copies made before the stones, to replace faulty ones.",
+      "context": "Breasted’s reform began with collation.",
+      "publicationId": "hgphistory",
+      "locator": "Preface",
+      "claimIds": [
+       "hgc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "hgacorpusdigital",
+      "term": "corpus",
+      "language": "English",
+      "tradition": "Digital Egyptology",
+      "periodLabel": "Since the late 1990s",
+      "periodStart": 1999,
+      "periodEnd": 2026,
+      "meaning": "Transliteration, dictionary form and translation of every word, in one system.",
+      "context": "Built on printed editions. The stones are seldom seen again.",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "hgqcorpus0",
+      "a": "hgacorpuscopy",
+      "b": "hgacorpusdigital",
+      "judgement": "partial",
+      "reasoning": "Both want all texts in one reliable form. The first went back to the monuments. The second goes back to the editions and inherits their choices.",
+      "origin": "demo"
+     }
+    ]
    }
   ],
   "controversies": [
@@ -1789,9 +1881,9 @@
     "key": "demo-hg-1",
     "kind": "custom",
     "title": "Egyptian Egyptologists are missing here",
-    "reasoning": "All older authors quoted in this project are Europeans or Americans. Petrie blames Arab overseers and names a helper, Ali Gabri, but no passage quoted here names an Egyptian colleague. Ahmed Kamal and Selim Hassan are entered as names, not as authors with claims.",
+    "reasoning": "All older authors quoted in this project are Europeans or Americans. The expansion adds Selim Hassan as the editor of 1,640 texts in the corpus, but still no page of his own prose.",
     "limitations": "This is a gap in the project and not a discovery. Histories of Egyptian Egyptology exist and should be read first.",
-    "nextStep": "Begin with the chapter on Egypt in A History of World Egyptology (2021), and with the two articles on the Egyptian schools of Egyptology (Yehia 2017; Mohamed, Yehia and Abd El-Maksoud 2020), of which only the abstracts were read. Then add works by Ahmed Kamal and Selim Hassan as publications with their own claims.",
+    "nextStep": "Begin with the chapter on Egypt in A History of World Egyptology (2021), with Reid’s Contesting Antiquity in Egypt (2015), and with the two articles on the Egyptian schools of Egyptology (Yehia 2017; Mohamed, Yehia and Abd El-Maksoud 2020), of which only the abstracts were read. Then add works by Ahmed Kamal and Selim Hassan as publications with their own claims.",
     "claimIds": [
      "hgc06",
      "hgc12",
@@ -1804,6 +1896,54 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "well-established",
+    "known": "Reid 2015 and the chapters in A History of World Egyptology treat it at length.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgu2",
+    "projectId": "phgdemo",
+    "key": "demo-hg-2",
+    "kind": "custom",
+    "title": "What a corpus inherits from its editions",
+    "reasoning": "For Giza the numbers show that two excavations supply three quarters of the texts. The same count can be made for every site and would tell users how far a frequency depends on one editor.",
+    "limitations": "The makers of the corpus know this well and may have published on it.",
+    "nextStep": "Count editors and first publications for Saqqara, Deir el-Medina and Akhmim, and add the result to each finding.",
+    "claimIds": [
+     "hgc04",
+     "hgc05"
+    ],
+    "conceptIds": [
+     "hgkcorpus",
+     "hgkevidence"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "No such count was found in the works read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgu3",
+    "projectId": "phgdemo",
+    "key": "demo-hg-3",
+    "kind": "custom",
+    "title": "Workers in the published record",
+    "reasoning": "Petrie has a whole chapter on labour in which no real worker is named, and he names Ali Gabri elsewhere. Wage lists and notebooks may have the names.",
+    "limitations": "There is recent research on Egyptian excavation workers, which was not read.",
+    "nextStep": "Compare Petrie’s chapter with his notebooks and pay lists, which are kept in London.",
+    "claimIds": [
+     "hgc06"
+    ],
+    "conceptIds": [
+     "hgkinvisible"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "The subject has its own literature by now.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -1828,7 +1968,7 @@
     "id": "hgz3",
     "projectId": "phgdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.\n- Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).\n- Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).\n\n#### Widely accepted interpretation\n\n- Young prepared the ground, and Champollion took the decisive step [[claim:hgc01]] [[claim:hgc02]].\n- The history of the subject has been told mainly as a European one [[claim:hgc12]], and this is now being revised [[claim:hgc14]].\n- A find without a record is lost to knowledge [[claim:hgc05]].\n\n#### Disputed\n\n- Whether Egyptology has treated Egypt as an exception in Africa [[claim:hgc15]].\n- Whether the discipline can say what it is [[claim:hgc13]], and whether its ideas fit its evidence [[claim:hgc11]].\n- Where antiquities belong [[claim:hgc08]]. This is a question of value and not of fact.\n\n#### Without sufficient support\n\n- That all finds are lost when local overseers lead the work [[claim:hgc06]]. Petrie offers no comparison.\n- That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.\n- Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).\n- Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).\n- In the corpus 1,297 texts from Giza cite Selim Hassan and 1,249 cite Junker, and none cites both (count of this project).\n\n#### Widely accepted interpretation\n\n- Young prepared the ground, and Champollion took the decisive step [[claim:hgc01]] [[claim:hgc02]].\n- The history of the subject has been told mainly as a European one [[claim:hgc12]], and this is now being revised [[claim:hgc14]].\n- A find without a record is lost to knowledge [[claim:hgc05]].\n\n#### Disputed\n\n- Whether Egyptology has treated Egypt as an exception in Africa [[claim:hgc15]].\n- Whether the discipline can say what it is [[claim:hgc13]], and whether its ideas fit its evidence [[claim:hgc11]].\n- Where antiquities belong [[claim:hgc08]]. This is a question of value and not of fact.\n- Whether the stela of Rawer shows that touching the king’s sceptre was thought dangerous.\n\n#### Without sufficient support\n\n- That all finds are lost when local overseers lead the work [[claim:hgc06]]. Petrie offers no comparison.\n- That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.\n- That totals in the corpus show how much was written in a period of Egyptian history.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1980,6 +2120,215 @@
     "events": [],
     "passages": [],
     "provenance": "Described from the abstract of David (2004).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgodataset",
+    "projectId": "phgdemo",
+    "title": "The corpus used in this program",
+    "aliases": [
+     "ORAEC"
+    ],
+    "category": "dataset",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Transliterated Egyptian, German and English",
+    "genre": "Annotated corpus",
+    "dateLabel": "Edited over about two decades",
+    "dateNotBefore": 1999,
+    "dateNotAfter": 2018,
+    "description": "The program searches 13,026 texts with transliteration, lemmata and translations. They were prepared by the academies in Berlin and Leipzig and released under a free licence.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Counts made for this project from the open data. The rule of each count stands beside its table.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgorawer",
+    "projectId": "phgdemo",
+    "title": "Stela of Rawer from Giza",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Cairo JE 66682",
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Biographical inscription",
+    "findspot": "Giza, tomb of Rawer",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "5",
+    "reign": "Neferirkare",
+    "dateLabel": "Reign of Neferirkare",
+    "dateNotBefore": -2470,
+    "dateNotAfter": -2440,
+    "description": "During a ceremony the king’s sceptre touched the foot of the priest Rawer. The king spoke, and had his words written down for the tomb.",
+    "ids": {
+     "oraec": "oraec806",
+     "tla": "N25WVURF4JE6NKFAV2NPZ2SO64"
+    },
+    "events": [
+     {
+      "id": "hgerawerfound",
+      "kind": "found",
+      "year": 1930,
+      "label": "Found in the season of 1929–1930",
+      "note": "Excavations of the Egyptian University under Selim Hassan. After the bibliography of the corpus.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgerawerpublished",
+      "kind": "published",
+      "year": 1932,
+      "label": "Published by Selim Hassan",
+      "note": "Excavations at Gîza 1929–1930, pp. 18–19, fig. 13, pl. XVIII. After the bibliography of the corpus.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgerawerallen",
+      "kind": "reread",
+      "year": 1992,
+      "label": "Restudied by J. P. Allen",
+      "note": "“Reꜥwer’s Accident”. After the bibliography of the corpus. Not read.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "hggrawerincident",
+      "label": "Lines 1–6",
+      "signs": "𓇓𓏏𓆤𓏏𓇳𓄤𓁹𓂓 𓈍𓂝 𓅓 𓆤𓏏𓋔 𓉔𓂋𓅱𓇳𓏤 𓈖 𓊏𓏏 𓄂𓍢 𓊹𓂧𓊪𓏏⯑ 𓋴𓎡 𓋴𓅓 𓂋𓂝𓅨𓀀 𓁶𓂾𓂾 𓍛 𓆑 𓅓 𓎛𓋴𓂝𓃲 𓆑 𓈖 𓋴𓅓 𓂋𓁷𓂋𓂝𓋳 𓐍𓋴𓍙𓆑 𓄿𓅓𓋴𓌄 𓃹𓈖 𓅓 𓂝 𓍛 𓆑 𓂋 𓂾𓏤 𓈖 𓋴𓅓 𓂋𓂝𓅨𓀀 𓆓𓂧 𓍛 𓆑 𓂋 𓆑 𓍑𓅱𓍘 𓐍𓂋𓌂𓃭 𓍛 𓆑 𓋴𓎡 𓆓𓂧𓈖 𓍛 𓆑 𓌸𓇋𓇋 𓈖 𓍛 𓍑𓅱 𓆑 𓅨𓂋𓏏 𓂜𓇋𓇋 𓋴𓐓𓌈 𓈖 𓆑",
+      "versions": [
+       {
+        "id": "hgvrawerincidentli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "nswt-bj,tj-Nfr-jr-kꜣ-Rꜥw ḫꜥ m bj,tj hrw n šzp.t ḥꜣ,t(jt) dp,t-nṯr (j)sk sm Rꜥw-wr tp-rd,wj ḥm=f m sꜥḥ=f n(,j) sm [⸮_?] (j)r(,j)-ḥr(,j)-ꜥ,wj ḫsf ꜣms wn m ꜥ ḥm=f r rd n(,j) sm Rꜥw-wr ḏd ḥm=f r=f wḏꜣ.tj ḫru̯ ḥm=f (j)sk ḏd.n ḥm=f mri̯.y n ḥm=(j) wḏꜣ=f wr,t ny sqr n=f",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec806)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvrawerincidentla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Der König von Ober- und Unterägypten Neferirkare erschien als König von Unterägypten (am) Tag des 'Das Vordertau des Gottesschiffes wird ergriffen'. Während der Sem-Priester Ra-wer vor seiner Majestät in seiner Würde des Sem-Priesters (und) Verwalter des Taschentuchs war, kam das Ams-Zepter, das in der Hand seiner Majestät war, gegen den Fuß des Sem-Priesters Ra-wer. Seine Majestät sagte zu ihm: Du mögest unversehrt sein. Seine Majestät sagte: Siehe, seine Majestät hatte (schon früher) gesagt: Gewünscht von meiner Majestät ist, dass er sehr unversehrt sei (und) nichts ihm zustoße.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec806)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvrawerincidenten",
+        "kind": "translation",
+        "language": "English",
+        "text": "The King of Upper and Lower Egypt Neferirkare appeared as King of Lower Egypt on the day of taking the prow-rope of the god’s boat. Now the sem-priest Rawer was at the feet of his majesty in his dignity as sem-priest and keeper of the cloth, and the ames-sceptre in the hand of his majesty struck against the foot of the sem-priest Rawer. His majesty said to him: “Be unharmed!” So said his majesty. Now his majesty had said: “It is the wish of my majesty that he be very sound, and that there be no blow for him.”",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": [
+       {
+        "id": "hgxrawerincident0",
+        "kind": "interpretation",
+        "at": "wḏꜣ.tj",
+        "question": "What does the king do when he says “Be unharmed!”?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "hgxrawerincident0o0",
+          "text": "He averts harm that comes from the sceptre",
+          "proposedBy": "The older, religious reading",
+          "argument": "The king’s things are thought to carry power, and his word undoes it."
+         },
+         {
+          "id": "hgxrawerincident0o1",
+          "text": "He excuses a mishap",
+          "proposedBy": "Allen (1992), as far as his title and later summaries show",
+          "argument": "The priest had disturbed a ceremony, and the king reassured him."
+         }
+        ]
+       },
+       {
+        "id": "hgxrawerincident1",
+        "kind": "translation",
+        "at": "ḫsf",
+        "question": "Did the sceptre strike or block the foot?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "hgxrawerincident1o0",
+          "text": "It came against the foot",
+          "proposedBy": "Stefan Grunert, in the corpus",
+          "argument": "The verb means “to oppose, to meet”."
+         },
+         {
+          "id": "hgxrawerincident1o1",
+          "text": "It barred the way of the foot",
+          "proposedBy": "Considered here",
+          "argument": "Then Rawer would have run into it, and the fault would be his."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "hggrawerwriting",
+      "label": "Lines 6–8",
+      "signs": "𓋴𓎡 𓇓𓅱 [⯑] 𓐍𓂋 𓍛 𓆑 𓂋 𓀀 𓎟 𓎗𓅱 𓍛 𓆑 𓅱𓂧𓏏 𓅓 𓁷𓂋 𓇋𓇩𓊃𓉵 𓆑 𓈖𓏏 𓅓 ⯑𓊖 𓂋𓏙 𓍛 𓆑 𓂝𓏛𓏤 𓇋𓅓 𓊃𓈙𓏞𓏛 𓂋𓐛𓋴 𓇓𓏏𓈖 𓆓𓋴 𓁷𓂋 𓈙𓏤𓉐 𓈖 𓉐𓉻 𓂋 𓊃𓈙𓏞𓏛 𓐍𓆑𓏏 𓅓 𓇋𓇩𓊃𓉵 𓆑 𓈖𓏏 𓅓 ⯑𓊖",
+      "versions": [
+       {
+        "id": "hgvrawerwritingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "(j)sk sw šp[ss] ḫr ḥm=f r z nb wḏ ḥm=f wdi̯.t m [zẖꜣ,w] ḥr jz=f n,t(j) m ẖr-nṯr rḏi̯ ḥm=f [jri̯.t] [n]=[f] ꜥ jm zẖꜣ r-gs nswt ḏs=f ḥr š n(,j) pr-ꜥꜣ r zẖꜣ ḫft ḏ[dd!.t] m jz=f n,t(j) m ẖr-nṯr",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec806)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvrawerwritingla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Siehe, er ist bei seiner Majestät angesehen mehr als irgendein Mann. Seine Majestät befahl (es=das Gesagte) zu legen/setzen als Schriftstück auf seinem Grab, welches in der Nekropole ist. Seine Majestät veranlaßte ihm [auszustellen] ein Schriftstück davon, geschrieben in Gegenwart des Königs selbst auf dem (Schreib-)Revier des Palastes, um niederzuschreiben gemäß dem gesagten in seinem Grab, welches in der Nekropole ist.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec806)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvrawerwritingen",
+        "kind": "translation",
+        "language": "English",
+        "text": "For he was esteemed by his majesty more than any man. His majesty commanded that it be put in writing on his tomb in the necropolis. His majesty had a document of it made, written beside the king himself in the precinct of the palace, to be written in his tomb in the necropolis as it had been said.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmrawerwriting0",
+        "text": "Half of the text tells how it came to be written. The point for Rawer was that the king spoke for him before witnesses.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Stefan Grunert), after Selim Hassan, Excavations at Gîza 1929–1930 (1932), pp. 18–19. The excavation report was not read.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2321,6 +2670,1292 @@
     ],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnrawerp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Rawer",
+    "transliteration": "Rꜥw-wr",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Sem-priest under Neferirkare, owner of a large tomb at Giza.",
+    "ids": {},
+    "sourceIds": [
+     "hgorawer"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "hgb1",
+    "projectId": "phgdemo",
+    "title": "Whose Old Kingdom is in the corpus?",
+    "question": "Three quarters of the texts in the corpus are of the Old Kingdom, and a quarter are from Giza. Does this picture show the Old Kingdom, or the history of excavation?",
+    "background": "Every count in the nine projects rests on this corpus. Before a count can be used, one has to know what decided which texts are there.",
+    "hypotheses": [
+     {
+      "id": "hgb1h0",
+      "label": "Ancient reality",
+      "summary": "So much is preserved because so much was written in the cemeteries of the pyramid age.",
+      "heldBy": "The naive reading",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "hgb1h1",
+      "label": "The history of excavation",
+      "summary": "We see where concessions were given and who published.",
+      "heldBy": "Close to Petrie’s demand for records",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "hgc05",
+       "hgc07"
+      ]
+     },
+     {
+      "id": "hgb1h2",
+      "label": "The plan of the corpus",
+      "summary": "We see what its makers chose to enter first.",
+      "heldBy": "Follows from the lists of the corpus",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "hgb1e0",
+      "text": "At Giza two excavations account for 2,546 of 3,369 texts and never overlap.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "hgfeditors"
+      ],
+      "ratings": {
+       "hgb1h0": "against",
+       "hgb1h1": "favours",
+       "hgb1h2": "compatible"
+      },
+      "why": "The count follows the borders of the concessions.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb1e1",
+      "text": "More than two thirds of the Giza texts were first published between 1920 and 1959.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "hgfdecades"
+      ],
+      "ratings": {
+       "hgb1h0": "against",
+       "hgb1h1": "favours",
+       "hgb1h2": "compatible"
+      },
+      "why": "They come in the decades of the great excavations.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb1e2",
+      "text": "Reisner is cited for two texts from Giza.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "hgfeditors"
+      ],
+      "ratings": {
+       "hgb1h0": "compatible",
+       "hgb1h1": "favours",
+       "hgb1h2": "favours"
+      },
+      "why": "Whatever an excavator found, it is absent if it was not published or not entered.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb1e3",
+      "text": "Half of the corpus was entered by one scholar, who worked mainly on tombs of the Old Kingdom.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "hgfencoders"
+      ],
+      "ratings": {
+       "hgb1h0": "against",
+       "hgb1h1": "compatible",
+       "hgb1h2": "favours"
+      },
+      "why": "The plan of the work shaped the mass of the texts.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb1e4",
+      "text": "Tomb chapels of the Old Kingdom repeat short captions and titles by the hundred.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgodataset"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb1h0": "favours",
+       "hgb1h1": "compatible",
+       "hgb1h2": "compatible"
+      },
+      "why": "Many of the “texts” are labels of a few words. The Old Kingdom has 76 per cent of the texts and only 29 per cent of the words.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb1e5",
+      "text": "Petrie warns that a find without a record is lost.",
+      "kind": "interpretation",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "hgc05"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "hgb1h0": "against",
+       "hgb1h1": "favours",
+       "hgb1h2": "compatible"
+      },
+      "why": "What was dug before 1900 without records cannot appear in any corpus.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "hgb1s0",
+      "year": 1904,
+      "yearLabel": "1904–1905",
+      "view": "Petrie asks for records of every find, Breasted for new copies of every text.",
+      "cause": "criticism",
+      "why": "Both answer to losses and faults they had seen.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "hgc04",
+       "hgc05"
+      ]
+     },
+     {
+      "id": "hgb1s1",
+      "year": 1929,
+      "yearLabel": "1929",
+      "view": "The Egyptian University begins to excavate at Giza under Selim Hassan.",
+      "cause": "framing",
+      "why": "An Egyptian institution becomes one of the main publishers of the necropolis.",
+      "refs": [
+       {
+        "publicationId": "hgpreid",
+        "locator": "abstract"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "hgb1s2",
+      "year": 1999,
+      "yearLabel": "Since the late 1990s",
+      "view": "The texts become searchable word by word.",
+      "cause": "new-method",
+      "why": "Questions about frequency can be asked. The selection becomes invisible in the result.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgodataset"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "assessment": "All three answers hold, in different measure. For Giza the second is the strongest and can be shown in numbers. The practical rule for this program: compare shares within a period and a kind of text, and never read a total as a fact about ancient Egypt.",
+    "unresolved": [
+     "How many excavated texts from Giza are still unpublished.",
+     "How the shares for single sites change if words are counted in place of texts."
+    ],
+    "steps": [
+     {
+      "id": "hgb1t0",
+      "text": "Open the three tables of this project side by side."
+     },
+     {
+      "id": "hgb1t1",
+      "text": "Take a finding from another project and ask from which site its examples come."
+     },
+     {
+      "id": "hgb1t2",
+      "text": "Repeat one count without the texts from Giza."
+     },
+     {
+      "id": "hgb1t3",
+      "text": "Search the excavation diaries of Giza for texts missing here."
+     }
+    ],
+    "decisive": [
+     "A list of all inscribed objects registered in one concession, compared with the corpus."
+    ],
+    "inaccessible": [
+     "The Giza archive of Harvard University was not reachable."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgb2",
+    "projectId": "phgdemo",
+    "title": "What happened to Rawer?",
+    "question": "The king’s sceptre touched the foot of a priest, and the king said “Be unharmed!” Was the king’s touch dangerous?",
+    "background": "The stela was published by Selim Hassan in 1932. It tells of a few seconds during a ceremony. Whole theories of Egyptian kingship can be hung on the king’s two words.",
+    "hypotheses": [
+     {
+      "id": "hgb2h0",
+      "label": "The touch was dangerous",
+      "summary": "The king’s things carried a power that could harm, and his word averted it.",
+      "heldBy": "The older, religious reading",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "hgb2h1",
+      "label": "It was a mishap",
+      "summary": "A ceremony was disturbed, and the king put a man at ease.",
+      "heldBy": "Allen (1992), known here only at second hand",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "hgb2h2",
+      "label": "It was an honour",
+      "summary": "Whatever happened, Rawer recorded that the king spoke for him.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "hgb2e0",
+      "text": "The king says “Be unharmed!”",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer",
+        "passageId": "hggrawerincident"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb2h0": "favours",
+       "hgb2h1": "favours",
+       "hgb2h2": "compatible"
+      },
+      "why": "The word fits a spell and it fits a kindly phrase.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb2e1",
+      "text": "He wishes “that there be no blow for him”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer",
+        "passageId": "hggrawerincident"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb2h0": "compatible",
+       "hgb2h1": "favours",
+       "hgb2h2": "compatible"
+      },
+      "why": "A blow can be the harm of the sceptre or a punishment. If it is a punishment, Rawer was thought to be at fault.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb2e2",
+      "text": "“Unharmed” is part of the common greeting “life, prosperity, health”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "hgfwedja"
+      ],
+      "ratings": {
+       "hgb2h0": "against",
+       "hgb2h1": "favours",
+       "hgb2h2": "compatible"
+      },
+      "why": "The word needs no magic. Later letters use it as a courtesy.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb2e3",
+      "text": "The text says nothing of danger, power or illness.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer",
+        "passageId": "hggrawerincident"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb2h0": "against",
+       "hgb2h1": "favours",
+       "hgb2h2": "compatible"
+      },
+      "why": "Silence is weak evidence. A danger known to all need not be explained.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb2e4",
+      "text": "The king had the words written down in his presence and set up in the tomb.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer",
+        "passageId": "hggrawerwriting"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb2h0": "compatible",
+       "hgb2h1": "compatible",
+       "hgb2h2": "favours"
+      },
+      "why": "The document is the longest part of the story. It is what Rawer wanted visitors to read.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb2e5",
+      "text": "Rawer “was esteemed by his majesty more than any man”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer",
+        "passageId": "hggrawerwriting"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb2h1": "compatible",
+       "hgb2h2": "favours"
+      },
+      "why": "The incident is told as proof of favour.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "hgb2s0",
+      "year": 1932,
+      "yearLabel": "1932",
+      "view": "Selim Hassan publishes the stela.",
+      "cause": "new-evidence",
+      "why": "The text becomes known through the excavations of the Egyptian University.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "hgb2s1",
+      "year": 1992,
+      "yearLabel": "1992",
+      "view": "Allen restudies it under the title “Reꜥwer’s Accident”.",
+      "cause": "rereading",
+      "why": "The title already shifts the matter from sacred power to mishap. The article was not read.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "hgb2s2",
+      "year": 2004,
+      "yearLabel": "2004",
+      "view": "Peust sets the two readings side by side in “Der Vorfall des Rawer”.",
+      "cause": "criticism",
+      "why": "Known only from the summary of a search result. The article was not read.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgorawer"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The words allow the first two readings, and nothing in the text demands the first. The third is not a rival but explains why the stela exists. A theory of dangerous kingship should not be built on this text alone.",
+    "unresolved": [
+     "Whether the sceptre struck the foot or the foot met the sceptre.",
+     "What “blow” means here.",
+     "Whether other texts of the Old Kingdom speak of harm from the king’s regalia."
+    ],
+    "steps": [
+     {
+      "id": "hgb2t0",
+      "text": "Read ORAEC 806 word by word."
+     },
+     {
+      "id": "hgb2t1",
+      "text": "Search the corpus for the verb ḫsf with parts of the body."
+     },
+     {
+      "id": "hgb2t2",
+      "text": "Collect other texts in which the king speaks to an official who is ill or hurt."
+     },
+     {
+      "id": "hgb2t3",
+      "text": "Read Hassan, Allen and Peust, and note what each adds to the words."
+     }
+    ],
+    "decisive": [
+     "A second text in which contact with the king’s things harms someone."
+    ],
+    "inaccessible": [
+     "Hassan, Excavations at Gîza 1929–1930 (1932).",
+     "Allen, Reꜥwer’s Accident, in the volume for J. Gwyn Griffiths (1992), pp. 14–20.",
+     "Peust, Der Vorfall des Rawer (2004): the server in Heidelberg asks for a check that only a person can pass."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "hgfeditors",
+    "projectId": "phgdemo",
+    "title": "Whose editions carry the corpus",
+    "question": "On whose publications do the texts rest?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Texts, all sites",
+      "Texts from Giza"
+     ],
+     "rows": [
+      {
+       "label": "Sethe",
+       "cells": [
+        "1,117",
+        "7"
+       ]
+      },
+      {
+       "label": "Kanawati",
+       "cells": [
+        "2,476",
+        "231"
+       ]
+      },
+      {
+       "label": "Selim Hassan",
+       "cells": [
+        "1,640",
+        "1,297"
+       ]
+      },
+      {
+       "label": "Junker",
+       "cells": [
+        "1,261",
+        "1,249"
+       ]
+      },
+      {
+       "label": "Allen",
+       "cells": [
+        "1,563",
+        "1"
+       ]
+      },
+      {
+       "label": "Posener-Kriéger",
+       "cells": [
+        "664",
+        "0"
+       ]
+      },
+      {
+       "label": "Edel",
+       "cells": [
+        "521",
+        "2"
+       ]
+      },
+      {
+       "label": "Reisner",
+       "cells": [
+        "18",
+        "2"
+       ]
+      },
+      {
+       "label": "Hawass",
+       "cells": [
+        "2",
+        "0"
+       ]
+      },
+      {
+       "label": "Fakhry",
+       "cells": [
+        "2",
+        "0"
+       ]
+      },
+      {
+       "label": "Abu-Bakr",
+       "cells": [
+        "0",
+        "0"
+       ]
+      },
+      {
+       "label": "Ahmed Kamal",
+       "cells": [
+        "0",
+        "0"
+       ]
+      },
+      {
+       "label": "All texts",
+       "cells": [
+        "13,026",
+        "3,369"
+       ]
+      },
+      {
+       "label": "Without any reference",
+       "cells": [
+        "138",
+        "1"
+       ]
+      }
+     ],
+     "method": "Texts whose bibliography in the corpus contains the name. One text can name several editors. A name shows that an edition is cited, not that the editor found the monument."
+    },
+    "reading": "Of 3,369 texts from Giza, 1,297 cite Selim Hassan and 1,249 cite Hermann Junker. No text cites both. Three quarters of what the corpus knows of Giza thus comes from two excavations, one Egyptian and one Austrian. Reisner is cited for two texts. Ahmed Kamal and Abu-Bakr are not cited at all.",
+    "limits": "A name in the bibliography shows whose book was used. It does not show who dug, copied or first saw the text. Workers and copyists have no place in such references.",
+    "known": "That the corpus depends on published editions is stated by its makers. The count was made for this project.",
+    "examples": [
+     {
+      "oraec": "806",
+      "note": "Rawer, after Hassan 1932."
+     },
+     {
+      "oraec": "174",
+      "note": "Debehen, after Hassan and earlier copies."
+     },
+     {
+      "oraec": "490",
+      "note": "Khuiwiwer, after Hassan 1944."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgodataset"
+     },
+     {
+      "sourceId": "hgorawer"
+     }
+    ],
+    "claimIds": [
+     "hgc12",
+     "hgc14"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgfdecades",
+    "projectId": "phgdemo",
+    "title": "When the texts were first published",
+    "question": "Which decades of research does the corpus reflect?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Texts, all sites",
+      "Texts from Giza"
+     ],
+     "rows": [
+      {
+       "label": "Before 1880",
+       "cells": [
+        "535",
+        "0"
+       ]
+      },
+      {
+       "label": "1880–1899",
+       "cells": [
+        "363",
+        "0"
+       ]
+      },
+      {
+       "label": "1900–1919",
+       "cells": [
+        "2,689",
+        "50"
+       ]
+      },
+      {
+       "label": "1920–1939",
+       "cells": [
+        "2,645",
+        "1,420"
+       ]
+      },
+      {
+       "label": "1940–1959",
+       "cells": [
+        "1,210",
+        "871"
+       ]
+      },
+      {
+       "label": "1960–1979",
+       "cells": [
+        "2,018",
+        "310"
+       ]
+      },
+      {
+       "label": "1980–1999",
+       "cells": [
+        "1,737",
+        "305"
+       ]
+      },
+      {
+       "label": "2000 and later",
+       "cells": [
+        "1,496",
+        "335"
+       ]
+      },
+      {
+       "label": "No year in the bibliography",
+       "cells": [
+        "333",
+        "78"
+       ]
+      }
+     ],
+     "method": "The earliest year named in the bibliography of each text. It stands for the first publication cited, which need not be the first ever."
+    },
+    "reading": "Two waves stand out: 1900 to 1919, with Sethe’s Pyramid Texts and collections of inscriptions, and 1920 to 1939, with the excavations at Giza. For Giza more than two thirds of the texts were first published between 1920 and 1959.",
+    "limits": "The earliest year named in the bibliography is not always the year of the first publication. Reprints and series can mislead the count.",
+    "known": "The waves agree with the known history of the great publications.",
+    "examples": [
+     {
+      "oraec": "349",
+      "note": "A stela in Leiden with a long bibliography."
+     },
+     {
+      "oraec": "806",
+      "note": "First published in 1932."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgodataset"
+     }
+    ],
+    "claimIds": [
+     "hgc04"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgfwedja",
+    "projectId": "phgdemo",
+    "title": "“Unharmed”: the king’s word to Rawer",
+    "question": "Is wḏꜣ a word of ritual or of everyday courtesy?",
+    "queries": [
+     {
+      "id": "hgfwedjaq0",
+      "label": "to be sound, unharmed (wḏꜣ)",
+      "all": [
+       [
+        "52090"
+       ]
+      ],
+      "counts": [
+       52,
+       0,
+       51,
+       4,
+       83,
+       13,
+       30,
+       8
+      ]
+     }
+    ],
+    "reading": "The verb is found in {q} texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.",
+    "limits": "The greeting is centuries later than Rawer. The corpus often gives “life, prosperity, health” as one entry of its own, so the count of the verb is too low.",
+    "known": "The meaning of the word is not in dispute.",
+    "examples": [
+     {
+      "oraec": "806",
+      "note": "The king to Rawer."
+     },
+     {
+      "oraec": "852",
+      "note": "Neferhotep’s letter: “in life, prosperity and health”."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorawer",
+      "passageId": "hggrawerincident"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgfencoders",
+    "projectId": "phgdemo",
+    "title": "Who entered the texts",
+    "question": "How many hands made the corpus?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Texts",
+      "Share of the corpus"
+     ],
+     "rows": [
+      {
+       "label": "Stefan Grunert",
+       "cells": [
+        "6,677",
+        "51.3%"
+       ]
+      },
+      {
+       "label": "Doris Topmann",
+       "cells": [
+        "1,818",
+        "14.0%"
+       ]
+      },
+      {
+       "label": "Adelheid Burkhardt",
+       "cells": [
+        "1,077",
+        "8.3%"
+       ]
+      },
+      {
+       "label": "Ingelore Hafemann",
+       "cells": [
+        "851",
+        "6.5%"
+       ]
+      },
+      {
+       "label": "Burkhard Backes",
+       "cells": [
+        "512",
+        "3.9%"
+       ]
+      },
+      {
+       "label": "Stephan Seidlmayer",
+       "cells": [
+        "503",
+        "3.9%"
+       ]
+      },
+      {
+       "label": "Gunnar Sperveslage",
+       "cells": [
+        "425",
+        "3.3%"
+       ]
+      },
+      {
+       "label": "Peter Dils",
+       "cells": [
+        "349",
+        "2.7%"
+       ]
+      },
+      {
+       "label": "All others",
+       "cells": [
+        "814",
+        "6.2%"
+       ]
+      }
+     ],
+     "method": "The name given in the corpus as author of the entry: transliteration, analysis and usually translation."
+    },
+    "reading": "One scholar, Stefan Grunert, is named for 6,677 texts, just over half. Four names cover four fifths. Decisions about word division, readings and translation are therefore consistent, and where they are debatable, they are debatable in thousands of places at once.",
+    "limits": "The name marks responsibility for the entry. Others checked and revised. By number of words the shares would differ, since many Old Kingdom texts are short.",
+    "known": "The corpus names its authors text by text. The sum was made for this project.",
+    "examples": [
+     {
+      "oraec": "806",
+      "note": "Entered by Stefan Grunert."
+     },
+     {
+      "oraec": "1091",
+      "note": "Entered by Marc Brose."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgodataset"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "hgy1",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "name",
+     "id": "hgnhassanp"
+    },
+    "to": {
+     "kind": "source",
+     "id": "hgorawer"
+    },
+    "label": "published",
+    "standing": "attested",
+    "argument": "The corpus cites his report of 1932 as the first edition.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorawer"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy2",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "name",
+     "id": "hgnhassanp"
+    },
+    "to": {
+     "kind": "source",
+     "id": "hgodataset"
+    },
+    "label": "carries a large part of",
+    "standing": "attested",
+    "argument": "His editions are cited for 1,640 texts, 1,297 of them from Giza.",
+    "against": "A citation is not a measure of influence.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgodataset"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy3",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "name",
+     "id": "hgnpetriep"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "hgkinvisible"
+    },
+    "label": "left out the names of",
+    "standing": "supported",
+    "argument": "He describes how to choose, train and pay workers over a whole chapter. The names in it, Ibrahim and Aly, stand for any worker.",
+    "against": "In another book he praises Ali Gabri by name.",
+    "refs": [
+     {
+      "publicationId": "hgpmethods",
+      "locator": "Chapter III, pp. 20–40"
+     },
+     {
+      "publicationId": "hgptenyears",
+      "locator": "p. 13"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy4",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "name",
+     "id": "hgnbreastedp"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "hgkcorpus"
+    },
+    "label": "set the aim later taken up by",
+    "standing": "inferred",
+    "argument": "He asked for all texts in reliable copies.",
+    "against": "The corpus rests on the Berlin dictionary, and no direct line from Breasted’s preface was looked for.",
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [
+     "hgc04"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy5",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "name",
+     "id": "hgnkamalp"
+    },
+    "to": {
+     "kind": "source",
+     "id": "hgodataset"
+    },
+    "label": "is missing from",
+    "standing": "attested",
+    "argument": "No bibliography in the corpus gives his name.",
+    "against": "His catalogues may be cited by title only, and the count looks for the name.",
+    "refs": [
+     {
+      "publicationId": "hgpegschools",
+      "locator": "abstract"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgodataset"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy6",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "source",
+     "id": "hgorawer"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "hgkevidence"
+    },
+    "label": "proves that touching the king was dangerous, a view about",
+    "standing": "disputed",
+    "argument": "The text has been used in this way.",
+    "against": "It names no danger.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorawer",
+      "passageId": "hggrawerincident"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "hgd1",
+    "projectId": "phgdemo",
+    "title": "Who is named?",
+    "question": "Which people of Egypt appear in four works of Egyptology?",
+    "units": [
+     {
+      "id": "hgd1uten",
+      "label": "Petrie 1892",
+      "note": "Ten Years’ Digging"
+     },
+     {
+      "id": "hgd1umethods",
+      "label": "Petrie 1904",
+      "note": "Methods and Aims"
+     },
+     {
+      "id": "hgd1uweigall",
+      "label": "Weigall 1911",
+      "note": "Treasury of Ancient Egypt"
+     },
+     {
+      "id": "hgd1ucorpus",
+      "label": "The corpus",
+      "note": "Digital"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "hgd1a0",
+      "label": "Workers"
+     },
+     {
+      "id": "hgd1a1",
+      "label": "Egyptian scholars"
+     },
+     {
+      "id": "hgd1a2",
+      "label": "Why someone is named"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "hgd1uten",
+      "aspectId": "hgd1a0",
+      "text": "One helper by name, Ali Gabri. Others as “my men”.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgptenyears",
+        "locator": "pp. 13, 50–51"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1umethods",
+      "aspectId": "hgd1a0",
+      "text": "A chapter on choosing and paying them. Ibrahim and Aly are names for anybody.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgpmethods",
+        "locator": "Chapter III, pp. 20–40"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1uweigall",
+      "aspectId": "hgd1a0",
+      "text": "“Modern Egyptians” as a key to the ancient ones.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgptreasury",
+        "locator": "pp. 28, 298–299"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1ucorpus",
+      "aspectId": "hgd1a0",
+      "text": "None.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgodataset"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1uten",
+      "aspectId": "hgd1a1",
+      "text": "None in the passages read.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgptenyears",
+        "locator": "pp. 13, 35, 50–51, 125"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1umethods",
+      "aspectId": "hgd1a1",
+      "text": "None in the chapter on labour.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgpmethods",
+        "locator": "pp. 20–27"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1uweigall",
+      "aspectId": "hgd1a1",
+      "text": "Egyptians are told to learn from their own history.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "hgptreasury",
+        "locator": "p. 21"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1ucorpus",
+      "aspectId": "hgd1a1",
+      "text": "Selim Hassan, as editor of 1,640 texts.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgodataset"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1uten",
+      "aspectId": "hgd1a2",
+      "text": "As a trusted man.",
+      "standing": "inferred",
+      "refs": [
+       {
+        "publicationId": "hgptenyears",
+        "locator": "p. 13"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1umethods",
+      "aspectId": "hgd1a2",
+      "text": "Nobody is: workers are a kind of labour.",
+      "standing": "inferred",
+      "refs": [
+       {
+        "publicationId": "hgpmethods",
+        "locator": "pp. 20–27"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1uweigall",
+      "aspectId": "hgd1a2",
+      "text": "Peoples, not persons, are the subject.",
+      "standing": "inferred",
+      "refs": [
+       {
+        "publicationId": "hgptreasury",
+        "locator": "pp. 28, 298–299"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "hgd1ucorpus",
+      "aspectId": "hgd1a2",
+      "text": "As author of an edition.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgodataset"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "reading": "A name enters the record through trust in 1892 and through print in the corpus. Whoever neither published nor stood close to an author remains unnamed.",
+    "limits": "Passages were read and not whole books. Prefaces and lists of thanks may have more names.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

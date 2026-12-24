@@ -30,6 +30,18 @@
      "text": "Can evidence from Deir el-Medina be used for daily life elsewhere?",
      "status": "open",
      "note": "Meskell calls it a contradiction to treat the site as an exception and as the rule."
+    },
+    {
+     "id": "dmh5",
+     "text": "Did the last scribes of the necropolis open old tombs on the orders of General Piankh?",
+     "status": "investigating",
+     "note": "Two letters of the reign of Ramesses XI are laid out in the first case."
+    },
+    {
+     "id": "dmh6",
+     "text": "Did women of the community manage grain in their own name?",
+     "status": "partial",
+     "note": "Letters of the late Twentieth Dynasty show Henuttawi and Hereret doing so. Both have temple titles."
     }
    ],
    "modules": [
@@ -146,6 +158,29 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "dmpwente",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Wente",
+      "given": "Edward F."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Late Ramesside Letters",
+    "year": 1967,
+    "edition": "Studies in Ancient Oriental Civilization 33",
+    "publisher": "University of Chicago Press",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters",
+    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "dmpeyre",
     "projectId": "pdmdemo",
     "authors": [
@@ -163,7 +198,7 @@
     "language": "English",
     "doi": "10.5287/ora-9gx7bvqxq",
     "url": "https://doi.org/10.5287/ora-9gx7bvqxq",
-    "notes": "Consulted for the source review of December 2026: pp. 21, 193–210, 244–246. Cited for particular points, not quoted.",
+    "notes": "Consulted for the source review of December 2026: pp. 21, 193–210, 229–231, 244–246. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -1718,8 +1753,8 @@
     "key": "demo-dm-1",
     "kind": "custom",
     "title": "Hunger in letters and grain in accounts",
-    "reasoning": "Neferhotep’s letter and the protest journal speak of hunger in the same reign. None of the works quoted here sets them beside the records of deliveries.",
-    "limitations": "The works are few, and several are known only by abstract. Studies of grain deliveries to the crew exist and were not consulted.",
+    "reasoning": "Neferhotep’s letter and the protest journal speak of need in the same reign. Eyre has set the arrears beside the protests. The letter to the vizier has a sum in it that can be compared with the ration of one man.",
+    "limitations": "The accounts of deliveries were not consulted directly. Janssen and others have worked on them.",
     "nextStep": "Collect the dated delivery accounts of the reign of Ramesses III, and mark the months for which a complaint survives.",
     "claimIds": [
      "dmc01",
@@ -1732,6 +1767,53 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "partly-studied",
+    "known": "Eyre 1980, pp. 193–210 and 244–246.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmu2",
+    "projectId": "pdmdemo",
+    "key": "demo-dm-2",
+    "kind": "custom",
+    "title": "Amounts announced and received in the late letters",
+    "reasoning": "Henuttawi’s letter names both amounts, the measure and the excuse. Others of the group name sacks as well.",
+    "limitations": "Few letters have all the figures. The project on mathematics recomputes hers.",
+    "nextStep": "List every letter of the reign of Ramesses XI with khar and note who measured, who carried and who received.",
+    "claimIds": [
+     "dmc01"
+    ],
+    "conceptIds": [
+     "dmkrations",
+     "dmkwriting"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "The letters are well edited. A comparison of the figures was not found in the works read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmu3",
+    "projectId": "pdmdemo",
+    "key": "demo-dm-3",
+    "kind": "custom",
+    "title": "That women of the community wrote or sent letters",
+    "reasoning": "The corpus shows at least ten letters with women as senders.",
+    "limitations": "The fact is not new.",
+    "nextStep": "Ask what they had authority over: grain, vessels, land, people.",
+    "claimIds": [
+     "dmc11"
+    ],
+    "conceptIds": [
+     "dmkhousehold"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "See the letters of Henuttawi and others in Wente 1967.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -1748,7 +1830,7 @@
     "id": "dmz2",
     "projectId": "pdmdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).\n- Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) [[claim:dmc11]].\n- Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him [[claim:dmc05]] (Baines and Frood 2011, pp. 1, 11–12).\n\n#### Widely accepted interpretation\n\n- The number eighteen in the strike papyrus counts days of the month and not days of hunger (Eyre 1980, pp. 193–194, 246). Erman had read it as eighteen days of starving.\n- The letter to the vizier To speaks of one and a half khar of grain, the usual monthly ration of barley (Eyre 1980, p. 203).\n- The letter resembles the model letters with which scribes learned to write to the vizier about grain (Eyre 1980, pp. 209, 244).\n\n#### Disputed\n\n- How much land the workmen farmed, and whether it was theirs [[claim:dmc06]] [[claim:dmc07]].\n- Whether the platforms in the front rooms were altars [[claim:dmc13]] or beds.\n- Whether “we are already dying” reports hunger or belongs to the style of a petition.\n- Whether a tattooed woman held a recognised part in healing and worship [[claim:dmc15]]. The tattoos are certain, the office is inferred.\n\n#### Without sufficient support\n\n- That the men went hungry because the wealth of the state had passed to the temples [[claim:dmc02]]. The papyri quoted here report late deliveries and do not name this cause.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).\n- Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) [[claim:dmc11]].\n- Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him [[claim:dmc05]] (Baines and Frood 2011, pp. 1, 11–12).\n- General Piankh ordered the crew to open a tomb “among the places of the ancestors” and to keep its seal (pBM EA 10375, verso 9–11; Wente 1967, p. 61).\n\n#### Widely accepted interpretation\n\n- The number eighteen in the strike papyrus counts days of the month and not days of hunger (Eyre 1980, pp. 193–194, 246). Erman had read it as eighteen days of starving.\n- The letter to the vizier To speaks of one and a half khar of grain, the usual monthly ration of barley (Eyre 1980, p. 203).\n- The letter resembles the model letters with which scribes learned to write to the vizier about grain (Eyre 1980, pp. 209, 244).\n\n#### Disputed\n\n- How much land the workmen farmed, and whether it was theirs [[claim:dmc06]] [[claim:dmc07]].\n- Whether the platforms in the front rooms were altars [[claim:dmc13]] or beds.\n- Whether “we are already dying” reports hunger or belongs to the style of a petition.\n- Whether a tattooed woman held a recognised part in healing and worship [[claim:dmc15]]. The tattoos are certain, the office is inferred.\n- Whether “we are dying” in the letter to the vizier To reports starvation. Eyre (1980, p. 209) calls it a model letter.\n\n#### Without sufficient support\n\n- That the men went hungry because the wealth of the state had passed to the temples [[claim:dmc02]]. The papyri quoted here report late deliveries and do not name this cause.\n- That this order proves a policy of paying for the war with the contents of the royal tombs. The letters give no reason and do not name the tomb.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2301,6 +2383,316 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmobutehamon",
+    "projectId": "pdmdemo",
+    "title": "Letter of Butehamon and the crew to General Piankh",
+    "aliases": [
+     "Late Ramesside Letter no. 28"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10375",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Western Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "20",
+    "reign": "Ramesses XI",
+    "dateLabel": "End of the Twentieth Dynasty",
+    "dateNotBefore": -1090,
+    "dateNotAfter": -1070,
+    "description": "The crew answers the orders of the general, who is in Nubia. They quote his orders one by one and say what they have done.",
+    "ids": {
+     "oraec": "oraec424",
+     "tla": "QBCSH4W6YBCIVGNRZOGAZHDPQU"
+    },
+    "events": [
+     {
+      "id": "dmebutehamonwente",
+      "kind": "reread",
+      "year": 1967,
+      "label": "Translated with notes by Wente",
+      "publicationId": "dmpwente",
+      "locator": "pp. 59–62",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "dmgbutehamontomb",
+      "label": "Verso 9–11, the commission",
+      "versions": [
+       {
+        "id": "dmvbutehamontombli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḫr ptr hꜣb=k r-ḏd wn wꜥ s,t m nꜣ s,t.pl ḥꜣ,wtj mtw=tn zꜣu̯ tꜣy=st ḫt j:jri̯.t ⟨=j⟩ j⸢y⸣ j.n=f pꜣy=n nb tw=n jri̯ sḥn.pl j:jri̯=n ḏi̯.t gmi̯=k sw wꜣḥ grg.tw pꜣ n,tj tw=n ⸢rḫ⸣ sw",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec424)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvbutehamontombla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Nun siehe, du hast geschrieben mit den Worten: 'Öffne einen Platz (=Grab) von den Stätten (=Gräbern) der Vorfahren und ihr sollt sein Siegel schützen, bis ich zurückomme' - so sprach er als unser Herr. Wir führen die Aufträge aus. Wir werden es dich finden lassen - ausgewählt und vorbereitet, (genaus) das, welches uns bekannt ist.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec424)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvbutehamontomben",
+        "kind": "translation",
+        "language": "English",
+        "text": "Now see, you have written, saying: “Open a place among the places of the ancestors and guard its seal until I come back,” so he said, our lord. We are carrying out the commissions. We will let you find it in place and prepared, that which we know.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmbutehamontomb0",
+        "text": "“Place” (s.t) is the usual word for a tomb in the documents of the crew. Wente translates “Uncover a tomb among the foremost tombs”.",
+        "kind": "interpretation",
+        "publicationId": "dmpwente",
+        "locator": "p. 61",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "dmxbutehamontomb0",
+        "kind": "translation",
+        "at": "s.t.pl ḥꜣ.wtj",
+        "question": "Which tombs are meant?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxbutehamontomb0o0",
+          "text": "Tombs of the ancestors",
+          "proposedBy": "Ingelore Hafemann, in the corpus",
+          "argument": "The adjective can mean “former, of earlier times”."
+         },
+         {
+          "id": "dmxbutehamontomb0o1",
+          "text": "The foremost tombs",
+          "proposedBy": "Wente (1967)",
+          "argument": "The adjective can mean “first in rank”.",
+          "publicationId": "dmpwente",
+          "locator": "p. 61"
+         }
+        ]
+       },
+       {
+        "id": "dmxbutehamontomb1",
+        "kind": "interpretation",
+        "at": "mtw=tn zꜣu̯ tꜣy=st ḫtm",
+        "question": "Why should a tomb be opened and then kept sealed?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxbutehamontomb1o0",
+          "text": "To take its valuables under control",
+          "proposedBy": "Considered here",
+          "argument": "The same general asks for gold and silver in another letter."
+         },
+         {
+          "id": "dmxbutehamontomb1o1",
+          "text": "To inspect or restore a burial, or to prepare a place for a new one",
+          "proposedBy": "Considered here",
+          "argument": "The crew’s ordinary duty was the care of tombs. The guarded seal suits an official act."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann), compared with the translation and notes of Wente (1967).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmopiankh",
+    "projectId": "pdmdemo",
+    "title": "Letter of General Piankh to the scribe Tjaroy",
+    "aliases": [
+     "Late Ramesside Letter no. 21"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBerlin 10487",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Western Thebes",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "20",
+    "reign": "Ramesses XI",
+    "dateLabel": "End of the Twentieth Dynasty",
+    "dateNotBefore": -1090,
+    "dateNotAfter": -1070,
+    "description": "The general orders two policemen to be questioned and, if a report is true, drowned at night in secret. He speaks with contempt of Pharaoh and asks for gold.",
+    "ids": {
+     "oraec": "oraec3366",
+     "tla": "P66LILDF5VH47KXWC4C3DYJ3CY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgpiankhpharaoh",
+      "label": "Recto 6 – verso 1",
+      "versions": [
+       {
+        "id": "dmvpiankhpharaohli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jr ⟨j:⟩jri̯.tw=w ꜥm ⟨r⟩-ḏd mꜣꜥ,t jw=tn ḏi̯.t sw ⟨m⟩ mstj 2 mtw=w ḫꜣꜥ ⟨=w⟩ ⟨m⟩ pꜣ mw m grḥ jw m-dj ꜥm r(m)ṯ nb n pꜣ tꜣ kt md(w),t jr pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) j:jri̯=f pḥ pꜣ tꜣ mj-jḫ zp-2 ḫr-jr pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ḥr,j njm m-rʾ-ꜥ ḫr m-dj pꜣ 3 ꜣbd n hrw j:jri̯=j ḏi̯.t wsḫ,t jw bw-pw=k ḏi̯.t jni̯.tw n=j wꜥ dbn nbw wꜥ dbn ḥḏ m-mj,tt",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3366)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvpiankhpharaohla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Wenn sie (=Nedjem und Pa-schu-uben) erkennen sollten, daß es die Wahrheit ist, dann sollt ihr sie (=die zwei Polzisten) ⟨in⟩ 2 Körbe stecken und ⟨sie⟩ ins Wasser werfen bei Nacht und verhindern, daß irgendein Mensch davon im Land erfährt. Eine andere Angelegenheit: Was den Pharao, l.h.g. angeht - wie soll er denn das Land errreichen? Und außerdem, der Pharao - wessen Oberster kann er noch sein? Und weiter: in den 3 Monaten auf den Tag (genau), obwohl ich eine Barke (fertig)gemacht hatte, hast du mir nicht einen Deben Gold oder einen Deben Silber geschickt.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3366)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvpiankhpharaohen",
+        "kind": "translation",
+        "language": "English",
+        "text": "If they find that it is true, you shall put them in two baskets and they shall be thrown into the water by night, and let nobody in the land know of it. Another matter: As for Pharaoh, life, prosperity, health, how will he reach this land? And of whom is Pharaoh, life, prosperity, health, still the superior? And further: for three full months, though I had a barge sent, you have not had one deben of gold or one deben of silver brought to me.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": [
+       {
+        "id": "dmxpiankhpharaoh0",
+        "kind": "translation",
+        "at": "pḥ pꜣ tꜣ",
+        "question": "Which land will Pharaoh not reach?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxpiankhpharaoh0o0",
+          "text": "Nubia, where the general is",
+          "proposedBy": "Wente (1967), after Gardiner",
+          "argument": "In another letter of the group “this land” is Nubia.",
+          "publicationId": "dmpwente",
+          "locator": "p. 54, note g"
+         },
+         {
+          "id": "dmxpiankhpharaoh0o1",
+          "text": "This earth: a slur on the king’s birth",
+          "proposedBy": "A rendering that Wente considered and gave up",
+          "publicationId": "dmpwente",
+          "locator": "p. 54, note g"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann), compared with Wente (1967).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmohereret",
+    "projectId": "pdmdemo",
+    "title": "Letter of Hereret about provisions for the workmen",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pTurin CGT 54101",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Western Thebes",
+    "holding": "Museo Egizio, Turin",
+    "dynasty": "20",
+    "reign": "Ramesses XI",
+    "dateLabel": "End of the Twentieth Dynasty",
+    "dateNotBefore": -1090,
+    "dateNotAfter": -1070,
+    "description": "The chief of the harem of Amun reproaches a troop commander for not having given the workmen their grain.",
+    "ids": {
+     "oraec": "oraec2244",
+     "tla": "QYVVNBW7IZDXJPXHASETYBAQFY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmghereretorder",
+      "label": "Lines 1–6",
+      "versions": [
+       {
+        "id": "dmvhereretorderli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "wr-ḫnr,t-n-⸢Jmn⸣-[Rꜥw-nswt]-⸢nṯr⸣,pl Ḥrr,t n ḥr,j-pḏ,t Pꜣ-sg [ḥnꜥ]-ḏd jḫ nꜣ r(m)ṯ.pl n pꜣ ḫr [ꜥꜣ] ⸢šps,j⸣ j:hꜣb=j n=k [ḥr] [=w] [r-ḏd] jmi̯ n=w dy.pl ḫr mtw=k tm ḏi̯.t n=w ꜥn [wnn] [tꜣy] [=j] [šꜥ,t] spr r [=k] jw [=k] ⸢p⸣tr nꜣ jt [j:hꜣb] [=j] [n] [=k] ḥr=w mtw=k ḏi̯.t n=w dy.pl j:m=w",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2244)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvhereretorderla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Die Große des Harims des Amun-Re, des Königs der Götter, (die) Hereret an den Truppenoberst Pa-seg. Folgendes: Was ist los mit den Arbeitern von der großen und erhabenen Königsnekropole, wegen denen ich zu dir geschickt habe mit den Worten: 'Gib ihnen Provisionen' und du hast ihnen nicht gegeben? Wenn mein Brief dich erreicht, dann sieh nach dem Getreide, über das ich dir geschrieben habe und gib ihnen Provisionen davon.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2244)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvhereretorderen",
+        "kind": "translation",
+        "language": "English",
+        "text": "The chief of the harem of Amun-Re, King of the Gods, Hereret, to the troop commander Paseg: What about the men of the great and noble necropolis about whom I sent to you, saying: “Give them provisions,” and you have not given to them? When my letter reaches you, look after the grain about which I wrote to you, and give them provisions from it.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmhereretorder0",
+        "text": "She commands an officer, and she uses the forms of a superior. Her title is religious.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -2625,6 +3017,1148 @@
     "sourceIds": [],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnbutehamonp",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Butehamon",
+    "transliteration": "Bw-tḥ-Jmn",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Scribe of the necropolis at the end of the Twentieth Dynasty, son of the scribe Dhutmose, called Tjaroy.",
+    "ids": {},
+    "sourceIds": [
+     "dmobutehamon"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnpiankhp",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Piankh",
+    "transliteration": "Pꜣy-ꜥnḫ",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "General, high priest of Amun and viceroy of Kush under Ramesses XI.",
+    "ids": {},
+    "sourceIds": [
+     "dmopiankh",
+     "dmobutehamon"
+    ],
+    "roles": [
+     {
+      "id": "dmrpiankhp0",
+      "periodLabel": "Late reign of Ramesses XI",
+      "start": -1090,
+      "end": -1070,
+      "role": "General, high priest of Amun and viceroy of Kush",
+      "basis": "textual",
+      "sourceId": "dmobutehamon",
+      "publicationId": "dmpwente",
+      "locator": "pp. 59–60",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnhereretp",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Hereret",
+    "transliteration": "Ḥrr.t",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Chief of the harem of Amun, who orders grain to be given to the crew.",
+    "ids": {},
+    "sourceIds": [
+     "dmohereret"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "dmb1",
+    "projectId": "pdmdemo",
+    "title": "Did the last scribes open tombs on orders?",
+    "question": "Piankh tells Butehamon to open “a place among the places of the ancestors”. Was the crew that had built the royal tombs now ordered to empty them?",
+    "background": "At the end of the Twentieth Dynasty the general Piankh was fighting in Nubia and short of silver and gold. The royal mummies were later found stripped and rewrapped. It is tempting to join these facts. The letters allow a careful reader to see how much of the chain they carry.",
+    "hypotheses": [
+     {
+      "id": "dmb1h0",
+      "label": "Yes: tombs were opened to pay for the war",
+      "summary": "The general needed gold, and the crew knew where it was.",
+      "heldBy": "A widely repeated reading. It could not be read in a specialist work here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "dmb1h1",
+      "label": "One tomb was opened, for a purpose not stated",
+      "summary": "The order concerns a single place, whose seal is to be kept.",
+      "heldBy": "Close to the wording; Wente adds no explanation",
+      "refs": [
+       {
+        "publicationId": "dmpwente",
+        "locator": "p. 61"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "dmb1h2",
+      "label": "It was ordinary work",
+      "summary": "The crew inspected, moved and prepared burials as part of its duty.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "dmb1e0",
+      "text": "The order: “Open a place among the places of the ancestors and guard its seal until I come back.”",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpwente",
+        "locator": "p. 61"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "dmobutehamon",
+        "passageId": "dmgbutehamontomb"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "favours",
+       "dmb1h1": "favours",
+       "dmb1h2": "favours"
+      },
+      "why": "It proves that an old tomb was to be opened on orders. It gives no reason.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e1",
+      "text": "In another letter the general complains that no gold and no silver have been sent for three months.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmopiankh",
+        "passageId": "dmgpiankhpharaoh"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "favours",
+       "dmb1h1": "compatible",
+       "dmb1h2": "compatible"
+      },
+      "why": "He expected precious metal from the scribe of the necropolis. The letter does not say where it should come from.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e2",
+      "text": "He orders two policemen to be drowned in secret if what they said is true.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmopiankh",
+        "passageId": "dmgpiankhpharaoh"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "favours",
+       "dmb1h1": "compatible",
+       "dmb1h2": "against"
+      },
+      "why": "There was something to hide. What they had said is not told.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e3",
+      "text": "He asks of whom Pharaoh is still the superior.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmopiankh",
+        "passageId": "dmgpiankhpharaoh"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "favours",
+       "dmb1h1": "compatible"
+      },
+      "why": "The king’s authority over his ancestors’ tombs no longer protected them.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e4",
+      "text": "The crew says that it needs an inspector who knows the place, and that it “does not know where to put its feet”.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpwente",
+        "locator": "p. 61"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "dmobutehamon"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "compatible",
+       "dmb1h1": "compatible",
+       "dmb1h2": "against"
+      },
+      "why": "They were looking for a tomb whose place was not generally known. For ordinary work they would hardly need this.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e5",
+      "text": "The seal is to be guarded until the general returns.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmobutehamon",
+        "passageId": "dmgbutehamontomb"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "against",
+       "dmb1h1": "favours",
+       "dmb1h2": "compatible"
+      },
+      "why": "Robbery needs no seal. An official seizure might.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e6",
+      "text": "The crew’s work did not last into a third reign after the “Renaissance” era.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc16"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "compatible",
+       "dmb1h2": "compatible"
+      },
+      "why": "The letters come from the last years of the institution.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "dmb1s0",
+      "year": 1939,
+      "yearLabel": "1939–1967",
+      "view": "Černý publishes the letters, and Wente translates them.",
+      "cause": "new-evidence",
+      "why": "The orders can now be read in their sequence.",
+      "refs": [
+       {
+        "publicationId": "dmpwente",
+        "locator": "pp. 53–54, 59–62"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "dmb1s1",
+      "year": 1984,
+      "yearLabel": "1984",
+      "view": "Reeves connects the clearing of the royal tombs with the needs of the state at this time.",
+      "cause": "framing",
+      "why": "Graffiti, dockets on mummies and letters are read together. Known here from references only; the thesis was not accessible.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmobutehamon"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The letter proves an official order to open one old tomb. That this belonged to a policy of paying for the war with the grave goods of the kings is an inference. It joins three things that the letters leave separate: the opening, the demand for gold and the later state of the mummies.",
+    "unresolved": [
+     "Whether the tomb was royal.",
+     "What the crew found “prepared”.",
+     "What the two policemen had said."
+    ],
+    "steps": [
+     {
+      "id": "dmb1t0",
+      "text": "Read the two letters in full in the corpus: ORAEC 424 and 3366."
+     },
+     {
+      "id": "dmb1t1",
+      "text": "Mark which sentences quote the general and which are the crew’s own."
+     },
+     {
+      "id": "dmb1t2",
+      "text": "Look for other requests for metal in the same group of letters."
+     },
+     {
+      "id": "dmb1t3",
+      "text": "Compare the dates with the dockets on the royal mummies."
+     }
+    ],
+    "decisive": [
+     "A letter or account that names a tomb and the metal taken from it."
+    ],
+    "inaccessible": [
+     "Reeves, Studies in the Archaeology of the Valley of the Kings, thesis, Durham 1984: the server of the university was not reachable.",
+     "Jansen-Winkeln’s article on the plundering of the royal tombs (1995) was not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmb2",
+    "projectId": "pdmdemo",
+    "title": "Did the workmen starve?",
+    "question": "Letters and the protest journal speak of hunger and death. Is this a report, or the language in which a demand was made?",
+    "background": "The gap between complaint and account runs through this project. The words can now be compared with what is known about amounts and delays.",
+    "hypotheses": [
+     {
+      "id": "dmb2h0",
+      "label": "They starved",
+      "summary": "The words mean what they say.",
+      "heldBy": "Breasted, for the late Twentieth Dynasty",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc02"
+      ]
+     },
+     {
+      "id": "dmb2h1",
+      "label": "They pressed a claim",
+      "summary": "Delay was normal, and strong words were the means to end it.",
+      "heldBy": "Close to Erman",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc01",
+       "dmc03"
+      ]
+     },
+     {
+      "id": "dmb2h2",
+      "label": "Both, at different times",
+      "summary": "A formula under Ramesses III, a fact under Ramesses XI.",
+      "heldBy": "Follows from Eyre’s evidence",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "pp. 229–231, 246"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "dmb2e0",
+      "text": "Neferhotep writes “we are dying” and names a shortage of one and a half khar of grain.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "pp. 203, 209"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoletterto",
+        "passageId": "dmglettertosupplies"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb2h0": "against",
+       "dmb2h1": "favours",
+       "dmb2h2": "compatible"
+      },
+      "why": "One and a half khar is the monthly barley of one man. The emmer, the larger part of the ration, is not mentioned as missing.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb2e1",
+      "text": "Eyre calls the letter a “model” letter.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 209"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb2h0": "against",
+       "dmb2h1": "favours",
+       "dmb2h2": "compatible"
+      },
+      "why": "If so, its words were meant to be imitated.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb2e2",
+      "text": "On the day of the first recorded walk-out the men said: “We are hungry, since 18 days have dawned this month.”",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 246"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "dmostrike"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb2h0": "compatible",
+       "dmb2h1": "favours",
+       "dmb2h2": "compatible"
+      },
+      "why": "They count the days of delay. Hunger is the ground of a claim.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb2e3",
+      "text": "In the records of the tomb robberies a woman says that she sat starving under the sycamores.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "pp. 229–231"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb2h0": "favours",
+       "dmb2h1": "against",
+       "dmb2h2": "favours"
+      },
+      "why": "She speaks in court of what happened to her, and others there speak of “the year of the hyenas, when one starved”. Eyre takes this as real shortage.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb2e4",
+      "text": "Hereret complains to an officer that the workmen’s provisions were not given out, although the grain was there.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmohereret",
+        "passageId": "dmghereretorder"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb2h0": "compatible",
+       "dmb2h1": "favours",
+       "dmb2h2": "favours"
+      },
+      "why": "The problem was distribution. Even at the end of the dynasty grain could be found by asking.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb2e5",
+      "text": "The word for hunger is rare in letters and common in praise and teaching.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "dmfhunger"
+      ],
+      "ratings": {
+       "dmb2h0": "compatible",
+       "dmb2h1": "favours",
+       "dmb2h2": "compatible"
+      },
+      "why": "Everyone knew that the good ruler lets nobody go hungry. To say “we are hungry” reminded officials of that.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "dmb2s0",
+      "year": 1885,
+      "yearLabel": "1885",
+      "view": "Erman describes late payment as normal and the protests as lively.",
+      "cause": "framing",
+      "why": "He writes a picture of daily life.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc01",
+       "dmc03"
+      ]
+     },
+     {
+      "id": "dmb2s1",
+      "year": 1905,
+      "yearLabel": "1905",
+      "view": "Breasted explains hunger by the wealth of the temples.",
+      "cause": "framing",
+      "why": "He writes the history of a decline.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc02"
+      ]
+     },
+     {
+      "id": "dmb2s2",
+      "year": 1980,
+      "yearLabel": "1980",
+      "view": "Eyre reckons the arrears from the accounts and separates periods.",
+      "cause": "new-method",
+      "why": "Rations are added up month by month.",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "pp. 193–210, 229–231, 244–246"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The third answer fits best. Under Ramesses III the men speak of hunger while they count days and sacks. Under Ramesses IX to XI witnesses speak of starvation outside any claim for pay. One word covers both, so each text has to be read by its situation.",
+    "unresolved": [
+     "How much food the families had beside the rations.",
+     "Whether the letter to the vizier To was ever sent."
+    ],
+    "steps": [
+     {
+      "id": "dmb2t0",
+      "text": "Read the letter to To and mark amounts and phrases."
+     },
+     {
+      "id": "dmb2t1",
+      "text": "Compare the monthly rations: 4 khar of emmer and 1½ of barley for a workman."
+     },
+     {
+      "id": "dmb2t2",
+      "text": "Collect delivery records for the months before a complaint."
+     },
+     {
+      "id": "dmb2t3",
+      "text": "Search the corpus for “dying” as well as “hungry”."
+     }
+    ],
+    "decisive": [
+     "A dated delivery account for the month of Neferhotep’s letter."
+    ],
+    "inaccessible": [
+     "Janssen’s Commodity Prices from the Ramessid Period (1975) and his studies of the grain accounts were not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "dmfhunger",
+    "projectId": "pdmdemo",
+    "title": "Hunger in letters and in literature",
+    "question": "Where do Egyptian writers speak of hunger, and do they mean it?",
+    "queries": [
+     {
+      "id": "dmfhungerq0",
+      "label": "to be hungry; hunger (ḥqr)",
+      "all": [
+       [
+        "110540",
+        "110560"
+       ]
+      ],
+      "counts": [
+       19,
+       0,
+       10,
+       1,
+       23,
+       2,
+       3,
+       1
+      ]
+     },
+     {
+      "id": "dmfhungerq1",
+      "label": "famine, want (jsp)",
+      "all": [
+       [
+        "31480"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       3,
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": "dmfhungerq2",
+      "label": "to let go hungry (sḥqr)",
+      "all": [
+       [
+        "141100"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       3,
+       1,
+       1,
+       0
+      ]
+     }
+    ],
+    "reading": "The words are found most often in hymns, teachings and the Book of the Dead, where the good king or the good man lets nobody go hungry. Only four letters of the New Kingdom use them. In one, a maid is dying of hunger in the reign of Ramesses II. In two, Dhutmose asks that grain be brought or soldiers be fed so that people do not go hungry. In the fourth a singer writes that she is “hungry to see you”.",
+    "limits": "Neferhotep’s letter to the vizier To does not use the word at all: he says “we are dying”. A search for hunger therefore misses it. The protest journal and the records of the tomb robberies are not in the corpus.",
+    "known": "Eyre collects the words for hunger from the records of the crew and argues that ḥqr often means starvation.",
+    "examples": [
+     {
+      "oraec": "796",
+      "note": "Reign of Ramesses II: a maid “dying of hunger”."
+     },
+     {
+      "oraec": "411",
+      "note": "Dhutmose: “let them not flee and let them not go hungry”."
+     },
+     {
+      "oraec": "471",
+      "note": "Dhutmose asks for grain so that people do not go hungry."
+     },
+     {
+      "oraec": "532",
+      "note": "A singer is “hungry to see you”."
+     },
+     {
+      "oraec": "852",
+      "note": "Neferhotep: “we are dying”, without the word hunger."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "pp. 229–231"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoletterto",
+      "passageId": "dmglettertosupplies"
+     }
+    ],
+    "claimIds": [
+     "dmc01",
+     "dmc02"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmfwomen",
+    "projectId": "pdmdemo",
+    "title": "Women as senders of letters",
+    "question": "Do women appear as senders, and what do they write about?",
+    "queries": [
+     {
+      "id": "dmfwomenq0",
+      "label": "sack of grain (khar)",
+      "all": [
+       [
+        "122580"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       7,
+       3,
+       26,
+       2,
+       0,
+       0
+      ]
+     }
+    ],
+    "reading": "The corpus has 414 letters, 239 of them from the New Kingdom. At least ten letters of all periods name a woman as sender, and more are addressed to one. Three of the senders, Henuttawi, Hereret and Shedemdua, deal with goods and rations for the necropolis.",
+    "limits": "Whether a woman wrote with her own hand or dictated cannot be seen in a transcription. The letters were counted by their titles in the corpus.",
+    "known": "Letters by women of this group have been studied, for example in the discussion of literacy. That literature was not read.",
+    "examples": [
+     {
+      "oraec": "261",
+      "note": "Henuttawi, about 162½ sacks of emmer."
+     },
+     {
+      "oraec": "2244",
+      "note": "Hereret, to a troop commander."
+     },
+     {
+      "oraec": "1531",
+      "note": "Hereret again, on the same matter."
+     },
+     {
+      "oraec": "959",
+      "note": "Henut-netjeru, from one woman to another."
+     },
+     {
+      "oraec": "2459",
+      "note": "Shedemdua (the name is not certain), about vessels."
+     },
+     {
+      "oraec": "1683",
+      "note": "Irer, to her superior, Twelfth Dynasty."
+     },
+     {
+      "oraec": "1782",
+      "note": "Satnebsekhtu, to her mother, Eleventh Dynasty."
+     },
+     {
+      "oraec": "1872",
+      "note": "A woman of the court, to Sety II."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohereret",
+      "passageId": "dmghereretorder"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "dmy1",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "name",
+     "id": "dmnpiankhp"
+    },
+    "to": {
+     "kind": "name",
+     "id": "dmnbutehamonp"
+    },
+    "label": "ordered the opening of a tomb through",
+    "standing": "attested",
+    "argument": "The crew quotes the order word for word.",
+    "against": "Only one tomb is spoken of, and no purpose is given.",
+    "refs": [
+     {
+      "publicationId": "dmpwente",
+      "locator": "p. 61"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmobutehamon",
+      "passageId": "dmgbutehamontomb"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy2",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "name",
+     "id": "dmnpiankhp"
+    },
+    "to": {
+     "kind": "name",
+     "id": "dmnplaceoftruth"
+    },
+    "label": "paid for his war with the treasure of",
+    "standing": "hypothetical",
+    "argument": "He asks for gold and silver and has a tomb opened.",
+    "against": "No letter connects the two.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmopiankh",
+      "passageId": "dmgpiankhpharaoh"
+     },
+     {
+      "sourceId": "dmobutehamon",
+      "passageId": "dmgbutehamontomb"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy3",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "name",
+     "id": "dmnhereretp"
+    },
+    "to": {
+     "kind": "name",
+     "id": "dmnvillage"
+    },
+    "label": "secured rations for",
+    "standing": "supported",
+    "argument": "She orders an officer to give grain to the men of the necropolis.",
+    "against": "The letter speaks of the men of the necropolis. It does not say where they lived at that time.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohereret",
+      "passageId": "dmghereretorder"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy4",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "source",
+     "id": "dmoletterto"
+    },
+    "to": {
+     "kind": "source",
+     "id": "dmostrike"
+    },
+    "label": "uses the language of hunger known from",
+    "standing": "supported",
+    "argument": "Both tell officials that people cannot live without what is owed to them.",
+    "against": "The letter says “dying”, the journal “hungry”.",
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "pp. 209, 246"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoletterto",
+      "passageId": "dmglettertosupplies"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy5",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "name",
+     "id": "dmnbutehamonp"
+    },
+    "to": {
+     "kind": "name",
+     "id": "dmnplaceoftruth"
+    },
+    "label": "belonged to the last generation of",
+    "standing": "supported",
+    "argument": "He signs with the two foremen for the whole crew.",
+    "refs": [
+     {
+      "publicationId": "dmpwente",
+      "locator": "pp. 59–60"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmobutehamon"
+     }
+    ],
+    "claimIds": [
+     "dmc16"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy6",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "source",
+     "id": "dmowill"
+    },
+    "to": {
+     "kind": "source",
+     "id": "dmohereret"
+    },
+    "label": "shows a woman acting as in",
+    "standing": "inferred",
+    "argument": "Both women dispose of goods in their own name.",
+    "against": "Naunakhte disposes of her property, Hereret of public grain by virtue of her office.",
+    "refs": [
+     {
+      "publicationId": "dmptheodorides",
+      "locator": "p. 41"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohereret",
+      "passageId": "dmghereretorder"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "dmd1",
+    "projectId": "pdmdemo",
+    "title": "Three complaints about grain",
+    "question": "What do people say when grain is missing, and to whom?",
+    "units": [
+     {
+      "id": "dmd1uto",
+      "label": "Neferhotep to the vizier",
+      "note": "Ramesses III"
+     },
+     {
+      "id": "dmd1ustrike",
+      "label": "The protest",
+      "note": "Ramesses III, year 29"
+     },
+     {
+      "id": "dmd1uhen",
+      "label": "Hereret to an officer",
+      "note": "Ramesses XI"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "dmd1a0",
+      "label": "Who speaks"
+     },
+     {
+      "id": "dmd1a1",
+      "label": "What is said to be missing"
+     },
+     {
+      "id": "dmd1a2",
+      "label": "Words for need"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "dmd1uto",
+      "aspectId": "dmd1a0",
+      "text": "A scribe, politely.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoletterto",
+        "passageId": "dmglettertosupplies"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1ustrike",
+      "aspectId": "dmd1a0",
+      "text": "The crew together.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 246"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1uhen",
+      "aspectId": "dmd1a0",
+      "text": "A superior, with a reproach.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmohereret",
+        "passageId": "dmghereretorder"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1uto",
+      "aspectId": "dmd1a1",
+      "text": "Goods from treasury, granary and storehouse; 1½ khar taken.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoletterto",
+        "passageId": "dmglettertosupplies"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1ustrike",
+      "aspectId": "dmd1a1",
+      "text": "The month’s rations, after 18 days.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 246"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1uhen",
+      "aspectId": "dmd1a1",
+      "text": "Provisions already ordered.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmohereret",
+        "passageId": "dmghereretorder"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1uto",
+      "aspectId": "dmd1a2",
+      "text": "“We are dying.”",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoletterto",
+        "passageId": "dmglettertosupplies"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1ustrike",
+      "aspectId": "dmd1a2",
+      "text": "“We are hungry.”",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 246"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "dmd1uhen",
+      "aspectId": "dmd1a2",
+      "text": "None.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmohereret",
+        "passageId": "dmghereretorder"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "reading": "The strongest words are used by those with the least power to command. Hereret, who can give an order, needs no word for hunger.",
+    "limits": "Three texts. The protest journal is known here through Eyre.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

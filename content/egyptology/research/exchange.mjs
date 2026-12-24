@@ -1,0 +1,160 @@
+// Research part of the project on exchange: what "wretched" says, where Punt was, and Egyptians in the service of Kush.
+export default {
+  questions: [
+    ['Does “wretched Kush” express contempt, or is it a formula for any enemy?', 'investigating', 'The corpus allows a count. See the first case.'],
+    ['On which side of the Red Sea was Punt?', 'investigating', 'See the second case. The animal remains point to Africa.'],
+    ['Did Egyptians serve the ruler of Kush?', 'partial', 'Sepedher of Buhen says so on his stela. How many did, is open.'],
+  ],
+  concepts: {
+    wretched: {
+      name: '“Wretched” (ẖzj)', note: 'The word that kings add to the names of enemies. It also means weak, cowardly or bad.',
+      terms: [
+        { key: 'coward', term: 'ẖs.t', lang: 'Egyptian', tradition: 'Royal stela', period: [-1870, -1820, 'Sesostris III'], means: 'Cowardice: what a man shows when he gives way.', context: 'Semna stela, line 10: “To attack is bravery, to retreat is ẖs.t.” It describes conduct and applies to Egyptians too.', on: ['semna/coward'] },
+        { key: 'epithet', term: 'Kꜣš ẖs.t', lang: 'Egyptian', tradition: 'Royal and official inscriptions', period: [-1920, -1070, 'Middle and New Kingdom'], means: '“Wretched Kush”: an enemy who is to be beaten.', context: 'It is found where a campaign is told or a list of the conquered is given.', on: ['amenybh/kush'] },
+        { key: 'modern', term: 'vile, wretched', lang: 'English', tradition: 'Modern translations', period: [1905, 2020, 'Twentieth century onwards'], means: 'Morally low.', context: 'The usual renderings sound like a judgement of character. The corpus has “vile” in English and “elend” in German.', on: ['amenybh/kush'] },
+      ],
+      compare: [['coward', 'epithet', 'partial', 'The same root. In the first case it names a way of acting, in the second it is attached to a land.'], ['epithet', 'modern', 'partial', 'The translation keeps the insult and loses the link with weakness and retreat.']],
+    },
+  },
+  sources: {
+    semna: { passages: [{ key: 'coward', label: 'Lines 10–11', or: [1091, 16, 17], has: 'ẖs,t pw ḥmi̯ ḫti̯', en: 'To attack is bravery, to retreat is cowardice. A true coward is he who is driven back from his border.', com: [['textual', 'The noun ẖs.t belongs to the word used in “wretched Kush”. Three lines later the king calls the Nubians “wretches” with another word, ḥwrw.']] }] },
+    kamosestela: { passages: [{ key: 'asiatic', label: 'Lines 3–4 and 11', or: [126, 8, 17], has: 'ꜥꜣm ẖs', en: 'I landed at Per-djed-qen with a glad heart and let Apophis see a miserable moment, the chief of Retjenu, weak of arms, who planned many brave deeds in his heart that did not come to pass for him. […] O witless one, wretched Asiatic!', com: [['textual', 'Here ẖs stands with “arms”: weak of arms. The insult has a bodily sense.'], ['textual', 'The ruler of Kush is named in the same text, as the addressee of the captured letter, without the word.']] }] },
+    amenybh: {
+      title: 'Biography of Amenemhat, called Ameny, on the war in Kush', cat: 'tomb', siglum: 'Beni Hasan, tomb 2', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Tomb biography', findspot: 'Beni Hasan', dynasty: '12', reign: 'Sesostris I', date: [-1915, -1911, 'Year 43 of Sesostris I'],
+      about: 'A governor tells how he followed the king to Kush and later brought gold.', from: 'Transliteration and English translation from the corpus.',
+      passages: [{ key: 'kush', label: 'Lines 9–13', or: [695, 7, 8, 9], has: 'Kꜣš ẖs.t', corpusLanguage: 'English', com: [['textual', 'War and gold stand side by side. The epithet stands in the sentence about the war.']] }],
+    },
+    sepedher: {
+      title: 'Stela of Sepedher from Buhen', cat: 'stela', siglum: 'Philadelphia E 10984', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Private stela', findspot: 'Buhen', holding: 'Penn Museum, Philadelphia', dynasty: '15–17', date: [-1650, -1550, 'Second Intermediate Period'],
+      about: 'An Egyptian commander at the Second Cataract built a temple of Horus and pleased the ruler of Kush.', from: 'Transliteration and German translation from the corpus (Peter Dils).',
+      passages: [{ key: 'ruler', label: 'Lines 7–8', or: [2534, 3, 4, 5], has: 'ḥqꜣ n(,j) Kš', en: 'I am a strong commander of Buhen. No commander did what I did. I built the temple of Horus, lord of Buhen, to the satisfaction of the ruler of Kush.', com: [['interpretation', 'He writes in Egyptian, prays to Egyptian gods and to the deified Sesostris III, who had conquered this land, and names a Kushite as his lord.']] }],
+    },
+    haankhef: {
+      title: 'Stela of Haankhef from Edfu', cat: 'stela', siglum: 'Cairo JE 52456', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Private stela', findspot: 'Tell Edfu', holding: 'Egyptian Museum, Cairo', dynasty: '15–17', date: [-1650, -1550, 'Second Intermediate Period'],
+      about: 'A fighter came back from the south of Kush with his family and gold after six years.', from: 'Transliteration and German translation from the corpus (Alexander Schütze).',
+      passages: [{ key: 'return', label: 'Lines 6–8 and 11', or: [1482, 3, 4, 11], has: 'rsj Kšj', en: 'I released wife, children and household (?) from the south of Kush in thirteen days. I brought away 26 (deben of) gold. […] I was paid for six years.',
+        cruxes: [{ kind: 'reading', at: 's{ḫ}f〈ḫ〉=j', q: 'Did he “release” his family?', certainty: 'uncertain', options: [{ text: 'He released or brought them away', by: 'Alexander Schütze, in the corpus', why: 'The verb is restored by changing the order of two signs.' }, { text: 'The verb is uncertain and only the journey is sure', by: 'Considered here', why: 'The stela has several faults of writing, and the object is marked as doubtful too.' }] }],
+        com: [['interpretation', 'The text does not say in whose service he was paid. That he served Kush is an inference from the place and the gold.']] }],
+    },
+    harkhuf: {
+      title: 'Letter of Pepi II to Harkhuf', cat: 'tomb', siglum: 'Qubbet el-Hawa, tomb A 8', language: 'Old Egyptian', script: 'Hieroglyphic', genre: 'Royal letter, copied on a tomb', findspot: 'Aswan, Qubbet el-Hawa', dynasty: '6', reign: 'Pepi II, year of the second count', date: [-2280, -2200, 'Early reign of Pepi II'],
+      about: 'The boy king is delighted that Harkhuf brings a dancing dwarf. He compares him with one from Punt.', from: 'Transliteration and German translation from the corpus (Ingelore Hafemann).',
+      passages: [{ key: 'punt', label: 'Columns 6–9', or: [345, 5, 6], has: 'm Pwn,t', en: 'You said in this letter of yours that you have brought a dwarf of the god’s dances from the land of the horizon-dwellers, the like of the dwarf whom the god’s treasurer Bawerdjed brought from Punt in the time of Isesi. You said to my majesty that never had his like been brought by any other who had travelled to Yam before.', com: [['interpretation', 'Two dwarfs, two routes: one by ship from Punt, one by land over Yam. The king sees them as alike and does not say that the places were near each other.']] }],
+    },
+    setipunt: {
+      title: 'Speech of Amun to Sety I at Karnak', cat: 'temple', siglum: 'Karnak, gate, east wing', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Triumphal scene', findspot: 'Karnak', dynasty: '19', reign: 'Sety I', date: [-1294, -1279, 'Sety I'],
+      about: 'The god turns to the four quarters of the world and gives the king the lands there.', from: 'Transliteration and German translation from the corpus (Ingelore Hafemann).',
+      passages: [{ key: 'east', label: 'Line 10', or: [394, 7, 8], has: 'ꜥnt,w špss', en: 'I turn my face to the east and work a wonder for you, for everything is bound for you together in your fist. I gather all the foreign lands of Punt, their tribute of gum, precious myrrh and all sweet plants of the god’s land.', com: [['textual', '“I turn my face to the east” and “Punt” are largely restored.']] }],
+    },
+  },
+  findings: {
+    wretched: {
+      title: 'Which lands are called wretched', question: 'Is the word tied to Kush, to all foreigners, or to enemies in war?', table: 'wretched',
+      queries: [['wretched, weak (ẖz)', ['ẖz#400267']], ['Kush', ['Kꜣš#163680']], ['Punt', ['Pwn.t#59790']], ['Byblos', ['Kbnj#163970']]],
+      reading: 'Six of the 43 texts with Kush call it wretched. Asiatics, Retjenu, Naharina and Kadesh are called so as well. Punt, Byblos and Wawat never are in this corpus. The word is most often attached to “the chief” or “the enemy” of Hatti, in the texts about the battle of Kadesh. It marks an opponent in war. Lands with which Egypt traded do not get it, and neither does Wawat, which Egypt held.',
+      limits: 'The corpus has few royal inscriptions of the Eighteenth Dynasty, in which the word is frequent. The names are few, and a count of zero in ten texts for Byblos proves little. The table looks two words after the name.',
+      known: 'That the word is a set epithet is common knowledge among Egyptologists. The contrast with Punt and Byblos was counted for this project. An article of 2025 on the word could not be read and may already have it.',
+      examples: [['3039', 'Sarenput of Elephantine: the king goes “to overthrow vile Kush”.'], ['695', 'Ameny, on the same wars.'], ['1974', 'Canal inscription of Sesostris III at Sehel.'], ['123', 'Quban stela of Ramesses II.'], ['126', 'Kamose, against Apophis.'], ['287', 'Naharina, on a scene of Ramesses II.']],
+      on: ['amenybh/kush', 'kamosestela/asiatic', 'semna/coward'],
+    },
+    punt: {
+      title: 'What the texts say of Punt', question: 'Do Egyptian texts tell where Punt was?', queries: [['Punt', ['Pwn.t#59790']], ['God’s land (tꜣ-nṯr)', ['tꜣ-nṯr#169180']]],
+      reading: 'Thirty texts of the corpus name Punt. About twelve speak of its scent or its myrrh: in love songs, in prayers and in the embalming ritual. Only a few give any hint of the place. Sety I has it in the east. In a list of his it stands after Arzawa among names of the north. In the tale of the shipwrecked sailor its ruler is a snake on an island.',
+      limits: 'The great reports of voyages to Punt, those of Hatshepsut at Deir el-Bahari and of the officials at the Red Sea, are not in the corpus. The counts are of texts that remember Punt, not of texts that went there.',
+      known: 'The debate rests on the voyages, the pictures and the animals. A count of the literary uses was not found in the works read.',
+      examples: [['345', 'Harkhuf: a dwarf from Punt under King Isesi.'], ['115', 'The snake: “I am the ruler of Punt, and the myrrh is mine.”'], ['394', 'Sety I: Punt in the speech to the east.'], ['92', 'List of Sety I: Shasu, Arzawa, Punt.'], ['22', 'Nauri: myrrh of Punt measured in heaps.'], ['300', 'Love song: birds of Punt and their scent.'], ['10', 'Embalming ritual: resin that came from Punt.']],
+      on: ['harkhuf/punt', 'setipunt/east'], claims: ['c18', 'c19', 'c20'],
+    },
+  },
+  cases: [
+    {
+      title: 'What does “wretched Kush” tell us?', question: 'Kings speak of “wretched Kush”. Is that what Egyptians thought of Nubians?',
+      background: 'The phrase is quoted in many modern books as proof of contempt. The corpus shows in which texts it stands, who else gets the word, and how Egyptians who lived beside Kush spoke.',
+      answers: [
+        ['Contempt', 'Egyptians looked down on Nubians, and the word says so.', 'The reading suggested by the usual translations'],
+        ['A formula of war', 'Any opponent of the king is “wretched”, that is, weak and bound to lose.', 'Supported by the count in this project', { find: ['wretched'], on: ['semna/coward'] }],
+        ['Royal ideology beside practice', 'Kings used the word. Others served, traded and married across the border.', 'Close to the recent archaeology of Nubia', { claims: ['c10', 'c11', 'c13'] }],
+      ],
+      evidence: [
+        { t: 'The word is attached to Asiatics, Retjenu, Naharina, Kadesh and Hatti as well as Kush.', r: '-++', why: 'It does not single out Nubians.', find: ['wretched'] },
+        { t: 'Punt, Byblos and Wawat are never called so in the corpus.', r: '-++', why: 'Foreignness alone did not earn the word. The numbers are small.', find: ['wretched'] },
+        { t: 'In the Semna stela the same root names cowardice, also that of an Egyptian who gives up the border.', r: '=+=', why: 'The word describes failure in war.', on: ['semna/coward'] },
+        { t: 'The same stela says of Nubians: “They are not people to respect. They are wretches with broken hearts.”', r: '+-=', why: 'Here contempt is spelled out, with another word. The king does generalise about a people.', on: ['semna/nubians'] },
+        { t: 'Sepedher built a temple “to the satisfaction of the ruler of Kush”.', r: '-=+', why: 'An Egyptian officer was proud to say on his monument that he had served him.', on: ['sepedher/ruler'] },
+        { t: 'Kamose insults Apophis as a “wretched Asiatic” and names the ruler of Kush without the word.', r: '-+=', why: 'In that speech the opponent before the walls gets the word. Kush was a danger too, but was not the target.', on: ['kamosestela/asiatic', 'kamosestela/letter'] },
+        { t: 'Cooking pots and burials in Nubian towns show mutual influence.', kind: 'archaeological', r: '-=+', why: 'Daily life did not follow the royal phrase.', claims: ['c10', 'c11'] },
+      ],
+      history: [
+        [1905, '1905', 'Breasted calls the peoples of the south barbarians in his own voice.', 'framing', 'He takes over the point of view of the royal texts.', { refs: [['history', 'pp. 186, 251']] }],
+        [2003, 'From about 2000', 'Excavators compare town, cemetery and kitchen instead of inscriptions.', 'new-evidence', 'Askut, Tombos and Amara West give evidence that no king composed.', { claims: ['c10', 'c11'] }],
+        [2021, '2010s–2020s', 'Kush is described as a power of its own.', 'new-evidence', 'Kerma and Dokki Gel, and the finds of weapons, change the balance.', { claims: ['c09', 'c12', 'c17'] }],
+      ],
+      assessment: 'The word belongs to war. It tells that the king expected to win. It is poor evidence for what Egyptians at large thought of Nubians. The Semna stela does express contempt, but in a full sentence and not by the epithet. The third answer takes in the most evidence.',
+      unresolved: ['Whether listeners still felt the insult in a fixed phrase.', 'Whether Nubians in Egyptian service read or heard such texts.', 'Why Wawat is spared: because it was held, or by chance.'],
+      steps: ['Open the finding and read the six texts with “wretched Kush”.', 'Note for each who speaks and whether a war is being told.', 'Search for the texts with Kush that lack the word and compare their genres.', 'Add the royal inscriptions of the Eighteenth Dynasty from another edition.'],
+      decisive: ['A count over all royal and private texts, Eighteenth Dynasty included.', 'The word used of a trading partner in peace.'],
+      inaccessible: ['An article of 2025 on the word, on the journal server apcz.umk.pl, was found in a search and could not be opened.'],
+    },
+    {
+      title: 'Where was Punt?', question: 'Egyptians sailed to Punt for more than a thousand years, and no text says how to get there. Which evidence can place it?',
+      background: 'Dominy and colleagues list the proposals: the Somali coast, the coast of Eritrea and Sudan, the inland of Ethiopia and the Arabian side. Each proposal rests on another kind of evidence.',
+      answers: [
+        ['African coast of the southern Red Sea', 'Eritrea, eastern Sudan and northern Ethiopia.', 'Kitchen and most scholars today', { claims: ['c18', 'c19', 'c20'] }],
+        ['The Somali coast', 'Further out, along the Gulf of Aden.', 'Mariette and Breasted', { refs: [['history', 'p. 127']] }],
+        ['Arabia, or both shores', 'The name covered lands on both sides of the sea.', 'Meeks and Tallet, as reported by Dominy and colleagues', { refs: [['dominy', 'Discussion']] }],
+      ],
+      evidence: [
+        { t: 'Isotopes of two mummified baboons point to a region of Eritrea, Ethiopia and Somalia.', kind: 'scientific', r: '++-', why: 'It places the animals in Africa. The region is wide, and the authors call the result provisional.', claims: ['c19'] },
+        { t: 'The mitochondrial genome of a later baboon belongs with animals of Eritrea and eastern Sudan.', kind: 'scientific', r: '+-=', why: 'It narrows the place and concerns one animal of the Late Period.', claims: ['c20'] },
+        { t: 'A dwarf from Punt and one brought over Yam are “alike” in Harkhuf’s letter.', r: '+==', why: 'It suits a land that could be reached both through Nubia and by sea. The likeness is of the dwarfs and not of the places.', on: ['harkhuf/punt'] },
+        { t: 'Sety I has Punt in the east.', r: '===', why: 'Every shore of the Red Sea lies east of the Nile.', on: ['setipunt/east'] },
+        { t: 'A list of the same king has Punt after Arzawa in a row of northern names.', r: '-=+', why: 'If the row were ordered by place, Punt would not be African. But Arzawa lies in Anatolia, and the row mixes distant names. The labels “north” and “south” are those of modern editors.', find: ['punt'] },
+        { t: 'The snake of the tale rules Punt from an island that will vanish.', r: '..=', why: 'It is a story. It shows that Punt was thought of as far across the sea.', find: ['punt'] },
+      ],
+      history: [
+        [1875, '1875', 'Mariette places Punt on the Somali coast.', 'framing', 'He starts from the incense. Known through Dominy and colleagues.', { refs: [['dominy', 'Discussion']] }],
+        [1905, '1905', 'Breasted takes the Somali coast for granted.', 'framing', '“Punt, as the Egyptian called the Somali coast.”', { refs: [['history', 'p. 127']] }],
+        [1968, '1968–1971', 'Herzog and Kitchen move Punt to the Sudan, Ethiopia and Eritrea.', 'rereading', 'They compare animals, plants and houses in the reliefs with the region. Known through Dominy and colleagues.', { refs: [['dominy', 'Discussion']] }],
+        [2003, '2003–2013', 'Meeks and Tallet argue for the Arabian side.', 'criticism', 'They question the African evidence and use texts from the Red Sea. Known through Dominy and colleagues.', { refs: [['dominy', 'Discussion']] }],
+        [2020, '2020–2023', 'Isotopes and genomes of baboons are measured.', 'new-method', 'The animals themselves can now be placed.', { claims: ['c19', 'c20'] }],
+      ],
+      assessment: 'The first answer is the best supported. The new measurements exclude Arabia as the home of the African animals only as far as it is assumed that they were caught where they were traded. Texts of the corpus do not decide the matter: they knew Punt as a scent more than as a place.',
+      unresolved: ['Whether the name always meant the same land.', 'Whether the baboons came from the port or from far inland.', 'How the texts from the harbours of the Red Sea should be read: they were not available here.'],
+      steps: ['Read all texts with Punt in the corpus and sort them: place, goods, scent.', 'Mark in each argument which step leads from a thing to a place.', 'Compare the ranges given by isotopes and by genomes on a map.'],
+      decisive: ['An Egyptian object or inscription found in place on one of the coasts and naming Punt.', 'Measurements on Old and Middle Kingdom animals or resins.'],
+      inaccessible: ['Meeks 2003, Tallet 2013, Kitchen 1971 and Herzog 1968 are known here only through Dominy and colleagues.'],
+    },
+  ],
+  connections: [
+    ['source:sepedher', 'served', 'name:rulerkush', 'attested', 'He says that he built the temple to the ruler’s satisfaction.', { on: ['sepedher/ruler'] }],
+    ['source:haankhef', 'served', 'name:rulerkush', 'inferred', 'He was in the south of Kush for years, was paid and brought gold.', { against: 'He names no lord. He may have fought for Egypt or been a prisoner.', on: ['haankhef/return'] }],
+    ['name:kush', 'was called wretched because it was an enemy, as was', 'name:avaris', 'supported', 'The word follows the names of opponents in war, Nubian and Asiatic alike.', { against: 'Kamose gives the word to the king of Avaris and not to the town.', on: ['kamosestela/asiatic', 'amenybh/kush'] }],
+    ['name:puntland', 'could be reached overland through', 'name:kush', 'hypothetical', 'Dwarfs came by both routes, and the king compares them.', { against: 'The letter does not say that the lands touched.', on: ['harkhuf/punt'] }],
+    ['name:puntland', 'lay on the African coast of', 'source:harkhuf', 'supported', 'The dwarf from Punt in this letter suits an African land, as do the baboons.', { against: 'Dwarfs, like baboons, may have been traded over long distances.', on: ['harkhuf/punt'], claims: ['c19', 'c20'] }],
+    ['name:senwosret3', 'was worshipped as a god under Kushite rule at Buhen by', 'source:sepedher', 'attested', 'The stela invokes Khakaure, justified, among the gods of Wawat.', { on: ['sepedher'] }],
+  ],
+  comparisons: [
+    {
+      title: 'Four voices on Kush', question: 'How does the speaker’s place change what is said about Kush?',
+      units: [['semna', 'Sesostris III', 'Border stela, year 16'], ['ameny', 'Ameny', 'Governor in Middle Egypt'], ['kamose', 'Kamose', 'King at Thebes'], ['sepedher', 'Sepedher', 'Commander at Buhen']],
+      rows: [
+        ['Word for Kush or its people', { semna: ['“Wretches with broken hearts.”', 'attested', { on: ['semna/nubians'] }], ameny: ['“Vile Kush.”', 'attested', { on: ['amenybh/kush'] }], kamose: ['“The ruler of Kush”, without an insult.', 'attested', { on: ['kamosestela/letter'] }], sepedher: ['“The ruler of Kush”, as his lord.', 'attested', { on: ['sepedher/ruler'] }] }],
+        ['What he wants from Kush', { semna: ['A border that holds.', 'attested', { on: ['semna/coward'] }], ameny: ['Victory, then gold.', 'attested', { on: ['amenybh/kush'] }], kamose: ['That it does not join Avaris.', 'supported', { on: ['kamosestela/letter'] }], sepedher: ['Favour.', 'inferred', { on: ['sepedher/ruler'] }] }],
+        ['Distance', { semna: ['He speaks at the frontier to his successors.', 'attested', { on: ['semna/coward'] }], ameny: ['He looks back from Middle Egypt.', 'attested', { on: ['amenybh/kush'] }], kamose: ['He speaks at Thebes of both neighbours.', 'inferred', { on: ['kamosestela/letter'] }], sepedher: ['He lives there.', 'attested', { on: ['sepedher/ruler'] }] }],
+      ],
+      reading: 'The insult comes from those who march to Kush. The man who lives under its ruler uses a title.',
+      limits: 'The four texts are spread over three centuries, and power changed hands meanwhile. No Kushite speaks for himself.',
+    },
+  ],
+  gaps: [
+    { title: 'Neighbours heard only through Egypt', why: 'In this project the Nubians, the Hyksos king and the prince of Byblos all speak in Egyptian texts. Only Tushratta writes for himself, and he is read here in a summary.', limits: 'This is a gap in the project. The Amarna letters have been fully edited and translated since.', next: 'Enter the letters of Tushratta from a modern edition and compare his words about gifts with the Egyptian texts.', claims: ['c07', 'c13', 'c14'], concepts: ['diplomacy'], state: 'well-established', known: 'Editions and translations of the Amarna letters exist.' },
+    { title: 'Lands that are never called wretched', why: 'In the corpus the word falls on opponents in war and spares Punt, Byblos and Wawat. If this holds in a full count, the word can show whom Egypt counted as an enemy in a given reign.', limits: 'The royal texts of the Eighteenth Dynasty are mostly missing from the corpus. A recent article on the word was not accessible.', next: 'Repeat the count in the full Thesaurus Linguae Aegyptiae, by reign and by genre.', claims: ['c13'], concepts: ['wretched'], state: 'promising', known: 'The epithet itself is well known. A count against trading partners was not found in the works read.' },
+    { title: 'Egyptians in the service of the ruler of Kush', why: 'Sepedher and Haankhef stand for people whose loyalty did not follow the border.', limits: 'The stelae of Buhen are published and have been studied. That literature was not read.', next: 'Collect the stelae of Buhen from this period, and note who is named as lord.', claims: ['c09', 'c10'], concepts: ['kushite', 'egyptianisation'], state: 'partly-studied', known: 'The stelae are cited in all modern accounts of Kush in this period.' },
+  ],
+  certainty: {
+    established: ['An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).'],
+    accepted: ['Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).'],
+    disputed: ['Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).'],
+    unsupported: ['That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.'],
+  },
+};

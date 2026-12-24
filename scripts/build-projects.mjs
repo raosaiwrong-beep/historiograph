@@ -25,6 +25,9 @@ const vite = await createServer({ server: { middlewareMode: true }, appType: 'cu
 const { joinPages, matchQuotation, pageAt } = await vite.ssrLoadModule('/src/analysis/quoteMatch.ts');
 const { mapCrossref } = await vite.ssrLoadModule('/src/importers/registries.ts');
 const vocab = await vite.ssrLoadModule('/src/domain/vocab.ts');
+const corpus = await (await vite.ssrLoadModule('/src/egyptology/corpus.ts')).loadCorpus();
+const { textsWith, countByPeriod } = await vite.ssrLoadModule('/src/egyptology/corpus.ts');
+const TABLES = JSON.parse(readFileSync(new URL('../content/egyptology/corpus-tables.json', import.meta.url), 'utf8'));
 const { readOraec, ORAEC_URL } = await vite.ssrLoadModule('/src/importers/oraec.ts');
 
 function cached(name, url) {
@@ -60,6 +63,9 @@ function locate(where, key, quote, at) {
   if (!at && (!p.label || !p.sure)) { bad(where, `page number in ${key} is not certain (reads “${p.label}”); name the section with "at"`); return null; }
   return { label: at ?? p.label, printed: !at, order: i, text: p.text, start: m.start, end: m.end, context: true };
 }
+
+/** What the review of the first project files settled, and what the research part adds. */
+const levelsOf = (spec) => Object.fromEntries(LEVELS.map(([k]) => [k, [...CERTAINTY[spec.key][k], ...(spec.certainty?.[k] ?? [])]]));
 
 function build(spec, code) {
   const id = (kind, k) => `${code}${kind}${String(k).toLowerCase().replace(/[^a-z0-9]/g, '')}`;
@@ -109,7 +115,7 @@ function build(spec, code) {
         if (!g.has || !read('transliteration').includes(g.has)) bad(W(`passage ${s}/${g.key}`), `the corpus sentence does not contain “${g.has}”: ${read('transliteration')}`);
         signs = run(list.map((x) => x.signs)) || undefined;
         const v = list[0].versions[0];
-        for (const [kind, language] of [['transliteration', 'Egyptian'], ['translation', 'German']]) if (read(kind)) versions.push({ id: id('v', `${s}${g.key}${kind.slice(5, 7)}`), kind, language, text: read(kind), credit: v.credit, licence: v.licence, origin: 'demo' });
+        for (const [kind, language] of [['transliteration', 'Egyptian'], ['translation', g.corpusLanguage ?? 'German']]) if (read(kind)) versions.push({ id: id('v', `${s}${g.key}${kind.slice(5, 7)}`), kind, language, text: read(kind), credit: v.credit, licence: v.licence, origin: 'demo' });
       }
     }
     if (g.en) versions.push({ id: id('v', `${s}${g.key}en`), kind: 'translation', language: 'English', text: g.en, credit: 'Rendering of the German translation into English, made for this demonstration. Not a published translation', licence: versions[0]?.licence, origin: 'demo' });
@@ -155,9 +161,55 @@ function build(spec, code) {
     const f = relQuotes[i];
     return { id: id('t', i + 1), ...base, from: claimRef(from, 'relation'), to: claimRef(to, 'relation'), type, basis: doc ? 'documented' : 'inferred', rationale, ...(doc && { evidenceQuote: doc.q, evidencePublicationId: pub(doc.src, 'relation'), evidenceLocator: f ? (f.printed ? `p. ${f.label}` : f.label) : undefined }), ...(prompted && { promptedBy: eventRef(prompted, `relation ${from}→${to}`) }), origin: 'demo', createdAt: AT };
   });
-  const gaps = (spec.gaps ?? []).map((g, i) => ({ id: id('u', i + 1), ...base, key: `demo-${code}-${i + 1}`, kind: 'custom', title: g.title, reasoning: g.why, limitations: g.limits, nextStep: g.next, claimIds: (g.claims ?? []).map((c) => claimRef(c, 'gap')), conceptIds: (g.concepts ?? []).map((c) => id('k', need('concepts', c, 'gap', 'concept'))), publicationIds: [], status: 'pursuing', origin: 'demo', createdAt: AT }));
-  const levels = CERTAINTY[spec.key];
-  if (!levels) bad(code, "has no entry in certainty.mjs");
+  const gaps = (spec.gaps ?? []).map((g, i) => ({ id: id('u', i + 1), ...base, key: `demo-${code}-${i + 1}`, kind: 'custom', title: g.title, reasoning: g.why, limitations: g.limits, nextStep: g.next, claimIds: (g.claims ?? []).map((c) => claimRef(c, 'gap')), conceptIds: (g.concepts ?? []).map((c) => id('k', need('concepts', c, 'gap', 'concept'))), publicationIds: [], status: 'pursuing', origin: 'demo', state: g.state, known: g.known, createdAt: AT }));
+  for (const g of spec.gaps ?? []) if (!g.state || !g.known) bad(W(`gap “${g.title}”`), 'must say how far it has been studied, and what is known');
+
+  // ---- Research cases, corpus findings, graded connections, comparisons ----
+  /** Where a statement can be checked: { refs: [[key, place, note]], on: [source/passage], claims, find }. */
+  const grounds = (x, where) => ({
+    refs: (x.refs ?? []).map(([key, locator, note]) => { if (key && !locator) bad(W(where), `${key} is cited without a place`); return { publicationId: pub(key, where), locator, note }; }),
+    sourceRefs: refs(x.on, where), claimIds: (x.claims ?? []).map((c) => claimRef(c, where)),
+  });
+  const grounded = (g, where) => { if (!g.refs.length && !g.sourceRefs.length && !g.claimIds.length && !g.findingIds?.length) bad(W(where), 'has no grounds that can be looked up'); return g; };
+  /** Words are written form#number, so that a wrong number is noticed. */
+  const lemma = (x, where) => { const [form, number] = x.split('#'), l = corpus.byLemma.get(number); if (!l) bad(W(where), `no word ${x} in the corpus`); else if (l.form !== form) bad(W(where), `lemma ${number} is ${l.form}, not ${form}`); return number; };
+  const findings = Object.entries(spec.findings ?? {}).map(([k, f]) => {
+    const where = `finding ${k}`;
+    const queries = (f.queries ?? []).map(([label, all, note], i) => { const groups = all.map((g) => [g].flat().map((x) => lemma(x, where))); return { id: id('f', `${k}q${i}`), label, all: groups, counts: countByPeriod(corpus, textsWith(corpus, groups)), note }; });
+    if (f.table && !TABLES[f.table]) bad(W(where), `no table ${f.table}`);
+    for (const [n] of f.examples ?? []) if (!corpus.texts.some((t) => t.oraec === String(n))) bad(W(where), `no text ${n} in the corpus`);
+    // Counts named in the prose are written {query.period} or {query} and filled in from the index.
+    const fill = (t) => t?.replace(/\{(\d+)(?:\.(\d+))?\}/g, (_, q, p) => { const c = queries[q]?.counts; if (!c) { bad(W(where), `no search ${q}`); return '?'; } return String(p === undefined ? c.reduce((a, b) => a + b, 0) : c[p]); });
+    return { id: id('f', k), ...base, title: f.title, question: f.question, queries, table: TABLES[f.table], reading: fill(f.reading), limits: fill(f.limits), known: f.known, examples: (f.examples ?? []).map(([n, note]) => ({ oraec: String(n), note })), ...grounds(f, where), origin: 'demo', ...stamps };
+  });
+  const findingRef = (k, where) => { if (!spec.findings?.[k]) bad(W(where), `unknown finding ${k}`); return id('f', k); };
+  const SIGNS = { '+': 'favours', '=': 'compatible', '-': 'against', '.': 'silent' };
+  const cases = (spec.cases ?? []).map((c, n) => {
+    const k = `${n + 1}`, where = `case ${k}`, hyp = (i) => id('b', `${k}h${i}`);
+    return {
+      id: id('b', k), ...base, title: c.title, question: c.question, background: c.background,
+      hypotheses: c.answers.map(([label, summary, heldBy, x = {}], i) => ({ id: hyp(i), label, summary, heldBy, ...grounds(x, `${where}, answer ${i + 1}`) })),
+      evidence: c.evidence.map((e, i) => {
+        const at = `${where}, evidence ${i + 1}`;
+        if (e.r.length !== c.answers.length || [...e.r].some((x) => !SIGNS[x])) bad(W(at), `ratings “${e.r}” do not fit ${c.answers.length} answers`);
+        return { id: id('b', `${k}e${i}`), text: e.t, kind: e.kind ?? 'textual', ...grounded({ ...grounds(e, at), findingIds: (e.find ?? []).map((f) => findingRef(f, at)) }, at), ratings: Object.fromEntries([...e.r].flatMap((x, j) => (x === '.' ? [] : [[hyp(j), SIGNS[x]]]))), why: e.why, origin: 'demo' };
+      }),
+      history: (c.history ?? []).map(([year, yearLabel, view, cause, why, x = {}], i) => ({ id: id('b', `${k}s${i}`), year, yearLabel, view, cause, why, ...grounded(grounds(x, `${where}, step ${i + 1}`), `${where}, step ${i + 1} of its history`) })),
+      assessment: c.assessment, unresolved: c.unresolved ?? [], steps: (c.steps ?? []).map((text, i) => ({ id: id('b', `${k}t${i}`), text })), decisive: c.decisive ?? [], inaccessible: c.inaccessible ?? [], origin: 'demo', ...stamps,
+    };
+  });
+  const END = { name: ['names', 'n'], source: ['sources', 'o'], concept: ['concepts', 'k'] };
+  const endpoint = (x, where) => { const [kind, k] = x.split(':'); if (kind === 'claim') return { kind, id: claimRef(k, where) }; if (!END[kind]) { bad(W(where), `unknown end ${x}`); return { kind, id: '' }; } return { kind, id: id(END[kind][1], need(END[kind][0], k, where, kind)) }; };
+  const connections = (spec.connections ?? []).map(([from, label, to, standing, argument, x = {}], i) => ({ id: id('y', i + 1), ...base, from: endpoint(from, `connection ${i + 1}`), to: endpoint(to, `connection ${i + 1}`), label, standing, argument, against: x.against, periodLabel: x.period, ...grounded(grounds(x, `connection ${i + 1}`), `connection ${i + 1} (${from} ${label} ${to})`), origin: 'demo', ...stamps }));
+  const tables = (spec.comparisons ?? []).map((t, n) => {
+    const k = `${n + 1}`, where = `comparison ${k}`;
+    return {
+      id: id('d', k), ...base, title: t.title, question: t.question, units: t.units.map(([u, label, note]) => ({ id: id('d', `${k}u${u}`), label, note })), aspects: t.rows.map(([label], i) => ({ id: id('d', `${k}a${i}`), label })),
+      cells: t.rows.flatMap(([label, cells], i) => Object.entries(cells).map(([u, [text, standing, x = {}]]) => { if (!t.units.some((y) => y[0] === u)) bad(W(where), `unknown column ${u}`); const at = `${where}, ${label}, ${u}`, g = grounds(x, at); return { unitId: id('d', `${k}u${u}`), aspectId: id('d', `${k}a${i}`), text, standing, ...(standing ? grounded(g, at) : g) }; })),
+      reading: t.reading, limits: t.limits, origin: 'demo', ...stamps,
+    };
+  });
+  const levels = levelsOf(spec);
   const firmness = { title: 'How firm is the ground?', body: `Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n${LEVELS.map(([k, label]) => `#### ${label}\n\n${levels[k].map((x) => `- ${x}`).join('\n')}`).join('\n\n')}` };
   const notes = [...(spec.notes ?? []), firmness].map((n, i) => ({ id: id('z', i + 1), ...base, title: n.title, body: n.body.replace(/\[@(\w+)\]/g, (_, c) => `[[claim:${claimRef(c, "note")}]]`), ...stamps }));
 
@@ -221,24 +273,29 @@ function build(spec, code) {
     for (const g of x.passages) { for (const v of g.versions) known('VERSION_KINDS', v.kind, `passage ${g.id}`); for (const c of g.commentary) known('EVIDENCE_KINDS', c.kind, `passage ${g.id}`); for (const c of g.cruxes) { known('CRUX_KINDS', c.kind, `passage ${g.id}`); known('CERTAINTIES', c.certainty, `passage ${g.id}`); } }
   }
 
+  for (const x of connections) known('STANDINGS', x.standing, `connection ${x.id}`);
+  for (const x of tables) for (const c of x.cells) if (c.standing) known('STANDINGS', c.standing, `comparison ${x.id}`);
+  for (const x of cases) { for (const e of x.evidence) known('EVIDENCE_KINDS', e.kind, `case ${x.id}`); for (const h of x.history) known('SHIFT_CAUSES', h.cause, `case ${x.id}`); }
+  for (const x of gaps) known('GAP_STATES', x.state, `gap ${x.id}`);
+
   // A study is cited for a point, so the place must be named.
   const cited = new Set(publications.filter((p) => p.notes?.startsWith(CONSULTED)).map((p) => p.id));
   const placeless = (x) => { if (Array.isArray(x)) x.forEach(placeless); else if (x && typeof x === 'object') { if (cited.has(x.publicationId) && !x.locator) bad(W(x.id), 'cites a study without a page'); Object.values(x).forEach(placeless); } };
-  placeless([claims, concepts, ancientSources, names]);
+  placeless([claims, concepts, ancientSources, names, cases, findings, connections, tables]);
 
   // Everything that has an id must have its own.
   const seen = new Set();
   const walk = (x) => { if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') { if (typeof x.id === 'string') { if (seen.has(x.id)) bad(code, `id ${x.id} is used twice`); seen.add(x.id); } Object.values(x).forEach(walk); } };
   const data = {
     project: { id: P, title: spec.title, question: spec.question, description: spec.description, discipline: spec.discipline, questions: spec.questions.map((q, i) => ({ id: id('h', i + 1), text: q[0], status: q[1], note: q[2] })), modules: ['egyptology'], ...(spec.chronologies && { chronologies: spec.chronologies }), isDemo: true, ...stamps },
-    publications, sources, annotations: [], claims, relations, concepts, controversies, gaps, notes, ancientSources, names,
+    publications, sources, annotations: [], claims, relations, concepts, controversies, gaps, notes, ancientSources, names, cases, findings, connections, tables,
   };
-  walk({ ...data, sources });
+  walk({ ...data, sources, connections: connections.map(({ from, to, ...x }) => x) });
   const yearOf = (c) => publications.find((p) => p.id === claims.find((x) => x.id === c)?.publicationId)?.year ?? 9999;
   for (const r of relations) if (r.type !== 'influences' && yearOf(r.from) < yearOf(r.to)) bad(W(`relation ${r.from}→${r.to}`), 'an earlier work cannot respond to a later one');
   for (const s of spec.claims) if (s.by === '') bad(W(s.id), 'empty attribution');
   const loose = claims.filter((c) => !relations.some((r) => r.from === c.id || r.to === c.id));
-  console.log(`${spec.title}\n  ${claims.length} claims, ${publications.length} publications (${publications.filter((p) => p.recordSource === 'crossref').length} modern), ${relations.length} relations (${relations.filter((r) => r.basis === 'documented').length} documented), ${ancientSources.length} sources with ${ancientSources.reduce((n, s) => n + s.passages.length, 0)} passages, ${names.length} names, ${concepts.length} concepts${loose.length ? `; unconnected: ${loose.map((c) => c.id).join(' ')}` : ''}`);
+  console.log(`${spec.title}\n  ${claims.length} claims, ${publications.length} publications (${publications.filter((p) => p.recordSource === 'crossref').length} modern), ${relations.length} relations (${relations.filter((r) => r.basis === 'documented').length} documented), ${ancientSources.length} sources with ${ancientSources.reduce((n, s) => n + s.passages.length, 0)} passages, ${names.length} names, ${concepts.length} concepts, ${cases.length} cases, ${findings.length} corpus findings, ${connections.length} connections, ${tables.length} comparisons${loose.length ? `; unconnected: ${loose.map((c) => c.id).join(' ')}` : ''}`);
   return JSON.parse(JSON.stringify({ data, texts }));
 }
 
@@ -308,14 +365,33 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 ${built.map(([s, { data }]) => {
     const pubs = new Map(data.publications.map((p) => [p.id, p]));
     const cite = (_, c) => { const x = data.claims.find((y) => y.id === `demo${s.code}c${c}`) ?? data.claims[Number(c) - 1], p = pubs.get(x.publicationId), a = p.authors.length ? p.authors : p.editors ?? []; return `(${a.length ? `${a[0].family}${a.length > 1 ? ' and others' : ''} ` : ''}${p.yearLabel ?? p.year ?? ''}${x.page ? `, p. ${x.page}` : x.locator ? `, ${x.locator.replace(/^Abstract/, 'abstract')}` : ''})`; };
-    return `## ${s.title}\n\n${LEVELS.map(([k, label]) => `**${label}**\n\n${CERTAINTY[s.key][k].map((x) => `- ${x.replace(/\[@c(\d+)\]/g, cite)}`).join('\n')}`).join('\n\n')}`;
+    return `## ${s.title}\n\n${LEVELS.map(([k, label]) => `**${label}**\n\n${levelsOf(s)[k].map((x) => `- ${x.replace(/\[@c(\d+)\]/g, cite)}`).join('\n')}`).join('\n\n')}`;
   }).join('\n\n')}
 `;
 }
 
+/** The research part of a project is kept in content/egyptology/research and laid over the first one. */
+function extend(spec, more) {
+  const all = { ...spec };
+  for (const [part, x] of Object.entries(more)) {
+    if (Array.isArray(x)) { all[part] = part === 'gaps' ? x : [...(spec[part] ?? []), ...x]; continue; }
+    if (typeof x !== 'object') { all[part] = x; continue; }
+    all[part] = { ...spec[part] };
+    // A record that exists already gains passages, terms, roles and links; nothing in it is replaced.
+    for (const [k, y] of Object.entries(x)) {
+      const old = spec[part]?.[k];
+      if (!old) { all[part][k] = y; continue; }
+      const merged = { ...old };
+      for (const [field, v] of Object.entries(y)) { if (!Array.isArray(v)) problems.push(`${spec.code} ${part} ${k}: “${field}” would replace what is there`); else merged[field] = [...(old[field] ?? []), ...v]; }
+      all[part][k] = merged;
+    }
+  }
+  return all;
+}
+
 const folder = new URL('../content/egyptology/', import.meta.url);
 const specs = [];
-for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && !['library.mjs', 'certainty.mjs'].includes(n)).sort()) { const m = await import(new URL(f, folder)); if (!wanted.length || wanted.includes(m.default.key)) specs.push(m.default); }
+for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && !['library.mjs', 'certainty.mjs'].includes(n)).sort()) { const m = await import(new URL(f, folder)); if (!wanted.length || wanted.includes(m.default.key)) specs.push(extend(m.default, (await import(new URL(`research/${f}`, folder))).default)); }
 const built = specs.map((s) => [s, build(s, s.code)]);
 if (problems.length) console.error(`\n${problems.length} problems:\n  ${problems.join('\n  ')}`);
 else for (const [s, project] of built) {

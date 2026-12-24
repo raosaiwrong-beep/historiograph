@@ -8,12 +8,12 @@ import type { Change } from '../../storage/store';
 import { Button, Dialog, Field } from './basics';
 import { Glyphs, Translit } from './ancient';
 
-export function OraecImport({ onClose }: { onClose: () => void }) {
+export function OraecImport({ onClose, initial = '' }: { onClose: () => void; initial?: string }) {
   const data = useData();
   const store = useStore();
   const act = useAct();
   const { fail } = useMessages();
-  const [id, setId] = useState('');
+  const [id, setId] = useState(initial);
   const [busy, setBusy] = useState(false);
   const [rec, setRec] = useState<OraecRecord | null>(null);
   const [chosen, setChosen] = useState<Set<string>>(new Set());

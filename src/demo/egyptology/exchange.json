@@ -30,6 +30,24 @@
      "text": "Did the Amarna letters belong to a system of equal states?",
      "status": "open",
      "note": "Petrie measured rank by gifts and daughters. Aissaoui sees a balance of power."
+    },
+    {
+     "id": "exh5",
+     "text": "Does “wretched Kush” express contempt, or is it a formula for any enemy?",
+     "status": "investigating",
+     "note": "The corpus allows a count. See the first case."
+    },
+    {
+     "id": "exh6",
+     "text": "On which side of the Red Sea was Punt?",
+     "status": "investigating",
+     "note": "See the second case. The animal remains point to Africa."
+    },
+    {
+     "id": "exh7",
+     "text": "Did Egyptians serve the ruler of Kush?",
+     "status": "partial",
+     "note": "Sepedher of Buhen says so on his stela. How many did, is open."
     }
    ],
    "modules": [
@@ -2099,6 +2117,72 @@
     "createdAt": "2026-12-22T09:00:00.000Z",
     "attestations": [],
     "comparisons": []
+   },
+   {
+    "id": "exkwretched",
+    "projectId": "pexdemo",
+    "name": "“Wretched” (ẖzj)",
+    "scopeNote": "The word that kings add to the names of enemies. It also means weak, cowardly or bad.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "exawretchedcoward",
+      "term": "ẖs.t",
+      "language": "Egyptian",
+      "tradition": "Royal stela",
+      "periodLabel": "Sesostris III",
+      "periodStart": -1870,
+      "periodEnd": -1820,
+      "meaning": "Cowardice: what a man shows when he gives way.",
+      "context": "Semna stela, line 10: “To attack is bravery, to retreat is ẖs.t.” It describes conduct and applies to Egyptians too.",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "exawretchedepithet",
+      "term": "Kꜣš ẖs.t",
+      "language": "Egyptian",
+      "tradition": "Royal and official inscriptions",
+      "periodLabel": "Middle and New Kingdom",
+      "periodStart": -1920,
+      "periodEnd": -1070,
+      "meaning": "“Wretched Kush”: an enemy who is to be beaten.",
+      "context": "It is found where a campaign is told or a list of the conquered is given.",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "exawretchedmodern",
+      "term": "vile, wretched",
+      "language": "English",
+      "tradition": "Modern translations",
+      "periodLabel": "Twentieth century onwards",
+      "periodStart": 1905,
+      "periodEnd": 2020,
+      "meaning": "Morally low.",
+      "context": "The usual renderings sound like a judgement of character. The corpus has “vile” in English and “elend” in German.",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "exqwretched0",
+      "a": "exawretchedcoward",
+      "b": "exawretchedepithet",
+      "judgement": "partial",
+      "reasoning": "The same root. In the first case it names a way of acting, in the second it is attached to a land.",
+      "origin": "demo"
+     },
+     {
+      "id": "exqwretched1",
+      "a": "exawretchedepithet",
+      "b": "exawretchedmodern",
+      "judgement": "partial",
+      "reasoning": "The translation keeps the insult and loses the link with weakness and retreat.",
+      "origin": "demo"
+     }
+    ]
    }
   ],
   "controversies": [
@@ -2229,6 +2313,54 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "well-established",
+    "known": "Editions and translations of the Amarna letters exist.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exu2",
+    "projectId": "pexdemo",
+    "key": "demo-ex-2",
+    "kind": "custom",
+    "title": "Lands that are never called wretched",
+    "reasoning": "In the corpus the word falls on opponents in war and spares Punt, Byblos and Wawat. If this holds in a full count, the word can show whom Egypt counted as an enemy in a given reign.",
+    "limitations": "The royal texts of the Eighteenth Dynasty are mostly missing from the corpus. A recent article on the word was not accessible.",
+    "nextStep": "Repeat the count in the full Thesaurus Linguae Aegyptiae, by reign and by genre.",
+    "claimIds": [
+     "exc13"
+    ],
+    "conceptIds": [
+     "exkwretched"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "The epithet itself is well known. A count against trading partners was not found in the works read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exu3",
+    "projectId": "pexdemo",
+    "key": "demo-ex-3",
+    "kind": "custom",
+    "title": "Egyptians in the service of the ruler of Kush",
+    "reasoning": "Sepedher and Haankhef stand for people whose loyalty did not follow the border.",
+    "limitations": "The stelae of Buhen are published and have been studied. That literature was not read.",
+    "nextStep": "Collect the stelae of Buhen from this period, and note who is named as lord.",
+    "claimIds": [
+     "exc09",
+     "exc10"
+    ],
+    "conceptIds": [
+     "exkkushite",
+     "exkegyptianisation"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "The stelae are cited in all modern accounts of Kush in this period.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -2245,7 +2377,7 @@
     "id": "exz2",
     "projectId": "pexdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Senwosret III set up boundary stelae in year 16 at Semna and at Uronarti (Porter and Moss VII, 1952, pp. 143, 151).\n- The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.\n- The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).\n- Two baboons of the New Kingdom had lived in the region of the southern Red Sea [[claim:exc19]].\n\n#### Widely accepted interpretation\n\n- Punt lay on the African side of the Red Sea [[claim:exc18]]. Meeks (2003) and Tallet (2013) disagree, as Dominy and colleagues report.\n- Kush was a power in its own right before the Egyptian conquest [[claim:exc09]].\n- The abuse of foreigners in royal texts is a convention [[claim:exc13]].\n- Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).\n\n#### Disputed\n\n- The date and the painters of the Aegean-style frescoes at Tell el-Dab‘a [[claim:exc15]] [[claim:exc16]].\n- How Egyptian Nubia became under Egyptian rule [[claim:exc06]] [[claim:exc10]] [[claim:exc11]].\n- Whether Punt was the later Adulis [[claim:exc20]].\n- When Wenamun was composed (Sass 2002, pp. 247–248).\n\n#### Without sufficient support\n\n- That conquerors from Babylonia founded the Egyptian state [[claim:exc01]]. The authors themselves call the early connection “very problematical”.\n- That one culture carried embalming round the world [[claim:exc04]].\n- That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Senwosret III set up boundary stelae in year 16 at Semna and at Uronarti (Porter and Moss VII, 1952, pp. 143, 151).\n- The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.\n- The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).\n- Two baboons of the New Kingdom had lived in the region of the southern Red Sea [[claim:exc19]].\n- An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).\n\n#### Widely accepted interpretation\n\n- Punt lay on the African side of the Red Sea [[claim:exc18]]. Meeks (2003) and Tallet (2013) disagree, as Dominy and colleagues report.\n- Kush was a power in its own right before the Egyptian conquest [[claim:exc09]].\n- The abuse of foreigners in royal texts is a convention [[claim:exc13]].\n- Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).\n- Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).\n\n#### Disputed\n\n- The date and the painters of the Aegean-style frescoes at Tell el-Dab‘a [[claim:exc15]] [[claim:exc16]].\n- How Egyptian Nubia became under Egyptian rule [[claim:exc06]] [[claim:exc10]] [[claim:exc11]].\n- Whether Punt was the later Adulis [[claim:exc20]].\n- When Wenamun was composed (Sass 2002, pp. 247–248).\n- Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).\n\n#### Without sufficient support\n\n- That conquerors from Babylonia founded the Egyptian state [[claim:exc01]]. The authors themselves call the early connection “very problematical”.\n- That one culture carried embalming round the world [[claim:exc04]].\n- That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).\n- That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2374,6 +2506,48 @@
         ]
        }
       ]
+     },
+     {
+      "id": "exgsemnacoward",
+      "label": "Lines 10–11",
+      "versions": [
+       {
+        "id": "exvsemnacowardli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "qn,t pw ꜣd ẖs,t pw ḥmi̯ ḫti̯ ḥm pw mꜣꜥ ꜣr.w ḥr tꜣš=f",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemnacowardla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Tapferkeit bedeutet Angriff, Feigheit bedeutet Rückzug. Ein echter Schlappschwanz (o.ä.) ist, wer sich von seiner Grenze zurückdrängen lässt.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemnacowarden",
+        "kind": "translation",
+        "language": "English",
+        "text": "To attack is bravery, to retreat is cowardice. A true coward is he who is driven back from his border.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmsemnacoward0",
+        "text": "The noun ẖs.t belongs to the word used in “wretched Kush”. Three lines later the king calls the Nubians “wretches” with another word, ḥwrw.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
      }
     ],
     "origin": "demo",
@@ -2460,6 +2634,54 @@
         "kind": "interpretation",
         "publicationId": "expwilliams",
         "locator": "abstract",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "exgkamosestelaasiatic",
+      "label": "Lines 3–4 and 11",
+      "versions": [
+       {
+        "id": "exvkamosestelaasiaticli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw=j m(j)ni̯.kwj r Pr-ḏd-qn jb=j ꜣwi̯ ḏi̯=j mꜣ Jppj ꜣ,t ḥwr.t wr n(,j) Rṯn,w ẖs ꜥ,wj ḫmt qn,w.pl m jb=f n ḫpr=sn n=f […] wh{m}⟨ꜣ⟩ jb=k jr=f ꜥꜣm ẖs",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec126)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvkamosestelaasiaticla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich landete bei Per-djed-qen (oder: dem \"Haus des Angebers\" o.ä.), frohen Herzens, (und) ich ließ Apophis einen schlimmen Augenblick erleben, den Großen von Retjenu, mit schwachen Armen, der viele Taten in seinem Herzen geplant hat, ohne dass sie ihm gelungen sind. […] Oh du Ruchloser, du elender Asiat!",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec126)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvkamosestelaasiaticen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I landed at Per-djed-qen with a glad heart and let Apophis see a miserable moment, the chief of Retjenu, weak of arms, who planned many brave deeds in his heart that did not come to pass for him. […] O witless one, wretched Asiatic!",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmkamosestelaasiatic0",
+        "text": "Here ẖs stands with “arms”: weak of arms. The insult has a bodily sense.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "exmkamosestelaasiatic1",
+        "text": "The ruler of Kush is named in the same text, as the addressee of the captured letter, without the word.",
+        "kind": "textual",
         "origin": "demo"
        }
       ],
@@ -2768,6 +2990,392 @@
     "events": [],
     "passages": [],
     "provenance": "Described from Petrie, Ten Years’ Digging in Egypt.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exoamenybh",
+    "projectId": "pexdemo",
+    "title": "Biography of Amenemhat, called Ameny, on the war in Kush",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Beni Hasan, tomb 2",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Tomb biography",
+    "findspot": "Beni Hasan",
+    "dynasty": "12",
+    "reign": "Sesostris I",
+    "dateLabel": "Year 43 of Sesostris I",
+    "dateNotBefore": -1915,
+    "dateNotAfter": -1911,
+    "description": "A governor tells how he followed the king to Kush and later brought gold.",
+    "ids": {
+     "oraec": "oraec695",
+     "tla": "NP5U3HYM6FHXTBEEUT7PJMX3JI"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgamenybhkush",
+      "label": "Lines 9–13",
+      "signs": "𓊢𓂝𓈖𓂻 𓍛 𓆑 𓅱𓍑𓄿𓂻 𓅓𓊵𓊪𓏏 𓋴𓐍𓂋𓀒𓈖 𓆑 𓐍𓏏𓆑𓀐𓏥 𓆑 𓅓 𓎡𓄿𓈙𓈉 𓄡𓊃𓅪𓏏 𓇍𓇋𓂻𓈖 𓀀 𓁷𓏤 𓈙𓋴𓂻𓌞 𓆑 𓅓 𓋴𓊪𓂧𓇮𓁷𓏤 𓂜 𓆣𓂋 𓈖𓉔𓅱𓅪 𓅓 𓀎𓏥 𓀀 𓏃𓈖𓏏𓊝𓎡𓀀 𓂋 𓏎𓈖𓏏 𓃀𓄑𓎺𓅱𓏥 𓈖 𓋞𓃀𓅱𓏥 𓈖 𓍛𓏤 𓈖 𓇓𓏏𓆤𓏏 𓇳𓆣𓂓 𓋹 𓆓𓏏𓇾 𓂋 𓈖𓅱𓎛𓎛",
+      "versions": [
+       {
+        "id": "exvamenybhkushli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ꜥḥꜥ.n ḥm=f wḏꜣ m-ḥtp sḫr.n=f ḫft(,j).pl=f m Kꜣš ẖs.t jyi̯.n=j ḥr šms(,w)=f m spd-ḥr n ḫpr nh,w m mšꜥ=j ḫnti̯.k(w)j r jni̯.t bjꜣ.w.pl n nbw.pl n ḥm n(,j) nswt-bj,tj Ḫpr-kꜣ-Rꜥ ꜥnḫ ḏ,t r nwḥḥ",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec695)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvamenybhkushla",
+        "kind": "translation",
+        "language": "English",
+        "text": "Then His Majesty proceeded in peace, after he had crushed his enemies in vile Kush. I returned in his following as an efficient one, and my army suffered no loss. I fared south in order to bring precious things of gold to the Majesty of the King of Upper and Lower Egypt 𓍹Kheperkare𓍺, may he live eternally.",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec695)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmamenybhkush0",
+        "text": "War and gold stand side by side. The epithet stands in the sentence about the war.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and English translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exosepedher",
+    "projectId": "pexdemo",
+    "title": "Stela of Sepedher from Buhen",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Philadelphia E 10984",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Private stela",
+    "findspot": "Buhen",
+    "holding": "Penn Museum, Philadelphia",
+    "dynasty": "15–17",
+    "dateLabel": "Second Intermediate Period",
+    "dateNotBefore": -1650,
+    "dateNotAfter": -1550,
+    "description": "An Egyptian commander at the Second Cataract built a temple of Horus and pleased the ruler of Kush.",
+    "ids": {
+     "oraec": "oraec2534",
+     "tla": "Q5NHK5VQMFD7JMQEKOV56PXOHY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgsepedherruler",
+      "label": "Lines 7–8",
+      "versions": [
+       {
+        "id": "exvsepedherrulerli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jnk ṯ(ꜣ)s,w qni̯ n(,j) Bhnj n jr⸮r? ṯ(ꜣ)s(,w) nb jr⸮r?=j jw qd{.w}=j ḥw,t-nṯr Ḥr nb-Bhn m hrw(,t) pꜣ ḥqꜣ n(,j) Kš [...]",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2534)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsepedherrulerla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich bin ein starker Befehlshaber von Buhen. Kein Befehlshaber hat gemacht, was ich gemacht habe. Ich habe den Tempel des Horus, des Herrn von Buhen, gebaut, zur Zufriedenheit des Herrschers von Kusch.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2534)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsepedherruleren",
+        "kind": "translation",
+        "language": "English",
+        "text": "I am a strong commander of Buhen. No commander did what I did. I built the temple of Horus, lord of Buhen, to the satisfaction of the ruler of Kush.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmsepedherruler0",
+        "text": "He writes in Egyptian, prays to Egyptian gods and to the deified Sesostris III, who had conquered this land, and names a Kushite as his lord.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Peter Dils).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exohaankhef",
+    "projectId": "pexdemo",
+    "title": "Stela of Haankhef from Edfu",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Cairo JE 52456",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Private stela",
+    "findspot": "Tell Edfu",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "15–17",
+    "dateLabel": "Second Intermediate Period",
+    "dateNotBefore": -1650,
+    "dateNotAfter": -1550,
+    "description": "A fighter came back from the south of Kush with his family and gold after six years.",
+    "ids": {
+     "oraec": "oraec1482",
+     "tla": "R67SAWQEGFFGLMZIEFZTVGKOUY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exghaankhefreturn",
+      "label": "Lines 6–8 and 11",
+      "versions": [
+       {
+        "id": "exvhaankhefreturnli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "s{ḫ}f⟨ḫ⟩=j ḥm,t ẖrd.pl ⸮rḫt?.pl=⸮j? m rsj Kšj m 13 n hrw jni̯.n=j nbw 26 […] ḏbꜣ.tw n=j ḥr rnp,t 6",
+        "credit": "Alexander Schütze, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1482)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvhaankhefreturnla",
+        "kind": "translation",
+        "language": "German",
+        "text": "In 13 Tagen löste ich Frau, Kinder und Eigentum/Haushalt (?) vom Süden von Kusch. Ich habe 26 (Deben) Gold erworben. […] Für sechs Jahre (Dienst) wurde ich entlohnt.",
+        "credit": "Alexander Schütze, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1482)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvhaankhefreturnen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I released wife, children and household (?) from the south of Kush in thirteen days. I brought away 26 (deben of) gold. […] I was paid for six years.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmhaankhefreturn0",
+        "text": "The text does not say in whose service he was paid. That he served Kush is an inference from the place and the gold.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "exxhaankhefreturn0",
+        "kind": "reading",
+        "at": "s{ḫ}f〈ḫ〉=j",
+        "question": "Did he “release” his family?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "exxhaankhefreturn0o0",
+          "text": "He released or brought them away",
+          "proposedBy": "Alexander Schütze, in the corpus",
+          "argument": "The verb is restored by changing the order of two signs."
+         },
+         {
+          "id": "exxhaankhefreturn0o1",
+          "text": "The verb is uncertain and only the journey is sure",
+          "proposedBy": "Considered here",
+          "argument": "The stela has several faults of writing, and the object is marked as doubtful too."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Alexander Schütze).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exoharkhuf",
+    "projectId": "pexdemo",
+    "title": "Letter of Pepi II to Harkhuf",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Qubbet el-Hawa, tomb A 8",
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Royal letter, copied on a tomb",
+    "findspot": "Aswan, Qubbet el-Hawa",
+    "dynasty": "6",
+    "reign": "Pepi II, year of the second count",
+    "dateLabel": "Early reign of Pepi II",
+    "dateNotBefore": -2280,
+    "dateNotAfter": -2200,
+    "description": "The boy king is delighted that Harkhuf brings a dancing dwarf. He compares him with one from Punt.",
+    "ids": {
+     "oraec": "oraec345",
+     "tla": "FQAOTDATW5CLNPC5MUU3PPU7W4"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgharkhufpunt",
+      "label": "Columns 6–9",
+      "versions": [
+       {
+        "id": "exvharkhufpuntli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd.n=k r mḏꜣ,t=k tn wnt jni̯.n=k dng jbꜣ,w nṯr m tꜣ-ꜣḫ,tw mj,t(j) dng jn.n ḫtm(,w)-nṯr Bꜣ-wr-ḏd(,w) m Pwn,t m rk Jzzj ḏd.n=k ḫr ḥm (=j) jw,t-zp jni̯.t(j) mj,t(j)=f jn ky nb jri̯ Jꜣm ḏr-bꜣḥ",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec345)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvharkhufpuntla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Du hast in diesem Deinem Schreiben gesagt, daß du den Zwerg des Gottestanzes aus dem Land der Horizontischen gebracht hast, - ein Gleicher wie der Zwerg, den der Gottessiegler Ba-wer-Djed aus Punt zur Zeit des Isesi gebracht hat. Du hast vor meiner Majestät gesagt: 'Noch nie wurde sein Gleicher von irgendeinem anderen gebracht, der je Jam bereiste.'",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec345)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvharkhufpunten",
+        "kind": "translation",
+        "language": "English",
+        "text": "You said in this letter of yours that you have brought a dwarf of the god’s dances from the land of the horizon-dwellers, the like of the dwarf whom the god’s treasurer Bawerdjed brought from Punt in the time of Isesi. You said to my majesty that never had his like been brought by any other who had travelled to Yam before.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmharkhufpunt0",
+        "text": "Two dwarfs, two routes: one by ship from Punt, one by land over Yam. The king sees them as alike and does not say that the places were near each other.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exosetipunt",
+    "projectId": "pexdemo",
+    "title": "Speech of Amun to Sety I at Karnak",
+    "aliases": [],
+    "category": "temple",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Karnak, gate, east wing",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Triumphal scene",
+    "findspot": "Karnak",
+    "dynasty": "19",
+    "reign": "Sety I",
+    "dateLabel": "Sety I",
+    "dateNotBefore": -1294,
+    "dateNotAfter": -1279,
+    "description": "The god turns to the four quarters of the world and gives the king the lands there.",
+    "ids": {
+     "oraec": "oraec394",
+     "tla": "YMMKWBXCWNCHFI5N6RH76DXYVI"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgsetipunteast",
+      "label": "Line 10",
+      "versions": [
+       {
+        "id": "exvsetipunteastli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "[ḏi̯] [=j] [ḥr] [=j] [r] [jꜣb,tt] [bjꜣi̯] (=j) [n] [=k] [n]wḥ n=k r-ꜣw dmḏ m ḫfꜥ=k sḥw=j ḫꜣs,t.pl [nb.t] [n.t] [Pwn,t] [jn,w.pl] [=s]n m qmy,t ꜥnt,w špss ḫꜣ,w.pl nb nḏm n.w tꜣ-nṯr [...]",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec394)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsetipunteastla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich richte meine Aufmerksamkeit nach Osten und (gebe) Bewunderung für dich, weil alles so vollständig gefesselt ist und vereint in deiner Faust. Ich fasse alle Fremdländer von Punt zusammen, ihre Abgaben an Gummi, Myrrhenharz, Kostbarkeiten und allen angenehmen Kräutern vom Gottesland (=Punt und Weihrauchländer)",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec394)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsetipunteasten",
+        "kind": "translation",
+        "language": "English",
+        "text": "I turn my face to the east and work a wonder for you, for everything is bound for you together in your fist. I gather all the foreign lands of Punt, their tribute of gum, precious myrrh and all sweet plants of the god’s land.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmsetipunteast0",
+        "text": "“I turn my face to the east” and “Punt” are largely restored.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -3142,6 +3750,1246 @@
     ],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "exb1",
+    "projectId": "pexdemo",
+    "title": "What does “wretched Kush” tell us?",
+    "question": "Kings speak of “wretched Kush”. Is that what Egyptians thought of Nubians?",
+    "background": "The phrase is quoted in many modern books as proof of contempt. The corpus shows in which texts it stands, who else gets the word, and how Egyptians who lived beside Kush spoke.",
+    "hypotheses": [
+     {
+      "id": "exb1h0",
+      "label": "Contempt",
+      "summary": "Egyptians looked down on Nubians, and the word says so.",
+      "heldBy": "The reading suggested by the usual translations",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb1h1",
+      "label": "A formula of war",
+      "summary": "Any opponent of the king is “wretched”, that is, weak and bound to lose.",
+      "heldBy": "Supported by the count in this project",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnacoward"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "exb1h2",
+      "label": "Royal ideology beside practice",
+      "summary": "Kings used the word. Others served, traded and married across the border.",
+      "heldBy": "Close to the recent archaeology of Nubia",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc10",
+       "exc11",
+       "exc13"
+      ]
+     }
+    ],
+    "evidence": [
+     {
+      "id": "exb1e0",
+      "text": "The word is attached to Asiatics, Retjenu, Naharina, Kadesh and Hatti as well as Kush.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "exfwretched"
+      ],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "favours"
+      },
+      "why": "It does not single out Nubians.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e1",
+      "text": "Punt, Byblos and Wawat are never called so in the corpus.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "exfwretched"
+      ],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "favours"
+      },
+      "why": "Foreignness alone did not earn the word. The numbers are small.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e2",
+      "text": "In the Semna stela the same root names cowardice, also that of an Egyptian who gives up the border.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnacoward"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "compatible",
+       "exb1h1": "favours",
+       "exb1h2": "compatible"
+      },
+      "why": "The word describes failure in war.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e3",
+      "text": "The same stela says of Nubians: “They are not people to respect. They are wretches with broken hearts.”",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnanubians"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "favours",
+       "exb1h1": "against",
+       "exb1h2": "compatible"
+      },
+      "why": "Here contempt is spelled out, with another word. The king does generalise about a people.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e4",
+      "text": "Sepedher built a temple “to the satisfaction of the ruler of Kush”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosepedher",
+        "passageId": "exgsepedherruler"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "compatible",
+       "exb1h2": "favours"
+      },
+      "why": "An Egyptian officer was proud to say on his monument that he had served him.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e5",
+      "text": "Kamose insults Apophis as a “wretched Asiatic” and names the ruler of Kush without the word.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exokamosestela",
+        "passageId": "exgkamosestelaasiatic"
+       },
+       {
+        "sourceId": "exokamosestela",
+        "passageId": "exgkamosestelaletter"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "compatible"
+      },
+      "why": "In that speech the opponent before the walls gets the word. Kush was a danger too, but was not the target.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e6",
+      "text": "Cooking pots and burials in Nubian towns show mutual influence.",
+      "kind": "archaeological",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc10",
+       "exc11"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "compatible",
+       "exb1h2": "favours"
+      },
+      "why": "Daily life did not follow the royal phrase.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "exb1s0",
+      "year": 1905,
+      "yearLabel": "1905",
+      "view": "Breasted calls the peoples of the south barbarians in his own voice.",
+      "cause": "framing",
+      "why": "He takes over the point of view of the royal texts.",
+      "refs": [
+       {
+        "publicationId": "exphistory",
+        "locator": "pp. 186, 251"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb1s1",
+      "year": 2003,
+      "yearLabel": "From about 2000",
+      "view": "Excavators compare town, cemetery and kitchen instead of inscriptions.",
+      "cause": "new-evidence",
+      "why": "Askut, Tombos and Amara West give evidence that no king composed.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc10",
+       "exc11"
+      ]
+     },
+     {
+      "id": "exb1s2",
+      "year": 2021,
+      "yearLabel": "2010s–2020s",
+      "view": "Kush is described as a power of its own.",
+      "cause": "new-evidence",
+      "why": "Kerma and Dokki Gel, and the finds of weapons, change the balance.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc09",
+       "exc12",
+       "exc17"
+      ]
+     }
+    ],
+    "assessment": "The word belongs to war. It tells that the king expected to win. It is poor evidence for what Egyptians at large thought of Nubians. The Semna stela does express contempt, but in a full sentence and not by the epithet. The third answer takes in the most evidence.",
+    "unresolved": [
+     "Whether listeners still felt the insult in a fixed phrase.",
+     "Whether Nubians in Egyptian service read or heard such texts.",
+     "Why Wawat is spared: because it was held, or by chance."
+    ],
+    "steps": [
+     {
+      "id": "exb1t0",
+      "text": "Open the finding and read the six texts with “wretched Kush”."
+     },
+     {
+      "id": "exb1t1",
+      "text": "Note for each who speaks and whether a war is being told."
+     },
+     {
+      "id": "exb1t2",
+      "text": "Search for the texts with Kush that lack the word and compare their genres."
+     },
+     {
+      "id": "exb1t3",
+      "text": "Add the royal inscriptions of the Eighteenth Dynasty from another edition."
+     }
+    ],
+    "decisive": [
+     "A count over all royal and private texts, Eighteenth Dynasty included.",
+     "The word used of a trading partner in peace."
+    ],
+    "inaccessible": [
+     "An article of 2025 on the word, on the journal server apcz.umk.pl, was found in a search and could not be opened."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exb2",
+    "projectId": "pexdemo",
+    "title": "Where was Punt?",
+    "question": "Egyptians sailed to Punt for more than a thousand years, and no text says how to get there. Which evidence can place it?",
+    "background": "Dominy and colleagues list the proposals: the Somali coast, the coast of Eritrea and Sudan, the inland of Ethiopia and the Arabian side. Each proposal rests on another kind of evidence.",
+    "hypotheses": [
+     {
+      "id": "exb2h0",
+      "label": "African coast of the southern Red Sea",
+      "summary": "Eritrea, eastern Sudan and northern Ethiopia.",
+      "heldBy": "Kitchen and most scholars today",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc18",
+       "exc19",
+       "exc20"
+      ]
+     },
+     {
+      "id": "exb2h1",
+      "label": "The Somali coast",
+      "summary": "Further out, along the Gulf of Aden.",
+      "heldBy": "Mariette and Breasted",
+      "refs": [
+       {
+        "publicationId": "exphistory",
+        "locator": "p. 127"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb2h2",
+      "label": "Arabia, or both shores",
+      "summary": "The name covered lands on both sides of the sea.",
+      "heldBy": "Meeks and Tallet, as reported by Dominy and colleagues",
+      "refs": [
+       {
+        "publicationId": "expdominy",
+        "locator": "Discussion"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "exb2e0",
+      "text": "Isotopes of two mummified baboons point to a region of Eritrea, Ethiopia and Somalia.",
+      "kind": "scientific",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc19"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "exb2h0": "favours",
+       "exb2h1": "favours",
+       "exb2h2": "against"
+      },
+      "why": "It places the animals in Africa. The region is wide, and the authors call the result provisional.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb2e1",
+      "text": "The mitochondrial genome of a later baboon belongs with animals of Eritrea and eastern Sudan.",
+      "kind": "scientific",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc20"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "exb2h0": "favours",
+       "exb2h1": "against",
+       "exb2h2": "compatible"
+      },
+      "why": "It narrows the place and concerns one animal of the Late Period.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb2e2",
+      "text": "A dwarf from Punt and one brought over Yam are “alike” in Harkhuf’s letter.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exoharkhuf",
+        "passageId": "exgharkhufpunt"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb2h0": "favours",
+       "exb2h1": "compatible",
+       "exb2h2": "compatible"
+      },
+      "why": "It suits a land that could be reached both through Nubia and by sea. The likeness is of the dwarfs and not of the places.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb2e3",
+      "text": "Sety I has Punt in the east.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosetipunt",
+        "passageId": "exgsetipunteast"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb2h0": "compatible",
+       "exb2h1": "compatible",
+       "exb2h2": "compatible"
+      },
+      "why": "Every shore of the Red Sea lies east of the Nile.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb2e4",
+      "text": "A list of the same king has Punt after Arzawa in a row of northern names.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "exfpunt"
+      ],
+      "ratings": {
+       "exb2h0": "against",
+       "exb2h1": "compatible",
+       "exb2h2": "favours"
+      },
+      "why": "If the row were ordered by place, Punt would not be African. But Arzawa lies in Anatolia, and the row mixes distant names. The labels “north” and “south” are those of modern editors.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb2e5",
+      "text": "The snake of the tale rules Punt from an island that will vanish.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "exfpunt"
+      ],
+      "ratings": {
+       "exb2h2": "compatible"
+      },
+      "why": "It is a story. It shows that Punt was thought of as far across the sea.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "exb2s0",
+      "year": 1875,
+      "yearLabel": "1875",
+      "view": "Mariette places Punt on the Somali coast.",
+      "cause": "framing",
+      "why": "He starts from the incense. Known through Dominy and colleagues.",
+      "refs": [
+       {
+        "publicationId": "expdominy",
+        "locator": "Discussion"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb2s1",
+      "year": 1905,
+      "yearLabel": "1905",
+      "view": "Breasted takes the Somali coast for granted.",
+      "cause": "framing",
+      "why": "“Punt, as the Egyptian called the Somali coast.”",
+      "refs": [
+       {
+        "publicationId": "exphistory",
+        "locator": "p. 127"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb2s2",
+      "year": 1968,
+      "yearLabel": "1968–1971",
+      "view": "Herzog and Kitchen move Punt to the Sudan, Ethiopia and Eritrea.",
+      "cause": "rereading",
+      "why": "They compare animals, plants and houses in the reliefs with the region. Known through Dominy and colleagues.",
+      "refs": [
+       {
+        "publicationId": "expdominy",
+        "locator": "Discussion"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb2s3",
+      "year": 2003,
+      "yearLabel": "2003–2013",
+      "view": "Meeks and Tallet argue for the Arabian side.",
+      "cause": "criticism",
+      "why": "They question the African evidence and use texts from the Red Sea. Known through Dominy and colleagues.",
+      "refs": [
+       {
+        "publicationId": "expdominy",
+        "locator": "Discussion"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb2s4",
+      "year": 2020,
+      "yearLabel": "2020–2023",
+      "view": "Isotopes and genomes of baboons are measured.",
+      "cause": "new-method",
+      "why": "The animals themselves can now be placed.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "exc19",
+       "exc20"
+      ]
+     }
+    ],
+    "assessment": "The first answer is the best supported. The new measurements exclude Arabia as the home of the African animals only as far as it is assumed that they were caught where they were traded. Texts of the corpus do not decide the matter: they knew Punt as a scent more than as a place.",
+    "unresolved": [
+     "Whether the name always meant the same land.",
+     "Whether the baboons came from the port or from far inland.",
+     "How the texts from the harbours of the Red Sea should be read: they were not available here."
+    ],
+    "steps": [
+     {
+      "id": "exb2t0",
+      "text": "Read all texts with Punt in the corpus and sort them: place, goods, scent."
+     },
+     {
+      "id": "exb2t1",
+      "text": "Mark in each argument which step leads from a thing to a place."
+     },
+     {
+      "id": "exb2t2",
+      "text": "Compare the ranges given by isotopes and by genomes on a map."
+     }
+    ],
+    "decisive": [
+     "An Egyptian object or inscription found in place on one of the coasts and naming Punt.",
+     "Measurements on Old and Middle Kingdom animals or resins."
+    ],
+    "inaccessible": [
+     "Meeks 2003, Tallet 2013, Kitchen 1971 and Herzog 1968 are known here only through Dominy and colleagues."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "exfwretched",
+    "projectId": "pexdemo",
+    "title": "Which lands are called wretched",
+    "question": "Is the word tied to Kush, to all foreigners, or to enemies in war?",
+    "queries": [
+     {
+      "id": "exfwretchedq0",
+      "label": "wretched, weak (ẖz)",
+      "all": [
+       [
+        "400267"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       7,
+       1,
+       32,
+       0,
+       1,
+       11
+      ]
+     },
+     {
+      "id": "exfwretchedq1",
+      "label": "Kush",
+      "all": [
+       [
+        "163680"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       4,
+       7,
+       25,
+       4,
+       2,
+       1
+      ]
+     },
+     {
+      "id": "exfwretchedq2",
+      "label": "Punt",
+      "all": [
+       [
+        "59790"
+       ]
+      ],
+      "counts": [
+       1,
+       0,
+       1,
+       2,
+       19,
+       1,
+       5,
+       1
+      ]
+     },
+     {
+      "id": "exfwretchedq3",
+      "label": "Byblos",
+      "all": [
+       [
+        "163970"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       2,
+       1,
+       4,
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Texts with the name",
+      "Of these, with “wretched”",
+      "Where"
+     ],
+     "rows": [
+      {
+       "label": "Kush",
+       "cells": [
+        "43",
+        "6",
+        "ORAEC 85, ORAEC 92, ORAEC 123, ORAEC 695, ORAEC 1974, ORAEC 3039"
+       ]
+      },
+      {
+       "label": "Asiatics",
+       "cells": [
+        "53",
+        "7",
+        "ORAEC 48, ORAEC 81, ORAEC 112, ORAEC 126, ORAEC 183, ORAEC 192, ORAEC 635"
+       ]
+      },
+      {
+       "label": "Retjenu",
+       "cells": [
+        "30",
+        "5",
+        "ORAEC 126, ORAEC 393, ORAEC 1667, ORAEC 2229, ORAEC 2639"
+       ]
+      },
+      {
+       "label": "Naharina",
+       "cells": [
+        "27",
+        "1",
+        "ORAEC 287"
+       ]
+      },
+      {
+       "label": "Kadesh",
+       "cells": [
+        "22",
+        "1",
+        "ORAEC 1867"
+       ]
+      },
+      {
+       "label": "Wawat",
+       "cells": [
+        "6",
+        "0",
+        "–"
+       ]
+      },
+      {
+       "label": "Punt",
+       "cells": [
+        "30",
+        "0",
+        "–"
+       ]
+      },
+      {
+       "label": "Byblos",
+       "cells": [
+        "10",
+        "0",
+        "–"
+       ]
+      }
+     ],
+     "method": "The word ẖz or ẖzj, “wretched” or “weak”, within two words after the name."
+    },
+    "reading": "Six of the 43 texts with Kush call it wretched. Asiatics, Retjenu, Naharina and Kadesh are called so as well. Punt, Byblos and Wawat never are in this corpus. The word is most often attached to “the chief” or “the enemy” of Hatti, in the texts about the battle of Kadesh. It marks an opponent in war. Lands with which Egypt traded do not get it, and neither does Wawat, which Egypt held.",
+    "limits": "The corpus has few royal inscriptions of the Eighteenth Dynasty, in which the word is frequent. The names are few, and a count of zero in ten texts for Byblos proves little. The table looks two words after the name.",
+    "known": "That the word is a set epithet is common knowledge among Egyptologists. The contrast with Punt and Byblos was counted for this project. An article of 2025 on the word could not be read and may already have it.",
+    "examples": [
+     {
+      "oraec": "3039",
+      "note": "Sarenput of Elephantine: the king goes “to overthrow vile Kush”."
+     },
+     {
+      "oraec": "695",
+      "note": "Ameny, on the same wars."
+     },
+     {
+      "oraec": "1974",
+      "note": "Canal inscription of Sesostris III at Sehel."
+     },
+     {
+      "oraec": "123",
+      "note": "Quban stela of Ramesses II."
+     },
+     {
+      "oraec": "126",
+      "note": "Kamose, against Apophis."
+     },
+     {
+      "oraec": "287",
+      "note": "Naharina, on a scene of Ramesses II."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exoamenybh",
+      "passageId": "exgamenybhkush"
+     },
+     {
+      "sourceId": "exokamosestela",
+      "passageId": "exgkamosestelaasiatic"
+     },
+     {
+      "sourceId": "exosemna",
+      "passageId": "exgsemnacoward"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exfpunt",
+    "projectId": "pexdemo",
+    "title": "What the texts say of Punt",
+    "question": "Do Egyptian texts tell where Punt was?",
+    "queries": [
+     {
+      "id": "exfpuntq0",
+      "label": "Punt",
+      "all": [
+       [
+        "59790"
+       ]
+      ],
+      "counts": [
+       1,
+       0,
+       1,
+       2,
+       19,
+       1,
+       5,
+       1
+      ]
+     },
+     {
+      "id": "exfpuntq1",
+      "label": "God’s land (tꜣ-nṯr)",
+      "all": [
+       [
+        "169180"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       1,
+       1,
+       8,
+       1,
+       1,
+       0
+      ]
+     }
+    ],
+    "reading": "Thirty texts of the corpus name Punt. About twelve speak of its scent or its myrrh: in love songs, in prayers and in the embalming ritual. Only a few give any hint of the place. Sety I has it in the east. In a list of his it stands after Arzawa among names of the north. In the tale of the shipwrecked sailor its ruler is a snake on an island.",
+    "limits": "The great reports of voyages to Punt, those of Hatshepsut at Deir el-Bahari and of the officials at the Red Sea, are not in the corpus. The counts are of texts that remember Punt, not of texts that went there.",
+    "known": "The debate rests on the voyages, the pictures and the animals. A count of the literary uses was not found in the works read.",
+    "examples": [
+     {
+      "oraec": "345",
+      "note": "Harkhuf: a dwarf from Punt under King Isesi."
+     },
+     {
+      "oraec": "115",
+      "note": "The snake: “I am the ruler of Punt, and the myrrh is mine.”"
+     },
+     {
+      "oraec": "394",
+      "note": "Sety I: Punt in the speech to the east."
+     },
+     {
+      "oraec": "92",
+      "note": "List of Sety I: Shasu, Arzawa, Punt."
+     },
+     {
+      "oraec": "22",
+      "note": "Nauri: myrrh of Punt measured in heaps."
+     },
+     {
+      "oraec": "300",
+      "note": "Love song: birds of Punt and their scent."
+     },
+     {
+      "oraec": "10",
+      "note": "Embalming ritual: resin that came from Punt."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exoharkhuf",
+      "passageId": "exgharkhufpunt"
+     },
+     {
+      "sourceId": "exosetipunt",
+      "passageId": "exgsetipunteast"
+     }
+    ],
+    "claimIds": [
+     "exc18",
+     "exc19",
+     "exc20"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "exy1",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "source",
+     "id": "exosepedher"
+    },
+    "to": {
+     "kind": "name",
+     "id": "exnrulerkush"
+    },
+    "label": "served",
+    "standing": "attested",
+    "argument": "He says that he built the temple to the ruler’s satisfaction.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosepedher",
+      "passageId": "exgsepedherruler"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy2",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "source",
+     "id": "exohaankhef"
+    },
+    "to": {
+     "kind": "name",
+     "id": "exnrulerkush"
+    },
+    "label": "served",
+    "standing": "inferred",
+    "argument": "He was in the south of Kush for years, was paid and brought gold.",
+    "against": "He names no lord. He may have fought for Egypt or been a prisoner.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exohaankhef",
+      "passageId": "exghaankhefreturn"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy3",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "name",
+     "id": "exnkush"
+    },
+    "to": {
+     "kind": "name",
+     "id": "exnavaris"
+    },
+    "label": "was called wretched because it was an enemy, as was",
+    "standing": "supported",
+    "argument": "The word follows the names of opponents in war, Nubian and Asiatic alike.",
+    "against": "Kamose gives the word to the king of Avaris and not to the town.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exokamosestela",
+      "passageId": "exgkamosestelaasiatic"
+     },
+     {
+      "sourceId": "exoamenybh",
+      "passageId": "exgamenybhkush"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy4",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "name",
+     "id": "exnpuntland"
+    },
+    "to": {
+     "kind": "name",
+     "id": "exnkush"
+    },
+    "label": "could be reached overland through",
+    "standing": "hypothetical",
+    "argument": "Dwarfs came by both routes, and the king compares them.",
+    "against": "The letter does not say that the lands touched.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exoharkhuf",
+      "passageId": "exgharkhufpunt"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy5",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "name",
+     "id": "exnpuntland"
+    },
+    "to": {
+     "kind": "source",
+     "id": "exoharkhuf"
+    },
+    "label": "lay on the African coast of",
+    "standing": "supported",
+    "argument": "The dwarf from Punt in this letter suits an African land, as do the baboons.",
+    "against": "Dwarfs, like baboons, may have been traded over long distances.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exoharkhuf",
+      "passageId": "exgharkhufpunt"
+     }
+    ],
+    "claimIds": [
+     "exc19",
+     "exc20"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy6",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "name",
+     "id": "exnsenwosret3"
+    },
+    "to": {
+     "kind": "source",
+     "id": "exosepedher"
+    },
+    "label": "was worshipped as a god under Kushite rule at Buhen by",
+    "standing": "attested",
+    "argument": "The stela invokes Khakaure, justified, among the gods of Wawat.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosepedher"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "exd1",
+    "projectId": "pexdemo",
+    "title": "Four voices on Kush",
+    "question": "How does the speaker’s place change what is said about Kush?",
+    "units": [
+     {
+      "id": "exd1usemna",
+      "label": "Sesostris III",
+      "note": "Border stela, year 16"
+     },
+     {
+      "id": "exd1uameny",
+      "label": "Ameny",
+      "note": "Governor in Middle Egypt"
+     },
+     {
+      "id": "exd1ukamose",
+      "label": "Kamose",
+      "note": "King at Thebes"
+     },
+     {
+      "id": "exd1usepedher",
+      "label": "Sepedher",
+      "note": "Commander at Buhen"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "exd1a0",
+      "label": "Word for Kush or its people"
+     },
+     {
+      "id": "exd1a1",
+      "label": "What he wants from Kush"
+     },
+     {
+      "id": "exd1a2",
+      "label": "Distance"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "exd1usemna",
+      "aspectId": "exd1a0",
+      "text": "“Wretches with broken hearts.”",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnanubians"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1uameny",
+      "aspectId": "exd1a0",
+      "text": "“Vile Kush.”",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exoamenybh",
+        "passageId": "exgamenybhkush"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ukamose",
+      "aspectId": "exd1a0",
+      "text": "“The ruler of Kush”, without an insult.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exokamosestela",
+        "passageId": "exgkamosestelaletter"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1usepedher",
+      "aspectId": "exd1a0",
+      "text": "“The ruler of Kush”, as his lord.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosepedher",
+        "passageId": "exgsepedherruler"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1usemna",
+      "aspectId": "exd1a1",
+      "text": "A border that holds.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnacoward"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1uameny",
+      "aspectId": "exd1a1",
+      "text": "Victory, then gold.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exoamenybh",
+        "passageId": "exgamenybhkush"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ukamose",
+      "aspectId": "exd1a1",
+      "text": "That it does not join Avaris.",
+      "standing": "supported",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exokamosestela",
+        "passageId": "exgkamosestelaletter"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1usepedher",
+      "aspectId": "exd1a1",
+      "text": "Favour.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosepedher",
+        "passageId": "exgsepedherruler"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1usemna",
+      "aspectId": "exd1a2",
+      "text": "He speaks at the frontier to his successors.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnacoward"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1uameny",
+      "aspectId": "exd1a2",
+      "text": "He looks back from Middle Egypt.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exoamenybh",
+        "passageId": "exgamenybhkush"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ukamose",
+      "aspectId": "exd1a2",
+      "text": "He speaks at Thebes of both neighbours.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exokamosestela",
+        "passageId": "exgkamosestelaletter"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1usepedher",
+      "aspectId": "exd1a2",
+      "text": "He lives there.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosepedher",
+        "passageId": "exgsepedherruler"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "reading": "The insult comes from those who march to Kush. The man who lives under its ruler uses a title.",
+    "limits": "The four texts are spread over three centuries, and power changed hands meanwhile. No Kushite speaks for himself.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

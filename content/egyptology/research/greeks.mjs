@@ -1,0 +1,191 @@
+// Research part of the project on Egypt and Greece: tests that can be compared text by text.
+export default {
+  questions: [
+    ['Did a test for fertility travel from Egypt to Greece?', 'investigating', 'Egyptian papyri of the Twelfth and Nineteenth Dynasties and two Hippocratic books use the same bulb, the same night and the same sign. See the case “The garlic test”.'],
+    ['What would Egyptian sources show if Greeks had studied in the temples?', 'open', 'The answer decides how much their silence is worth.'],
+  ],
+  concepts: {
+    prognosis: {
+      name: 'Prognosis and verdict', note: 'Both Egyptian and Hippocratic writers say in advance how a case will end or whether it should be treated. The formulas are easy to compare. What they mean is not.',
+      terms: [
+        { key: 'verdict', term: 'mr jri̯.w=j', lang: 'Egyptian', tradition: 'Egyptian medicine', period: [-1600, -1500, 'Papyrus Edwin Smith'], means: '“a disease that I will treat”', context: 'The first of three formulas that close the diagnosis. The others are “a disease with which I will contend” and “a disease that cannot be treated”.', src: 'edwinsmith', at: 'pp. 45–47' },
+        { key: 'test', term: 'jw=s r msi̯.t', lang: 'Egyptian', tradition: 'Egyptian medicine', period: [-1850, -1100, 'Middle and New Kingdom'], means: '“she will give birth”', context: 'The conclusion of the fertility tests. The negative form is “she will never give birth”.', src: 'kahunpap', at: 'pp. 9–11' },
+      ],
+      compare: [['verdict', 'test', 'partial', 'The verdict states what the physician will do. The test states what will happen. Breasted insists that the verdicts are not prognoses.']],
+    },
+  },
+  sources: {
+    kahungyn: {
+      title: 'Kahun gynaecological papyrus', aliases: ['Kahun Medical Papyrus', 'Papyrus Kahun VI.1'], cat: 'papyrus', siglum: 'UC 32057', language: 'Middle Egyptian', script: 'Hieratic', genre: 'Medical handbook', findspot: 'el-Lahun', holding: 'Petrie Museum, London', dynasty: '12', date: [-1850, -1800, 'Twelfth Dynasty'],
+      about: 'Thirty-four short cases and tests concerning women. The last group gives ways of finding out whether a woman will bear a child.',
+      from: 'Transliteration and German translation from the corpus (Ines Köhler), compared with Griffith’s first edition of 1898. The edition of Collier and Quirke (2004) and the study of Lopes and Pereira (2021) could not be read.',
+      events: [['published', 'published', 1898, 'Published by Griffith in Hieratic Papyri from Kahun and Gurob', { src: 'kahunpap', at: 'pp. 5–11' }]],
+      passages: [{ key: 'bulb', label: 'Column 3.17–18, test with a bulb', or: [55, 174, 175, 176, 177, 178], has: 'ṯꜣ n(,j)',
+        en: 'Another method: you shall put a bulb of onion or garlic(?) … in(?) the belly … […] If(?) you find it in it, you shall say of her: she will give birth. If you do not find … her nose(?) […] she will never give birth.',
+        com: [
+          ['textual', 'The papyrus is damaged at the decisive points. The words for the place where the bulb is put and for the place where the smell is found are both incomplete.'],
+          ['interpretation', 'Griffith numbered this Prescription XXVIII. He already read an onion bulb and, with a question mark, “her nose”.', 'kahunpap', 'p. 11'],
+        ],
+        cruxes: [{ kind: 'reading', at: '⸮šr,t? =s', q: 'Is the smell looked for at the nose?', certainty: 'uncertain', options: [
+          { text: 'Yes, at the nose', by: 'Griffith (1898); Ines Köhler, in the corpus, both with a question mark', src: 'kahunpap', at: 'p. 11', why: 'Remains of the word are read as šr.t, “nose”.' },
+          { text: 'Perhaps at the mouth', by: 'Inference from the later parallel', why: 'Papyrus Carlsberg VIII has the mouth at this place, and the word is preserved there. A parallel seven centuries later cannot decide the reading.' }] }] }],
+    },
+    carlsberg8: {
+      title: 'Papyrus Carlsberg VIII, birth prognoses', aliases: ['pCarlsberg 8'], cat: 'papyrus', siglum: 'pCarlsberg VIII', language: 'Middle and Late Egyptian', script: 'Hieratic', genre: 'Medical recipes', holding: 'Papyrus Carlsberg Collection, Copenhagen', dynasty: '19–20', date: [-1292, -1077, 'Nineteenth or Twentieth Dynasty'],
+      about: 'The back of the papyrus collects tests that tell a woman who will give birth from one who will not.',
+      from: 'Transliteration and German translation from the corpus (Anne Herzberg). Iversen’s edition of 1939 is named there and could not be read.',
+      events: [['iversen', 'published', 1939, 'Published by Iversen, with remarks on “the Egyptian origin of some popular birth prognoses”', { note: 'Known from the bibliography of the corpus. The title states his thesis.' }]],
+      passages: [{ key: 'garlic', label: 'Verso A, x+4–5, test with garlic', or: [605, 18, 19, 20, 21], has: 'sṯj m rʾ',
+        en: '[Another way to know one who will give birth] from one who will not [give birth]. You shall let a clove of garlic, moistened […], spend the night […] her flesh until daybreak. If smell comes into being in her mouth, she will give birth. If … […] she will never [give birth].',
+        com: [['textual', 'The words “smell in her mouth” are preserved. The heading and most of the negative half are restored from the other tests on the same sheet.']] }],
+    },
+    berlin3038: {
+      title: 'Berlin medical papyrus', aliases: ['Papyrus Brugsch'], cat: 'papyrus', siglum: 'pBerlin P. 3038', language: 'Middle and Late Egyptian', script: 'Hieratic', genre: 'Medical handbook', holding: 'Ägyptisches Museum, Berlin', dynasty: '19', reign: 'Ramesses II', date: [-1279, -1213, 'Reign of Ramesses II'],
+      about: 'Recipes and, on the back, several tests for pregnancy and fertility.',
+      from: 'Transliteration and German translation from the corpus (Marc Brose). The editions of Wreszinski (1909) and Grapow (1958) are named there and were not read.',
+      passages: [{ key: 'grain', label: 'Verso 2.2–4, test with barley and emmer', or: [231, 38, 39, 40, 41, 42, 43, 44], has: 'jr rd jt',
+        en: 'Another way to see whether a woman will give birth or will not give birth: barley and emmer. Let the woman moisten them with her urine every day, like the dates and like the sand, in two bags. If they both grow, she will give birth. If the barley grows, it is a boy. If the emmer grows, it is a girl. If they do not grow, she will not give birth.',
+        com: [['textual', 'The same test stands on Papyrus Carlsberg VIII, where much of it is lost.'], ['interpretation', 'The test has a positive, a negative and a differential result. It asks about birth and sex, and it is repeated “every day”.']] }],
+    },
+    hippocratic: {
+      title: 'Hippocratic books on women: Nature of Women and Barren Women', aliases: ['De natura muliebri', 'De sterilibus'], cat: 'manuscript', language: 'Greek', script: 'Greek', genre: 'Medical handbook', date: [-420, -350, 'About 400 BCE, date disputed'],
+      about: 'Two books of the Hippocratic collection contain a test with a bulb of garlic. In Barren Women the peeled bulb is applied as a pessary; if the woman smells of it by the mouth the next day, she will conceive. In Nature of Women the bulb is crushed, and the text only says that it is good if the mouth smells.',
+      from: 'Read in Littré’s edition with French translation, volumes VII (1851) and VIII (1853). The summary is made for this project; the Greek was not checked against a modern edition.',
+      events: [['littre', 'published', 1853, 'Littré, volume VIII, with Barren Women § 214', { src: 'littre8', at: 'pp. 416–417' }]],
+    },
+    edwinsmithp: {
+      title: 'Papyrus Edwin Smith, the book of wounds', cat: 'papyrus', siglum: 'New York Academy of Medicine', language: 'Middle Egyptian', script: 'Hieratic', genre: 'Medical handbook', findspot: 'Thebes, by report', holding: 'New York Academy of Medicine', dynasty: '15–17', date: [-1650, -1550, 'Second Intermediate Period (this copy)'],
+      about: 'Forty-eight cases, from the head down to the chest and spine. Each has a title, an examination, a diagnosis with a verdict, and usually a treatment.',
+      from: 'Transliteration from the corpus; analysis after Breasted’s edition of 1930.',
+      events: [['breasted', 'published', 1930, 'Published by Breasted', { src: 'edwinsmith', at: 'pp. 1–77' }]],
+      passages: [
+        { key: 'verdict', label: 'Case 5, column 2.14, end of the diagnosis', or: [13, 72], has: 'mr n jri̯.w nj',
+          en: 'Then you shall say of him: One with a gaping wound in his head that reaches to the bone, whose skull is smashed, and who suffers from stiffness in his neck: a disease that cannot be treated.',
+          com: [['interpretation', 'Breasted counts fourteen cases with this third verdict and doubts one of them, case 17, as a mistake of the copyist.', 'edwinsmith', 'pp. 46–47']] },
+      ],
+    },
+  },
+  findings: {
+    verdicts: {
+      title: 'The three verdicts outside Papyrus Edwin Smith', question: 'Are the verdicts “I will treat”, “I will contend” and “cannot be treated” a general habit of Egyptian medicine?', table: 'verdicts',
+      reading: 'Breasted’s observation holds in the whole corpus. “A disease that cannot be treated” is found only in the book of wounds. “I will contend with it” is found twice elsewhere, both times in Papyrus Ebers. The first verdict is common in both.',
+      limits: 'The corpus contains the large medical papyri, but not every fragment. The count found 51 of the 52 verdicts that Breasted lists.',
+      known: 'Breasted stated the result in 1930 from the papyri then known. The count confirms it on more texts.',
+      examples: [['13', 'Papyrus Edwin Smith, cases 1–27.'], ['18', 'Papyrus Edwin Smith, cases 28–48.']], refs: [['edwinsmith', 'pp. 45–47']], on: ['edwinsmithp/verdict'],
+    },
+    houseoflife: {
+      title: 'Places of learning in the corpus', question: 'What do Egyptian texts say about the institutions where Greeks are supposed to have studied?', queries: [['House of Life (pr-ꜥnḫ)', ['pr-ꜥnḫ#550421']]],
+      reading: 'The House of Life appears in {0} texts. {0.6} of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no lemma of the corpus means “Greek”.',
+      limits: 'The silence weighs little. The corpus has only {0.6} such texts for the time in question, it has no Demotic documents, and it has nothing from Naukratis.',
+      known: 'The institution has a literature of its own, beginning with Gardiner’s article of 1938, which was not read for this project.',
+      examples: [['82', 'Mentuhotep, early Twelfth Dynasty: the House of Life beside work for the temple.'], ['8027', 'The teaching of Amunnakht, written by a scribe of the House of Life.'], ['86', 'The Bentresh stela, of the Ptolemaic period: the king asks for the staff of the House of Life.']],
+    },
+    tests: {
+      title: 'Tests for birth in the corpus', question: 'How many Egyptian texts give a test that ends in “she will give birth” or “she will not”?', queries: [['garlic or onion (ḥḏ.w) and “to give birth”', ['ḥḏ.w#112710', 'msi̯#74950']]],
+      reading: 'The bulb and the verb “to give birth” meet in {0} texts. The test itself is found in two of them, the Kahun papyrus and Papyrus Carlsberg VIII.',
+      limits: 'The word for the bulb is rendered “onion” or “garlic” by different editors.', known: 'Both papyri are listed together in the bibliography of the corpus.',
+      examples: [['55', 'Kahun, Twelfth Dynasty.'], ['605', 'Carlsberg VIII, Nineteenth to Twentieth Dynasty.']], on: ['kahungyn/bulb', 'carlsberg8/garlic'],
+    },
+  },
+  cases: [
+    {
+      title: 'The garlic test', question: 'Two Egyptian papyri and two Hippocratic books use a bulb of garlic or onion to tell whether a woman will conceive. Is that transmission?',
+      background: 'Most claims about Greek debts to Egypt rest on Greek legends. This one rests on instructions that can be laid side by side. It is therefore the best place in this project to ask what kind of likeness proves a connection.',
+      answers: [
+        ['The Greek test comes from Egypt', 'The procedure was handed on, by practitioners or in writing.', 'Iversen, as the title of his edition of 1939 states; not read'],
+        ['Independent invention', 'The idea that a healthy womb has a free passage to the mouth suggests the test by itself.', 'Considered here as the main alternative'],
+        ['A common practice of the eastern Mediterranean', 'Both drew on folk medicine that was older or wider than either.', 'Considered here'],
+      ],
+      evidence: [
+        { t: 'Same bulb, same body, same waiting time of one night, same sign.', r: '+-+', why: 'Four features agree. The more arbitrary features agree, the less likely is chance.', refs: [['littre8', 'pp. 416–417']], on: ['carlsberg8/garlic'] },
+        { t: 'The smell is found in the mouth in Papyrus Carlsberg VIII, where the word is preserved.', r: '+=+', why: 'The point is exactly the one that the Hippocratic text makes. For the Kahun papyrus it is uncertain.', refs: [['littre8', 'pp. 416–417']], on: ['carlsberg8/garlic', 'kahungyn/bulb'] },
+        { t: 'The test was copied in Egypt for at least six centuries.', r: '+=+', why: 'Twelfth Dynasty and Nineteenth or Twentieth Dynasty: it was a lasting tradition and could be met by later visitors.', on: ['kahungyn/bulb', 'carlsberg8/garlic'], find: ['tests'] },
+        { t: 'Between the latest Egyptian copy and the Hippocratic books lie at least 650 years without a known copy.', r: '-+=', why: 'No Demotic or Late Period version is known to this project. The gap is where the transmission would have happened.', on: ['carlsberg8'] },
+        { t: 'The Hippocratic writer gives no source for the test.', r: '==+', why: 'Medical recipes seldom name their origin. The silence helps nobody much.', refs: [['littre8', 'pp. 416–417']] },
+        { t: 'Hippocratic writers think of a passage that leads from the womb through the body, as their other tests with scents show.', kind: 'interpretation', r: '=+=', why: 'With that idea a Greek could invent the test. But an Egyptian writer could share the idea, and the idea can travel with the test.', refs: [['littre8', 'pp. 178–179', 'a scented wool pessary, with the smell looked for in the mouth'], ['littre7', 'pp. 412–415']] },
+        { t: 'The Egyptian barley and emmer test, which stands beside the garlic test in two New Kingdom papyri, was not found in the two Hippocratic sections read.', r: '-+=', why: 'If the collection had been taken over, more of it might be expected. Only two sections were read, so this is weak.', refs: [['littre7', 'pp. 412–415'], ['littre8', 'pp. 416–417']], on: ['berlin3038/grain'] },
+      ],
+      history: [
+        [1853, '1853', 'Littré comments on the garlic test within the Hippocratic collection only.', 'framing', 'No Egyptian medical papyrus with such a test had been published.', { refs: [['littre8', 'pp. 416–417']] }],
+        [1898, '1898', 'Griffith publishes the Kahun papyrus and reads an onion bulb and perhaps the nose.', 'new-evidence', 'The Egyptian test becomes known, about fourteen centuries older than the Greek one. The place of the smell stays uncertain.', { refs: [['kahunpap', 'p. 11']] }],
+        [1939, '1939', 'Iversen publishes Papyrus Carlsberg VIII and argues for an Egyptian origin of popular birth prognoses.', 'new-evidence', 'The new papyrus preserves the word “mouth”. His argument is known here only from its title.', { on: ['carlsberg8/garlic'] }],
+        [2023, '2023', 'Reggiani compares Greek and Egyptian medicine through their interactions, and not through a list of loans.', 'framing', 'The question changes from “who had it first?” to “where did practitioners meet?”', { claims: ['c22'] }],
+      ],
+      assessment: 'Of the parallels in this project this is the strongest. The likeness is in arbitrary details, the Egyptian texts are much older, and one of them preserves the decisive word. The step from likeness to transmission is an inference: the texts nearest in time are more than six centuries apart, and no route is attested.',
+      unresolved: ['Whether a Demotic or Late Period copy exists.', 'Whether the test was also known in Mesopotamia. No Mesopotamian text was examined.', 'Which bulb the Egyptian word means: garlic or onion.'],
+      steps: ['Compare the four texts in the table below.', 'Look for the test in the Demotic medical papyri.', 'Read Iversen (1939) and check which parallels he counts.', 'List all fertility tests in Barren Women and see how many have an Egyptian counterpart.'],
+      decisive: ['A copy of the Egyptian test from the seventh to fourth century BCE.', 'A Greek test that shares an error or misunderstood word with an Egyptian text.'],
+      inaccessible: ['Iversen, Papyrus Carlsberg No. VIII (1939).', 'Collier and Quirke, The UCL Lahun Papyri (2004).', 'Lopes and Pereira on the Kahun papyrus (2021): the server that holds it was not reachable.'],
+    },
+    {
+      title: 'What does Egyptian silence about Greek students prove?', question: 'Greek authors send Thales, Pythagoras and Plato to Egypt. No Egyptian text known to this project mentions them. How much does that count?',
+      background: 'Lefkowitz and her critics both use the silence of the Egyptian sources. An argument from silence is good only if the sources would have spoken. This case asks whether they would.',
+      answers: [
+        ['The silence counts against the visits', 'A foreign student in a temple would have left a trace.', 'The form of argument that has to be tested'],
+        ['The silence is empty', 'The surviving Egyptian texts are of kinds that would never mention a visitor.', 'The reading favoured by the corpus'],
+      ],
+      evidence: [
+        { t: 'The corpus has no text from Naukratis, where Greeks lived in Egypt, and no word for “Greek”.', r: '-+', why: 'Greeks certainly lived there. If the corpus does not show even them, it cannot be used to deny a few visitors.', find: ['houseoflife'] },
+        { t: 'Only 308 of its 13,026 texts are later than about 664 BCE, most of them ritual books, copies of the Book of the Dead and temple texts.', r: '-+', why: 'Such texts do not report visits.', find: ['houseoflife'] },
+        { t: 'The House of Life is named in texts of all periods from the Middle Kingdom on, never with a foreign pupil.', r: '+=', why: 'This would be the place. But the texts mention the institution in passing.', find: ['houseoflife'] },
+        { t: 'The oldest statement that Pythagoras studied in Egypt is in Isocrates, in the fourth century, in a speech that Burnet does not take as history.', r: '+=', why: 'The doubt comes from the Greek side. It does not need the Egyptian silence.', refs: [['burnet', 'pp. 94, 142']], claims: ['c07'] },
+        { t: 'Strabo was shown the house where Plato was said to have lived in Heliopolis, almost four centuries later.', r: '==', why: 'This proves a local story for visitors.', claims: ['c03'] },
+      ],
+      history: [
+        [1892, '1892', 'Burnet rejects the journeys because the Greek witnesses are late.', 'criticism', 'He orders the testimonies by date.', { refs: [['burnet', 'pp. 94, 142', 'in the edition used here']], claims: ['c07', 'c08'] }],
+        [1996, '1996', 'Lefkowitz defends that criticism against popular claims that Greek philosophy was taken from Egypt.', 'criticism', 'The debate turns on teaching in schools. Late testimony is again the main point.', { claims: ['c20', 'c21'] }],
+        [2023, '2023', 'Reggiani looks for contact in medical practice.', 'framing', 'Contact is sought where documents exist, namely in Greek and Egyptian texts written in Egypt.', { claims: ['c22'] }],
+      ],
+      assessment: 'The silence of the Egyptian texts should be left out of the argument. The legends are weak because their Greek witnesses are late, and that reason is enough. Contact itself is not in doubt: Greeks lived at Naukratis.',
+      unresolved: ['Whether Demotic documents of the sixth and fifth centuries mention Greeks in temples.', 'How interpreters worked. The corpus has a few texts with the word for interpreter, none of them about teaching.'],
+      steps: ['Search the corpus for the House of Life and read every example from the Late Period.', 'List for each Greek philosopher the oldest witness and its date.', 'Ask what kind of document would name a foreign student, and whether one of that kind survives.'],
+      decisive: ['A Demotic letter, list or graffito that names a Greek in a temple school.'],
+      inaccessible: ['Demotic documents are not in the corpus.', 'Gardiner’s article on the House of Life (Journal of Egyptian Archaeology 24, 1938) was not read.'],
+    },
+  ],
+  connections: [
+    ['source:kahungyn', 'has the same test as', 'source:carlsberg8', 'supported', 'Bulb, night, smell and conclusion agree. Copies about six centuries apart show a continuous Egyptian tradition.', { against: 'The place of the smell is damaged in the older papyrus.', on: ['kahungyn/bulb', 'carlsberg8/garlic'] }],
+    ['source:carlsberg8', 'is the model behind', 'source:hippocratic', 'inferred', 'Four features agree, including the smell in the mouth. The Egyptian text is the older by more than six centuries.', { against: 'No copy fills the gap, and the Greek text names no source.', refs: [['littre8', 'pp. 416–417'], ['littre7', 'pp. 412–415']], on: ['carlsberg8/garlic'] }],
+    ['source:berlin3038', 'shares the grain test with', 'source:carlsberg8', 'supported', 'Barley and emmer in bags, moistened with urine: the same instruction on two papyri of the Ramesside period.', { against: 'Much of the Carlsberg text is restored from the Berlin one.', on: ['berlin3038/grain', 'carlsberg8'] }],
+    ['source:edwinsmithp', 'influenced the case histories of', 'source:hippocratic', 'hypothetical', 'Both describe single cases in order. The forms differ: the Egyptian text instructs what to do in a type of case, the Hippocratic Epidemics tell what happened to named patients.', { against: 'Breasted compares them without claiming a loan.', refs: [['edwinsmith', 'p. 72']], on: ['edwinsmithp/verdict'] }],
+    ['name:pythagoras', 'was taught in', 'name:heliopolis', 'hypothetical', 'Late writers send him to Egyptian priests. The oldest witness, Isocrates, names no city.', { against: 'Herodotus, who compares his followers with the Egyptians, does not say that he went there.', refs: [['burnet', 'pp. 94, 142']], claims: ['c07'] }],
+    ['concept:prognosis', 'is shared by', 'source:edwinsmithp', 'disputed', 'The three verdicts look like prognoses. Breasted denies it: they say what the surgeon will undertake.', { refs: [['edwinsmith', 'p. 46']], on: ['edwinsmithp/verdict'] }],
+  ],
+  comparisons: [
+    {
+      title: 'Four versions of one test', question: 'Which features of the bulb test are shared, and which are lost or different?',
+      units: [['kahun', 'Kahun papyrus', 'Twelfth Dynasty'], ['carls', 'Carlsberg VIII', '19th–20th Dynasty'], ['nat', 'Nature of Women § 96', 'about 400 BCE'], ['ster', 'Barren Women § 214', 'about 400 BCE']],
+      rows: [
+        ['Substance', { kahun: ['Bulb of onion or garlic.', 'attested', { on: ['kahungyn/bulb'] }], carls: ['Clove of garlic, moistened.', 'attested', { on: ['carlsberg8/garlic'] }], nat: ['Garlic, crushed.', 'attested', { refs: [['littre7', 'pp. 412–415']] }], ster: ['Garlic, cleaned and peeled.', 'attested', { refs: [['littre8', 'pp. 416–417']] }] }],
+        ['Place', { kahun: ['In or on the belly; damaged.', 'inferred', { on: ['kahungyn/bulb'] }], carls: ['In her “flesh”; the verb is lost.', 'inferred', { on: ['carlsberg8/garlic'] }], nat: ['Applied to the womb.', 'attested', { refs: [['littre7', 'pp. 412–415']] }], ster: ['As a pessary.', 'attested', { refs: [['littre8', 'pp. 416–417']] }] }],
+        ['Time', { kahun: ['Not preserved.'], carls: ['A night, until daybreak.', 'attested', { on: ['carlsberg8/garlic'] }], nat: ['Until the next day.', 'attested', { refs: [['littre7', 'pp. 412–415']] }], ster: ['Until the next day.', 'attested', { refs: [['littre8', 'pp. 416–417']] }] }],
+        ['Where the smell is sought', { kahun: ['Perhaps the nose.', 'disputed', { on: ['kahungyn/bulb'], refs: [['kahunpap', 'p. 11']] }], carls: ['The mouth.', 'attested', { on: ['carlsberg8/garlic'] }], nat: ['The mouth.', 'attested', { refs: [['littre7', 'pp. 412–415']] }], ster: ['The mouth.', 'attested', { refs: [['littre8', 'pp. 416–417']] }] }],
+        ['What a positive sign means', { kahun: ['She will give birth.', 'attested', { on: ['kahungyn/bulb'] }], carls: ['She will give birth.', 'attested', { on: ['carlsberg8/garlic'] }], nat: ['It is good; if not, repeat.', 'attested', { refs: [['littre7', 'pp. 412–415']] }], ster: ['She will conceive.', 'attested', { refs: [['littre8', 'pp. 416–417']] }] }],
+      ],
+      reading: 'Carlsberg VIII and Barren Women agree in substance, time, place of the smell and meaning. The oldest text agrees where it is preserved. Nature of Women uses the same procedure as a treatment that can be repeated.',
+      limits: 'The Hippocratic texts were read in Littré’s French translation. His note to Nature of Women calls the passage badly transmitted.',
+    },
+    {
+      title: 'Cases in Papyrus Edwin Smith and in the Epidemics', question: 'Both texts consist of cases. Do they use cases in the same way?',
+      units: [['smith', 'Papyrus Edwin Smith'], ['epi', 'Epidemics I and III']],
+      rows: [
+        ['Number of cases', { smith: ['48.', 'attested', { refs: [['edwinsmith', 'pp. 45–47']] }], epi: ['42.', 'attested', { refs: [['edwinsmith', 'p. 72']] }] }],
+        ['The patient', { smith: ['“A man with a gaping wound”: a type.', 'attested', { on: ['edwinsmithp/verdict'] }], epi: ['Individual patients.', 'attested', { refs: [['edwinsmith', 'p. 72']] }] }],
+        ['Outcome', { smith: ['Not told. The verdict says whether to treat.', 'attested', { refs: [['edwinsmith', 'p. 46']], find: ['verdicts'] }], epi: ['Told day by day; 25 of the 42 died.', 'attested', { refs: [['edwinsmith', 'p. 72']] }] }],
+        ['Hopeless cases', { smith: ['Recorded although nothing is to be done.', 'attested', { refs: [['edwinsmith', 'pp. 46–47']] }], epi: ['Recorded with their course to death.', 'attested', { refs: [['edwinsmith', 'p. 72']] }] }],
+      ],
+      reading: 'What the two share is the decision to write down cases that could not be helped. The direction is different: the Egyptian text tells the reader what to do with the next patient of this kind, and the Greek text reports what happened to this one.',
+      limits: 'The Epidemics are known here through Breasted’s comparison and were not read. No influence is claimed.',
+    },
+  ],
+  gaps: [
+    { title: 'Demotic mathematics is missing from the argument', why: 'None of the quoted authors mentions the mathematical texts in Demotic, which come from the centuries when Greeks lived in Egypt. They would be the place to look for contact in both directions.', limits: 'The authors quoted here wrote before those texts were published. Later scholarship has studied them. This project does not quote it.', next: 'Read Richard Parker, Demotic Mathematical Papyri (Providence, 1972), and compare its triangles and unit fractions with the Rhind Papyrus and with Euclid.', claims: ['c11', 'c13', 'c15'], concepts: ['ropes', 'transmission'], state: 'partly-studied', known: 'Parker published the main texts in 1972. Hollings and Parkinson and Imhausen refer to later work.' },
+    { title: 'A Late Period link for the fertility tests', why: 'The parallel between Papyrus Carlsberg VIII and Barren Women is close in arbitrary details. What is missing is a copy from the centuries between them.', limits: 'Demotic medical papyri exist and were not examined here. A copy may already be published.', next: 'Search the published Demotic medical texts for tests that end in “she will give birth”.', claims: ['c22'], concepts: ['transmission', 'prognosis'], state: 'promising', known: 'The likeness was treated by Iversen in 1939. The question of an intermediate copy is open as far as this project could find out.' },
+    { title: 'That the Egyptian silence proves nothing is no discovery', why: 'Specialists know how little a collection of temple and funerary texts can say about visitors.', limits: 'It is recorded because the argument is still used in general debates.', next: 'Leave the argument from silence aside and order the Greek witnesses by date.', claims: ['c07', 'c20'], concepts: ['testimony'], state: 'well-established', known: 'Burnet’s criticism rests on the Greek sources alone.' },
+  ],
+  certainty: {
+    established: ['Papyrus Carlsberg VIII looks for the smell of garlic in the woman’s mouth, as Barren Women § 214 does (Littré VIII, pp. 416–417).', 'The verdict “cannot be treated” is found only in Papyrus Edwin Smith (Breasted 1930, p. 47, confirmed by the corpus).'],
+    disputed: ['Whether the garlic test reached Greece from Egypt. The likeness is close; no copy fills the gap of more than six centuries.'],
+    unsupported: ['That Egyptian silence shows that no Greek studied in Egypt. The surviving texts are not of the kind that would tell.'],
+  },
+};

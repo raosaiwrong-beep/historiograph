@@ -2,7 +2,8 @@ import { useMemo, useRef, useState } from 'react';
 import { plural, slugify } from '../../domain/util';
 import { layoutGenealogy, type Orientation } from '../../analysis/genealogy';
 import { toBibtex, toRis } from '../../export/bibliography';
-import { claimsCsv, controversiesCsv, controversyMarkdown, DEFAULT_REPORT, graphJson, graphMl, markdownReport, relationsCsv, sourcesCsv, timelineCsv, type ReportOptions } from '../../export/reports';
+import { casesCsv, connectionsCsv, findingsCsv, claimsCsv, controversiesCsv, controversyMarkdown, DEFAULT_REPORT, graphJson, graphMl, markdownReport, relationsCsv, sourcesCsv, timelineCsv, type ReportOptions } from '../../export/reports';
+import { PERIODS } from '../../egyptology/corpus';
 import { reportHtml } from '../../export/html';
 import { saveFile, standaloneSvg, svgToPng } from '../../export/download';
 import { makeBackup } from '../../storage/backup';
@@ -31,6 +32,9 @@ export function Export() {
     { key: 'controversies', title: 'Controversies', text: 'Positions, proponents, evidence, counterarguments and unresolved issues.', disabled: !data.controversies.length, formats: [{ label: 'Markdown', ext: 'md', mime: 'text/markdown', make: () => data.controversies.map((c) => controversyMarkdown(c, data, 2)).join('\n') }, { label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => controversiesCsv(data) }] },
     { key: 'relations', title: 'Relations', text: 'The genealogy as data, with basis, rationale and evidence for every link. GraphML opens in Gephi and yEd.', disabled: !data.relations.length, formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => relationsCsv(data) }, { label: 'GraphML', ext: 'graphml', mime: 'application/xml', make: () => graphMl(data) }, { label: 'JSON', ext: 'json', mime: 'application/json', make: () => graphJson(data) }] },
     ...(data.ancientSources.length ? [{ key: 'primary-sources', title: 'Primary sources', text: 'Every passage with its signs, transliterations, translations and disputed places.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => sourcesCsv(data) }] }] : []),
+    ...(data.cases.length ? [{ key: 'cases', title: 'Case studies', text: 'Every piece of evidence with the recorded judgement and yours, answer by answer.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => casesCsv(data) }] }] : []),
+    ...(data.connections.length ? [{ key: 'connections', title: 'Connections', text: 'Ties between names, sources and ideas, with the grounds for each and what speaks against it.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => connectionsCsv(data) }] }] : []),
+    ...(data.findings.some((f) => f.queries.length) ? [{ key: 'corpus-findings', title: 'Corpus findings', text: 'Numbers of texts by period for every search that is kept.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => findingsCsv(data, PERIODS) }] }] : []),
   ];
 
   const layout = useMemo(() => layoutGenealogy(data, new Set(data.relations.flatMap((r) => [r.from, r.to])), data.relations, orientation), [data, orientation]);
@@ -39,7 +43,7 @@ export function Export() {
   const png = async () => { try { save('genealogy', 'png', await svgToPng(image(), layout.width + M * 2, layout.height + M * 2), 'image/png'); } catch (e) { fail(e); } };
   const backup = async () => { try { return JSON.stringify(makeBackup(data, await store.sourceTexts(data.project.id)), null, 1); } catch (e) { fail(e); return null; } };
   const md = () => markdownReport(data, report);
-  const options: [keyof ReportOptions, string][] = [['questions', 'Research questions'], ['claims', 'Claims'], ...(data.ancientSources.length ? [['sources', 'Primary sources'] as [keyof ReportOptions, string]] : []), ...(data.names.length ? [['names', 'Names'] as [keyof ReportOptions, string]] : []), ['relations', 'Relations'], ['controversies', 'Controversies'], ['concepts', 'Concepts compared'], ['gaps', 'Gaps under pursuit'], ['notes', 'Notes'], ['bibliography', 'Bibliography']];
+  const options: [keyof ReportOptions, string][] = [['questions', 'Research questions'], ['claims', 'Claims'], ...(data.cases.length ? [['cases', 'Case studies'] as [keyof ReportOptions, string]] : []), ...(data.connections.length ? [['connections', 'Connections'] as [keyof ReportOptions, string]] : []), ...(data.tables.length ? [['tables', 'Comparisons'] as [keyof ReportOptions, string]] : []), ...(data.findings.length ? [['findings', 'Corpus findings'] as [keyof ReportOptions, string]] : []), ...(data.ancientSources.length ? [['sources', 'Primary sources'] as [keyof ReportOptions, string]] : []), ...(data.names.length ? [['names', 'Names'] as [keyof ReportOptions, string]] : []), ['relations', 'Relations'], ['controversies', 'Controversies'], ['concepts', 'Concepts compared'], ['gaps', 'Gaps under pursuit'], ['notes', 'Notes'], ['bibliography', 'Bibliography']];
 
   return (
     <div className="view">

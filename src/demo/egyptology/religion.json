@@ -30,6 +30,18 @@
      "text": "Was Amenhotep III himself the first focus of the Aten cult?",
      "status": "open",
      "note": "Johnson proposed it in 1996. The proposal depends on a joint reign, which Dodson thinks less likely. Lull’s survey of the evidence in 2019 found no support for a long joint reign."
+    },
+    {
+     "id": "rlh5",
+     "text": "Was the phrase “sole god” new under Akhenaten?",
+     "status": "investigating",
+     "note": "It is not. The case asks what was new."
+    },
+    {
+     "id": "rlh6",
+     "text": "Did Osiris disappear under Akhenaten?",
+     "status": "investigating",
+     "note": "Breasted said that nobody dared to speak his name. The corpus has three texts of the reign that do."
     }
    ],
    "modules": [
@@ -174,6 +186,29 @@
     "place": "London",
     "language": "English",
     "url": "https://www.gutenberg.org/ebooks/29010",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpdavies6",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Davies",
+      "given": "Norman de Garis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rock Tombs of El Amarna VI",
+    "year": 1908,
+    "edition": "Archaeological Survey of Egypt 18",
+    "publisher": "Egypt Exploration Fund",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/cu31924020525394",
+    "notes": "Consulted for the source review of December 2026: the hymns, pp. 25–31. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -412,6 +447,29 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlplull",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Lull",
+      "given": "José"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "A Chronological Perspective on the Transition from Amenhotep III to Amenhotep IV / Akhenaten",
+    "year": 2019,
+    "containerTitle": "Aula Orientalis",
+    "volume": "37",
+    "issue": "1",
+    "pages": "61–89",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -1825,6 +1883,34 @@
        "rlc14"
       ],
       "origin": "demo"
+     },
+     {
+      "id": "rlamonotheismnebseni",
+      "term": "nṯr wꜥ",
+      "language": "Egyptian",
+      "tradition": "Book of the Dead",
+      "periodLabel": "Reign of Thutmose IV",
+      "periodStart": -1400,
+      "periodEnd": -1390,
+      "meaning": "“sole god”, said to Osiris",
+      "context": "In the same line Osiris is “lord of the gods”. The one god has others under him.",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlamonotheismayhymn",
+      "term": "pꜣ nṯr wꜥ.tj nn ky ḥr-ḫw=f",
+      "language": "Egyptian",
+      "tradition": "Amarna hymns",
+      "periodLabel": "Later years of Akhenaten",
+      "periodStart": -1345,
+      "periodEnd": -1334,
+      "meaning": "“the sole god beside whom there is no other”",
+      "context": "The addition denies other gods, or at least any of the same kind.",
+      "publicationId": "rlpdavies6",
+      "locator": "p. 30",
+      "claimIds": [],
+      "origin": "demo"
      }
     ],
     "comparisons": [
@@ -1850,6 +1936,14 @@
       "b": "rlamonotheismform",
       "judgement": "partial",
       "reasoning": "The later wording is more cautious: “seems to have”, “briefly”, “a form of”.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlqmonotheism3",
+      "a": "rlamonotheismnebseni",
+      "b": "rlamonotheismayhymn",
+      "judgement": "partial",
+      "reasoning": "The noun and the word for “one” agree. The denial is found only in the second.",
       "origin": "demo"
      }
     ]
@@ -1993,6 +2087,30 @@
     "projectId": "prldemo",
     "key": "demo-rl-1",
     "kind": "custom",
+    "title": "Dates of the texts with other gods under Akhenaten",
+    "reasoning": "Thirteen texts of the reign in the corpus name Amun, Osiris, Ptah or the plural “gods”. If even one with Osiris is later than the move to Amarna, Breasted’s picture falls.",
+    "limitations": "The corpus gives no year for most of them. Their publications were not examined, and specialists may have dated them long ago.",
+    "nextStep": "Look up the publications of ORAEC 1677, 3497 and 1934 and note the form of the king’s name.",
+    "claimIds": [
+     "rlc04",
+     "rlc13"
+    ],
+    "conceptIds": [
+     "rlkmonotheism",
+     "rlkafterlife"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "Private cults at Amarna have been studied from objects. The corpus texts have not been treated together in any work read here.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlu2",
+    "projectId": "prldemo",
+    "key": "demo-rl-2",
+    "kind": "custom",
     "title": "Set seen only through his enemies",
     "reasoning": "The older books quoted here ask when Set became evil. The tale of Horus and Set, written long after the myth, still gives him a claim to the throne.",
     "limitations": "No recent study of Set was quoted. Herman te Velde’s Seth, God of Confusion (1967) was not consulted.",
@@ -2007,6 +2125,30 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "partly-studied",
+    "known": "Te Velde’s book is the standard study. How far it uses names and titles could not be checked.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlu3",
+    "projectId": "prldemo",
+    "key": "demo-rl-3",
+    "kind": "custom",
+    "title": "Phrases about one god before Akhenaten",
+    "reasoning": "They are regularly rediscovered.",
+    "limitations": "The passages have been known since the nineteenth century.",
+    "nextStep": "Study the denial “there is no other” instead: where it occurs, and of whom.",
+    "claimIds": [
+     "rlc02"
+    ],
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "Budge built his argument on such phrases in 1904.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -2031,7 +2173,7 @@
     "id": "rlz3",
     "projectId": "prldemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Osiris is named in private tombs of the Fifth Dynasty, for example ORAEC 10795 and 11904, already as a god of the dead.\n- King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).\n- The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).\n- The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).\n\n#### Widely accepted interpretation\n\n- The cult of the Aten grew out of Egyptian worship of the sun (Hall 1923, p. 257; Gunn 1923, pp. 174–175).\n- Other gods were still worshipped at Amarna [[claim:rlc13]].\n- Amenhotep III and Akhenaten did not reign together for long [[claim:rlc12]]. Lull (2019, pp. 79–80) allows at most about two years, because the docket of the Amarna letter EA 27 is now read as year 2.\n\n#### Disputed\n\n- Whether the religion of Akhenaten should be called monotheism [[claim:rlc04]] [[claim:rlc14]].\n- Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).\n- Whether the first Aten was Amenhotep III [[claim:rlc11]].\n- Whether the fragments from Abusir are the oldest Pyramid Texts [[claim:rlc17]]. The authors say “may”.\n\n#### Without sufficient support\n\n- That Egyptian religion began with one god for each tribe [[claim:rlc01]]. There are no texts of that age.\n- That the reform came from Asia through the king’s mother [[claim:rlc19]]. The god’s own name is made of Egyptian gods.\n- That Osiris was a god of Busiris before he ruled the dead [[claim:rlc07]]. The oldest texts connect him with Busiris and with the dead at once.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Osiris is named in private tombs of the Fifth Dynasty, for example ORAEC 10795 and 11904, already as a god of the dead.\n- King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).\n- The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).\n- The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).\n- “Sole god” is said of Wepwawet and of Osiris before Akhenaten (BM EA 893, line 13; BM EA 9900, Chapter 173).\n- In year 5 the king still received reports about offerings to all gods of Memphis (pGurob I.1).\n\n#### Widely accepted interpretation\n\n- The cult of the Aten grew out of Egyptian worship of the sun (Hall 1923, p. 257; Gunn 1923, pp. 174–175).\n- Other gods were still worshipped at Amarna [[claim:rlc13]].\n- Amenhotep III and Akhenaten did not reign together for long [[claim:rlc12]]. Lull (2019, pp. 79–80) allows at most about two years, because the docket of the Amarna letter EA 27 is now read as year 2.\n\n#### Disputed\n\n- Whether the religion of Akhenaten should be called monotheism [[claim:rlc04]] [[claim:rlc14]].\n- Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).\n- Whether the first Aten was Amenhotep III [[claim:rlc11]].\n- Whether the fragments from Abusir are the oldest Pyramid Texts [[claim:rlc17]]. The authors say “may”.\n- Whether the denial in the Great Hymn means that no other god exists. The translations of Davies and of the corpus differ.\n\n#### Without sufficient support\n\n- That Egyptian religion began with one god for each tribe [[claim:rlc01]]. There are no texts of that age.\n- That the reform came from Asia through the king’s mother [[claim:rlc19]]. The god’s own name is made of Egyptian gods.\n- That Osiris was a god of Busiris before he ruled the dead [[claim:rlc07]]. The oldest texts connect him with Busiris and with the dead at once.\n- That nobody dared to speak the name of Osiris under Akhenaten (Breasted 1912, p. 340). Three texts dated to the reign do so; their year is not known.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2540,6 +2682,529 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlogreathymn",
+    "projectId": "prldemo",
+    "title": "The Great Hymn to the Aten",
+    "aliases": [
+     "Great Hymn"
+    ],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Amarna, tomb 25 (Ay)",
+    "language": "Middle Egyptian with Late Egyptian forms",
+    "script": "Hieroglyphic",
+    "genre": "Hymn",
+    "findspot": "Tell el-Amarna, tomb of Ay, west side of the entrance",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Later years of Akhenaten",
+    "dateNotBefore": -1345,
+    "dateNotAfter": -1334,
+    "description": "The longest of the hymns to the Aten. It praises the sun as maker of all lands and peoples.",
+    "ids": {
+     "oraec": "oraec175",
+     "tla": "OMHRPP2KC5B5NNXEUP34OYYX44"
+    },
+    "events": [
+     {
+      "id": "rlegreathymndavies",
+      "kind": "published",
+      "year": 1908,
+      "label": "Davies publishes the tomb and the hymn",
+      "publicationId": "rlpdavies6",
+      "locator": "pp. 29–31",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "rlggreathymnsole",
+      "label": "Lines 7–8",
+      "signs": "𓅮 𓊹𓀭 𓌡𓂝𓏤 𓂜𓈖 𓎡𓇋𓇋 [⯑] 𓆑 𓈎𓌳𓌙𓏛 𓎡 𓇾𓏤𓈅 𓈖 𓄣𓏤 𓎡 𓇋𓅱 𓎡 𓌡𓂝𓏤 𓐛 𓂋𓍿𓀀𓁐𓏥 𓏠𓈖𓏠𓈖𓃒𓏥 𓌙𓃲𓏥 𓎟 𓈖𓏏𓏭 𓎟 𓁷𓏤 𓇾𓏤𓈅 ⯑𓅓𓂻𓅱𓏥 𓁷𓏤 𓂋𓂧𓏭𓅱𓂾𓂾 𓈖𓏏𓏭 𓐛 𓂝𓐍⯑ 𓁷𓏤 𓅮𓇋𓇋𓆃𓏥 𓐛 𓂧𓈖𓎛𓆃𓏥 𓊃𓈖𓏥 𓈉𓏏𓏥 𓆼𓃭𓏤𓌙𓈉 𓎡𓈙𓌙𓈉 𓊃 𓈖 𓆎𓏏𓊖",
+      "versions": [
+       {
+        "id": "rlvgreathymnsoleli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pꜣ nṯr wꜥ,tj nn ky ḥr-ḫw=f qmꜣ=k tꜣ n jb=k jw=k wꜥi̯.ṯ m r(m)ṯ.pl mnmn,(t) ꜥw,t nb n,tj nb ḥr tꜣ šmi̯.w ḥr rd.wj n,tj m ꜥḫi̯ ḥr pꜣy m dnḥ.pl=sn ḫꜣs,t.pl Ḫr Kš s⟨n⟩ n Km,t",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec175)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvgreathymnsolela",
+        "kind": "translation",
+        "language": "German",
+        "text": "O einziger Gott - es gibt keinen anderen außer dir! Du hast die Erde nach deinem Wunsch erschaffe, als du allein warst, mit Menschen, allem Groß- und Kleinvieh, allem, was auf der Erde ist auf seinen Füßen geht und dem, was sich (in die Luft) erhebt und mit seinen Flügeln fliegt. Dier Fremdländer Syrien und Kusch - sie gehören zu Ägypten.",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec175)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvgreathymnsoleen",
+        "kind": "translation",
+        "language": "English",
+        "text": "O sole god, there is no other beside you. You created the earth after your wish, when you were alone, with people, all cattle and small beasts, all that is on earth and goes on its feet, and what rises up and flies with its wings. The foreign lands Syria and Kush: they belong to Egypt.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmgreathymnsole0",
+        "text": "Davies translates “to whom none other is rival”. Breasted translates “whose powers no other possesseth” and notes that shorter hymns say “beside whom there is no other”.",
+        "kind": "interpretation",
+        "publicationId": "rlpdavies6",
+        "locator": "p. 30",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "rlxgreathymnsole0",
+        "kind": "translation",
+        "at": "nn ky ḥr-ḫw=f",
+        "question": "Does the phrase deny that other gods exist?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxgreathymnsole0o0",
+          "text": "“There is no other but you”",
+          "proposedBy": "Gunnar Sperveslage, in the corpus",
+          "argument": "The words are taken as a denial of all others."
+         },
+         {
+          "id": "rlxgreathymnsole0o1",
+          "text": "“To whom none other is rival”",
+          "proposedBy": "Davies (1908)",
+          "argument": "The god is beyond comparison. Nothing is said about whether others exist.",
+          "publicationId": "rlpdavies6",
+          "locator": "p. 30"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Gunnar Sperveslage), compared with the translation of Davies (1908).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlowepwawet",
+    "projectId": "prldemo",
+    "title": "Hymn to Wepwawet on the stela of Amenemhat",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "BM EA 893",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Hymn",
+    "findspot": "Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "13–14",
+    "dateLabel": "Thirteenth or Fourteenth Dynasty",
+    "dateNotBefore": -1760,
+    "dateNotAfter": -1650,
+    "description": "A short hymn to the jackal god Wepwawet, some three centuries before Akhenaten.",
+    "ids": {
+     "oraec": "oraec1027",
+     "tla": "A6DG3ZAGLVFRJNY4QSZGGD6HBA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgwepwawetsole",
+      "label": "Line 13",
+      "signs": "𓋹𓈖𓐍 𓂓𓂸 𓎡 𓈖𓌰𓅓𓏏𓏥 𓎡 𓈖𓌰𓅓𓅂𓀭 𓊹𓏤 𓌡𓏤𓂝 𓃀𓈖𓂋𓇜 ⯑𓂝𓂝𓅱𓏏𓏥",
+      "versions": [
+       {
+        "id": "rlvwepwawetsoleli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ꜥnḫ kꜣ=k nmt.pl=k Nmt,jw nṯr wꜥ bnr ḥꜥꜥ,wt.pl",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1027)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvwepwawetsolela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Möge dein Ka leben. Deine Schritte sind Nemti (?), einziger Gott, mit süßem Jubel.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1027)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvwepwawetsoleen",
+        "kind": "translation",
+        "language": "English",
+        "text": "May your ka live. Your steps are those of Nemti(?), sole god, sweet of joy.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmwepwawetsole0",
+        "text": "The phrase is exactly the one later used of the Aten, without a denial of other gods. Two other gods are named beside him in the same hymn.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Peter Dils).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlonebseni",
+    "projectId": "prldemo",
+    "title": "Hymn to Osiris in the Book of the Dead of Nebseni",
+    "aliases": [
+     "Book of the Dead, Chapter 173"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "BM EA 9900",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "genre": "Funerary text",
+    "findspot": "Memphis",
+    "holding": "British Museum, London",
+    "dynasty": "18",
+    "reign": "Thutmose IV",
+    "dateLabel": "Reign of Thutmose IV",
+    "dateNotBefore": -1400,
+    "dateNotAfter": -1390,
+    "description": "Horus greets his father Osiris in a long series of statements.",
+    "ids": {
+     "oraec": "oraec1405",
+     "tla": "CFFZYE2UEVF5FMJJYFCDXJYBJU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgnebsenisole",
+      "label": "Column 3",
+      "versions": [
+       {
+        "id": "rlvnebsenisoleli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏi̯=j n=k jꜣ,w nb nṯr.pl nṯr wꜥ,w ꜥnḫ m mꜣꜥ,t",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1405)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnebsenisolela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich will dir Lobpreis spenden, Herr der Götter, einziger Gott, der von Maat lebt!",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1405)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnebsenisoleen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I give you praise, lord of the gods, sole god who lives on maat.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmnebsenisole0",
+        "text": "Half a century later “who lives on maat” is a fixed epithet of Akhenaten himself.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Burkhard Backes).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloipy",
+    "projectId": "prldemo",
+    "title": "Letter of Ipy to Amenhotep IV",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pGurob I.1",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Official letter",
+    "findspot": "Gurob",
+    "holding": "Petrie Museum, London",
+    "dynasty": "18",
+    "reign": "Akhenaten, year 5",
+    "dateLabel": "Year 5 of Amenhotep IV",
+    "dateNotBefore": -1349,
+    "dateNotAfter": -1347,
+    "description": "The steward of Memphis reports to the king that the temple of Ptah and the offerings of all gods of the city are in order. The king is still called Amenhotep.",
+    "ids": {
+     "oraec": "oraec647",
+     "tla": "LWYUBI2NXRBAFMBBQKIBX4XM44"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgipyofferings",
+      "label": "Lines 9–11 and 16",
+      "versions": [
+       {
+        "id": "rlvipyofferingsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "swḏꜣ-jb [pw] [n] [nb] [ꜥnḫ-wḏꜣ-s(nb)] [r] [rḏi̯.t] [rḫ] [=tw] [r-n,t(t)] pꜣ rʾ-pr n(,j) jt(j)=k Ptḥ rs,j-jnb≡f nb-ꜥnḫ-tꜣ,wj ꜥḏ.w w[ḏꜣ.w] […] nꜣ-n wdn.w n(,j) nṯr.pl nṯr.y,t nb.w n,tj [ḥr] [...] Mn-nfr [...] mḥ.w zp-2 […] rnp,t-zp 5 ꜣbd 3 pr,t sw 19",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec647)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvipyofferingsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Eine Mitteilung ist es für den Herrn, l.h.g., um bekannt zu machen, daß der Tempel deines Vaters Ptah, dem südlichen seiner Mauer und Herrn von Anch-tawi, wohlbehalten und unversehrt ist. […] Und diese Opfer aller Götter und Göttinnen, welche in/auf ...(von) Memphis sind, sind wirklich vollständig. […] Regierungsjahr 5, Monat 3 der Peret-Zeit, Tag 19.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec647)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvipyofferingsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "[It is a message to the Lord, life, prosperity, health, to let it be known] that the temple of your father Ptah, south of his wall, lord of Ankh-tawy, is safe and sound. […] And the offerings of all gods and goddesses who are [in] … Memphis … are truly complete. […] Year 5, third month of peret, day 19.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmipyofferings0",
+        "text": "In his fifth year the king received a report on the cult of “all gods and goddesses”, as any king before him did.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann). Published by Griffith in 1898.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlorestoration",
+    "projectId": "prldemo",
+    "title": "Restoration stela of Tutankhamun",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Cairo CG 34183",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Royal decree",
+    "findspot": "Karnak",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "18",
+    "reign": "Tutankhamun",
+    "dateLabel": "Reign of Tutankhamun",
+    "dateNotBefore": -1335,
+    "dateNotAfter": -1324,
+    "description": "The king describes the state in which he found the temples and what he did for them.",
+    "ids": {
+     "oraec": "oraec70",
+     "tla": "NW3QVVI5YRAD7F6HR5GGNDDBGA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgrestorationruin",
+      "label": "Lines 5–9",
+      "signs": "𓈍𓂝𓏛𓈖 𓍛𓀯 𓐛 𓇓𓏏𓀯 [⯑] 𓂋𓏤𓏥𓉐𓏤𓏥𓊖𓏥 𓏌𓏤 𓊹𓊹𓊹 𓊹𓏏𓂋𓇋𓇋𓏏𓆗𓏥 𓆷𓄿𓂝𓏛𓅓 [⯑] 𓅱𓈐 𓂋 𓍉𓊪𓅨 [⯑] 𓋴𓈖𓏥 𓍯𓄿𓅱𓈐 𓂋 𓌸𓂋𓎛𓅨 𓆣𓂋 𓅓 𓇋𓄿𓄿𓈅𓏥 𓃛𓅱𓈖𓈖𓉐𓏤𓏥 𓋴𓈖𓏥 𓏇𓇋 𓈖𓏏𓏭 𓂜 𓆣𓂋 𓉗𓏏𓉐 𓋴𓈖𓏥 𓐛 𓈐𓏏𓏤𓂾𓏤𓂻 [⯑] [⯑] 𓅓 𓊃𓈖𓏒𓏭𓂻 𓏠𓈖𓏏𓏴𓅨𓏥 𓊹𓊹𓊹 𓐛𓂝𓎡𓇉𓄿𓁶 𓋴𓈖𓏥 𓇾𓏤𓈅 𓊪𓈖 𓇋𓂋 [⯑] [⯑] 𓂋 𓍑𓉔𓌙𓈉 𓂋 𓋴𓅱𓋴𓐍𓎺 𓏏𓍔𓈙𓏴𓏛𓏥 𓆎𓏏𓊖 𓂜 𓆣𓂋𓈖 𓂋𓅱𓂧𓏏𓌗𓏛 𓋴𓈖𓏥 𓎟 𓇋𓂋 𓊃𓈖𓌰𓅓𓎛𓀢𓏛 𓏏𓅱 𓋔 𓊹𓀭 𓂋 𓐩𓏌𓀁 𓐍𓏏𓏛𓏥 [⯑] 𓆑 𓂜𓈖 𓇍𓇋𓂻𓈖",
+      "versions": [
+       {
+        "id": "rlvrestorationruinli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "⸢jst⸣ ⸢r⸣=⸢f⸣ ḫꜥi̯.n ḥm=f m nzw ⸢jw⸣ rʾ.pl-pr n.w nṯr.pl nṯr,yt.pl šꜣꜥ-m ⸢Ꜣbw⸣ [nfr,yt-r] ⸢ẖꜣ,t⸣ ⸢jdḥw⸣ [...] wꜣi̯ r stp ⸢ḫm.w⸣=sn wꜣi̯.w r mrḥ ḫpr m jꜣꜣ ⸢rd⸣ ⸢m⸣ ⸢kṯ⸣ jwnn.pl=sn mj n,tj n ḫpr ḥw,t.pl=sn m wꜣ,t-rd ⸢wnn⸣ tꜣ m zni̯ mn,t nṯr.pl mkḥꜣ=sn tꜣ pn jr ⸢hꜣb⸣=[tw] ⸢mšꜥ⸣ r ḏh r swsḫ tꜣš.pl Km,t n ḫpr.n rwḏ,t=sn nb jr snmḥ=tw n nṯr r ꜣbi̯ (j)ḫ,t m-ꜥ=f nn jy.n=⸢f⸣ [rsj]",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec70)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvrestorationruinla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Als nun seine Majestät als König erschienen war, da waren die Tempel der Götter und Göttinnen, von Elephantine [bis zu] den Sumpfgebieten des Deltas ... im Begriff zu verfallen, ihre Heiligtümer begannen zu vergehen, zu (Schutt-)Hügeln geworden und mit Unkraut bewachsen, ihre Sanktuare waren, als wären sie nie gewesen, und ihre Tempel waren Fußwege. Das Land machte eine Krankheit durch. Die Götter vernachlässigten das Land. Wenn [man] ein Heer nach Djahi aussandte, um die Grenzen Ägyptens zu erweitern, so trat überhaupt kein Erfolg ein. Wenn man zu Gott betete, um etwas von ihm zu erbitten, so kam er nie[mals].",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec70)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvrestorationruinen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Now when His Majesty appeared as king, the temples of the gods and goddesses from Elephantine [to] the marshes of the Delta … were about to fall into ruin; their shrines had begun to perish, had become mounds and were overgrown with weeds; their sanctuaries were as if they had never been, and their halls were a footpath. The land went through an illness; the gods neglected this land. If [one] sent an army to Djahi to widen the borders of Egypt, it had no success at all. If one prayed to a god to ask something of him, he did not come.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmrestorationruin0",
+        "text": "A new king describes disorder before he restores order. The form is traditional, and the text alone cannot show how many temples were closed.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmrestorationruin1",
+        "text": "The predecessor is not named, and nothing is said about the Aten.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Gunnar Sperveslage).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloosirisblock",
+    "projectId": "prldemo",
+    "title": "Block with a hymn to Osiris, reign of Akhenaten",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "ORAEC 1677",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Funerary text",
+    "findspot": "Not recorded in the corpus",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten, year not stated",
+    "dateNotBefore": -1353,
+    "dateNotAfter": -1334,
+    "description": "A tomb block on which Osiris is praised and compared with the sun.",
+    "ids": {
+     "oraec": "oraec1677",
+     "tla": "7TAGNLXXXRH5LFEBRCBEKPXU4E"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgosirisblockdisk",
+      "label": "Left scene",
+      "signs": "𓁹𓊨𓀭 ⯑𓈖𓏏𓏭𓋀𓏏𓏏𓈉 𓎟𓎛⯑𓎛 𓋾𓆓𓂧𓇾 […] 𓇋⯑𓏛 𓁷𓏤 𓎡 𓐛 [⯑] 𓇋𓅱 𓎡 𓈍𓂝𓏛𓍘𓇋 𓏇 𓇳𓏤𓀭 𓐛 𓈌𓏏𓏭𓉐 𓇋𓏏𓈖𓇳 𓆑 𓇋𓏏𓈖𓇳 𓎡",
+      "versions": [
+       {
+        "id": "rlvosirisblockdiskli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "Wsjr ḫnt,j-jmn,tt nb-nḥḥ ḥqꜣ-ḏ,t […] jnḏ ḥr=k [Wsjr] [mꜣꜥ-ḫrw] m [ḏꜣ]ḏꜣ,t jw=k ḫꜥi̯.tj mj Rꜥw m ꜣḫ,t.y jtn=f jtn=k",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1677)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvosirisblockdiskla",
+        "kind": "translation",
+        "language": "German",
+        "text": "[Osiris] Osiris Chonatmenti, Herr der Ewigkeit und Herrscher der Ewigkeit […] Heil Dir [Osiris, Triumphierender] im Götterkollegium. Du bist erschienen wie Re am Horizont. Seine Sonnenscheibe ist deine Sonnescheibe(=Aton).",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1677)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvosirisblockdisken",
+        "kind": "translation",
+        "language": "English",
+        "text": "Osiris Khentamenti, lord of eternity and ruler of everlastingness. […] Hail to you, [Osiris, justified] in the tribunal. You have appeared like Re in the horizon. His disk is your disk.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmosirisblockdisk0",
+        "text": "The word for “disk” is jtn, the name of Akhenaten’s god. Here it is said of Osiris.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "rlxosirisblockdisk0",
+        "kind": "date",
+        "at": "the block",
+        "question": "Is the text from the first years of the reign or from its later part?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxosirisblockdisk0o0",
+          "text": "Before the change of name and residence",
+          "proposedBy": "Considered here",
+          "argument": "The tone is that of the time of Amenhotep III."
+         },
+         {
+          "id": "rlxosirisblockdisk0o1",
+          "text": "Later in the reign",
+          "proposedBy": "Considered here",
+          "argument": "The equation of Osiris with the disk could answer the new cult. The corpus gives no year."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -2992,6 +3657,1093 @@
     ],
     "roles": [],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "rlb1",
+    "projectId": "prldemo",
+    "title": "Was “one god” new with Akhenaten?",
+    "question": "The phrase “sole god” is older than the Aten. What, then, was new?",
+    "background": "Budge found ideas of one God in Egyptian texts of all periods and took them as monotheism. Breasted dated monotheism to Akhenaten. Both could quote the word “one”. The texts are now easy to line up.",
+    "hypotheses": [
+     {
+      "id": "rlb1h0",
+      "label": "No: the idea was always there",
+      "summary": "Phrases about one god are found long before and refer to one divine power.",
+      "heldBy": "Budge",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc02"
+      ]
+     },
+     {
+      "id": "rlb1h1",
+      "label": "Yes: the denial of others is new",
+      "summary": "Older hymns call a god “one” and name others in the same breath. Only the Aten hymns say that there is no other.",
+      "heldBy": "Close to Breasted",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc04"
+      ]
+     },
+     {
+      "id": "rlb1h2",
+      "label": "New in politics, not in words",
+      "summary": "What changed was that a king enforced it: names were cut out and temples lost their income.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "rlb1e0",
+      "text": "Wepwawet is “sole god” in a hymn of the Thirteenth or Fourteenth Dynasty that also names other gods.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlowepwawet",
+        "passageId": "rlgwepwawetsole"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "rlfsolegod"
+      ],
+      "ratings": {
+       "rlb1h0": "favours",
+       "rlb1h1": "compatible",
+       "rlb1h2": "favours"
+      },
+      "why": "The phrase is a form of praise. It does not count gods.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb1e1",
+      "text": "Osiris is “lord of the gods, sole god” in one line.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlonebseni",
+        "passageId": "rlgnebsenisole"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb1h0": "against",
+       "rlb1h1": "favours",
+       "rlb1h2": "favours"
+      },
+      "why": "The plural and the one stand side by side. Older usage saw no contradiction.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb1e2",
+      "text": "The Aten hymn adds “there is no other beside you”.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "rlpdavies6",
+        "locator": "p. 30"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "rlogreathymn",
+        "passageId": "rlggreathymnsole"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb1h0": "against",
+       "rlb1h1": "favours",
+       "rlb1h2": "compatible"
+      },
+      "why": "If the words deny that others exist, this is a new statement. Davies’s translation leaves it open.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb1e3",
+      "text": "A statuette of a Theban scribe, from the two centuries after Akhenaten, calls Amun “the sole god, there is no other” and goes on to identify him with Re and Atum.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 350",
+        "note": "Berlin statuette no. 6910"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb1h0": "favours",
+       "rlb1h1": "against",
+       "rlb1h2": "compatible"
+      },
+      "why": "After Amarna the full phrase is used of Amun among other gods. The denial alone does not make monotheism.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb1e4",
+      "text": "In year 5 the king receives a report about the offerings of all gods and goddesses of Memphis.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rloipy",
+        "passageId": "rlgipyofferings"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb1h0": "compatible",
+       "rlb1h1": "compatible",
+       "rlb1h2": "favours"
+      },
+      "why": "The change of policy came after the reign had begun, and the hymns belong to the later part.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb1e5",
+      "text": "The name of Amun was attacked on monuments.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 321"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb1h0": "against",
+       "rlb1h1": "compatible",
+       "rlb1h2": "favours"
+      },
+      "why": "Breasted describes the campaign. Here words were followed by acts.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "rlb1s0",
+      "year": 1904,
+      "yearLabel": "1904",
+      "view": "Budge collects phrases about one god and takes them as belief in one God.",
+      "cause": "framing",
+      "why": "He writes against the view that Egyptian religion was only animal worship.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc02"
+      ]
+     },
+     {
+      "id": "rlb1s1",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted dates the first monotheism to Akhenaten.",
+      "cause": "framing",
+      "why": "He writes a history with stages and looks for the first appearance of an idea.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc04"
+      ]
+     },
+     {
+      "id": "rlb1s2",
+      "year": 2010,
+      "yearLabel": "Recent decades",
+      "view": "Finds at Amarna and studies of the reign speak of side-by-side cults and of “a form of monotheism”.",
+      "cause": "new-method",
+      "why": "Small finds from houses are counted beside hymns from tombs.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc13",
+       "rlc14"
+      ]
+     }
+    ],
+    "assessment": "The phrase was old, and the denial is new in the texts examined here. But the same denial could later be addressed to Amun beside other gods. What sets the reign apart is that words were followed by action against other cults. Whoever defines monotheism by phrases will find it before and after Akhenaten; whoever defines it by exclusion in practice will find it, if at all, in his later years.",
+    "unresolved": [
+     "Whether “there is no other” was used before Akhenaten. The search looked for one wording only.",
+     "Whether the phrase means “no other god” or “none like you”."
+    ],
+    "steps": [
+     {
+      "id": "rlb1t0",
+      "text": "Read the four passages with “sole god” side by side."
+     },
+     {
+      "id": "rlb1t1",
+      "text": "Search the corpus for “there is no other”."
+     },
+     {
+      "id": "rlb1t2",
+      "text": "Note for each example whether other gods are named in the same text."
+     },
+     {
+      "id": "rlb1t3",
+      "text": "Decide on a definition of monotheism before reading the hymns again."
+     }
+    ],
+    "decisive": [
+     "An older hymn that denies other gods.",
+     "A dated decree that closes a temple."
+    ],
+    "inaccessible": [
+     "Hornung, Der Eine und die Vielen (1971), the standard discussion, was not available.",
+     "Allen’s and Assmann’s studies of the hymns were not read."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlb2",
+    "projectId": "prldemo",
+    "title": "How far did the other gods disappear under Akhenaten?",
+    "question": "Breasted wrote that Osiris was banished and that no man dared to speak his name. Do the texts agree?",
+    "background": "Three kinds of evidence speak about this: the inscriptions of the reign, the finds from the houses, and the account that Tutankhamun gave afterwards. They do not say the same.",
+    "hypotheses": [
+     {
+      "id": "rlb2h0",
+      "label": "They were suppressed everywhere",
+      "summary": "Temples closed, names erased, Osiris banished.",
+      "heldBy": "Breasted; the Restoration stela",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "pp. 321, 340"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "rlb2h1",
+      "label": "They were left out in the new city only",
+      "summary": "Official texts at Amarna are silent. Elsewhere other gods continued, at least for some years.",
+      "heldBy": "Suggested by the corpus",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "rlb2h2",
+      "label": "They went on in private everywhere",
+      "summary": "Household cults did not stop, even at Amarna.",
+      "heldBy": "Iamarino (2020), by the abstract",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc13"
+      ]
+     }
+    ],
+    "evidence": [
+     {
+      "id": "rlb2e0",
+      "text": "Among 267 texts from Amarna in the corpus none names Osiris, Amun or Ptah.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "rlfothergods"
+      ],
+      "ratings": {
+       "rlb2h0": "favours",
+       "rlb2h1": "favours",
+       "rlb2h2": "against"
+      },
+      "why": "The silence is complete in inscriptions made for the court. It says nothing about people who wrote nothing.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb2e1",
+      "text": "Three texts dated to Akhenaten outside Amarna address Osiris.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rloosirisblock",
+        "passageId": "rlgosirisblockdisk"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "rlfothergods"
+      ],
+      "ratings": {
+       "rlb2h0": "against",
+       "rlb2h1": "favours",
+       "rlb2h2": "favours"
+      },
+      "why": "They contradict the claim that nobody spoke his name, unless all three belong to the first years.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb2e2",
+      "text": "In year 5 the offerings of all gods of Memphis are reported to the king as complete.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rloipy",
+        "passageId": "rlgipyofferings"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb2h0": "against",
+       "rlb2h1": "favours",
+       "rlb2h2": "compatible"
+      },
+      "why": "There was no general closing of temples before that date.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb2e3",
+      "text": "Tutankhamun says that temples from Elephantine to the Delta were falling into ruin.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlorestoration",
+        "passageId": "rlgrestorationruin"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb2h0": "favours",
+       "rlb2h1": "against"
+      },
+      "why": "If true, neglect was general. But the text praises the restorer, and ruin with weeds and paths takes longer than some twelve years.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb2e4",
+      "text": "Objects of other cults were found in houses at Amarna.",
+      "kind": "archaeological",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc13"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "rlb2h0": "against",
+       "rlb2h2": "favours"
+      },
+      "why": "Private worship continued at the centre of the reform.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "rlb2s0",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted describes the reform as total.",
+      "cause": "framing",
+      "why": "He relies on the tombs of Amarna and on the Restoration stela.",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "pp. 321, 340"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc04"
+      ]
+     },
+     {
+      "id": "rlb2s1",
+      "year": 2020,
+      "yearLabel": "2020",
+      "view": "Iamarino measures the reach of popular cults at Amarna from finds.",
+      "cause": "new-method",
+      "why": "Old excavation records are read for where things were found.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc13"
+      ]
+     }
+    ],
+    "assessment": "The picture of a total suppression rests on two one-sided sources: court inscriptions from the new city and a decree of the king who undid the reform. Texts from other places show Osiris and Amun still named in the reign. Because most of them have no year, they cannot show how long this lasted.",
+    "unresolved": [
+     "The dates of the three Osiris texts within the reign.",
+     "How many temples lost their income. No account of the reign was examined."
+    ],
+    "steps": [
+     {
+      "id": "rlb2t0",
+      "text": "Open the table and read the texts with other gods one by one."
+     },
+     {
+      "id": "rlb2t1",
+      "text": "Look for the form of the king’s name in each: Amenhotep or Akhenaten."
+     },
+     {
+      "id": "rlb2t2",
+      "text": "Look up the publications of ORAEC 1677, 3497 and 1934 for their dates."
+     },
+     {
+      "id": "rlb2t3",
+      "text": "Compare the wording of the Restoration stela with earlier texts about disorder."
+     }
+    ],
+    "decisive": [
+     "A text with Osiris and the king’s later name, or with a year after 8.",
+     "Temple accounts from Memphis or Thebes of years 9 to 17."
+    ],
+    "inaccessible": [
+     "Stevens, Private Religion at Amarna (2006), was not available.",
+     "Murnane, Texts from the Amarna Period in Egypt (1995), was not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "rlfothergods",
+    "projectId": "prldemo",
+    "title": "Which gods are named in texts of Akhenaten’s reign?",
+    "question": "Do texts from Amarna and texts from elsewhere name the same gods?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Tell el-Amarna (267 texts)",
+      "Elsewhere (131 texts)"
+     ],
+     "rows": [
+      {
+       "label": "Aten (jtn)",
+       "cells": [
+        "145",
+        "36"
+       ]
+      },
+      {
+       "label": "Re-Horakhty, ruler of the horizon (later name)",
+       "cells": [
+        "67",
+        "2"
+       ]
+      },
+      {
+       "label": "Re",
+       "cells": [
+        "9",
+        "29"
+       ]
+      },
+      {
+       "label": "Maat, the goddess or the norm",
+       "cells": [
+        "14",
+        "5"
+       ]
+      },
+      {
+       "label": "Amun-Re",
+       "cells": [
+        "0",
+        "5"
+       ]
+      },
+      {
+       "label": "Amun",
+       "cells": [
+        "0",
+        "3"
+       ]
+      },
+      {
+       "label": "Osiris",
+       "cells": [
+        "0",
+        "3"
+       ]
+      },
+      {
+       "label": "Ptah",
+       "cells": [
+        "0",
+        "1"
+       ]
+      },
+      {
+       "label": "The plural “gods”",
+       "cells": [
+        "0",
+        "5"
+       ]
+      }
+     ],
+     "method": "Texts dated by the corpus to Amenhotep IV / Akhenaten alone. They include his first years, before the change of name and residence, and Thebes and Memphis. A name counts once for each text."
+    },
+    "reading": "At Amarna no text of the corpus names Amun, Ptah or Osiris, and none uses the plural “gods”. Elsewhere, in texts of the same king, Amun-Re is named in five, Osiris in three, and the plural in five. The silence belongs to the new city and its tombs.",
+    "limits": "The corpus assigns texts to the king and rarely to a year. Most texts with other gods probably belong to his first years; the letter of Ipy is dated to year 5. The Amarna texts are mainly tomb inscriptions with royal formulas. Small finds with other gods from the city are not in the corpus.",
+    "known": "That private cults went on at Amarna is shown by the finds. The table compares inscriptions only.",
+    "examples": [
+     {
+      "oraec": "647",
+      "note": "Ipy, year 5: “all gods and goddesses”."
+     },
+     {
+      "oraec": "1677",
+      "note": "Osiris and the disk."
+     },
+     {
+      "oraec": "3497",
+      "note": "Offering formula to Osiris and Sokar."
+     },
+     {
+      "oraec": "1934",
+      "note": "Statue of a woman from Balansura with a formula to Osiris."
+     },
+     {
+      "oraec": "539",
+      "note": "Gebel es-Silsila: stone for the great benben of Re-Horakhty."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rloipy",
+      "passageId": "rlgipyofferings"
+     },
+     {
+      "sourceId": "rloosirisblock",
+      "passageId": "rlgosirisblockdisk"
+     }
+    ],
+    "claimIds": [
+     "rlc13"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlfsolegod",
+    "projectId": "prldemo",
+    "title": "“Sole god” before and after Akhenaten",
+    "question": "Of which gods is nṯr wꜥ, “sole god”, said?",
+    "queries": [
+     {
+      "id": "rlfsolegodq0",
+      "label": "the word “god” (nṯr)",
+      "all": [
+       [
+        "90260"
+       ]
+      ],
+      "counts": [
+       602,
+       9,
+       95,
+       85,
+       452,
+       60,
+       161,
+       65
+      ]
+     },
+     {
+      "id": "rlfsolegodq1",
+      "label": "Aten",
+      "all": [
+       [
+        "850317"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       183,
+       0,
+       2,
+       1
+      ]
+     }
+    ],
+    "reading": "The phrase was searched for in every text with the word for “god”. Before Akhenaten it is said of Wepwawet, of Osiris and, with a slightly different word order, of Atum. Under Akhenaten it is said of the Aten. In the Ptolemaic period it returns in a book of the dead. In none of the older cases does the text deny other gods.",
+    "limits": "Only the two words standing side by side were found. Other expressions, such as “unique one” or “who made himself into millions”, need a search of their own.",
+    "known": "The older use of the phrase has long been noted in the debate on Egyptian monotheism. It is the ground on which Budge argued.",
+    "examples": [
+     {
+      "oraec": "1027",
+      "note": "Wepwawet, Thirteenth or Fourteenth Dynasty."
+     },
+     {
+      "oraec": "1405",
+      "note": "Osiris, reign of Thutmose IV."
+     },
+     {
+      "oraec": "172",
+      "note": "Stela of Sobekhotep IV; whether the king or Atum is meant is unclear."
+     },
+     {
+      "oraec": "175",
+      "note": "The Aten, with the denial “there is no other”."
+     },
+     {
+      "oraec": "5429",
+      "note": "Ptolemaic: “sole god without his equal”."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlowepwawet",
+      "passageId": "rlgwepwawetsole"
+     },
+     {
+      "sourceId": "rlonebseni",
+      "passageId": "rlgnebsenisole"
+     },
+     {
+      "sourceId": "rlogreathymn",
+      "passageId": "rlggreathymnsole"
+     }
+    ],
+    "claimIds": [
+     "rlc02"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "rly1",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "source",
+     "id": "rlogreathymn"
+    },
+    "to": {
+     "kind": "source",
+     "id": "rlowepwawet"
+    },
+    "label": "uses a phrase older than itself, found in",
+    "standing": "attested",
+    "argument": "nṯr wꜥ stands in both.",
+    "against": "The denial that follows in the hymn is missing in the older text.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlogreathymn",
+      "passageId": "rlggreathymnsole"
+     },
+     {
+      "sourceId": "rlowepwawet",
+      "passageId": "rlgwepwawetsole"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly2",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "name",
+     "id": "rlnakhenaten"
+    },
+    "to": {
+     "kind": "source",
+     "id": "rlonebseni"
+    },
+    "label": "took the epithet “who lives on maat” from the language of",
+    "standing": "inferred",
+    "argument": "The epithet is said of Osiris in the reign of Thutmose IV and of the king on Ipy’s letter.",
+    "against": "It is also said of gods in the Pyramid Texts and in the Book of the Dead. The direct model is not known.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlonebseni",
+      "passageId": "rlgnebsenisole"
+     },
+     {
+      "sourceId": "rloipy",
+      "passageId": "rlgipyofferings"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly3",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "name",
+     "id": "rlnosiris"
+    },
+    "to": {
+     "kind": "name",
+     "id": "rlnakhenaten"
+    },
+    "label": "was banished by",
+    "standing": "disputed",
+    "argument": "Breasted says so, and no Amarna text of the corpus names him.",
+    "against": "Three texts of the reign from other places address him.",
+    "refs": [
+     {
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 340"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rloosirisblock",
+      "passageId": "rlgosirisblockdisk"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly4",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "source",
+     "id": "rlorestoration"
+    },
+    "to": {
+     "kind": "name",
+     "id": "rlnakhenaten"
+    },
+    "label": "describes the effects of the reform of",
+    "standing": "inferred",
+    "argument": "The temples are said to have fallen into ruin before Tutankhamun became king.",
+    "against": "He is not named, and the description follows an old pattern.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlorestoration",
+      "passageId": "rlgrestorationruin"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly5",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "source",
+     "id": "rloosirisblock"
+    },
+    "to": {
+     "kind": "name",
+     "id": "rlnosiris"
+    },
+    "label": "gives the disk of the Aten to",
+    "standing": "attested",
+    "argument": "“His disk is your disk.” The text says it in these words.",
+    "against": "jtn is also the ordinary word for the sun’s disk and need not mean the god Aten.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rloosirisblock",
+      "passageId": "rlgosirisblockdisk"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly6",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "name",
+     "id": "rlnamenhotep3"
+    },
+    "to": {
+     "kind": "name",
+     "id": "rlnaten"
+    },
+    "label": "was worshipped as",
+    "standing": "disputed",
+    "argument": "Johnson proposed it on the ground of the king’s identification with the disk.",
+    "against": "It depends on a joint reign that Dodson and Lull find unlikely.",
+    "refs": [
+     {
+      "publicationId": "rlplull",
+      "locator": "pp. 61–89"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "rlc11",
+     "rlc12"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "rld1",
+    "projectId": "prldemo",
+    "title": "“Sole god” in four texts",
+    "question": "Who is called sole god, and what is said about the others?",
+    "units": [
+     {
+      "id": "rld1uwep",
+      "label": "Hymn to Wepwawet",
+      "note": "13th–14th Dynasty"
+     },
+     {
+      "id": "rld1uneb",
+      "label": "Nebseni, to Osiris",
+      "note": "Thutmose IV"
+     },
+     {
+      "id": "rld1uay",
+      "label": "Great Hymn",
+      "note": "Akhenaten"
+     },
+     {
+      "id": "rld1uamun",
+      "label": "Theban statuette, to Amun",
+      "note": "13th–12th century"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "rld1a0",
+      "label": "Other gods in the text"
+     },
+     {
+      "id": "rld1a1",
+      "label": "Is it denied that there are others?"
+     },
+     {
+      "id": "rld1a2",
+      "label": "Who speaks"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "rld1uwep",
+      "aspectId": "rld1a0",
+      "text": "Yes, several.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlowepwawet",
+        "passageId": "rlgwepwawetsole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uneb",
+      "aspectId": "rld1a0",
+      "text": "Yes: “lord of the gods”.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlonebseni",
+        "passageId": "rlgnebsenisole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uay",
+      "aspectId": "rld1a0",
+      "text": "No other god is named beside the sun god.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "rlpdavies6",
+        "locator": "pp. 29–31"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "rlogreathymn",
+        "passageId": "rlggreathymnsole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uamun",
+      "aspectId": "rld1a0",
+      "text": "Yes: Re and Atum, as his forms.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 350"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uwep",
+      "aspectId": "rld1a1",
+      "text": "No.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlowepwawet",
+        "passageId": "rlgwepwawetsole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uneb",
+      "aspectId": "rld1a1",
+      "text": "No.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlonebseni",
+        "passageId": "rlgnebsenisole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uay",
+      "aspectId": "rld1a1",
+      "text": "Yes, in words that can also mean “no equal”.",
+      "standing": "disputed",
+      "refs": [
+       {
+        "publicationId": "rlpdavies6",
+        "locator": "p. 30"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "rlogreathymn",
+        "passageId": "rlggreathymnsole"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uamun",
+      "aspectId": "rld1a1",
+      "text": "Yes, in the same words.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 350"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uwep",
+      "aspectId": "rld1a2",
+      "text": "A private person.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlowepwawet"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uneb",
+      "aspectId": "rld1a2",
+      "text": "Horus, for the dead man.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlonebseni"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uay",
+      "aspectId": "rld1a2",
+      "text": "The king, in a courtier’s tomb.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "rlpdavies6",
+        "locator": "pp. 29–31"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "rld1uamun",
+      "aspectId": "rld1a2",
+      "text": "A scribe of a treasury magazine in the Theban necropolis.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "pp. 349–350"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "reading": "The words travel from god to god. What differs is the company in which they stand. This is why single phrases have supported opposite conclusions since Budge and Breasted.",
+    "limits": "Four examples from one wording. The prayer to Amun was read in Breasted’s translation only.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

@@ -353,6 +353,10 @@ export interface Gap {
   status: 'suggested' | 'pursuing' | 'dismissed';
   origin: Origin;
   comment?: string;
+  /** Whether the literature consulted leaves room for the question. */
+  state?: 'promising' | 'partly-studied' | 'well-established';
+  /** What is already known, and through which works. */
+  known?: string;
   createdAt: string;
 }
 
@@ -543,6 +547,149 @@ export interface ChronologyEntry {
   quality?: 'estimate' | 'order';
 }
 
+// ---- Research cases, graded connections, corpus findings and comparisons --
+
+/** How a connection or a statement is known. */
+export type Standing = 'attested' | 'supported' | 'inferred' | 'disputed' | 'hypothetical';
+
+export interface Reference { publicationId?: ID; locator?: string; note?: string }
+
+export type EndpointKind = 'name' | 'source' | 'concept' | 'claim';
+export interface Endpoint { kind: EndpointKind; id: ID }
+
+/** A tie between people, places, institutions, texts, ideas or claims, with the grounds for it. */
+export interface Connection {
+  id: ID;
+  projectId: ID;
+  from: Endpoint;
+  to: Endpoint;
+  label: string;
+  standing: Standing;
+  /** Why the tie is asserted, and on what evidence. */
+  argument: string;
+  /** What speaks against it, or limits it. */
+  against?: string;
+  periodLabel?: string;
+  sourceRefs: SourceRef[];
+  claimIds: ID[];
+  refs: Reference[];
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
+/** Texts that contain at least one word of every group. Words are lemma numbers of the corpus. */
+export interface CorpusQuery {
+  id: ID;
+  label: string;
+  all: string[][];
+  /** Texts per period, in the order of the corpus index. */
+  counts: number[];
+  note?: string;
+}
+
+/** What a search of the Egyptian corpus showed, and how far that carries. */
+export interface CorpusFinding {
+  id: ID;
+  projectId: ID;
+  title: string;
+  question: string;
+  queries: CorpusQuery[];
+  /** Counts that a search for words alone cannot give; `method` says how they were made. */
+  table?: { columns: string[]; rows: { label: string; cells: string[] }[]; method: string };
+  reading: string;
+  limits: string;
+  /** What was known before. */
+  known?: string;
+  /** Corpus numbers of texts worth opening first. */
+  examples: { oraec: string; note: string }[];
+  sourceRefs: SourceRef[];
+  claimIds: ID[];
+  refs: Reference[];
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type Rating = 'favours' | 'compatible' | 'against' | 'silent';
+
+export interface Hypothesis {
+  id: ID;
+  label: string;
+  summary: string;
+  heldBy?: string;
+  claimIds: ID[];
+  refs: Reference[];
+}
+
+export interface CaseEvidence {
+  id: ID;
+  text: string;
+  kind: EvidenceKind;
+  sourceRefs: SourceRef[];
+  findingIds: ID[];
+  claimIds: ID[];
+  refs: Reference[];
+  /** By hypothesis. `ratings` belongs to whoever wrote the case, `own` to the reader. */
+  ratings: Record<ID, Rating>;
+  why?: string;
+  own?: Record<ID, Rating>;
+  origin: Origin;
+}
+
+export type ShiftCause = 'new-evidence' | 'new-method' | 'rereading' | 'criticism' | 'framing';
+
+/** One step in the history of an answer. */
+export interface InterpretationShift {
+  id: ID;
+  year: number;
+  yearLabel?: string;
+  view: string;
+  cause: ShiftCause;
+  why: string;
+  claimIds: ID[];
+  refs: Reference[];
+}
+
+/** An open problem with rival answers, the evidence for each, and what would decide it. */
+export interface ResearchCase {
+  id: ID;
+  projectId: ID;
+  title: string;
+  question: string;
+  background: string;
+  hypotheses: Hypothesis[];
+  evidence: CaseEvidence[];
+  history: InterpretationShift[];
+  /** Where the question stands, in the judgement of whoever wrote the case. */
+  assessment: string;
+  unresolved: string[];
+  steps: { id: ID; text: string; done?: boolean }[];
+  decisive: string[];
+  /** Works and objects that could not be consulted. */
+  inaccessible: string[];
+  conclusion?: string;
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
+/** Cases set side by side under the same headings. */
+export interface ComparisonTable {
+  id: ID;
+  projectId: ID;
+  title: string;
+  question: string;
+  units: { id: ID; label: string; note?: string }[];
+  aspects: { id: ID; label: string }[];
+  cells: { unitId: ID; aspectId: ID; text: string; standing?: Standing; sourceRefs: SourceRef[]; claimIds: ID[]; refs: Reference[] }[];
+  reading: string;
+  limits: string;
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
 /** Everything belonging to one project except bulky source text and files. */
 export interface ProjectData {
   project: Project;
@@ -557,6 +704,10 @@ export interface ProjectData {
   notes: Note[];
   ancientSources: AncientSource[];
   names: NameEntry[];
+  cases: ResearchCase[];
+  findings: CorpusFinding[];
+  connections: Connection[];
+  tables: ComparisonTable[];
 }
 
 export type Collection = Exclude<keyof ProjectData, 'project'>;
@@ -573,4 +724,8 @@ export interface CollectionRecord {
   notes: Note;
   ancientSources: AncientSource;
   names: NameEntry;
+  cases: ResearchCase;
+  findings: CorpusFinding;
+  connections: Connection;
+  tables: ComparisonTable;
 }

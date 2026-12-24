@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { Gap } from '../../domain/types';
-import { GAP_KINDS } from '../../domain/vocab';
+import { GAP_KINDS, GAP_STATES, gapStateLabel } from '../../domain/vocab';
 import { newId, now, plural } from '../../domain/util';
 import { shortCitation } from '../../domain/citation';
 import { findGaps } from '../../analysis/gaps';
@@ -41,10 +41,11 @@ function GapCard({ g, onMove, onEdit }: { g: Gap; onMove: (s: Gap['status']) => 
   const links = [...g.claimIds.filter((i) => claims.has(i)).slice(0, 6).map((i) => <CiteLink key={i} claim={claims.get(i)!} short />), ...g.conceptIds.filter((i) => concepts.has(i)).map((i) => <a key={i} href={href('concepts', i)}>{concepts.get(i)!.name}</a>), ...g.publicationIds.filter((i) => pubs.has(i)).map((i) => <a key={i} href={href('library', i)}>{shortCitation(pubs.get(i)!)}</a>)];
   return (
     <article className="gap">
-      <div className="gap-kind"><span>{GAP_KINDS[g.kind]}</span><OriginTag origin={g.origin} /></div>
+      <div className="gap-kind"><span>{GAP_KINDS[g.kind]}</span><OriginTag origin={g.origin} />{g.state && <strong className="gap-state">{gapStateLabel(g.state)}</strong>}</div>
       <div>
         <h2>{g.title}</h2>
         <h3>Why it is raised</h3><p>{g.reasoning}</p>
+        {g.known && <><h3>What is known already</h3><p>{g.known}</p></>}
         <h3>What it cannot show</h3><p>{g.limitations}</p>
         <h3>Next step</h3><p>{g.nextStep}</p>
         {g.comment && <><h3>Your comment</h3><p>{g.comment}</p></>}
@@ -60,16 +61,17 @@ function GapCard({ g, onMove, onEdit }: { g: Gap; onMove: (s: Gap['status']) => 
 
 function GapEditor({ g, onClose, onSave }: { g?: Gap; onClose: () => void; onSave: (g: Gap) => void }) {
   const data = useData();
-  const [f, setF] = useState({ title: g?.title ?? '', reasoning: g?.reasoning ?? '', limitations: g?.limitations ?? '', nextStep: g?.nextStep ?? '', comment: g?.comment ?? '' });
+  const [f, setF] = useState({ title: g?.title ?? '', reasoning: g?.reasoning ?? '', limitations: g?.limitations ?? '', nextStep: g?.nextStep ?? '', known: g?.known ?? '', comment: g?.comment ?? '' });
+  const [state, setState] = useState(g?.state ?? '');
   const [error, setError] = useState('');
   const area = (k: keyof typeof f, label: string, hint?: string) => <Field label={label} hint={hint}>{(p) => <textarea {...p} rows={k === 'title' ? 2 : 3} value={f[k]} onChange={(e) => setF({ ...f, [k]: e.target.value })} />}</Field>;
   const save = () => {
     if (!f.title.trim() || !f.reasoning.trim() || !f.limitations.trim()) { setError('A gap needs a question, the reasoning behind it, and its limitations.'); return; }
     const id = g?.id ?? newId('g');
-    onSave({ ...(g ?? { id, projectId: data.project.id, key: `custom:${id}`, kind: 'custom', claimIds: [], conceptIds: [], publicationIds: [], origin: 'researcher', createdAt: now() }), ...f, comment: f.comment.trim() || undefined, status: 'pursuing' });
+    onSave({ ...(g ?? { id, projectId: data.project.id, key: `custom:${id}`, kind: 'custom', claimIds: [], conceptIds: [], publicationIds: [], origin: 'researcher', createdAt: now() }), ...f, known: f.known.trim() || undefined, state: (state || undefined) as Gap['state'], comment: f.comment.trim() || undefined, status: 'pursuing' });
   };
   return <Dialog title={g ? 'Edit gap' : 'Record a gap'} onClose={onClose} onSubmit={save} footer={<><Button onClick={onClose}>Cancel</Button><Button type="submit" kind="primary">Save</Button></>}>
-    {area('title', 'Question')}{area('reasoning', 'Why it is raised')}{area('limitations', 'What it cannot show', 'For example, how far you have searched.')}{area('nextStep', 'Next step')}{g && area('comment', 'Your comment')}
+    {area('title', 'Question')}{area('reasoning', 'Why it is raised')}{area('known', 'What is known already', 'Name the works.')}<Field label="How far it has been studied" hint={GAP_STATES.find((x) => x.value === state)?.description}>{(p) => <select {...p} value={state} onChange={(e) => setState(e.target.value)}><option value="">Not judged</option>{GAP_STATES.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}</select>}</Field>{area('limitations', 'What it cannot show', 'For example, how far you have searched.')}{area('nextStep', 'Next step')}{g && area('comment', 'Your comment')}
     {error && <p className="notice notice-error" role="alert">{error}</p>}
   </Dialog>;
 }

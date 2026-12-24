@@ -16,12 +16,14 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.
 - The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).
 - Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a (Kutschera and others 2012, abstract).
+- Three stelae of the Twelfth Dynasty give two kings with a year each (Murnane 1977, pp. 2–7; Neale 2024, p. 57). None of them says that the years are the same.
 
 **Widely accepted interpretation**
 
 - The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).
 - The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).
 - The long chronology, with a further cycle of 1,460 years, was an error (Petrie 1906, p. 173).
+- The two years on these stelae are simultaneous (Neale 2024, p. 57, with the dissenting views on p. 58).
 
 **Disputed**
 
@@ -29,11 +31,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).
 - The eruption of Thera: before 1560 BCE (Manning 2022, abstract) (Bruins and others 2025, abstract) or in the middle of the sixteenth century (Pearson and others 2023, abstract). Bietak rejects the method (Bietak 2014, abstract).
 - The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).
+- Whether Sesostris III reigned 19 or 39 years (Neale 2024, pp. 58–59).
 
 **Without sufficient support**
 
 - That the calendar was introduced in 4241 BCE (Breasted 1905, p. 14). The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.
 - That foreign kings ruled Egypt for 511 years (Josephus c. 95 CE, Book I, 14). The number stands in Josephus and nowhere in an Egyptian text quoted here.
+- That the letter about the rising of Sothis names Sesostris III. It names no king.
 
 ## The workmen of Deir el-Medina
 
@@ -42,6 +46,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).
 - Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) (Donker van Heel 2016, abstract).
 - Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him (Erman 1905, p. 78) (Baines and Frood 2011, pp. 1, 11–12).
+- General Piankh ordered the crew to open a tomb “among the places of the ancestors” and to keep its seal (pBM EA 10375, verso 9–11; Wente 1967, p. 61).
 
 **Widely accepted interpretation**
 
@@ -55,10 +60,12 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether the platforms in the front rooms were altars (Weiss 2009, abstract) or beds.
 - Whether “we are already dying” reports hunger or belongs to the style of a petition.
 - Whether a tattooed woman held a recognised part in healing and worship (Austin and others 2017, abstract). The tattoos are certain, the office is inferred.
+- Whether “we are dying” in the letter to the vizier To reports starvation. Eyre (1980, p. 209) calls it a model letter.
 
 **Without sufficient support**
 
 - That the men went hungry because the wealth of the state had passed to the temples (Breasted 1905, p. 496). The papyri quoted here report late deliveries and do not name this cause.
+- That this order proves a policy of paying for the war with the contents of the royal tombs. The letters give no reason and do not name the tomb.
 
 ## Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean
 
@@ -68,6 +75,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.
 - The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).
 - Two baboons of the New Kingdom had lived in the region of the southern Red Sea (Dominy and others 2020, abstract).
+- An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).
 
 **Widely accepted interpretation**
 
@@ -75,6 +83,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Kush was a power in its own right before the Egyptian conquest (Williams 2021, abstract).
 - The abuse of foreigners in royal texts is a convention (Shaw 2021, abstract).
 - Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).
+- Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).
 
 **Disputed**
 
@@ -82,12 +91,14 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - How Egyptian Nubia became under Egyptian rule (Breasted 1905, p. 394) (Spencer 2014, abstract) (Smith 2024, abstract).
 - Whether Punt was the later Adulis (Grathwol and others 2023, abstract).
 - When Wenamun was composed (Sass 2002, pp. 247–248).
+- Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).
 
 **Without sufficient support**
 
 - That conquerors from Babylonia founded the Egyptian state (King and others 1906, Chapter I). The authors themselves call the early connection “very problematical”.
 - That one culture carried embalming round the world (Smith 1915, p. 4).
 - That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).
+- That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.
 
 ## What did the Greeks learn in Egypt?
 
@@ -96,6 +107,8 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Greek authors from Herodotus on say that geometry came from Egypt (Herodotus c. 430 BCE, II.109) (Plato c. 360 BCE, 22b).
 - Burnet’s statement that no classical writer brings philosophy from Egypt (Lefkowitz , abstract) has an exception: Isocrates, Busiris 28.
 - Strabo travelled in Egypt with the prefect Aelius Gallus and found the learned priests of Heliopolis gone (Geography 17, Hamilton and Falconer, p. 246).
+- Papyrus Carlsberg VIII looks for the smell of garlic in the woman’s mouth, as Barren Women § 214 does (Littré VIII, pp. 416–417).
+- The verdict “cannot be treated” is found only in Papyrus Edwin Smith (Breasted 1930, p. 47, confirmed by the corpus).
 
 **Widely accepted interpretation**
 
@@ -108,11 +121,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether the Egyptians knew the right angle in the triangle of 3, 4 and 5 (Burnet 1908, p. 23) (Burnet 1908, p. 24). Papyrus Berlin 6619 has the numbers 6, 8 and 10. It was read as a problem about two squares; Miatello (2012) takes it to be about a rectangle.
 - Which king Herodotus meant by Sesostris.
 - How much Thales and Pythagoras learned in Egypt (Strabo c. 20 CE, p. 246) (Burnet 1908, p. 20). The witnesses wrote centuries later.
+- Whether the garlic test reached Greece from Egypt. The likeness is close; no copy fills the gap of more than six centuries.
 
 **Without sufficient support**
 
 - That Pythagoras learned Egyptian (Diogenes Laertius 3rd century CE, p. 16). No Egyptian document is known here that mentions him.
 - That the priests hid the greater part of their astronomy from Plato and Eudoxus (Strabo c. 20 CE, p. 173). It is a story told to Strabo more than three centuries after the event.
+- That Egyptian silence shows that no Greek studied in Egypt. The surviving texts are not of the kind that would tell.
 
 ## Who made Egyptology? Rival schools, methods and aims
 
@@ -121,6 +136,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.
 - Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).
 - Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).
+- In the corpus 1,297 texts from Giza cite Selim Hassan and 1,249 cite Junker, and none cites both (count of this project).
 
 **Widely accepted interpretation**
 
@@ -133,11 +149,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether Egyptology has treated Egypt as an exception in Africa (Moreno García 2023, abstract).
 - Whether the discipline can say what it is (Bednarski 2015, abstract), and whether its ideas fit its evidence (Wengrow 2020, abstract).
 - Where antiquities belong (Weigall 1911, p. 295). This is a question of value and not of fact.
+- Whether the stela of Rawer shows that touching the king’s sceptre was thought dangerous.
 
 **Without sufficient support**
 
 - That all finds are lost when local overseers lead the work (Petrie 1892, p. 35). Petrie offers no comparison.
 - That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.
+- That totals in the corpus show how much was written in a period of Egyptian history.
 
 ## Maat: truth, justice and the balance
 
@@ -146,6 +164,8 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Maat had priests and temples, against Petrie (Petrie 1906, p. 60). The title ḥm-nṯr Mꜣꜥ.t stands in 62 texts of the corpus used here, most of them of the Old Kingdom. Her temples at Karnak are recorded by Porter and Moss (II, 1972, pp. 11–13) and Teeter (1997, p. 2).
 - Kings are shown offering a figure of Maat from the later reign of Thutmose III on (Teeter 1997, p. 7).
 - The corpus has eight copies of the Instruction of Ptahhotep, the oldest of the Twelfth Dynasty.
+- In the Old and Middle Kingdom the title “priest of Maat” stands with administrative and legal titles (62 texts of the corpus; Teeter 1997, p. 2).
+- Old Kingdom biographies use Maat of a person’s own speech and acts (ORAEC 884).
 
 **Widely accepted interpretation**
 
@@ -159,11 +179,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether the scales as an image of justice begin with the Eloquent Peasant or in the Coffin Texts (Gardiner 1923, p. 10, note 4).
 - Whether the weighing asked for exact balance or for more (Budge 1904, p. 20).
 - Whether Maat was a law of the universe (Sayce 1903, p. 247) or an idea made into a goddess (Erman 1905, p. 21).
+- Whether the idea of Maat developed from conduct to cosmic order. Royal and private texts of the Old Kingdom already differ in their use.
 
 **Without sufficient support**
 
 - That the idea of Maat grew out of measuring. No author quoted here says so. The project shows a shared vocabulary and no more.
 - That it is the oldest abstract term of the ancient world (Breasted 1912, p. 166). Breasted compares no other language.
+- That every priest of Maat sat in a court. The titles show the setting and not the task.
 
 ## Was Egyptian mathematics only practical?
 
@@ -172,6 +194,8 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).
 - Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 (Peet 1923, p. 15) (Gardiner, Egyptian Grammar, § 265).
 - The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).
+- The figures in Henuttawi’s letter are consistent: 150 sacks in an oipe of 40 hin make 146⅓ in one of 41, and she counted 146¾ (pGeneva D 191, recto 5–12).
+- The ration list of Heqanakht’s second letter adds up to 69½, not to the 79½ written, if the transcription of the corpus is right (MMA 22.3.517, recto 7–23).
 
 **Widely accepted interpretation**
 
@@ -185,11 +209,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether some problems were set for their own sake: Chace says yes (Heath 1921, Chapter II, on Egyptian fractions), and Katz allows it for some scribes (Imhausen 2016, abstract); Peet says no (Peet 1923, p. 10).
 - Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign (Peet 1923, p. 16) (Chace 1927, p. 10).
 - Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).
+- Whether the ramp of Papyrus Anastasi I can be calculated. Gardiner (1911, pp. 31*–34*) thought the data complete, but called one of them impossible.
 
 **Without sufficient support**
 
 - That the Egyptians had no interest in any subject for its own sake (Peet 1923, p. 10) (Chace 1927, p. 42). A few school texts cannot show it.
 - That the methods go back to the Old Kingdom (Katz and others 2014, abstract). It is possible, but no mathematical text of that age is quoted for it.
+- That the boatmen in Henuttawi’s letter were thieves. The figures show a deduction and not whether it was allowed.
 
 ## One god or many? Gods whose roles changed
 
@@ -199,6 +225,8 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).
 - The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).
 - The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).
+- “Sole god” is said of Wepwawet and of Osiris before Akhenaten (BM EA 893, line 13; BM EA 9900, Chapter 173).
+- In year 5 the king still received reports about offerings to all gods of Memphis (pGurob I.1).
 
 **Widely accepted interpretation**
 
@@ -212,12 +240,14 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).
 - Whether the first Aten was Amenhotep III (Johnson 1996, abstract).
 - Whether the fragments from Abusir are the oldest Pyramid Texts (Peterková Hlouchová and others 2025, abstract). The authors say “may”.
+- Whether the denial in the Great Hymn means that no other god exists. The translations of Davies and of the corpus differ.
 
 **Without sufficient support**
 
 - That Egyptian religion began with one god for each tribe (Petrie 1906, p. 4). There are no texts of that age.
 - That the reform came from Asia through the king’s mother (Sayce 1903, p. 35). The god’s own name is made of Egyptian gods.
 - That Osiris was a god of Busiris before he ruled the dead (Sayce 1903, p. 156). The oldest texts connect him with Busiris and with the dead at once.
+- That nobody dared to speak the name of Osiris under Akhenaten (Breasted 1912, p. 340). Three texts dated to the reign do so; their year is not known.
 
 ## How did hieroglyphic writing begin?
 
@@ -226,6 +256,8 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).
 - Hieroglyphs were used for sounds long before the Greek period (Champollion 1824, Conclusion on the royal titles).
 - Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).
+- The labels from tomb U-j were cut apart after they had been inscribed (Stauder 2010, p. 143, after the excavation report).
+- Fewer than three in ten Old Kingdom texts outside the Pyramid Texts contain a verb (count over the corpus).
 
 **Widely accepted interpretation**
 
@@ -239,7 +271,9 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - Whether writing began with administration (Imhausen 2016, abstract) or served accounts and display from the start (Baines 2007, abstract).
 - Whether the idea of writing reached Egypt from Mesopotamia (Shaw 2021, abstract).
 - How the two signs of King Narmer were pronounced in his own time.
+- Whether the first writing served administration or ceremony. Stauder argues for ceremony against the reading of the numerals as accounts.
 
 **Without sufficient support**
 
 - That writing grew from arbitrary marks (Petrie 1912, Chapter II, “Signs earlier than pictures”) and that alphabets come from an early stock of such signs (Petrie 1912, Chapter I). Petrie’s pot marks are real, but nothing shows that they were a script.
+- That continuous texts are missing because the script could not yet write them. Signs for nearly all consonants existed by the First Dynasty.

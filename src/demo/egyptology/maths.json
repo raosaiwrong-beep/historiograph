@@ -29,6 +29,18 @@
      "text": "How old is the mathematics that the papyrus claims to copy?",
      "status": "partial",
      "note": "The papyrus names Amenemhat III. Nothing in it reaches back to the Old Kingdom by its own statement."
+    },
+    {
+     "id": "mth5",
+     "text": "Do the sums in real letters and accounts come out right?",
+     "status": "investigating",
+     "note": "Three letters are recomputed here figure by figure. See the case “Did the boatmen steal the grain?”."
+    },
+    {
+     "id": "mth6",
+     "text": "Were the building problems of Papyrus Anastasi I meant to be solved?",
+     "status": "open",
+     "note": "Gardiner thought all the data were there, and that a modern builder could hardly do it."
     }
    ],
    "modules": [
@@ -65,6 +77,49 @@
     "language": "English",
     "originalLanguage": "German",
     "url": "https://archive.org/details/lifeinancientegy00ermauoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpkahunpap",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Griffith",
+      "given": "Francis Llewellyn"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Petrie Papyri: Hieratic Papyri from Kahun and Gurob",
+    "year": 1898,
+    "publisher": "Bernard Quaritch",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/the-petrie-papyri.-hieratic-papyri-from-kahun-and-gurob-principally-of-the-middle-kingdom-text",
+    "notes": "Consulted for the source review of December 2026: the medical papyrus, pp. 5–11, and the notes on pp. 57–58 and 97. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtphieratictexts",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Egyptian Hieratic Texts I: The Papyrus Anastasi I and the Papyrus Koller",
+    "year": 1911,
+    "publisher": "J. C. Hinrichs",
+    "place": "Leipzig",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: pp. 16* and 31*–34*. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -182,6 +237,29 @@
     "language": "English",
     "url": "https://doi.org/10.2307/3854111",
     "notes": "Consulted for the source review of December 2026: pp. 167–177. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpwente",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Wente",
+      "given": "Edward F."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Late Ramesside Letters",
+    "year": 1967,
+    "edition": "Studies in Ancient Oriental Civilization 33",
+    "publisher": "University of Chicago Press",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters",
+    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2175,9 +2253,33 @@
     "projectId": "pmtdemo",
     "key": "demo-mt-1",
     "kind": "custom",
-    "title": "No one here compares the Rhind problems with real accounts",
-    "reasoning": "Erman, Peet and Chace all argue about what daily life required, but none of the quoted passages sets a problem beside an account papyrus.",
-    "limitations": "The project quotes three editions and a handful of abstracts. Such comparisons may well exist in the recent literature.",
+    "title": "Disputes about measures as evidence for reckoning",
+    "reasoning": "Henuttawi’s letter can be recomputed completely, and the men’s figures turn out to be consistent. The letters of the late Twentieth Dynasty contain more amounts announced and received.",
+    "limitations": "The check rests on the usual size of the oipe. Studies of Ramesside grain transport exist and were not available here; they may have made the same calculation.",
+    "nextStep": "Search the corpus for letters with khar and list every pair of amounts. Then read Janssen’s study of grain transport (2004).",
+    "claimIds": [
+     "mtc04",
+     "mtc17"
+    ],
+    "conceptIds": [
+     "mtkpractical",
+     "mtkmeasure"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "The letter has been translated by Wente and others. The works read here comment on its grammar and vocabulary, and only on one of its sums.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtu2",
+    "projectId": "pmtdemo",
+    "key": "demo-mt-2",
+    "kind": "custom",
+    "title": "School problems beside real accounts",
+    "reasoning": "Erman, Peet and Chace argue about what daily life required, but none of the quoted passages sets a problem beside an account papyrus.",
+    "limitations": "The project quotes three editions and a handful of abstracts. Such comparisons exist in the recent literature on Egyptian mathematics.",
     "nextStep": "Read the administrative papyri named by Peet on p. 7, starting with Papyrus Bulaq 18, beside Problems 63 to 68.",
     "claimIds": [
      "mtc04",
@@ -2189,6 +2291,30 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
+    "state": "partly-studied",
+    "known": "Imhausen’s book of 2016 treats mathematics in its administrative setting; only its abstract was available here.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtu3",
+    "projectId": "pmtdemo",
+    "key": "demo-mt-3",
+    "kind": "custom",
+    "title": "That grain was reckoned in halves is no discovery",
+    "reasoning": "The corpus confirms it on a large scale, but the system has been described since the nineteenth century.",
+    "limitations": "Kept here so that the count is not mistaken for a new result.",
+    "nextStep": "Look instead at the exceptions: 1/3, 1/6, 1/12 and 1/160 in ORAEC 240, 4930, 1645 and 2032.",
+    "claimIds": [
+     "mtc08"
+    ],
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "See Peet, pp. 25–26.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -2212,8 +2338,16 @@
    {
     "id": "mtz3",
     "projectId": "pmtdemo",
+    "title": "What was recomputed, and how",
+    "body": "The conversions use Griffith’s values: 40 hin to the oipe, 160 hin to the sack (*Hieratic Papyri from Kahun and Gurob*, 1898, p. 97).\n\n- First delivery: 162½ × 40/41 = 158½ sacks; 150 × 40/41 = 146⅓ sacks; counted 146¾.\n- Second delivery: 80 − 3 × 2½ = 72½ sacks; counted 72½.\n- Ramp: 24 × 30 = 720 of 730 cubits; 5 × 7 = 35 of 55 cubits; 24 × 5 = 120.\n\nThese calculations were made for this project. They have not been found in the works read, which does not mean that they are new.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtz4",
+    "projectId": "pmtdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).\n- Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 [[claim:mtc08]] (Gardiner, Egyptian Grammar, § 265).\n- The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).\n\n#### Widely accepted interpretation\n\n- The rule for the triangle is correct, whichever kind of triangle was meant [[claim:mtc12]].\n- mryt in Problem 51 is the height (Gunn 1926, p. 133; Gunn and Peet 1929, pp. 172–173, 176; Hollings and Parkinson 2025, pp. 8, 16–17). Chace read it as the side [[claim:mtc14]].\n- tp-ḥsb means correct reckoning or correct method [[claim:mtc16]].\n- Scribes learned mathematics in order to administer [[claim:mtc19]].\n\n#### Disputed\n\n- Whether some problems were set for their own sake: Chace says yes [[claim:mtc03]], and Katz allows it for some scribes [[claim:mtc21]]; Peet says no [[claim:mtc04]].\n- Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign [[claim:mtc09]] [[claim:mtc10]].\n- Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).\n\n#### Without sufficient support\n\n- That the Egyptians had no interest in any subject for its own sake [[claim:mtc05]] [[claim:mtc18]]. A few school texts cannot show it.\n- That the methods go back to the Old Kingdom [[claim:mtc20]]. It is possible, but no mathematical text of that age is quoted for it.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).\n- Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 [[claim:mtc08]] (Gardiner, Egyptian Grammar, § 265).\n- The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).\n- The figures in Henuttawi’s letter are consistent: 150 sacks in an oipe of 40 hin make 146⅓ in one of 41, and she counted 146¾ (pGeneva D 191, recto 5–12).\n- The ration list of Heqanakht’s second letter adds up to 69½, not to the 79½ written, if the transcription of the corpus is right (MMA 22.3.517, recto 7–23).\n\n#### Widely accepted interpretation\n\n- The rule for the triangle is correct, whichever kind of triangle was meant [[claim:mtc12]].\n- mryt in Problem 51 is the height (Gunn 1926, p. 133; Gunn and Peet 1929, pp. 172–173, 176; Hollings and Parkinson 2025, pp. 8, 16–17). Chace read it as the side [[claim:mtc14]].\n- tp-ḥsb means correct reckoning or correct method [[claim:mtc16]].\n- Scribes learned mathematics in order to administer [[claim:mtc19]].\n\n#### Disputed\n\n- Whether some problems were set for their own sake: Chace says yes [[claim:mtc03]], and Katz allows it for some scribes [[claim:mtc21]]; Peet says no [[claim:mtc04]].\n- Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign [[claim:mtc09]] [[claim:mtc10]].\n- Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).\n- Whether the ramp of Papyrus Anastasi I can be calculated. Gardiner (1911, pp. 31*–34*) thought the data complete, but called one of them impossible.\n\n#### Without sufficient support\n\n- That the Egyptians had no interest in any subject for its own sake [[claim:mtc05]] [[claim:mtc18]]. A few school texts cannot show it.\n- That the methods go back to the Old Kingdom [[claim:mtc20]]. It is possible, but no mathematical text of that age is quoted for it.\n- That the boatmen in Henuttawi’s letter were thieves. The figures show a deduction and not whether it was allowed.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2756,6 +2890,533 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtoanastasi",
+    "projectId": "pmtdemo",
+    "title": "Papyrus Anastasi I, the satirical letter of Hori",
+    "aliases": [
+     "Satirical Letter"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10247",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Literary letter",
+    "findspot": "Not recorded",
+    "holding": "British Museum, London",
+    "dynasty": "19",
+    "reign": "Sety II or Siptah and Tausret (this copy)",
+    "dateLabel": "End of the Nineteenth Dynasty (this copy)",
+    "dateNotBefore": -1200,
+    "dateNotAfter": -1186,
+    "description": "The scribe Hori mocks a colleague by setting him tasks: rations for troops, a building ramp, an obelisk, a colossal statue. Parts of the letter are known from many ostraca, so it was copied in training. No answer to any of the tasks is given.",
+    "ids": {
+     "oraec": "oraec9",
+     "tla": "YSMXWV2H3NBALAHHT6CK3FNKGE"
+    },
+    "events": [
+     {
+      "id": "mteanastasifacsimile",
+      "kind": "published",
+      "year": 1842,
+      "label": "Facsimile published by the British Museum",
+      "note": "Known from the bibliography of the corpus.",
+      "origin": "demo"
+     },
+     {
+      "id": "mteanastasigardiner",
+      "kind": "reread",
+      "year": 1911,
+      "label": "Gardiner edits the text and studies its three technical problems",
+      "publicationId": "mtphieratictexts",
+      "locator": "pp. 31*–34*",
+      "origin": "demo"
+     },
+     {
+      "id": "mteanastasifischer",
+      "kind": "reread",
+      "year": 1983,
+      "label": "Fischer-Elfert publishes all copies side by side",
+      "note": "Known from the bibliography of the corpus; not read.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "mtganastasiramp",
+      "label": "Columns 14.2–14.8, the ramp",
+      "versions": [
+       {
+        "id": "mtvanastasirampli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jri̯.w stꜣ.w n mḥ 730 wsḫ,t ⟨n⟩ mḥ 55 n 120 n rʾ~gꜣ~tj.pl ⟨mḥ⟩ m gꜣšj ḥr sꜣy m ḫy ⟨n⟩ mḥ 60 ḥr ḏꜣḏꜣ=f ḥr,j-{nw}⟨jb⟩=f n mḥ 30 m j:sp ⟨n⟩ mḥ 15 tꜣy=f ns,t n mḥ 5 jri̯.w nḏnḏ tꜣy=f ḫr,t db,t m-dj (j)m(,j)-r(ʾ)-mšꜥ nꜣ zẖꜣ,w.pl twt(.w) r-ḏr=w n gꜣ,w rḫ jm=sn […] m-jri̯ ḏi̯.t ḏd=tw {j}⟨r⟩=k wn nkt m ḫm=k wšb{t} n=n tꜣy=f ḫr,t db,t ptrj nꜣy=f ⟨ḫꜣy.pl⟩ m-bꜣḥ=kwj 1-nb m nꜣy=f rʾ~gꜣ~tj[.pl] n mḥ 30 w⟨s⟩ḫ,t ⟨n⟩ mḥ 7",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec9)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvanastasirampla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Eine Rampe ist geplant (?) worden, von 730 Ellen (Länge) - die Breite beträgt (wörtl.: ist) 55 Ellen - für 120 (hohle) Kompartimente, gefüllt (oder: ausgelegt?) mit Schilfrohr und Balken, mit einer Höhe von 60 Ellen an seiner Spitze - seine Mitte beträgt 30 Ellen - mit einer {zweifachen (?)} Böschung (?) von 15 Ellen - sein Fundament (?) beträgt 5 Ellen (Stärke). Ihr Bedarf an Ziegeln (für die Rampe) wurde beim \"General\" angefragt. Die Schreiber sind allesamt versammelt in Ermangelung an einem Weisen unter ihnen. […] Laß nicht zu, daß man über dich sagt, daß es etwas gibt, das du nicht weißt. Beantworte uns ihren Bedarf an Ziegeln! Siehe, ihre ⟨Maße⟩ (d.h. der Rampe) liegen dir vor: Ein jeder ihrer (der Rampe) Kompartimente beträgt 30 Ellen (Länge) - die Breite ist 7 Ellen.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec9)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvanastasirampen",
+        "kind": "translation",
+        "language": "English",
+        "text": "A ramp has been planned(?), 730 cubits long and 55 cubits wide, of 120 compartments filled (or: laid) with reeds and beams, with a height of 60 cubits at its top; its middle is 30 cubits; with a batter(?) of 15 cubits; its base(?) is 5 cubits. Its need of bricks was asked of the general. The scribes are all assembled, for want of one among them who knows. […] Do not let it be said of you that there is something you do not know. Answer us its need of bricks! See, its measures lie before you: each of its compartments is 30 cubits (long) and 7 cubits wide.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmanastasiramp0",
+        "text": "“Compartments” (rꜣ-gꜣ-tj.pl) is written in the group writing used for foreign words. Borchardt took them for hollow boxes of brick to be filled with sand, and Gardiner followed him.",
+        "kind": "textual",
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31*",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmanastasiramp1",
+        "text": "A ramp of about the Nineteenth Dynasty south of the mortuary temple of Khafre has such compartments. Hölscher measured them at about 3.5 m, close to 7 cubits.",
+        "kind": "archaeological",
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31* with note 1",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmanastasiramp2",
+        "text": "The slope would be about 8.2 in 100. Borchardt found 7.75 in 100 for the ramp of Niuserre.",
+        "kind": "interpretation",
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31*, note 3",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxanastasiramp0",
+        "kind": "interpretation",
+        "at": "n 120 n rꜣ-gꜣ-tj.pl",
+        "question": "How can 120 compartments, each 7 cubits wide, fit into 730 cubits?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The Turin copy (pTurin, ORAEC 299) garbles the lengths, but gives the same 30 and 7 cubits. So does an ostracon from Deir el-Medina (oDeM 1012, ORAEC 757).",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxanastasiramp0o0",
+          "text": "They cannot: the 7 is wrong",
+          "proposedBy": "Gardiner (1911)",
+          "argument": "Side by side along the ramp, 120 compartments of 7 cubits need 840 cubits. He calls the figure impossible.",
+          "publicationId": "mtphieratictexts",
+          "locator": "p. 31*"
+         },
+         {
+          "id": "mtxanastasiramp0o1",
+          "text": "They stood five abreast in 24 rows",
+          "proposedBy": "Calculation made for this project",
+          "argument": "If each compartment lay with its 30 cubits along the ramp, 24 rows take 720 of the 730 cubits and five abreast take 35 of the 55. That gives exactly 120. But the 25 cross walls would share only 10 cubits, less than half a cubit each, which is hardly possible under a height of 60 cubits. The idea has not been found in the works read; it may have been proposed before."
+         }
+        ]
+       },
+       {
+        "id": "mtxanastasiramp1",
+        "kind": "translation",
+        "at": "ḥr.j-jb=f n mḥ 30",
+        "question": "What is 30 cubits: the height half way up, or an inner space?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxanastasiramp1o0",
+          "text": "The height at the middle of the ramp",
+          "proposedBy": "Gardiner (1911)",
+          "argument": "It is exactly half of 60, as an even slope requires.",
+          "publicationId": "mtphieratictexts",
+          "locator": "p. 32*"
+         },
+         {
+          "id": "mtxanastasiramp1o1",
+          "text": "A measure of the interior",
+          "proposedBy": "Borchardt, as reported by Gardiner",
+          "publicationId": "mtphieratictexts",
+          "locator": "p. 32*"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mtganastasitroops",
+      "label": "Columns 17.4–17.5, the troops",
+      "versions": [
+       {
+        "id": "mtvanastasitroopsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pḏ,t.pl mšꜥ.pl n,tj r-ḥꜣ,t.ṱ=k ḥr jri̯(.t) 1900 Šꜣ~jrʾ~dꜣ~nꜣ.pl 520 Qꜣ~hꜣ~q.pl 1600 Mꜥ~šꜣ~wꜣ~šꜣ.pl _ Nḥsy.pl 880 dmḏ 5000 r-ḏr,w wjꜣ-tw nꜣy=sn ḥw~tjw.pl",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec9)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvanastasitroopsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Die Einheiten des Heeres, die vor dir sind, bilden/betragen 1900 (Mann), die Scherden: 620, die Qeheq: 1600 die Meschwesch: ⟨....⟩, die Nubier: 880: Summe: 5000 (Mann) insgesamt, ausgenommen ihre Vorgesetzen/Anführer.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec9)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvanastasitroopsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "The troops of the army before you amount to: 1900; Sherden 520; Qeheq 1600; Meshwesh (figure missing); Nubians 880. Total: 5000 in all, not counting their officers.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmanastasitroops0",
+        "text": "The transliteration reads 520 for the Sherden; the German translation of the same corpus has 620. With 520, the figures that are preserved add up to 4900, and 100 Meshwesh make the total right. With 620 there would be no Meshwesh left. The papyrus itself was not checked for this project.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Peter Dils), with Gardiner’s study of 1911. Fischer-Elfert’s edition of all copies (1983, second edition 1992) and his commentary (1986) are named by the corpus and could not be read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtoheqanakht",
+    "projectId": "pmtdemo",
+    "title": "Letters II and III of Heqanakht",
+    "aliases": [
+     "Hekanakhte Papers"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "MMA 22.3.517 (II)",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter with account",
+    "findspot": "Deir el-Bahari",
+    "holding": "Metropolitan Museum of Art, New York",
+    "dynasty": "Late 11th",
+    "dateLabel": "Late Eleventh Dynasty, as the corpus dates it",
+    "dateNotBefore": -2010,
+    "dateNotAfter": -1960,
+    "description": "A landowner away from home writes to his household about rations, seed and debts in grain. The second letter lists what each person is to receive in a time of low Nile floods.",
+    "ids": {
+     "oraec": "oraec150",
+     "tla": "BXBN32WCKVGFVNI4AHW335JG3Y"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mtgheqanakhtrations",
+      "label": "Letter II, recto 7–23, the list of rations",
+      "versions": [
+       {
+        "id": "mtvheqanakhtrationsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "zẖꜣ(,w) n(,j) ꜥq,w n(,j) pr Jpj 8 bꜣk,t=s Ḥtp,t bꜣk,t=s 8 Ḥt zꜣ Nḫt 8 ḥnꜥ ẖr=f Mr-sw ẖr=f 8 Zꜣ-Ḥwt,-Ḥr(,w) 8 Zꜣ-nb-nʾ,t 7 Jnp 4 Snfr,w 4 Zꜣ-jnw,t 4 Mꜥy-zꜣ-ḥtp,t 5 Nfr,t 3+1/2 Zꜣ,t-wr,wt 2 dmḏ r 70+9+1/2",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec150)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvheqanakhtrationsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Liste der Einkünfte des Haushalts: Ipi und ihre Dienerin: 8 (Hekat). Hetepet und ihre Dienerin: 8 (Hekat). Hetis Sohn Nacht zusammen mit seinen Angehörigen: 8 (Hekat). Mersu (und) seine Angehörigen: 8 (Hekat). Sahathor: 8 (Hekat). Sanebnut: 7 (Hekat). Inpu: 4 (Hekat). Snofru: 4 (Hekat). Sa-inut: 4 (Hekat). Mai-sa-hetepet: 5 (Hekat). Nofret: 3 1/2 (Hekat). Satwerut(?): 2 (Hekat). Summierung zu 79 1/2 (Hekat).",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec150)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvheqanakhtrationsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "List of the income of the household: Ipi and her maidservant, 8. Hetepet and her maidservant, 8. Heti’s son Nakht with his dependants, 8. Mersu and his dependants, 8. Sahathor, 8. Sanebnut, 7. Anpu, 4. Snofru, 4. Sa-inut, 4. Mai’s daughter Hetepet, 5. Nofret, 3½. Satweret(?), 2. Total: 79½.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmheqanakhtrations0",
+        "text": "The entries add up to 69½, ten less than the total. No line of the list is marked as damaged in the corpus.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmheqanakhtrations1",
+        "text": "The unit is not written. The corpus supplies hekat.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxheqanakhtrations0",
+        "kind": "reading",
+        "at": "dmḏ r 70+9+1/2",
+        "question": "Why is the total ten too high?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxheqanakhtrations0o0",
+          "text": "The writer added wrongly, or wrote one sign for ten too many",
+          "proposedBy": "Explanation considered here",
+          "argument": "The difference is exactly one sign. The other totals of the same letters that can be checked are right."
+         },
+         {
+          "id": "mtxheqanakhtrations0o1",
+          "text": "A figure or a line has been misread or lost",
+          "proposedBy": "Explanation considered here",
+          "argument": "Only the photographs can show it. Several entries stand as 8 where others have 4 or 5."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mtgheqanakhtemmer",
+      "label": "Letter III, recto 6–7, emmer to be collected",
+      "versions": [
+       {
+        "id": "mtvheqanakhtemmerli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "m=k gr,t bd,t 15 m Ḥw,t-hꜣꜣ m-ꜥ Nnk-sw ḥnꜥ jt-mḥ(,j) 13+5 m-ꜥ Jpj-ẖrd m Jw-Sbk.w n,tt m Spꜣ,t-mꜣ,t m-ꜥ Nḥr zꜣ Jpj bd,t 20 sn=f Dšr 3 dmḏ 38 13+5",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec916)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvheqanakhtemmerla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Siehe ferner, 15 Sack Emmer sind in Hut-haa in der Hand von Nenek-su und 13 Sack + 5 Scheffel(?) unterägypt. Gerste sind in der Hand von Ipi dem Jüngeren in (dem Ort namens) 'Insel des Sobek'. Das, was in Sepat-maat in der Hand von Nehers Sohn Ipi ist, sind 20 Sack Emmer, (und bei) seinem Bruder Descher 3 Sack; die Summe ist 38 Sack (Emmer) und 13 Sack + 5 Scheffel(?) (unterägypt. Gerste).",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec916)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvheqanakhtemmeren",
+        "kind": "translation",
+        "language": "English",
+        "text": "See, there are 15 (sacks of) emmer in Hut-haa with Neneksu, and 13 and 5(?) of Lower Egyptian barley with Ipi the younger in the Island of Sobek. What is in Sepat-maat with Neher’s son Ipi is 20 (sacks of) emmer, and with his brother Desher 3. Total: 38, and 13 and 5(?).",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmheqanakhtemmer0",
+        "text": "Here the total is right: 15 + 20 + 3 = 38, with the barley carried over unchanged.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann). The editions by James (1962) and Allen (2002), which the corpus names, could not be read. Whatever they say about the total below is therefore not reported here.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtohenuttawi",
+    "projectId": "pmtdemo",
+    "title": "Letter of Henuttawi about short grain",
+    "aliases": [
+     "Late Ramesside Letter no. 37"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pGeneva D 191",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Western Thebes, probably",
+    "holding": "Musée d’art et d’histoire, Geneva",
+    "dynasty": "20",
+    "reign": "Ramesses XI",
+    "dateLabel": "End of the Twentieth Dynasty",
+    "dateNotBefore": -1090,
+    "dateNotAfter": -1070,
+    "description": "The chantress of Amun Henuttawi reports to the necropolis scribe Nesamenope, whom the corpus calls her husband, how she received two deliveries of grain and found both short. She checked the measure and questioned the men.",
+    "ids": {
+     "oraec": "oraec261",
+     "tla": "3FSGXM3IOZENPCOPVZFDB7ORZM"
+    },
+    "events": [
+     {
+      "id": "mtehenuttawiwente",
+      "kind": "reread",
+      "year": 1967,
+      "label": "Translated with notes by Wente",
+      "publicationId": "mtpwente",
+      "locator": "pp. 71–74",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "mtghenuttawifirst",
+      "label": "Recto 5–12, the first delivery",
+      "versions": [
+       {
+        "id": "mtvhenuttawifirstli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pꜣ ḏd j:jri̯=k tꜣ mdw,t n pꜣj 162.5 n ẖꜣr j:ḏd=k jmi̯ ḥn zẖꜣ(,w) Pꜣ-n-tꜣ-ḥw,t-nḫt mtw=f šzp=w jrm nꜣ ḥn,tw.pl mtw=w tm jtḥ=w m wꜥ jp,t ꜥꜣ.t j.n=k […] jw=f ḏi̯.t jwt=w jw jni̯=w wꜥ jp,t jw=s ꜥꜣi̯ r jp,t tꜣ šnw,t wꜥ hn,w jw=j šmi̯.t r-ḥꜥ=j zp-2 jw=j ḏi̯.t šzp nꜣ jt jw=j jm jw=w jri̯ ẖꜣr 146.75 m tꜣ jp,t jw pꜣj ms-ḫr ḏd jrm pꜣ wḥꜥ 150 ẖꜣr pꜣ ḫꜣi̯=n n=n m tꜣ jp,t tꜣ šnw,t Jmn j.{w}n=w",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec261)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvhenuttawifirstla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Jene Mitteilung, die du gemacht hast - ist die Angelegenheit der 162.5 Sack, - über die du gesagt hast: Laß den Schreiber Pa-en-ta-hut-nacht herbeieilen und er soll sie entgegennehmen gemeinsam mit den Vorgesetzten und sie sollen es nicht mit einem (zu) großen Oipe-Mesgefäß herausnehmen - so sprachst du. […] Er ließ sie kommen, indem sie ein Oipe-Maß brachten, das um 1 Hin größer war, als das Oipe-Maß der Scheunenverwaltung. Ich ging ja selbst heraus und ließ das Getreide entgegennehmen, indem ich dort (dabei) war. Sie (die 162.5 Sack) ergaben 146.75 Sack in dem Oipe-Maß. Dieser Zögling der Nekropole sprach mit dem Fischer (folgendes): 150 Sack sind das, was wir abgemessen haben für uns in dem Oipe-Maß der Scheunenverwaltung des Amun - so sagten sie.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec261)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvhenuttawifirsten",
+        "kind": "translation",
+        "language": "English",
+        "text": "As for your speaking of the matter of these 162½ sacks, of which you said: “Let the scribe Pentahunakht hurry and receive them together with the chiefs; and they are not to draw them out with a large oipe,” so you said. […] He had them come and bring an oipe that was larger by one hin than the oipe of the granary. I went out myself and had the grain received while I was there. It made 146¾ sacks in this oipe. This young man of the necropolis and the fisherman said: “150 sacks is what we measured for ourselves with the oipe of the granary of Amun,” so they said.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmhenuttawifirst0",
+        "text": "The transcription gives the fractions as decimals: 162.5, 146.75, 72.5 and 2.5.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmhenuttawifirst1",
+        "text": "Griffith gives 40 hin for the quadruple hekat, later called oipe, and 160 hin for the sack.",
+        "kind": "interpretation",
+        "publicationId": "mtpkahunpap",
+        "locator": "p. 97",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmhenuttawifirst2",
+        "text": "Calculation made for this project: an oipe of 41 hin turns 150 sacks into 146⅓. Henuttawi counted 146¾. The men’s figure and hers agree to within half a sack.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "mtghenuttawisecond",
+      "label": "Recto 12–16, the second delivery",
+      "versions": [
+       {
+        "id": "mtvhenuttawisecondli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw=k hꜣb n=j r-ḏd j:šzp pꜣ 80 ẖꜣr n jt m tꜣ ꜥqꜣ,y n wḥꜥ Jtj-nfr j.n=k hꜣb jw=j šmi̯.t šzp=w jw=j gmi̯.t ẖꜣr 72.5 n jt m-ꜥ=f jw=j ḏd n=f jḫ pꜣ ẖꜣr 72.5 n jt j.n=j n=f ḫr jw ẖꜣr 80 ḫru̯=st m tꜣy=f šꜥ,t jw nꜣ rmṯ.pl ḏd mḥ-3 zp-2 ⟨ṯnf⟩ pꜣ ḫꜣ,y=n n=n jw wn n=w ẖꜣr 2.5 jri̯ n ẖꜣr 72.5 n jt j.{w}n=w jw=j gr n=j m-rʾ-ꜥ r-ḏd j:jri̯=k jy wn jry Jmn-ẖnm-nḥḥ bjn nb j:m=j",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec261)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvhenuttawisecondla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Du schriebst mir: Nimm die 80 Sack Getreide in das Transportschiff des Fischers Iti-nefer - so sagtes Du brieflich. Und ich kam heraus, sie zu empfangen, und ich fand nur 72.5 Sack Getreide bei ihm. Da sprach ich zu ihm: Was sollen die 72.5 Sack - so sagte ich zu ihm, - denn es sind 80 Sack, die erwähnt sind in seinem Brief. Die Menschen sagten: Die wirklich dritte Messung ist dieses Abmessen unsererseits, indem jeder 2.5 Sack hat, das macht 72.5 Sack von Getreide - so sagten sie. Ich schwieg wiederrum und sagte (mir), daß - bis du zurückkommst - Amun, der mit der Ewigkeit vereint ist, jede böse Sache gegen mich tun könnte.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec261)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvhenuttawiseconden",
+        "kind": "translation",
+        "language": "English",
+        "text": "You wrote to me: “Receive the 80 sacks of grain from the transport boat of the fisherman Itinefer,” so you wrote. I went out to receive them, and I found 72½ sacks of grain with him. I said to him: “What are these 72½ sacks of grain?” so I said to him, “for 80 sacks are named in his letter.” The men said: “The three full measurings(?) are what we measured out for ourselves, each having 2½ sacks; that makes 72½ sacks of grain,” so they said. I kept silent again and thought: until you return, Amun United-with-Eternity will do every bad thing to me.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": [
+       {
+        "id": "mtxhenuttawisecond0",
+        "kind": "translation",
+        "at": "mḥ-3 zp-2",
+        "question": "What are the “three” of which the men speak?",
+        "certainty": "probable",
+        "settled": false,
+        "note": "The arithmetic decides for Wente: 80 − 3 × 2½ = 72½ exactly. The rendering “third measuring” leaves 2½ without a use.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxhenuttawisecond0o0",
+          "text": "Three completely full sacks, which the men kept",
+          "proposedBy": "Wente (1967)",
+          "argument": "Each held 2½ khar, “(thus) making (i.e., leaving) 72½”.",
+          "publicationId": "mtpwente",
+          "locator": "p. 72"
+         },
+         {
+          "id": "mtxhenuttawisecond0o1",
+          "text": "The third measuring",
+          "proposedBy": "Ingelore Hafemann, in the corpus",
+          "argument": "mḥ-3 can be read as the ordinal number “third”."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann), compared with the English translation and notes of Wente (1967, pp. 71–74).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -2913,6 +3574,1480 @@
      }
     ],
     "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnhori",
+    "projectId": "pmtdemo",
+    "kind": "person",
+    "name": "Hori, writer of the satirical letter",
+    "transliteration": "Ḥr.j",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "The voice of Papyrus Anastasi I, who sets the tasks. Whether he ever lived is not known; the letter is a literary work.",
+    "ids": {},
+    "sourceIds": [
+     "mtoanastasi"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnheqanakhtp",
+    "projectId": "pmtdemo",
+    "kind": "person",
+    "name": "Heqanakht",
+    "transliteration": "Ḥqꜣ-nḫt",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Landowner who keeps his accounts by letter.",
+    "ids": {},
+    "sourceIds": [
+     "mtoheqanakht"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnhenuttawip",
+    "projectId": "pmtdemo",
+    "kind": "person",
+    "name": "Henuttawi",
+    "transliteration": "Ḥnw.t-tꜣ.wj",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Chantress of Amun, and according to the corpus the wife of the scribe Nesamenope. She receives grain in his absence, checks the measure and reports the figures.",
+    "ids": {},
+    "sourceIds": [
+     "mtohenuttawi"
+    ],
+    "roles": [
+     {
+      "id": "mtrhenuttawip0",
+      "periodLabel": "Reign of Ramesses XI",
+      "start": -1090,
+      "end": -1070,
+      "role": "Receives and measures grain for the necropolis",
+      "basis": "textual",
+      "sourceId": "mtohenuttawi",
+      "publicationId": "mtpwente",
+      "locator": "pp. 71–72",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "cases": [
+   {
+    "id": "mtb1",
+    "projectId": "pmtdemo",
+    "title": "Did the boatmen steal the grain?",
+    "question": "Henuttawi received 146¾ sacks instead of 162½, and 72½ instead of 80. Can the difference be explained?",
+    "background": "This is applied mathematics with a motive. The letter gives the amount announced, the amount received, the size of the measure used and the men’s own account. Everything can be recomputed with three numbers: 40 hin make an oipe, 4 oipe make a sack, and the vizier’s oipe was one hin too large. Try it before you read the evidence.",
+    "hypotheses": [
+     {
+      "id": "mtb1h0",
+      "label": "The larger measure explains it",
+      "summary": "The same grain fills fewer large measures. Nothing is missing.",
+      "heldBy": "What the vizier’s oipe was perhaps meant to test",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb1h1",
+      "label": "The men told the truth and kept a share",
+      "summary": "What the men say about the amounts fits the figures. They had taken part of the grain, openly.",
+      "heldBy": "The men in the letter; the arithmetic supports their figures",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb1h2",
+      "label": "The men stole and invented the figures",
+      "summary": "Their explanation is an excuse.",
+      "heldBy": "Suggested by Henuttawi’s silence and fear",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mtb1e0",
+      "text": "An oipe of 41 hin instead of 40 turns 162½ sacks into 158½. Henuttawi counted 146¾.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "mtpkahunpap",
+        "locator": "p. 97",
+        "note": "40 hin to the oipe"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "against",
+       "mtb1h1": "compatible",
+       "mtb1h2": "favours"
+      },
+      "why": "The measure accounts for four sacks. Almost twelve are still missing.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e1",
+      "text": "The men say that they measured 150 sacks with the granary’s oipe. In the larger oipe that is 146⅓.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "mtpkahunpap",
+        "locator": "p. 97"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h1": "favours",
+       "mtb1h2": "against"
+      },
+      "why": "Their figure and hers agree to within half a sack in 150. An invented number would hardly do so, unless the men knew the ratio.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e2",
+      "text": "The men say that three full sacks of 2½ khar each are theirs: 80 − 7½ = 72½.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtpwente",
+        "locator": "p. 72",
+        "note": "the translation that makes the sum work"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawisecond"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "against",
+       "mtb1h1": "favours",
+       "mtb1h2": "compatible"
+      },
+      "why": "The sum is exact. It explains the shortage as something taken, and not as an error of measuring.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e3",
+      "text": "In the second delivery no other measure is mentioned.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawisecond"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "against",
+       "mtb1h1": "compatible",
+       "mtb1h2": "compatible"
+      },
+      "why": "The large oipe can explain at most the first shortage.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e4",
+      "text": "The two shortages are 12½ of 162½ and 7½ of 80 sacks, that is 7.7 and 9.4 per cent.",
+      "kind": "interpretation",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       },
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawisecond"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "against",
+       "mtb1h1": "favours",
+       "mtb1h2": "compatible"
+      },
+      "why": "They are of the same order. A customary share would look like this. So would a habit of stealing about as much as passes.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e5",
+      "text": "Nesamenope had warned in advance that the grain must not be drawn with a large oipe.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "compatible",
+       "mtb1h2": "favours"
+      },
+      "why": "He expected to be cheated through the measure.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e6",
+      "text": "Henuttawi “kept silent” and feared punishment by Amun.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawisecond"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb1h0": "against",
+       "mtb1h1": "compatible",
+       "mtb1h2": "favours"
+      },
+      "why": "She did not accept the explanation, or she accepted it and knew that others would not.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb1e7",
+      "text": "An ostracon of the satirical letter reckons with a loss of 5 hin for each oipe.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mtfmeasure"
+      ],
+      "ratings": {
+       "mtb1h1": "favours",
+       "mtb1h2": "compatible"
+      },
+      "why": "A loss of one eighth could be treated as a normal item in a calculation. It is a school text, and what is lost there is not grain in a boat for certain.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mtb1s0",
+      "year": 1898,
+      "yearLabel": "1898",
+      "view": "The sizes of oipe and sack are worked out from the papyri of Kahun and Gurob.",
+      "cause": "new-evidence",
+      "why": "Without the ratio of 40 hin the letter can be read but not recomputed.",
+      "refs": [
+       {
+        "publicationId": "mtpkahunpap",
+        "locator": "p. 97"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb1s1",
+      "year": 1967,
+      "yearLabel": "1967",
+      "view": "Wente translates the men’s words as three full sacks which they had measured for themselves, “leaving” 72½.",
+      "cause": "rereading",
+      "why": "He starts from the sum: the number 2½ must be used three times.",
+      "refs": [
+       {
+        "publicationId": "mtpwente",
+        "locator": "pp. 71–72"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction of between a thirteenth and an eleventh, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.",
+    "unresolved": [
+     "Was a deduction for the carriers customary? The letter does not say.",
+     "Which grain is meant in the second delivery is not stated beyond “grain” (jt).",
+     "The oipe of 40 hin is the usual value. That the granary of Amun kept to it is assumed."
+    ],
+    "steps": [
+     {
+      "id": "mtb1t0",
+      "text": "Recompute both deliveries with 40 and 41 hin to the oipe."
+     },
+     {
+      "id": "mtb1t1",
+      "text": "Search the corpus for other letters with khar and look for amounts announced and received."
+     },
+     {
+      "id": "mtb1t2",
+      "text": "Read Papyrus Turin 1895 + 2006, the grain account of the same years, for deductions by boatmen."
+     },
+     {
+      "id": "mtb1t3",
+      "text": "Compare the rates with those of the Ramesside grain accounts."
+     }
+    ],
+    "decisive": [
+     "An account of the same years that names a share for the crew of a grain boat.",
+     "A measuring vessel of the period with a known content."
+    ],
+    "inaccessible": [
+     "Janssen, Grain Transport in the Ramesside Period (2004), which treats boats and their crews, was not available.",
+     "Gardiner’s article on Ramesside texts relating to the taxation and transport of corn (Journal of Egyptian Archaeology 27, 1941) was not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtb2",
+    "projectId": "pmtdemo",
+    "title": "Can the ramp of Papyrus Anastasi I be calculated?",
+    "question": "Is the building problem a real exercise, a joke, or a sound problem spoiled by copyists?",
+    "background": "Hori asks how many bricks a ramp needs and says that all the measures lie before his reader. Gardiner put the question to an architect, Borchardt, before 1911. The outcome matters for this project: if the task can be solved, scribes were expected to handle volumes with sloping sides and hollow spaces.",
+    "hypotheses": [
+     {
+      "id": "mtb2h0",
+      "label": "A real problem",
+      "summary": "The data suffice for someone who knows how such ramps were built.",
+      "heldBy": "Gardiner, with doubts; Borchardt",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "pp. 31*–33*"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb2h1",
+      "label": "A display that defeats the reader on purpose",
+      "summary": "The aim is to humiliate. Whether the sum works does not matter.",
+      "heldBy": "Follows from the satire of the letter; not argued in the works read",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb2h2",
+      "label": "A real problem with damaged figures",
+      "summary": "The original numbers worked. Copying spoiled them.",
+      "heldBy": "Suggested by Gardiner’s two “impossible” measures",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "pp. 31*, 34*"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mtb2e0",
+      "text": "The text insists that the measures are given: “See, its measures lie before you.”",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasiramp"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "favours",
+       "mtb2h1": "compatible",
+       "mtb2h2": "favours"
+      },
+      "why": "This is how a problem is set. In a satire it can also be a taunt.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e1",
+      "text": "Side by side, 120 compartments of 7 cubits need 840 cubits; the ramp has 730.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31*"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasiramp"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "against",
+       "mtb2h1": "favours",
+       "mtb2h2": "favours"
+      },
+      "why": "Gardiner calls the figure impossible. An arrangement of 24 rows of five avoids the contradiction, but leaves almost nothing for the cross walls.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e2",
+      "text": "Three copies give 30 and 7 cubits for the compartments.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasiramp"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "favours",
+       "mtb2h1": "compatible",
+       "mtb2h2": "against"
+      },
+      "why": "If the figure is wrong, it was wrong before these copies were made. A slip of one scribe is excluded.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e3",
+      "text": "A ramp with brick compartments about 7 cubits wide stands beside the pyramid temple of Khafre at Giza.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31*, note 1",
+        "note": "after Hölscher"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "favours",
+       "mtb2h1": "compatible",
+       "mtb2h2": "compatible"
+      },
+      "why": "The construction and the measure existed at the time of the letter.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e4",
+      "text": "The slope of 8.2 in 100 is close to that of the ramp of Niuserre, 7.75 in 100.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 31*, note 3"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "favours",
+       "mtb2h1": "compatible",
+       "mtb2h2": "favours"
+      },
+      "why": "Length and height are realistic.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e5",
+      "text": "The size of the bricks is not stated.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "p. 33*, note 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "compatible",
+       "mtb2h1": "favours",
+       "mtb2h2": "compatible"
+      },
+      "why": "Gardiner supposes that it was common knowledge.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e6",
+      "text": "The obelisk of the next task is 110 cubits high, taller than any that survives, with a pyramidion of only one cubit.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "pp. 33*–34*"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb2h0": "against",
+       "mtb2h1": "favours",
+       "mtb2h2": "favours"
+      },
+      "why": "The first figure looks like exaggeration, the second like an error.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb2e7",
+      "text": "In the list of troops one number is missing, and the total needs exactly 100 in its place.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasitroops"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mtfsums"
+      ],
+      "ratings": {
+       "mtb2h0": "compatible",
+       "mtb2h1": "compatible",
+       "mtb2h2": "favours"
+      },
+      "why": "Here a copyist can be caught. The sum was right before the figure was lost.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mtb2s0",
+      "year": 1911,
+      "yearLabel": "1911",
+      "view": "Gardiner, with Borchardt’s help, treats the three tasks as real problems of building.",
+      "cause": "new-evidence",
+      "why": "Excavated ramps at Giza and Abusir could now be compared with the words.",
+      "refs": [
+       {
+        "publicationId": "mtphieratictexts",
+        "locator": "pp. 31*–34*"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb2s1",
+      "year": 1983,
+      "yearLabel": "1983–1992",
+      "view": "Fischer-Elfert publishes all copies under the title “The Satirical Polemic of Papyrus Anastasi I”.",
+      "cause": "framing",
+      "why": "The question moves from engineering to literature: what was such a text for? Only the titles are known here, from the bibliography of the corpus.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The setting is realistic and some figures were lost or spoiled in copying, as the list of troops shows. The 7 cubits cannot be put down to one careless copy. Whether the author ever computed the answer is open. Gardiner’s remark that the task would sorely tax a modern builder remains the fairest summary.",
+    "unresolved": [
+     "The meaning of several building terms, above all “ns.t”: end wall or floor.",
+     "Whether the compartments lay along or across the ramp."
+    ],
+    "steps": [
+     {
+      "id": "mtb2t0",
+      "text": "Compute the volume of the ramp with a slope of 730 to 60 cubits and a batter of 15."
+     },
+     {
+      "id": "mtb2t1",
+      "text": "Subtract 120 compartments and see what remains for the walls."
+     },
+     {
+      "id": "mtb2t2",
+      "text": "Compare the copies: ORAEC 9, 299 and 757."
+     },
+     {
+      "id": "mtb2t3",
+      "text": "Read Fischer-Elfert’s commentary on columns 14.2–14.8."
+     }
+    ],
+    "decisive": [
+     "A model answer on an ostracon.",
+     "A copy with another width for the compartments."
+    ],
+    "inaccessible": [
+     "Fischer-Elfert, Die satirische Streitschrift des Papyrus Anastasi I: Übersetzung und Kommentar (1986).",
+     "Borchardt’s and Hölscher’s own publications; both are known here through Gardiner."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "findings": [
+   {
+    "id": "mtffractions",
+    "projectId": "pmtdemo",
+    "title": "Which fractions were used outside the mathematical papyri?",
+    "question": "Did writers of letters, accounts and recipes use the free unit fractions of the school texts?",
+    "queries": [
+     {
+      "id": "mtffractionsq0",
+      "label": "Grain-measure notation (half, quarter, down to 1/64)",
+      "all": [
+       [
+        "850815"
+       ]
+      ],
+      "counts": [
+       24,
+       0,
+       8,
+       1,
+       17,
+       0,
+       9,
+       22
+      ]
+     },
+     {
+      "id": "mtffractionsq1",
+      "label": "The word gs, “half”",
+      "all": [
+       [
+        "863636"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       1,
+       10,
+       1,
+       2,
+       14
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Medical texts (32)",
+      "Letters, accounts, monuments and other texts (42)"
+     ],
+     "rows": [
+      {
+       "label": "1/2, 1/4, 1/8",
+       "cells": [
+        "8",
+        "118"
+       ]
+      },
+      {
+       "label": "1/16, 1/32, 1/64",
+       "cells": [
+        "532",
+        "11"
+       ]
+      },
+      {
+       "label": "rꜣ-8, rꜣ-16, rꜣ-32, rꜣ-64 (parts of the measure dja)",
+       "cells": [
+        "944",
+        "2"
+       ]
+      },
+      {
+       "label": "Other parts written with rꜣ",
+       "cells": [
+        "10",
+        "7"
+       ]
+      },
+      {
+       "label": "Others: 2/3, 1/3, 1/6, 1/12, 1/160, and counts in quarters (2/4, 3/4, 4/4)",
+       "cells": [
+        "0",
+        "29"
+       ]
+      }
+     ],
+     "method": "Occurrences of written fractions, whole or partly damaged. The corpus holds no mathematical papyrus. The signs for 1/2 to 1/64 of the grain measure and ordinary fractions share these numbers in the transcription, so the table shows which parts were named, not which sign was used."
+    },
+    "reading": "Almost every fraction outside the mathematical papyri is a half, or a half of a half. The parts of the grain measure appear in 81 texts, most of them medical. Fractions such as 1/3, 1/6 or 1/12 occur in a handful of texts, and the corpus shows no sum of unit fractions of the kind that fills the table at the head of the Rhind Papyrus. The difference between school and use is therefore not one of skill. The measures were halved, so the fractions needed were halves.",
+    "limits": "The corpus has no mathematical papyrus, so the comparison is with Peet’s edition. Medical texts supply most of the fractions. Large account papyri such as Papyrus Bulaq 18 and Papyrus Harris I are missing or only partly present, and they are where other fractions would be expected.",
+    "known": "That grain was measured in halvings is well established. The count over the whole corpus was made for this project.",
+    "examples": [
+     {
+      "oraec": "240",
+      "note": "A Middle Kingdom letter with 6 1/3 hekat of barley: one of the few thirds."
+     },
+     {
+      "oraec": "20",
+      "note": "Annals of Amenemhat II, with 1/4, 1/2, 1/8 in lists of goods."
+     },
+     {
+      "oraec": "4930",
+      "note": "A scrap from el-Lahun with 1/160, 1/3 and 1/16 side by side: an exception that deserves study."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "mtppeet",
+      "locator": "pp. 25–26",
+      "note": "the grain measure and its parts"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "mtc08"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtfsums",
+    "projectId": "pmtdemo",
+    "title": "Do the totals come out right?",
+    "question": "When a letter or account gives both the entries and the total, do they agree?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Entries",
+      "Sum",
+      "Total written",
+      "Result"
+     ],
+     "rows": [
+      {
+       "label": "Letter II of Heqanakht, list of rations",
+       "cells": [
+        "8 + 8 + 8 + 8 + 8 + 7 + 4 + 4 + 4 + 5 + 3½ + 2",
+        "69½",
+        "79½",
+        "Ten less than the total written"
+       ]
+      },
+      {
+       "label": "Letter III of Heqanakht, emmer outstanding",
+       "cells": [
+        "15 + 20 + 3",
+        "38",
+        "38",
+        "Agrees"
+       ]
+      },
+      {
+       "label": "pAnastasi I, troops of the expedition",
+       "cells": [
+        "1900 + 520 + 1600 + 880",
+        "4900",
+        "5000",
+        "The figure for the Meshwesh is missing; 100 makes the total right"
+       ]
+      },
+      {
+       "label": "pBerlin 9784, year 3, price of two days’ service",
+       "cells": [
+        "2 + 1",
+        "3",
+        "4",
+        "Agrees, with the two halves written gs: 2½ + 1 + ½"
+       ]
+      },
+      {
+       "label": "pChester Beatty I verso, price of an ox",
+       "cells": [
+        "60 + 20 + 30",
+        "110",
+        "120",
+        "Agrees if the grain, which has no price of its own, is worth 10"
+       ]
+      },
+      {
+       "label": "The same, second payment",
+       "cells": [
+        "10",
+        "10",
+        "130",
+        "Agrees: 120 + 10"
+       ]
+      }
+     ],
+     "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column."
+    },
+    "reading": "Of the six sums that could be checked, four agree and one agrees once a missing figure is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.",
+    "limits": "Six sums are a trial and not a sample. They were chosen because all entries are preserved. Damaged accounts, which are the majority, cannot be tested, and an error in the modern transcription would look like an error of the scribe.",
+    "known": "Editors check such totals as a matter of course. No survey across the corpus was found among the works read.",
+    "examples": [
+     {
+      "oraec": "150",
+      "note": "The ration list of Heqanakht, ten too high."
+     },
+     {
+      "oraec": "1316",
+      "note": "Sale of an ox in the reign of Ramesses V or XI: the total holds if the grain is worth ten deben."
+     },
+     {
+      "oraec": "216",
+      "note": "A contract of year 3 of Akhenaten, with halves written as a word."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtoheqanakht",
+      "passageId": "mtgheqanakhtrations"
+     },
+     {
+      "sourceId": "mtoheqanakht",
+      "passageId": "mtgheqanakhtemmer"
+     },
+     {
+      "sourceId": "mtoanastasi",
+      "passageId": "mtganastasitroops"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtfmeasure",
+    "projectId": "pmtdemo",
+    "title": "Where the oipe and the sack are named together",
+    "question": "Which texts allow the size of the grain measure to be tested?",
+    "queries": [
+     {
+      "id": "mtfmeasureq0",
+      "label": "oipe",
+      "all": [
+       [
+        "24120"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       1,
+       1,
+       12,
+       3,
+       2,
+       0
+      ]
+     },
+     {
+      "id": "mtfmeasureq1",
+      "label": "khar, “sack”",
+      "all": [
+       [
+        "122580"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       7,
+       3,
+       26,
+       2,
+       0,
+       0
+      ]
+     },
+     {
+      "id": "mtfmeasureq2",
+      "label": "Both in one text",
+      "all": [
+       [
+        "24120"
+       ],
+       [
+        "122580"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       4,
+       1,
+       0,
+       0
+      ]
+     }
+    ],
+    "reading": "Only 5 texts of the corpus name both measures, and Henuttawi’s letter is the one in which two sizes of oipe are compared.",
+    "limits": "The count takes the words, not the signs for the measures in accounts.",
+    "known": "The sizes themselves are given in the handbooks. A dispute that can be recomputed is rare.",
+    "examples": [
+     {
+      "oraec": "261",
+      "note": "Henuttawi’s letter."
+     },
+     {
+      "oraec": "606",
+      "note": "Ostracon of the satirical letter: “the loss is 5 hin for each oipe”."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "mtpkahunpap",
+      "locator": "p. 97"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "connections": [
+   {
+    "id": "mty1",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "source",
+     "id": "mtohenuttawi"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtorhind"
+    },
+    "label": "uses the measure described in",
+    "standing": "supported",
+    "argument": "The oipe of the letter is four times the hekat of the mathematical papyri. The Rhind Papyrus reckons with this “quadruple hekat” in several problems.",
+    "against": "Four centuries lie between the two texts, and measures could be changed.",
+    "refs": [
+     {
+      "publicationId": "mtpkahunpap",
+      "locator": "p. 97"
+     },
+     {
+      "publicationId": "mtppeet",
+      "locator": "pp. 25–26"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mty2",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "source",
+     "id": "mtoanastasi"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtorhind"
+    },
+    "label": "sets tasks like those of",
+    "standing": "inferred",
+    "argument": "Both ask for the bricks, grain or labour that a work needs. The satirical letter gives no answers and no method.",
+    "against": "No problem of the letter is found in a mathematical papyrus.",
+    "refs": [
+     {
+      "publicationId": "mtphieratictexts",
+      "locator": "pp. 31*–34*"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtoanastasi",
+      "passageId": "mtganastasiramp"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mty3",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "source",
+     "id": "mtoheqanakht"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtokahun"
+    },
+    "label": "adds up as in",
+    "standing": "inferred",
+    "argument": "Both come from the Middle Kingdom and reckon grain. The letters show the skills in private use.",
+    "against": "Nothing shows where Heqanakht or his scribe was trained.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtoheqanakht",
+      "passageId": "mtgheqanakhtrations"
+     },
+     {
+      "sourceId": "mtoheqanakht",
+      "passageId": "mtgheqanakhtemmer"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mty4",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "name",
+     "id": "mtnhenuttawip"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtohenuttawi"
+    },
+    "label": "checks the measure in",
+    "standing": "attested",
+    "argument": "She says so herself: “I went out myself.” Wente translates that she appraised the oipe measures.",
+    "refs": [
+     {
+      "publicationId": "mtpwente",
+      "locator": "p. 72"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mty5",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "name",
+     "id": "mtnhori"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtoanastasi"
+    },
+    "label": "was a real scribe who wrote",
+    "standing": "hypothetical",
+    "argument": "The letter names its writer and his titles. It is a literary work, and nothing outside it confirms that he lived.",
+    "refs": [
+     {
+      "publicationId": "mtphieratictexts",
+      "locator": "p. 16*"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtoanastasi"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mty6",
+    "projectId": "pmtdemo",
+    "from": {
+     "kind": "concept",
+     "id": "mtkpractical"
+    },
+    "to": {
+     "kind": "source",
+     "id": "mtohenuttawi"
+    },
+    "label": "is tested by",
+    "standing": "supported",
+    "argument": "The letter needs a ratio, a conversion and a difference. It shows what practical reckoning had to do in a dispute.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     },
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawisecond"
+     }
+    ],
+    "claimIds": [
+     "mtc04"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "tables": [
+   {
+    "id": "mtd1",
+    "projectId": "pmtdemo",
+    "title": "Reckoning in school and in use",
+    "question": "Do the mathematical papyri and the letters do the same thing with numbers?",
+    "units": [
+     {
+      "id": "mtd1urhind",
+      "label": "Rhind Papyrus",
+      "note": "school or reference text"
+     },
+     {
+      "id": "mtd1uanast",
+      "label": "Papyrus Anastasi I",
+      "note": "satire used in training"
+     },
+     {
+      "id": "mtd1uheqa",
+      "label": "Letters of Heqanakht",
+      "note": "private accounts"
+     },
+     {
+      "id": "mtd1uhenut",
+      "label": "Letter of Henuttawi",
+      "note": "dispute about a delivery"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "mtd1a0",
+      "label": "Method shown"
+     },
+     {
+      "id": "mtd1a1",
+      "label": "Fractions"
+     },
+     {
+      "id": "mtd1a2",
+      "label": "Are the sums right?"
+     },
+     {
+      "id": "mtd1a3",
+      "label": "Who reckons?"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "mtd1urhind",
+      "aspectId": "mtd1a0",
+      "text": "Yes, step by step, often with a check.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "pp. 21–22"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "mtorhind",
+        "passageId": "mtgrhindp24"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uanast",
+      "aspectId": "mtd1a0",
+      "text": "No. Only the data are given.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasiramp"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uheqa",
+      "aspectId": "mtd1a0",
+      "text": "No. Entries and total.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoheqanakht",
+        "passageId": "mtgheqanakhtrations"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uhenut",
+      "aspectId": "mtd1a0",
+      "text": "The argument is told, the calculation is not.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1urhind",
+      "aspectId": "mtd1a1",
+      "text": "Any unit fraction, and 2/3.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "mtc08"
+      ]
+     },
+     {
+      "unitId": "mtd1uanast",
+      "aspectId": "mtd1a1",
+      "text": "Whole cubits.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasiramp"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uheqa",
+      "aspectId": "mtd1a1",
+      "text": "Halves.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoheqanakht",
+        "passageId": "mtgheqanakhtrations"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uhenut",
+      "aspectId": "mtd1a1",
+      "text": "Halves and quarters.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1urhind",
+      "aspectId": "mtd1a2",
+      "text": "Mostly. Peet speaks of “endless scribe’s errors” in one table, most of them slips of writing.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "p. 38"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uanast",
+      "aspectId": "mtd1a2",
+      "text": "One total is right if a lost figure was 100.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi",
+        "passageId": "mtganastasitroops"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uheqa",
+      "aspectId": "mtd1a2",
+      "text": "One right, one ten too high.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoheqanakht",
+        "passageId": "mtgheqanakhtrations"
+       },
+       {
+        "sourceId": "mtoheqanakht",
+        "passageId": "mtgheqanakhtemmer"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uhenut",
+      "aspectId": "mtd1a2",
+      "text": "Yes, to within half a sack.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       },
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawisecond"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1urhind",
+      "aspectId": "mtd1a3",
+      "text": "The copyist Ahmose names himself.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtorhind",
+        "passageId": "mtgrhindtitle"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uanast",
+      "aspectId": "mtd1a3",
+      "text": "A scribe mocks a scribe.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoanastasi"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uheqa",
+      "aspectId": "mtd1a3",
+      "text": "A landowner, perhaps through a scribe.",
+      "standing": "inferred",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtoheqanakht"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "mtd1uhenut",
+      "aspectId": "mtd1a3",
+      "text": "A woman without a scribal title.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtohenuttawi",
+        "passageId": "mtghenuttawifirst"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "reading": "The letters need little of the theory of the school texts: halves, addition and one conversion. They need something the school texts do not teach, namely to judge whether another person’s figures can be true.",
+    "limits": "Four texts from about a thousand years. The table compares uses of number, not levels of knowledge.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

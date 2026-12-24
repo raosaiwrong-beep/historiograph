@@ -7,6 +7,7 @@ import { fromAscii } from '../../egyptology/transliteration';
 import { useAct, useData, useIndex, useStore } from '../state';
 import { go, href } from '../router';
 import { Button, ClaimLine, Dialog, Empty, Field, PageHeader, Select } from '../components/basics';
+import { ConnectionsOf } from '../components/research';
 import { Cite, Glyphs, KindTag, LinkList, nameLinks, OutLinks, PublicationSelect, Translit } from '../components/ancient';
 
 export function Names({ id }: { id?: string }) {
@@ -53,6 +54,7 @@ function NameView({ n }: { n: NameEntry }) {
           : <p className="dim">No role is recorded. A role says what this name was at one time, and on what evidence.</p>}
       </section>
       {ties.length > 0 && <section className="block"><h2>Ties to other names</h2><ul>{ties.map((t) => <li key={t.key}>{t.label}: <a href={href('names', t.other!.id)}>{t.other!.name}</a> <Cite publicationId={t.l.publicationId} locator={t.l.locator} /></li>)}</ul></section>}
+      <ConnectionsOf id={n.id} />
       {sources.length > 0 && <section className="block"><h2>Found in</h2><ul>{sources.map((s) => <li key={s.id}><a href={href('sources', s.id)}>{s.title}</a></li>)}</ul></section>}
       <section className="block"><h2>Claims about it</h2><div className="claim-list">{about.map((c) => <ClaimLine key={c.id} claim={c} pub={pubs.get(c.publicationId)} />)}</div>{!about.length && <p className="dim">None.</p>}</section>
       <p><Button kind="danger" onClick={() => { void act(() => store.removeName(n.id), 'Name deleted. The claims are kept.'); go('names'); }}>Delete name</Button></p>

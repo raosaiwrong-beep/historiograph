@@ -337,6 +337,29 @@ input[type='checkbox'], input[type='radio'] { width: 16px; height: 16px; margin:
 .demo-list { margin-top: 48px; } .demo-list > .hint { margin: 4px 0 16px; max-width: 66ch; } .prose-line { max-width: 68ch; margin-bottom: 22px; }
 .demos { display: grid; } .demos li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
 @media (max-width: 859px) { .sec { grid-template-columns: minmax(0, 1fr); } .filters select { max-width: 100%; min-width: 0; } .block-head { flex-wrap: wrap; gap: 8px 16px; } .block-head .actions { flex: 0 1 auto; flex-wrap: wrap; min-width: 0; } .matrix.chronologies th:first-child { min-width: 0; padding-right: 14px; } .parallel-2, .parallel-3, .version-edit { grid-template-columns: 1fr; } .events > li { grid-template-columns: 1fr; gap: 2px; } .demos li { gap: 14px; } .glyphs-big { font-size: 27px; } }
+
+/* ---- Cases, connections, comparisons and the corpus ---- */
+.standing { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: 13px; } .standing-mark { flex-shrink: 0; } .standing-mark path { fill: none; stroke: var(--ink); stroke-width: 2; }
+.standings { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px 24px; padding: 12px 0; margin-bottom: 18px; border-block: 1px solid var(--line); font-size: 13px; line-height: 1.4; } .standings dd { color: var(--soft); margin-top: 3px; }
+.connection { display: grid; grid-template-columns: 178px minmax(0, 1fr); gap: 20px; padding: 14px 0 16px; border-top: 1px solid var(--line); } .connection > div > * + * { margin-top: 6px; } .connection h3 { font-size: 15.5px; } .connection-label { font-weight: 400; } .connection p { max-width: 74ch; } .connection-side { display: grid; gap: 4px; align-content: start; font-size: 13px; padding-top: 2px; }
+.connection-line { display: grid; grid-template-columns: 178px minmax(0, 1fr); gap: 12px; }
+.grounds { margin-top: 6px; } .grounds span { max-width: 74ch; }
+.hypotheses > li { display: grid; grid-template-columns: 28px minmax(0, 1fr); padding: 11px 0; border-top: 1px solid var(--line); max-width: none !important; } .hypotheses > li:first-child { border-top: 0; } .hypotheses li > div > * + * { margin-top: 4px; } .hypotheses p { max-width: 74ch; } .hyp-letter { font: 500 19px/1.2 var(--serif); }
+.hyp-edit { display: grid; gap: 6px; padding: 8px 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 10px; justify-items: start; }
+.matrix.weigh thead th:first-child, .matrix.weigh tbody th, .matrix.weigh tfoot th { width: 46%; color: var(--ink); font-size: 14.5px; font-weight: 400; } .matrix.weigh tbody th > * + *, .matrix.comparison td > * + * { margin-top: 6px; } .matrix.weigh select { width: 100%; font-size: 13.5px; } .matrix.weigh tfoot > tr > * { border-top: 1px solid var(--ink); font-variant-numeric: tabular-nums; }
+.matrix.comparison thead strong { font-size: 15px; font-weight: 600; } .matrix.comparison tbody th { color: var(--ink); font-weight: 550; }
+.rating { display: inline-flex; align-items: center; gap: 7px; } .rating-mark { flex-shrink: 0; } .rating-favours, .rating-against { font-weight: 600; } .rating-silent { color: var(--soft); }
+.kind-cause { border-bottom: 1px solid var(--line-strong); }
+.bullets { list-style: disc; padding-left: 18px; } .bullets li { padding: 2px 0; }
+.steps li { padding: 7px 0; border-top: 1px solid var(--line); } .steps li:first-child { border-top: 0; }
+.gap-state { color: var(--ink); font-weight: 600; }
+.query { display: grid; gap: 6px; } .query .tag { gap: 6px; margin: 2px 0; }
+.matrix.distribution, .matrix.companions, .matrix.counts { table-layout: auto; } .matrix.distribution th, .matrix.distribution td, .matrix.companions th, .matrix.companions td, .matrix.counts th, .matrix.counts td { padding-top: 6px; padding-bottom: 6px; font-variant-numeric: tabular-nums; } .matrix.distribution tbody th, .matrix.companions tbody th, .matrix.counts tbody th { width: auto; color: var(--ink); font-size: 14px; } .matrix.distribution tr[aria-current] > * { background: var(--panel); } .matrix.distribution tfoot > tr > * { border-top: 1px solid var(--ink); font-weight: 550; }
+.matrix.distribution td, .matrix.companions td, .matrix.counts td { width: auto; } .dist-n { display: inline-block; min-width: 2.2em; } .dist-bar { display: block; height: 4px; margin-top: 3px; } .dist-bar i { display: block; height: 100%; min-width: 0; background: var(--ink); border-radius: 0 2px 2px 0; }
+.searches { font-size: 13.5px; margin-bottom: 8px; } .searches li { padding: 2px 0; max-width: 90ch; }
+.texts > li { display: grid; gap: 2px; padding: 8px 0 !important; border-top: 1px solid var(--line); max-width: none !important; }
+@media (max-width: 859px) { .connection, .connection-line { grid-template-columns: 1fr; gap: 6px; } .matrix.weigh thead th:first-child, .matrix.weigh tbody th { min-width: 250px; } .matrix.distribution td:not(:first-child), .matrix.companions td:not(:first-child), .matrix.counts td:not(:first-child), .matrix.distribution th[scope='col'], .matrix.companions th[scope='col'], .matrix.counts th[scope='col'] { min-width: 92px; } .matrix.weigh td:not(:first-child), .matrix.weigh th[scope='col']:not(:first-child) { min-width: 150px; } }
+
 @media (prefers-reduced-motion: no-preference) { .g-node, .g-edge { transition: opacity .15s; } }
 @media print { .side, .topbar, .tabbar, .actions, .toasts, .filters, .zoom { display: none !important; } .shell { display: block; } .view, .view-wide { max-width: none; padding: 0; } .split-list { display: none; } .source-text { max-height: none; } }
 @media (forced-colors: active) { .btn-primary { border: 2px solid; } .mark-fill { fill: CanvasText; } .mark-ring { stroke: CanvasText; } }

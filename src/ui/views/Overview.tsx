@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Project, ResearchQuestion } from '../../domain/types';
 import { newId, plural } from '../../domain/util';
-import { MODULES, STATUSES } from '../../domain/vocab';
+import { gapStateLabel, MODULES, STATUSES } from '../../domain/vocab';
 import { reviewQueue } from '../../domain/rules';
 import { useAct, useData, useIndex, useStore } from '../state';
 import { href } from '../router';
@@ -30,6 +30,7 @@ export function Overview() {
       {total === 0 && <Start />}
       <ul className="figures">{figures.map(([label, n, view, note]) => <li key={label}><a href={`#${view}`}><span className="figure-n">{n}</span><span className="figure-l">{label}</span><span className="hint">{note}</span></a></li>)}</ul>
 
+      {data.cases.length > 0 && <Section title="Case studies"><ul className="open-list">{data.cases.map((c) => <li key={c.id}><a href={href('cases', c.id)}>{c.title}</a><span className="dim">{c.conclusion ? 'Your conclusion is recorded' : plural(c.hypotheses.length, 'rival answer')}</span></li>)}</ul></Section>}
       <Section title="Research questions"><Questions project={project} /></Section>
 
       {total > 0 && <Section title="Verification" aside={queue.length > 0 && <a href={href('verification', queue[0]!.id)}>Review the next claim</a>}>
@@ -42,10 +43,12 @@ export function Overview() {
 
       {(unresolved.length > 0 || pursued.length > 0) && <Section title="Unresolved">
         <ul className="open-list">
-          {pursued.map((g) => <li key={g.id}><a href={href('gaps')}>{g.title}</a><span className="dim">Research gap under pursuit</span></li>)}
+          {pursued.map((g) => <li key={g.id}><a href={href('gaps')}>{g.title}</a><span className="dim">{g.state ? gapStateLabel(g.state) : 'Research gap under pursuit'}</span></li>)}
           {unresolved.slice(0, 6).map((u, i) => <li key={i}><a href={href('controversies', u.c.id)}>{u.text}</a><span className="dim">{u.c.title}</span></li>)}
         </ul>
       </Section>}
+
+      {data.findings.length > 0 && <Section title="In the corpus"><ul className="open-list">{data.findings.map((f) => <li key={f.id}><a href={href('corpus', f.id)}>{f.title}</a></li>)}</ul></Section>}
 
       {data.notes.length > 0 && <Section title="Notes"><ul className="open-list">{[...data.notes].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)).slice(0, 4).map((n) => <li key={n.id}><a href={href('notebook', n.id)}>{n.title || 'Untitled note'}</a></li>)}</ul></Section>}
       {edit && <ProjectEditor project={project} onClose={() => setEdit(false)} />}

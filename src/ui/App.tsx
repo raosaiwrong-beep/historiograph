@@ -16,6 +16,10 @@ import { Gaps } from './views/Gaps';
 import { Interpretations } from './views/Interpretations';
 import { Sources } from './views/Sources';
 import { Names } from './views/Names';
+import { Connections } from './views/Connections';
+import { Cases } from './views/Cases';
+import { Comparisons } from './views/Comparisons';
+import { Corpus } from './views/Corpus';
 import { Reigns } from './views/Reigns';
 import { Signs } from './views/Signs';
 import { Notebook } from './views/Notebook';
@@ -23,14 +27,14 @@ import { Export } from './views/Export';
 import { Preferences } from './views/Preferences';
 import { Projects, Welcome } from './views/Projects';
 
-const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', interpretations: 'Interpretations', sources: 'Primary sources', names: 'Names', reigns: 'Chronology', signs: 'Signs and transliteration', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
-/** Names and the Egyptological tools appear only in projects that use them. */
+const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', interpretations: 'Interpretations', sources: 'Primary sources', names: 'Names', connections: 'Connections', cases: 'Case studies', comparisons: 'Comparisons', corpus: 'Egyptian corpus', reigns: 'Chronology', signs: 'Signs and transliteration', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
+/** Names, cases and the Egyptological tools appear only in projects that use them. */
 function groupsFor(data: ProjectData): { label: string; views: View[] }[] {
   const egypt = !!data.project.modules?.includes('egyptology');
   return [
-    { label: 'Sources', views: ['library', 'claims', 'verification', 'sources', ...(egypt || data.names.length ? ['names' as const] : [])] },
-    { label: 'Analysis', views: ['genealogy', 'timeline', 'interpretations', 'controversies', 'concepts', 'gaps'] },
-    ...(egypt ? [{ label: 'Egyptology', views: ['reigns' as const, 'signs' as const] }] : []),
+    { label: 'Sources', views: ['library', 'claims', 'verification', 'sources', ...(egypt || data.names.length ? ['names' as const] : []), ...(egypt || data.connections.length ? ['connections' as const] : [])] },
+    { label: 'Analysis', views: ['genealogy', 'timeline', 'interpretations', 'controversies', 'concepts', ...(data.tables.length ? ['comparisons' as const] : []), ...(egypt || data.cases.length ? ['cases' as const] : []), 'gaps'] },
+    ...(egypt ? [{ label: 'Egyptology', views: ['corpus' as const, 'reigns' as const, 'signs' as const] }] : []),
     { label: 'Writing', views: ['notebook', 'export'] },
   ];
 }
@@ -86,6 +90,10 @@ function render(view: View, id?: string): ReactNode {
     case 'gaps': return <Gaps />;
     case 'sources': return <Sources id={id} />;
     case 'names': return <Names id={id} />;
+    case 'connections': return <Connections id={id} />;
+    case 'cases': return <Cases id={id} />;
+    case 'comparisons': return <Comparisons id={id} />;
+    case 'corpus': return <Corpus id={id} />;
     case 'reigns': return <Reigns id={id} />;
     case 'signs': return <Signs />;
     case 'notebook': return <Notebook id={id} />;
