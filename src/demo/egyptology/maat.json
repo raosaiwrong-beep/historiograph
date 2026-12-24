@@ -2673,8 +2673,8 @@
     "findspot": "Abydos",
     "holding": "Egyptian Museum, Cairo",
     "dynasty": "12",
-    "reign": "Sesostris I",
-    "dateLabel": "Reign of Sesostris I",
+    "reign": "Senwosret I",
+    "dateLabel": "Reign of Senwosret I",
     "dateNotBefore": -1956,
     "dateNotAfter": -1911,
     "description": "The vizier lists his offices and his virtues. He is “speaker of Nekhen” and “priest of Maat”, gives laws, and is compared with a balance.",
@@ -3736,11 +3736,11 @@
      },
      {
       "oraec": "349",
-      "note": "Wepwawet-aa, under Sesostris I and Amenemhat II."
+      "note": "Wepwawet-aa, under Senwosret I and Amenemhat II."
      },
      {
       "oraec": "1335",
-      "note": "Hor, under Sesostris I, sent to collect taxes in Upper Egypt."
+      "note": "Hor, under Senwosret I, sent to collect taxes in Upper Egypt."
      },
      {
       "oraec": "933",
@@ -3897,7 +3897,7 @@
      "kind": "concept",
      "id": "mmkmaat"
     },
-    "label": "applies the word of",
+    "label": "gives its verdict with a word from the root of",
     "standing": "attested",
     "argument": "The verdict “is right” uses the adjective from the same root.",
     "refs": [],
@@ -3923,7 +3923,7 @@
      "kind": "concept",
      "id": "mmkkingship"
     },
-    "label": "represents the office of the",
+    "label": "acts, as a judge in the king’s name, for",
     "standing": "inferred",
     "argument": "He passes the peasant’s speeches to the king and keeps the petitioner waiting on the king’s order.",
     "against": "The tale leaves open whether this is justice or its delay.",
@@ -4198,7 +4198,7 @@
       "claimIds": []
      }
     ],
-    "reading": "The image of the balance belongs to literature and to the judgment of the dead. The biography and the court, where right conduct is claimed or decided, do without it. General accounts of Maat that begin with the balance therefore begin with a literary image.",
+    "reading": "In these five texts the image of the balance belongs to literature and to the judgment of the dead. The biography and the court record, where right conduct is claimed or decided, do without it. An account of Maat that begins with the balance would, on this evidence, begin with a literary image.",
     "limits": "One text stands for each kind. The choice follows what could be read in full.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",

@@ -33,6 +33,7 @@ describe('word index', () => {
   });
   it('covers the whole corpus, with counts that add up', () => {
     expect(corpus.texts).toHaveLength(13026);
+    expect(corpus.texts.filter((x) => /&(#\d+|quot|amp|lt|gt);/.test(x.title))).toEqual([]);
     expect(corpus.totals.reduce((a, b) => a + b, 0)).toBe(13026);
     for (const l of corpus.lemmas) if (!(l.texts.length <= l.n && l.texts.at(-1)! < 13026)) throw new Error(l.id);
   });
@@ -60,8 +61,8 @@ describe('weighing evidence', () => {
 
 describe.each(all)('research content: $title', ({ data }) => {
   const grounds = (x: { refs?: unknown[]; claimIds?: unknown[]; sourceRefs?: unknown[]; findingIds?: unknown[] }) => (x.refs?.length ?? 0) + (x.claimIds?.length ?? 0) + (x.sourceRefs?.length ?? 0) + (x.findingIds?.length ?? 0);
-  it('has two cases with rival answers, evidence that separates them, a history, and next steps', () => {
-    expect(data.cases).toHaveLength(2);
+  it('has two or more cases with rival answers, evidence that separates them, a history, and next steps', () => {
+    expect(data.cases.length).toBeGreaterThanOrEqual(2);
     for (const c of data.cases) {
       expect(c.hypotheses.length).toBeGreaterThanOrEqual(2);
       expect(c.evidence.length).toBeGreaterThanOrEqual(5);

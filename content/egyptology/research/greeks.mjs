@@ -30,6 +30,12 @@ export default {
           { text: 'Yes, at the nose', by: 'Griffith (1898); Ines Köhler, in the corpus, both with a question mark', src: 'kahunpap', at: 'p. 11', why: 'Remains of the word are read as šr.t, “nose”.' },
           { text: 'Perhaps at the mouth', by: 'Inference from the later parallel', why: 'Papyrus Carlsberg VIII has the mouth at this place, and the word is preserved there. A parallel seven centuries later cannot decide the reading.' }] }] }],
     },
+    canopusdecree: {
+      title: 'Decree of Canopus', cat: 'stela', language: 'Egyptian and Greek', script: 'Hieroglyphic, Demotic and Greek', genre: 'Decree of the priests', dynasty: 'Ptolemaic', reign: 'Ptolemy III, year 9', date: [-238, -238, '238 BCE'],
+      about: 'The assembled priests of Egypt honour Ptolemy III and Berenice and order that the text be set up in three scripts.', from: 'Translation by Budge (1904). The stone is not in the corpus.',
+      passages: [{ key: 'scripts', label: 'Line 37', tr: [{ q: 'of stone or bronze in the writing of the House of Life, and in the writing of the books, and in the writing of the Greeks', src: 'canopus', credit: 'E. A. Wallis Budge, 1904' }],
+        com: [['textual', 'The three scripts are hieroglyphs, Demotic and Greek. For “Greeks” the text has the old expression Ḥꜣ.w-nb.wt, in Budge’s transcription “Ha nebu”.', 'canopus', 'pp. 35, 83'], ['interpretation', 'The House of Life and the Greeks stand in one sentence, and the sentence is about writing. The priests who wrote it worked with Greek beside them. It says nothing of teaching.']] }],
+    },
     carlsberg8: {
       title: 'Papyrus Carlsberg VIII, birth prognoses', aliases: ['pCarlsberg 8'], cat: 'papyrus', siglum: 'pCarlsberg VIII', language: 'Middle and Late Egyptian', script: 'Hieratic', genre: 'Medical recipes', holding: 'Papyrus Carlsberg Collection, Copenhagen', dynasty: '19–20', date: [-1292, -1077, 'Nineteenth or Twentieth Dynasty'],
       about: 'The back of the papyrus collects tests that tell a woman who will give birth from one who will not.',
@@ -74,11 +80,11 @@ export default {
       examples: [['13', 'Papyrus Edwin Smith, cases 1–27.'], ['18', 'Papyrus Edwin Smith, cases 28–48.']], refs: [['edwinsmith', 'pp. 45–47']], on: ['edwinsmithp/verdict'],
     },
     houseoflife: {
-      title: 'Places of learning in the corpus', question: 'What do Egyptian texts say about the institutions where Greeks are supposed to have studied?', queries: [['House of Life (pr-ꜥnḫ)', ['pr-ꜥnḫ#550421']]],
-      reading: 'The House of Life appears in {0} texts. {0.6} of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no lemma of the corpus means “Greek”.',
+      title: 'Places of learning in the corpus', question: 'What do Egyptian texts say about the institutions where Greeks are supposed to have studied?', queries: [['House of Life (pr-ꜥnḫ)', ['pr-ꜥnḫ#550421']], ['Ḥꜣ.w-nb.wt, islands or coasts of the north', [['ḥꜣ.w-nb.wt#100460', 'Ḥꜣ.w-nb.wt#854979']]]],
+      reading: 'The House of Life appears in {0} texts. {0.6} of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no text of the corpus names Greeks. The old expression ḥꜣ.w-nb.wt, with which Ptolemaic decrees name the Greeks, occurs in {1} texts, from the Pyramid Texts to the Ramesside period. There it stands for far-off islands or coasts and the people there. Outside the corpus, the decree of Canopus sets the House of Life and the Greeks side by side, as names of two scripts.',
       limits: 'The silence weighs little. The corpus has only {0.6} such texts for the time in question, it has no Demotic documents, and it has nothing from Naukratis.',
       known: 'The institution has a literature of its own, beginning with Gardiner’s article of 1938, which was not read for this project.',
-      examples: [['82', 'Mentuhotep, early Twelfth Dynasty: the House of Life beside work for the temple.'], ['8027', 'The teaching of Amunnakht, written by a scribe of the House of Life.'], ['86', 'The Bentresh stela, of the Ptolemaic period: the king asks for the staff of the House of Life.']],
+      examples: [['82', 'Mentuhotep, early Twelfth Dynasty: the House of Life beside work for the temple.'], ['8027', 'The teaching of Amunnakht, written by a scribe of the House of Life.'], ['86', 'The Bentresh stela, of the Ptolemaic period: the king asks for the staff of the House of Life.']], on: ['canopusdecree/scripts'], refs: [['rosettadecree', 'p. 167']],
     },
     tests: {
       title: 'Tests for birth in the corpus', question: 'How many Egyptian texts give a test that ends in “she will give birth” or “she will not”?', queries: [['garlic or onion (ḥḏ.w) and “to give birth”', ['ḥḏ.w#112710', 'msi̯#74950']]],
@@ -108,7 +114,7 @@ export default {
       history: [
         [1853, '1853', 'Littré comments on the garlic test within the Hippocratic collection only.', 'framing', 'No Egyptian medical papyrus with such a test had been published.', { refs: [['littre8', 'pp. 416–417']] }],
         [1898, '1898', 'Griffith publishes the Kahun papyrus and reads an onion bulb and perhaps the nose.', 'new-evidence', 'The Egyptian test becomes known, about fourteen centuries older than the Greek one. The place of the smell stays uncertain.', { refs: [['kahunpap', 'p. 11']] }],
-        [1939, '1939', 'Iversen publishes Papyrus Carlsberg VIII and argues for an Egyptian origin of popular birth prognoses.', 'new-evidence', 'The new papyrus preserves the word “mouth”. His argument is known here only from its title.', { on: ['carlsberg8/garlic'] }],
+        [1939, '1939', 'Iversen publishes Papyrus Carlsberg VIII and argues for an Egyptian origin of popular birth prognoses.', 'new-evidence', 'The new papyrus preserves the word “mouth”. His argument is known here only from its title.', { refs: [[null, 'Iversen, Papyrus Carlsberg No. VIII (1939); not read']], on: ['carlsberg8/garlic'] }],
         [2023, '2023', 'Reggiani compares Greek and Egyptian medicine through their interactions, and not through a list of loans.', 'framing', 'The question changes from “who had it first?” to “where did practitioners meet?”', { claims: ['c22'] }],
       ],
       assessment: 'Of the parallels in this project this is the strongest. The likeness is in arbitrary details, the Egyptian texts are much older, and one of them preserves the decisive word. The step from likeness to transmission is an inference: the texts nearest in time are more than six centuries apart, and no route is attested.',
@@ -125,9 +131,10 @@ export default {
         ['The silence is empty', 'The surviving Egyptian texts are of kinds that would never mention a visitor.', 'The reading favoured by the corpus'],
       ],
       evidence: [
-        { t: 'The corpus has no text from Naukratis, where Greeks lived in Egypt, and no word for “Greek”.', r: '-+', why: 'Greeks certainly lived there. If the corpus does not show even them, it cannot be used to deny a few visitors.', find: ['houseoflife'] },
+        { t: 'The corpus has no text from Naukratis, where Greeks lived in Egypt, and never names Greeks. The expression ḥꜣ.w-nb.wt, used of them in Ptolemaic decrees, ends in the corpus with the Ramesside period.', r: '-+', why: 'Greeks certainly lived there. If the corpus does not show even them, it cannot be used to deny a few visitors.', find: ['houseoflife'], refs: [['rosettadecree', 'pp. 167, 183']] },
+        { t: 'In 238 BCE the priests order a text to be cut “in the writing of the House of Life … and in the writing of the Greeks”.', r: '.+', why: 'By then Egyptian priests worked with Greek. The contact is proved for the third century, long after Pythagoras and Plato, by a decree that is not in the corpus.', on: ['canopusdecree/scripts'] },
         { t: 'Only 308 of its 13,026 texts are later than about 664 BCE, most of them ritual books, copies of the Book of the Dead and temple texts.', r: '-+', why: 'Such texts do not report visits.', find: ['houseoflife'] },
-        { t: 'The House of Life is named in texts of all periods from the Middle Kingdom on, never with a foreign pupil.', r: '+=', why: 'This would be the place. But the texts mention the institution in passing.', find: ['houseoflife'] },
+        { t: 'The House of Life is named in texts from the Middle Kingdom to the Roman period, never with a foreign pupil.', r: '+=', why: 'This would be the place. But the texts mention the institution in passing.', find: ['houseoflife'] },
         { t: 'The oldest statement that Pythagoras studied in Egypt is in Isocrates, in the fourth century, in a speech that Burnet does not take as history.', r: '+=', why: 'The doubt comes from the Greek side. It does not need the Egyptian silence.', refs: [['burnet', 'pp. 94, 142']], claims: ['c07'] },
         { t: 'Strabo was shown the house where Plato was said to have lived in Heliopolis, almost four centuries later.', r: '==', why: 'This proves a local story for visitors.', claims: ['c03'] },
       ],

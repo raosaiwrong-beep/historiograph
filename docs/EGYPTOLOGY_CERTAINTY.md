@@ -31,13 +31,13 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).
 - The eruption of Thera: before 1560 BCE (Manning 2022, abstract) (Bruins and others 2025, abstract) or in the middle of the sixteenth century (Pearson and others 2023, abstract). Bietak rejects the method (Bietak 2014, abstract).
 - The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).
-- Whether Sesostris III reigned 19 or 39 years (Neale 2024, pp. 58–59).
+- Whether Senwosret III reigned for 19, 30 or 39 years before or beside his son (Neale 2024, pp. 58–59; Haney 2018, pp. 74–83, 132–134).
 
 **Without sufficient support**
 
 - That the calendar was introduced in 4241 BCE (Breasted 1905, p. 14). The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.
 - That foreign kings ruled Egypt for 511 years (Josephus c. 95 CE, Book I, 14). The number stands in Josephus and nowhere in an Egyptian text quoted here.
-- That the letter about the rising of Sothis names Sesostris III. It names no king.
+- That the letter about the rising of Sothis names Senwosret III. It names no king.
 
 ## The workmen of Deir el-Medina
 
@@ -75,6 +75,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.
 - The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).
 - Two baboons of the New Kingdom had lived in the region of the southern Red Sea (Dominy and others 2020, abstract).
+- In year 3 of Amenemhat III Nubians came to the fort of Semna to trade and left within a day, and seven Medjay who asked for service were sent back (pBM EA 10752, dispatches 1 and 5).
 - An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).
 
 **Widely accepted interpretation**
@@ -98,6 +99,7 @@ What was read of each work is stated in [EGYPTOLOGY_SOURCES.md](EGYPTOLOGY_SOURC
 - That conquerors from Babylonia founded the Egyptian state (King and others 1906, Chapter I). The authors themselves call the early connection “very problematical”.
 - That one culture carried embalming round the world (Smith 1915, p. 4).
 - That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).
+- That Senwosret III closed the border to all Nubians. His stela of year 8 exempts traders and envoys.
 - That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.
 
 ## What did the Greeks learn in Egypt?

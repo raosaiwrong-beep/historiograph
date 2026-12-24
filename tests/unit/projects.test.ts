@@ -102,7 +102,7 @@ describe('points corrected in the Egyptological review', () => {
   const marks = (x?: string) => (x?.match(/ \[…\] /g) ?? []).length;
   it('marks sentences that are left out, in the signs, the transliteration and every translation of the corpus text', () => {
     const cut = passages.filter(({ g }) => g.versions.some((v) => v.kind === 'transliteration' && marks(v.text)));
-    expect(cut.length).toBe(16);
+    expect(cut.length).toBe(17);
     for (const { key, g } of cut) {
       const n = marks(g.versions.find((v) => v.kind === 'transliteration')!.text);
       if (g.signs) expect([key, marks(g.signs)]).toEqual([key, n]);

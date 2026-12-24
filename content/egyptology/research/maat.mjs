@@ -24,7 +24,7 @@ export default {
       passages: [{ key: 'outside', label: 'Recto 11', or: [267, 23, 24], has: 'mꜣꜥ,t', en: 'Maat is put outside; wrong is within the council hall.', com: [['interpretation', '“Wrong” is jsf.t, the regular opposite of Maat. The pair stands in the Pyramid Texts already, where King Unas puts Maat in the place of wrong (Spell 249).']] }],
     },
     mentuhotepst: {
-      title: 'Stela of the vizier Mentuhotep', cat: 'stela', siglum: 'Cairo CG 20539', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Biographical stela', findspot: 'Abydos', holding: 'Egyptian Museum, Cairo', dynasty: '12', reign: 'Sesostris I', date: [-1956, -1911, 'Reign of Sesostris I'],
+      title: 'Stela of the vizier Mentuhotep', cat: 'stela', siglum: 'Cairo CG 20539', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Biographical stela', findspot: 'Abydos', holding: 'Egyptian Museum, Cairo', dynasty: '12', reign: 'Senwosret I', date: [-1956, -1911, 'Reign of Senwosret I'],
       about: 'The vizier lists his offices and his virtues. He is “speaker of Nekhen” and “priest of Maat”, gives laws, and is compared with a balance.',
       from: 'Transliteration and English translation from the corpus.',
       passages: [{ key: 'vizier', label: 'Section I.b.2', or: [82, 66, 68], has: 'ḥm-nṯr-Mꜣꜥ,t', corpusLanguage: 'English' }],
@@ -51,7 +51,7 @@ export default {
       reading: 'The title stands in {0} texts, {0.0} of them from the Old Kingdom. The same people are “senior administrator of the province” in 22 texts, “support of the people” in 20, “pillar of Kenmut” in 18 and “great one of the ten of Upper Egypt” in 15. Six are keepers of the secrets of judgment. In all five Middle Kingdom texts “priest of Maat” follows directly on “speaker of Nekhen”, as if the two were one title.',
       limits: 'Texts were counted and not persons: one false door may give three texts. The translation of several of these titles is uncertain.',
       known: 'Teeter, following Strudwick, already says that the title belonged to legal officials. The list of accompanying titles from the whole corpus was made for this project.',
-      examples: [['82', 'The vizier Mentuhotep.'], ['349', 'Wepwawet-aa, under Sesostris I and Amenemhat II.'], ['1335', 'Hor, under Sesostris I, sent to collect taxes in Upper Egypt.'], ['933', 'A Ramesside letter in which people make fun of the wab priest of Maat.']],
+      examples: [['82', 'The vizier Mentuhotep.'], ['349', 'Wepwawet-aa, under Senwosret I and Amenemhat II.'], ['1335', 'Hor, under Senwosret I, sent to collect taxes in Upper Egypt.'], ['933', 'A Ramesside letter in which people make fun of the wab priest of Maat.']],
       refs: [['teeter', 'p. 2']], on: ['mentuhotepst/vizier'], claims: ['c09'],
     },
   },
@@ -116,8 +116,8 @@ export default {
     ['source:mentuhotepst', 'compares the good official with', 'concept:balance', 'supported', 'The same stela and the Eloquent Peasant use the balance for the just official.', { on: ['mentuhotepst', 'peasant/balance'] }],
     ['source:khakheper', 'shares the pair Maat and wrong with', 'source:peasant', 'supported', 'Both are Middle Kingdom compositions in which Maat is missing from the place where judgment is given.', { against: 'The first survives only in an Eighteenth Dynasty copy.', on: ['khakheper/outside', 'peasant/norm'] }],
     ['source:gizabio', 'is an earlier form of the declaration in', 'source:bd125', 'inferred', 'The tomb owner says what good he has done, and the Book of the Dead lets him say before the gods what wrong he has not done.', { against: 'No text shows the step from one to the other, and the setting is different: visitors to a tomb, gods in a hall.', on: ['gizabio/formula', 'bd125/measures'] }],
-    ['source:gurobcourt', 'applies the word of', 'concept:maat', 'attested', 'The verdict “is right” uses the adjective from the same root.', { on: ['gurobcourt/verdict'] }],
-    ['name:rensi', 'represents the office of the', 'concept:kingship', 'inferred', 'He passes the peasant’s speeches to the king and keeps the petitioner waiting on the king’s order.', { against: 'The tale leaves open whether this is justice or its delay.', on: ['peasant/balance'] }],
+    ['source:gurobcourt', 'gives its verdict with a word from the root of', 'concept:maat', 'attested', 'The verdict “is right” uses the adjective from the same root.', { on: ['gurobcourt/verdict'] }],
+    ['name:rensi', 'acts, as a judge in the king’s name, for', 'concept:kingship', 'inferred', 'He passes the peasant’s speeches to the king and keeps the petitioner waiting on the king’s order.', { against: 'The tale leaves open whether this is justice or its delay.', on: ['peasant/balance'] }],
   ],
   comparisons: [
     {
@@ -128,7 +128,7 @@ export default {
         ['Opposite', { bio: ['Not named in the formula.', 'attested', { on: ['gizabio/formula'] }], wisdom: ['Falsehood and wrong.', 'supported', { on: ['peasant/eternity'] }], lament: ['Wrong, jsf.t.', 'attested', { on: ['khakheper/outside'] }], law: ['ꜥḏꜣ, “wrong”.', 'attested', { on: ['gurobcourt/verdict'] }], dead: ['jsf.t and false measures.', 'attested', { on: ['bd125/measures'] }] }],
         ['Image', { bio: ['None.', 'attested', { on: ['gizabio/formula'] }], wisdom: ['The balance and the plumb line.', 'attested', { on: ['peasant/balance'] }], lament: ['Inside and outside.', 'attested', { on: ['khakheper/outside'] }], law: ['None.', 'attested', { on: ['gurobcourt/verdict'] }], dead: ['The weighing of the heart.', 'supported', { on: ['bd125'] }] }],
       ],
-      reading: 'The image of the balance belongs to literature and to the judgment of the dead. The biography and the court, where right conduct is claimed or decided, do without it. General accounts of Maat that begin with the balance therefore begin with a literary image.',
+      reading: 'In these five texts the image of the balance belongs to literature and to the judgment of the dead. The biography and the court record, where right conduct is claimed or decided, do without it. An account of Maat that begins with the balance would, on this evidence, begin with a literary image.',
       limits: 'One text stands for each kind. The choice follows what could be read in full.',
     },
   ],

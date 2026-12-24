@@ -3912,7 +3912,7 @@
       "claimIds": []
      }
     ],
-    "assessment": "The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction of between a thirteenth and an eleventh, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.",
+    "assessment": "The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction, about a thirteenth the first time and an eleventh the second,, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.",
     "unresolved": [
      "Was a deduction for the carriers customary? The letter does not say.",
      "Which grain is meant in the second delivery is not stated beyond “grain” (jt).",
@@ -4199,7 +4199,11 @@
       "view": "Fischer-Elfert publishes all copies under the title “The Satirical Polemic of Papyrus Anastasi I”.",
       "cause": "framing",
       "why": "The question moves from engineering to literature: what was such a text for? Only the titles are known here, from the bibliography of the corpus.",
-      "refs": [],
+      "refs": [
+       {
+        "locator": "Fischer-Elfert 1983, 1986 and 1992; not read"
+       }
+      ],
       "sourceRefs": [
        {
         "sourceId": "mtoanastasi"
@@ -4437,7 +4441,7 @@
      ],
      "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column."
     },
-    "reading": "Of the six sums that could be checked, four agree and one agrees once a missing figure is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.",
+    "reading": "Of the six sums that could be checked, three agree as they stand. Two agree once a missing figure or price is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.",
     "limits": "Six sums are a trial and not a sample. They were chosen because all entries are preserved. Damaged accounts, which are the majority, cannot be tested, and an error in the modern transcription would look like an error of the scribe.",
     "known": "Editors check such totals as a matter of course. No survey across the corpus was found among the works read.",
     "examples": [

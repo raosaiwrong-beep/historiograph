@@ -204,6 +204,28 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "dmpreeves",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Reeves",
+      "given": "Carl Nicholas"
+     }
+    ],
+    "tags": [],
+    "type": "thesis",
+    "title": "Studies in the Archaeology of the Valley of the Kings, with Particular Reference to Tomb Robbery and the Caching of the Royal Mummies",
+    "year": 1984,
+    "publisher": "Durham University",
+    "place": "Durham",
+    "language": "English",
+    "url": "https://etheses.durham.ac.uk/id/eprint/958/",
+    "notes": "Consulted for the source review of December 2026: the abstract, the conclusions (pp. 297–302) and their notes 40–53. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "dmpdm1",
     "projectId": "pdmdemo",
     "type": "article",
@@ -3108,9 +3130,14 @@
      {
       "id": "dmb1h0",
       "label": "Yes: tombs were opened to pay for the war",
-      "summary": "The general needed gold, and the crew knew where it was.",
-      "heldBy": "A widely repeated reading. It could not be read in a specialist work here",
-      "refs": [],
+      "summary": "The administration emptied the royal burials, and Piankh used what they held.",
+      "heldBy": "Reeves (1984), who calls it likely",
+      "refs": [
+       {
+        "publicationId": "dmpreeves",
+        "locator": "pp. 299–301"
+       }
+      ],
       "sourceRefs": [],
       "claimIds": []
      },
@@ -3275,6 +3302,68 @@
      },
      {
       "id": "dmb1e6",
+      "text": "In at least five royal tombs, from Tuthmosis III to Sety I, the metal inlays had been taken out of the eyes of the figures.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "dmpreeves",
+        "locator": "p. 299, with note 42"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "favours",
+       "dmb1h1": "against",
+       "dmb1h2": "compatible"
+      },
+      "why": "Reeves calls the removal systematic and counts it among the traces of an official clearing. The tombs do not say in which year it was done, nor for whom.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e7",
+      "text": "A weight of one deben was found in the tomb of Tuthmosis IV.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "dmpreeves",
+        "locator": "p. 300, with note 43"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "compatible",
+       "dmb1h2": "favours"
+      },
+      "why": "Reeves asks whether it weighed the metal taken from the burial. A weight can have come there in other ways.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e8",
+      "text": "Dockets speak of the “restoration” of the burials of Sety I and Ramesses II in years 4 to 7 of the “Renaissance”, before the letter of year 10.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpreeves",
+        "locator": "pp. 300–301"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb1h0": "compatible",
+       "dmb1h1": "compatible",
+       "dmb1h2": "favours"
+      },
+      "why": "Officials were moving royal burials before Piankh wrote. The dockets speak of care only. Reeves takes the letter as proof that they do not tell everything.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb1e9",
       "text": "The crew’s work did not last into a third reign after the “Renaissance” era.",
       "kind": "textual",
       "refs": [],
@@ -3312,19 +3401,36 @@
       "id": "dmb1s1",
       "year": 1984,
       "yearLabel": "1984",
-      "view": "Reeves connects the clearing of the royal tombs with the needs of the state at this time.",
-      "cause": "framing",
-      "why": "Graffiti, dockets on mummies and letters are read together. Known here from references only; the thesis was not accessible.",
-      "refs": [],
-      "sourceRefs": [
+      "view": "Reeves concludes that much of what looked like robbery in the Valley of the Kings was the work of the administration.",
+      "cause": "new-method",
+      "why": "He puts the state of each tomb beside the dockets and the letters. The aim, in his view, was to save the mummies and to put the grave goods “to better economic use”.",
+      "refs": [
        {
-        "sourceId": "dmobutehamon"
+        "publicationId": "dmpreeves",
+        "locator": "pp. 299–302"
        }
       ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "dmb1s2",
+      "year": 1984,
+      "yearLabel": "Before 1984",
+      "view": "Aldred had blamed the plundering on Panehsy, the enemy of Piankh.",
+      "cause": "criticism",
+      "why": "Reeves turns this round: the general who fought Panehsy is the one who has a tomb opened. Aldred’s essay is known here through Reeves.",
+      "refs": [
+       {
+        "publicationId": "dmpreeves",
+        "locator": "p. 301, with note 49"
+       }
+      ],
+      "sourceRefs": [],
       "claimIds": []
      }
     ],
-    "assessment": "The letter proves an official order to open one old tomb. That this belonged to a policy of paying for the war with the grave goods of the kings is an inference. It joins three things that the letters leave separate: the opening, the demand for gold and the later state of the mummies.",
+    "assessment": "The letter proves an official order to open one old tomb. Reeves’s case for an official clearing of the royal tombs is strong, because it rests on the state of many tombs and not on one letter. That Piankh paid for his war with the proceeds is a further step. Reeves himself writes “it seems likely”. The step joins two things that the letters leave separate: the opening and the demand for gold.",
     "unresolved": [
      "Whether the tomb was royal.",
      "What the crew found “prepared”.",
@@ -3352,7 +3458,6 @@
      "A letter or account that names a tomb and the metal taken from it."
     ],
     "inaccessible": [
-     "Reeves, Studies in the Archaeology of the Valley of the Kings, thesis, Durham 1984: the server of the university was not reachable.",
      "Jansen-Winkeln’s article on the plundering of the royal tombs (1995) was not available."
     ],
     "origin": "demo",
@@ -3733,27 +3838,7 @@
     "projectId": "pdmdemo",
     "title": "Women as senders of letters",
     "question": "Do women appear as senders, and what do they write about?",
-    "queries": [
-     {
-      "id": "dmfwomenq0",
-      "label": "sack of grain (khar)",
-      "all": [
-       [
-        "122580"
-       ]
-      ],
-      "counts": [
-       0,
-       0,
-       7,
-       3,
-       26,
-       2,
-       0,
-       0
-      ]
-     }
-    ],
+    "queries": [],
     "reading": "The corpus has 414 letters, 239 of them from the New Kingdom. At least ten letters of all periods name a woman as sender, and more are addressed to one. Three of the senders, Henuttawi, Hereret and Shedemdua, deal with goods and rations for the necropolis.",
     "limits": "Whether a woman wrote with her own hand or dictated cannot be seen in a transcription. The letters were counted by their titles in the corpus.",
     "known": "Letters by women of this group have been studied, for example in the discussion of literacy. That literature was not read.",
@@ -3848,11 +3933,16 @@
      "kind": "name",
      "id": "dmnplaceoftruth"
     },
-    "label": "paid for his war with the treasure of",
-    "standing": "hypothetical",
-    "argument": "He asks for gold and silver and has a tomb opened.",
-    "against": "No letter connects the two.",
-    "refs": [],
+    "label": "paid for his war with metal from the tombs that had been built by the men of",
+    "standing": "inferred",
+    "argument": "He asks for gold and silver and has a tomb opened, and the royal tombs were cleared of metal in these decades. Reeves calls it likely.",
+    "against": "No letter connects the two, and the clearing went on long after his death.",
+    "refs": [
+     {
+      "publicationId": "dmpreeves",
+      "locator": "pp. 300–301"
+     }
+    ],
     "sourceRefs": [
      {
       "sourceId": "dmopiankh",
@@ -3938,7 +4028,7 @@
      "kind": "name",
      "id": "dmnplaceoftruth"
     },
-    "label": "belonged to the last generation of",
+    "label": "belonged to the last generation that served",
     "standing": "supported",
     "argument": "He signs with the two foremen for the whole crew.",
     "refs": [

@@ -41,7 +41,7 @@ function GapCard({ g, onMove, onEdit }: { g: Gap; onMove: (s: Gap['status']) => 
   const links = [...g.claimIds.filter((i) => claims.has(i)).slice(0, 6).map((i) => <CiteLink key={i} claim={claims.get(i)!} short />), ...g.conceptIds.filter((i) => concepts.has(i)).map((i) => <a key={i} href={href('concepts', i)}>{concepts.get(i)!.name}</a>), ...g.publicationIds.filter((i) => pubs.has(i)).map((i) => <a key={i} href={href('library', i)}>{shortCitation(pubs.get(i)!)}</a>)];
   return (
     <article className="gap">
-      <div className="gap-kind"><span>{GAP_KINDS[g.kind]}</span><OriginTag origin={g.origin} />{g.state && <strong className="gap-state">{gapStateLabel(g.state)}</strong>}</div>
+      <div className="gap-kind"><span>{g.kind === 'custom' && g.origin === 'demo' ? 'Part of the demonstration' : GAP_KINDS[g.kind]}</span><OriginTag origin={g.origin} />{g.state && <strong className="gap-state">{gapStateLabel(g.state)}</strong>}</div>
       <div>
         <h2>{g.title}</h2>
         <h3>Why it is raised</h3><p>{g.reasoning}</p>

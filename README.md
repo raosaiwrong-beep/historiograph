@@ -2,7 +2,7 @@
 
 Historiograph is a research workbench for intellectual history and related fields. Its unit is the **scholarly claim**, not the publication. You record what an author asserts in the author's own words, check it against the source, relate it to other claims, and see where the evidence runs out.
 
-Its first specialised module is for **Egyptology and ancient history**: primary sources with hieroglyphs, transliteration and parallel translations, disputed readings, names, competing chronologies, and nine demonstration projects on debates in the field.
+Its first specialised module is for **Egyptology and ancient history**: primary sources with hieroglyphs, transliteration and parallel translations, disputed readings, names, competing chronologies, case studies with rival answers, a searchable index of 13,026 Egyptian texts, and nine demonstration projects on debates in the field.
 
 It runs in a browser. There is no account, no server and no charge, and your work stays on your computer.
 
@@ -102,7 +102,7 @@ Nothing is sent anywhere unless you use one of these.
 - [Test report](docs/TEST_REPORT.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Sources of the demonstration](docs/DEMO_SOURCES.md)
-- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), the [certainty of their statements](docs/EGYPTOLOGY_CERTAINTY.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
+- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), the [certainty of their statements](docs/EGYPTOLOGY_CERTAINTY.md), the [research content added to them](docs/EGYPTOLOGY_EXPANSION.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Licence

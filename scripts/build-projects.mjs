@@ -285,6 +285,10 @@ function build(spec, code) {
   const placeless = (x) => { if (Array.isArray(x)) x.forEach(placeless); else if (x && typeof x === 'object') { if (cited.has(x.publicationId) && !x.locator) bad(W(x.id), 'cites a study without a page'); Object.values(x).forEach(placeless); } };
   placeless([claims, concepts, ancientSources, names, cases, findings, connections, tables]);
 
+  // Marks for claims, [@c01], are links in notes. Anywhere else a reader would see them as they are.
+  const marks = (x, path) => { if (typeof x === 'string') { if (/\[@/.test(x)) bad(code, `mark for a claim outside a note, at ${path}: ${x.slice(0, 60)}`); } else if (x && typeof x === 'object') for (const [k, v] of Object.entries(x)) marks(v, `${path}.${k}`); };
+  marks({ claims, concepts, gaps, ancientSources, names, cases, findings, connections, tables }, 'project');
+
   // Everything that has an id must have its own.
   const seen = new Set();
   const walk = (x) => { if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') { if (typeof x.id === 'string') { if (seen.has(x.id)) bad(code, `id ${x.id} is used twice`); seen.add(x.id); } Object.values(x).forEach(walk); } };

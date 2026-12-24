@@ -1,22 +1,23 @@
 # Test report
 
-Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review, 24 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review and the [research content added afterwards](EGYPTOLOGY_EXPANSION.md), 24 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Unit tests | `npm test` | 211 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 60 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
+| Unit tests | `npm test` | 276 passed, 0 failed |
+| Browser tests | `npm run test:e2e` | 65 passed, 0 failed in Chromium 159. Firefox and WebKit: see the note below the table |
 | General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
-| Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word |
+| Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word (406 checks) |
+| Word index and corpus tables | `CORPUS=<folder> node scripts/build-corpus-index.mjs --check` and `… node scripts/corpus-tables.mjs --check` | Built again from the 13,026 corpus files with the same result |
 | Breasted's and Petrie's dates | `npm run verify:projects` | Every date matches the scanned books |
 | Type check | `npm run typecheck` | No errors |
 | Known vulnerabilities in shipped packages | `npm audit --omit=dev` | None reported |
 
 The browser tests need Playwright installed globally with its browsers, and a build (`npm run build:all`) first. Set `BROWSER=firefox` or `BROWSER=webkit` to change the browser. `.github/workflows/browser-tests.yml` runs all three on every push.
 
-`npm run verify:projects` downloads about 35 books, 60 bibliographic records and 14 Egyptian texts on its first run and keeps them in `.sources/`.
+`npm run verify:projects` downloads 36 books, about 70 bibliographic records and about 50 Egyptian texts on its first run and keeps them in `.sources/`.
 
 ## What the browser tests cover
 
@@ -39,6 +40,14 @@ The browser tests need Playwright installed globally with its browsers, and a bu
 - WCAG 2.2 A and AA rules in 12 more views and 5 forms, in light and dark, on desktop and phone sizes, and no sideways scrolling down to a width of 340 pixels.
 
 **Upgrade from 1.0.1.** The released version was used to create two projects in Chromium. The new version then opened the same database: every record was identical. Going back to 1.0.1 gave its warning about temporary storage, and the new version afterwards still had everything.
+
+## What was added for the research content
+
+- The word index: unpacking, search by form, meaning and number, joining of terms, counts by period. The counts stored with the 22 findings are compared with the index.
+- For each of the nine projects: at least two cases with rival answers, evidence that separates them, a history and steps; reasons and counter-reasons for each inferred, disputed or hypothetical connection; references in comparisons; a grade and a statement of what is known for each research opening.
+- The builder refuses unknown sources, dictionary numbers, pages, grades and passages, a sentence not found in the corpus, and links that a reader would see as code.
+- In the browser: weighing evidence without changing the recorded judgement, keeping a search as a finding, filtering connections, comparisons, export of the new tables, and the case table on a phone.
+- Project files: a project without the new records is written exactly as before.
 
 ## Outside services
 

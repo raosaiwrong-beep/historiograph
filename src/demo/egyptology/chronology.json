@@ -45,9 +45,9 @@
     },
     {
      "id": "cnh7",
-     "text": "Did Sesostris III reign for 19 or for 39 years?",
+     "text": "Did Senwosret III reign for 19 or for 39 years?",
      "status": "open",
-     "note": "The answer moves the whole dynasty. See the second case."
+     "note": "A third answer, thirty years alone, comes from the moon. See the second case."
     }
    ],
    "modules": [
@@ -536,6 +536,28 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnphaney",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Haney",
+      "given": "Lisa Saladino"
+     }
+    ],
+    "tags": [],
+    "type": "thesis",
+    "title": "Visualizing Coregency: An Exploration of the Link between Royal Image and Co-Rule during the Reign of Senwosret III and Amenemhet III",
+    "year": 2018,
+    "publisher": "University of Pennsylvania",
+    "place": "Philadelphia",
+    "language": "English",
+    "url": "https://repository.upenn.edu/handle/20.500.14332/29855",
+    "notes": "Consulted for the source review of December 2026: pp. 58–62, 66, 70–83, 107–109, 132–134 and 544. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2476,7 +2498,7 @@
     "kind": "custom",
     "title": "One frame for Den, Djedkare and Pepi II",
     "reasoning": "Three studies in two years model three reigns separately. No work quoted here joins them in one model.",
-    "limitations": "The search was confined to a few recent articles. Bronk Ramsey and colleagues published a model for the dynasties in 2010, and Erdil and colleagues [@c17] one for the Old and Middle Kingdoms in 2025. For the First Dynasty, Dee and colleagues (2013) place the accession of Aha between 3111 and 3045 BCE (68%).",
+    "limitations": "The search was confined to a few recent articles. Bronk Ramsey and colleagues published a model for the dynasties in 2010, and Erdil and colleagues one for the Old and Middle Kingdoms in 2025. For the First Dynasty, Dee and colleagues (2013) place the accession of Aha between 3111 and 3045 BCE (68%).",
     "nextStep": "Read the tables of Erdil and colleagues first. Then compare the intervals between the three modelled dates with the sums of the reigns known from the monuments.",
     "claimIds": [
      "cnc14",
@@ -2499,6 +2521,27 @@
     "projectId": "pcndemo",
     "key": "demo-cn-2",
     "kind": "custom",
+    "title": "Documents that change sides with the king’s name",
+    "reasoning": "The year 19 papyrus, the notes of years 30 and 39, the thirty years of the king list and the Sothic letter all lack the name of the king. Each answer to the length of the reign first assigns them and then counts them as support. A model that lets every document belong to either king, with a probability, would show how much is left when this circle is opened.",
+    "limitations": "The probabilities have to be set by hand, and paleography and find-places must be judged by specialists. Such a model may exist. It was not found in the works read.",
+    "nextStep": "List the unnamed documents with their find-place, script and possible kings. Then lay out the reigns for every combination and see which are excluded.",
+    "claimIds": [],
+    "conceptIds": [
+     "cnkcoregency",
+     "cnkreckoning"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "promising",
+    "known": "Each document has been discussed one by one, most fully in Haney (2018).",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnu3",
+    "projectId": "pcndemo",
+    "key": "demo-cn-3",
+    "kind": "custom",
     "title": "How Egyptians equated two counts of years",
     "reasoning": "Ameny writes “corresponding to” when he equates the king’s year with his own. If other texts do the same, the missing word on the double-dated stelae gains weight.",
     "limitations": "One example is not a rule. Governors’ own years are rare, and royal stelae may follow another form.",
@@ -2518,9 +2561,9 @@
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "cnu3",
+    "id": "cnu4",
     "projectId": "pcndemo",
-    "key": "demo-cn-3",
+    "key": "demo-cn-4",
     "kind": "custom",
     "title": "Two names do not make a coregency",
     "reasoning": "The rule is regularly forgotten in popular accounts.",
@@ -2561,7 +2604,7 @@
     "id": "cnz3",
     "projectId": "pcndemo",
     "title": "What fifteen years depend on",
-    "body": "The overlaps taken from the double dates are:\n\n- Amenemhat I, year 30 = Sesostris I, year 10: ten years.\n- Sesostris I, year 44 = Amenemhat II, year 2: two years to that point.\n- Amenemhat II, year 35 = Sesostris II, year 3: three years to that point.\n\nTogether at least fifteen. The sum was made for this project from the figures in Murnane and Neale.",
+    "body": "The overlaps taken from the double dates are:\n\n- Amenemhat I, year 30 = Senwosret I, year 10: ten years.\n- Senwosret I, year 44 = Amenemhat II, year 2: two years to that point.\n- Amenemhat II, year 35 = Senwosret II, year 3: three years to that point.\n\nTogether at least fifteen. The sum was made for this project from the figures in Murnane and Neale.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2569,7 +2612,7 @@
     "id": "cnz4",
     "projectId": "pcndemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.\n- The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).\n- Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a [[claim:cnc09]].\n- Three stelae of the Twelfth Dynasty give two kings with a year each (Murnane 1977, pp. 2–7; Neale 2024, p. 57). None of them says that the years are the same.\n\n#### Widely accepted interpretation\n\n- The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).\n- The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).\n- The long chronology, with a further cycle of 1,460 years, was an error [[claim:cnc06]].\n- The two years on these stelae are simultaneous (Neale 2024, p. 57, with the dissenting views on p. 58).\n\n#### Disputed\n\n- The year of the Illahun rising: 1872 BCE (Parker 1976, p. 184) or 1830 BCE (Krauss 1985, reported by Erdil and colleagues 2025). Radiocarbon now favours the higher date [[claim:cnc17]].\n- The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).\n- The eruption of Thera: before 1560 BCE [[claim:cnc12]] [[claim:cnc13]] or in the middle of the sixteenth century [[claim:cnc18]]. Bietak rejects the method [[claim:cnc10]].\n- The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).\n- Whether Sesostris III reigned 19 or 39 years (Neale 2024, pp. 58–59).\n\n#### Without sufficient support\n\n- That the calendar was introduced in 4241 BCE [[claim:cnc05]]. The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.\n- That foreign kings ruled Egypt for 511 years [[claim:cnc01]]. The number stands in Josephus and nowhere in an Egyptian text quoted here.\n- That the letter about the rising of Sothis names Sesostris III. It names no king.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.\n- The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).\n- Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a [[claim:cnc09]].\n- Three stelae of the Twelfth Dynasty give two kings with a year each (Murnane 1977, pp. 2–7; Neale 2024, p. 57). None of them says that the years are the same.\n\n#### Widely accepted interpretation\n\n- The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).\n- The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).\n- The long chronology, with a further cycle of 1,460 years, was an error [[claim:cnc06]].\n- The two years on these stelae are simultaneous (Neale 2024, p. 57, with the dissenting views on p. 58).\n\n#### Disputed\n\n- The year of the Illahun rising: 1872 BCE (Parker 1976, p. 184) or 1830 BCE (Krauss 1985, reported by Erdil and colleagues 2025). Radiocarbon now favours the higher date [[claim:cnc17]].\n- The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).\n- The eruption of Thera: before 1560 BCE [[claim:cnc12]] [[claim:cnc13]] or in the middle of the sixteenth century [[claim:cnc18]]. Bietak rejects the method [[claim:cnc10]].\n- The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).\n- Whether Senwosret III reigned for 19, 30 or 39 years before or beside his son (Neale 2024, pp. 58–59; Haney 2018, pp. 74–83, 132–134).\n\n#### Without sufficient support\n\n- That the calendar was introduced in 4241 BCE [[claim:cnc05]]. The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.\n- That foreign kings ruled Egypt for 511 years [[claim:cnc01]]. The number stands in Josephus and nowhere in an Egyptian text quoted here.\n- That the letter about the rising of Sothis names Senwosret III. It names no king.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -3112,8 +3155,8 @@
     "findspot": "Abydos",
     "holding": "Rijksmuseum van Oudheden, Leiden",
     "dynasty": "12",
-    "reign": "Sesostris I and Amenemhat II",
-    "dateLabel": "Sesostris I to Amenemhat II",
+    "reign": "Senwosret I and Amenemhat II",
+    "dateLabel": "Senwosret I to Amenemhat II",
     "dateNotBefore": -1920,
     "dateNotAfter": -1870,
     "description": "At the top two kings are named side by side, each with a year. The biography of the owner follows.",
@@ -3207,8 +3250,8 @@
     "genre": "Tomb biography",
     "findspot": "Beni Hasan",
     "dynasty": "12",
-    "reign": "Sesostris I",
-    "dateLabel": "Year 43 of Sesostris I",
+    "reign": "Senwosret I",
+    "dateLabel": "Year 43 of Senwosret I",
     "dateNotBefore": -1915,
     "dateNotAfter": -1911,
     "description": "A provincial governor dates his text by the king’s year and by his own year in office.",
@@ -3261,7 +3304,7 @@
    {
     "id": "cnosemna",
     "projectId": "pcndemo",
-    "title": "Boundary stela of Sesostris III at Semna, year 16",
+    "title": "Boundary stela of Senwosret III at Semna, year 16",
     "aliases": [],
     "category": "stela",
     "evidence": [
@@ -3274,11 +3317,11 @@
     "findspot": "Semna",
     "holding": "Ägyptisches Museum, Berlin",
     "dynasty": "12",
-    "reign": "Sesostris III, year 16",
-    "dateLabel": "Year 16 of Sesostris III",
+    "reign": "Senwosret III, year 16",
+    "dateLabel": "Year 16 of Senwosret III",
     "dateNotBefore": -1870,
     "dateNotAfter": -1820,
-    "description": "The highest year of Sesostris III in the corpus.",
+    "description": "The highest year of Senwosret III in the corpus.",
     "ids": {
      "oraec": "oraec1091",
      "tla": "TXWYS7CRGBA25KZOWNAQLNPGJU"
@@ -3734,12 +3777,81 @@
      },
      {
       "id": "cnb1e4",
-      "text": "A papyrus from Lahun passes from year 19 of one king to year 1 of the next.",
+      "text": "Most dated private stelae bear a single date, that of the monument.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 58"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb1h0": "favours",
+       "cnb1h1": "against"
+      },
+      "why": "Murnane argues from this that a pair of dates also marks one moment. A career would be a new use of the date at the head of a stela.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb1e5",
+      "text": "All double dates that survive stand on private monuments. None comes from the king.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 62"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb1h0": "against",
+       "cnb1h1": "favours"
+      },
+      "why": "Tallet sees in them the careers of private people. If the kings had ruled by two counts, an official document should show it.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb1e6",
+      "text": "On the stela in Leiden names and dates stand in an unusual place under the cornice.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 107"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "cnoleidenv4",
+        "passageId": "cngleidenv4dates"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb1h0": "compatible",
+       "cnb1h1": "compatible"
+      },
+      "why": "Delia concluded that the dates may be later additions. Murnane explains the place by lack of space, and Jansen-Winkeln reads two names facing each other as the sign of a joint reign.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb1e7",
+      "text": "A papyrus from Lahun, pBerlin 10055, passes from year 19 of one king to year 1 of the next.",
       "kind": "textual",
       "refs": [
        {
         "publicationId": "cnpmurnane",
         "locator": "p. 9, note 37"
+       },
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 66, 81–82"
        }
       ],
       "sourceRefs": [],
@@ -3747,9 +3859,9 @@
       "findingIds": [],
       "ratings": {
        "cnb1h0": "compatible",
-       "cnb1h1": "favours"
+       "cnb1h1": "compatible"
       },
-      "why": "Between Sesostris II and III there was, then, hardly any overlap. A custom of long coregencies was not without exceptions.",
+      "why": "If the kings are Senwosret II and III, as Borchardt and Murnane have it, there was hardly any overlap here. If they are Senwosret III and Amenemhat III, the papyrus belongs to the second case. It names neither.",
       "origin": "demo"
      }
     ],
@@ -3804,6 +3916,22 @@
      },
      {
       "id": "cnb1s3",
+      "year": 1991,
+      "yearLabel": "1981–1991",
+      "view": "Murnane and Jansen-Winkeln defend the double dates.",
+      "cause": "criticism",
+      "why": "They argue from the custom of dating stelae and from the place of the names.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 58, 107"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb1s4",
       "year": 2024,
       "yearLabel": "2024",
       "view": "Neale sums up the debate: most scholars still take the dates as simultaneous.",
@@ -3827,18 +3955,22 @@
     "steps": [
      {
       "id": "cnb1t0",
-      "text": "Compare the opening of ORAEC 349 with that of ORAEC 695."
+      "text": "Read the two lists of scholars in Haney (pp. 58–59, notes 248–249): eleven names against coregencies in this dynasty and twenty-one for them, with Franke in both. Ask which of them argue from the same three stelae."
      },
      {
       "id": "cnb1t1",
-      "text": "Add up the reigns with and without the overlaps."
+      "text": "Compare the opening of ORAEC 349 with that of ORAEC 695."
      },
      {
       "id": "cnb1t2",
-      "text": "Compare both totals with the radiocarbon model of Erdil and colleagues."
+      "text": "Add up the reigns with and without the overlaps."
      },
      {
       "id": "cnb1t3",
+      "text": "Compare both totals with the radiocarbon model of Erdil and colleagues."
+     },
+     {
+      "id": "cnb1t4",
       "text": "Read the biographies below the dates: do they tell of one year or of a career?"
      }
     ],
@@ -3847,7 +3979,7 @@
      "A radiocarbon model that is precise to less than fifteen years for this dynasty."
     ],
     "inaccessible": [
-     "The studies of Delia, Helck, Obsomer and Uphill are known here through Neale."
+     "The studies of Delia, Helck, Jansen-Winkeln, Obsomer, Tallet and Uphill are known here through Neale and Haney."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -3856,19 +3988,19 @@
    {
     "id": "cnb2",
     "projectId": "pcndemo",
-    "title": "Nineteen or thirty-nine years for Sesostris III?",
-    "question": "The monuments of the king stop at year 19. A control note at Abydos has been read as year 39. How long did he reign?",
-    "background": "Parker’s date of 1872 for the rising of Sothis in “year 7” takes that year as one of Sesostris III. The number of years between him and Amenemhat III decides how the dynasty is laid out after that point.",
+    "title": "Nineteen or thirty-nine years for Senwosret III?",
+    "question": "The monuments of the king stop at year 19. A note on a stone at Abydos has been read as his year 39. How long did he reign, and how much of it beside his son?",
+    "background": "Parker’s date of 1872 for the rising of Sothis in “year 7” takes that year as one of Senwosret III. The number of years between him and Amenemhat III decides how the dynasty is laid out after that point. Every document in this case lacks a king’s name at the place where it would matter.",
     "hypotheses": [
      {
       "id": "cnb2h0",
-      "label": "About 19 years",
+      "label": "19 years, then death",
       "summary": "The highest certain date is year 19, followed by year 1 of Amenemhat III.",
-      "heldBy": "Defended with the dated monuments",
+      "heldBy": "Obsomer (2002) and Tallet (2005), as reported by Haney",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 76–78, 133"
        }
       ],
       "sourceRefs": [],
@@ -3876,10 +4008,14 @@
      },
      {
       "id": "cnb2h1",
-      "label": "39 years, about 20 of them with his son",
-      "summary": "Years 30 and 39 are his, and his son was king beside him.",
-      "heldBy": "Wegner, Franke and others, as reported by Neale",
+      "label": "39 years, the last 20 with his son",
+      "summary": "The son’s count began in year 20 of the father, whose own years went on in his building works.",
+      "heldBy": "Wegner (1996); accepted by Dieter Arnold, Felix Arnold and Haney",
       "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 74–79, 132–134"
+       },
        {
         "publicationId": "cnpneale",
         "locator": "pp. 58–59"
@@ -3890,10 +4026,15 @@
      },
      {
       "id": "cnb2h2",
-      "label": "39 years without a long coregency",
-      "summary": "He reigned alone, and the dynasty is longer.",
-      "heldBy": "A possibility considered here",
-      "refs": [],
+      "label": "30 years alone, then some years with his son",
+      "summary": "The moon dates from Lahun need thirty years before the son’s count begins.",
+      "heldBy": "Gautschy (2011), as reported by Haney",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 79–83"
+       }
+      ],
       "sourceRefs": [],
       "claimIds": []
      }
@@ -3901,9 +4042,14 @@
     "evidence": [
      {
       "id": "cnb2e0",
-      "text": "In the corpus his dates stop at year 16.",
+      "text": "In the corpus his dates stop at year 16, and the last certain date known is year 19.",
       "kind": "textual",
-      "refs": [],
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 81"
+       }
+      ],
       "sourceRefs": [
        {
         "sourceId": "cnosemna",
@@ -3916,20 +4062,24 @@
       ],
       "ratings": {
        "cnb2h0": "favours",
-       "cnb2h1": "against",
+       "cnb2h1": "compatible",
        "cnb2h2": "against"
       },
-      "why": "The silence of his monuments after year 19 is hard to explain if he ruled alone for twenty more years.",
+      "why": "Under the second answer documents were dated by the son from then on. Under the third, more than ten years without a single dated text have to be explained.",
       "origin": "demo"
      },
      {
       "id": "cnb2e1",
-      "text": "A document passes from year 19 to year 1.",
+      "text": "Several stelae from Abydos join events and officials of his year 19 with year 1 of Amenemhat III.",
       "kind": "textual",
       "refs": [
        {
         "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "locator": "p. 58"
+       },
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 81"
        }
       ],
       "sourceRefs": [],
@@ -3937,17 +4087,46 @@
       "findingIds": [],
       "ratings": {
        "cnb2h0": "favours",
-       "cnb2h1": "compatible",
+       "cnb2h1": "favours",
        "cnb2h2": "against"
       },
-      "why": "It suits a succession after nineteen years, and also a change to the count of the son.",
+      "why": "The two years were close to each other. Whether the father was dead or had a partner cannot be read from them.",
       "origin": "demo"
      },
      {
       "id": "cnb2e2",
-      "text": "Control notes with year 30 at Dahshur and year 39 at Abydos were found at buildings of the king.",
+      "text": "A papyrus from Lahun, pBerlin 10055, runs from year 19 of one king to year 1 of the next.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 66, 81–82"
+       },
+       {
+        "publicationId": "cnpmurnane",
+        "locator": "p. 9, note 37"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb2h0": "favours",
+       "cnb2h1": "favours",
+       "cnb2h2": "compatible"
+      },
+      "why": "It names neither king. Borchardt thought of Senwosret II and III, and Gautschy returns to this. Luft and Simpson take Senwosret III and Amenemhat III. It supports the first two answers only if they are right.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb2e3",
+      "text": "A builder’s note of year 30 was found in the gallery of the princesses at his pyramid in Dahshur.",
       "kind": "archaeological",
       "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 72, 78"
+       },
        {
         "publicationId": "cnpneale",
         "locator": "pp. 58–59"
@@ -3961,17 +4140,17 @@
        "cnb2h1": "favours",
        "cnb2h2": "favours"
       },
-      "why": "If the years are his, the short reign falls. The notes do not name the king, and work under his son is possible.",
+      "why": "The burials there lack the mutilated hieroglyphs of the late reign of Amenemhat III, which speaks for the father. But no king is named, and Tallet points out that work went on there for a long time.",
       "origin": "demo"
      },
      {
-      "id": "cnb2e3",
-      "text": "The Turin king list gave a king of this place thirty years or more.",
-      "kind": "textual",
+      "id": "cnb2e4",
+      "text": "A builder’s note of year 39 was found in waste from the building of his temple at Abydos.",
+      "kind": "archaeological",
       "refs": [
        {
-        "publicationId": "cnpmurnane",
-        "locator": "p. 12"
+        "publicationId": "cnphaney",
+        "locator": "pp. 74–78"
        }
       ],
       "sourceRefs": [],
@@ -3982,42 +4161,17 @@
        "cnb2h1": "favours",
        "cnb2h2": "favours"
       },
-      "why": "The papyrus is damaged and does not name the king at that line.",
-      "origin": "demo"
-     },
-     {
-      "id": "cnb2e4",
-      "text": "Murnane found that a coregency of one or two decades is “plainly impossible”.",
-      "kind": "interpretation",
-      "refs": [
-       {
-        "publicationId": "cnpmurnane",
-        "locator": "p. 228"
-       }
-      ],
-      "sourceRefs": [],
-      "claimIds": [],
-      "findingIds": [],
-      "ratings": {
-       "cnb2h0": "favours",
-       "cnb2h1": "against",
-       "cnb2h2": "compatible"
-      },
-      "why": "He wrote before the two control notes were found.",
+      "why": "The pottery with it is of the late years of Senwosret III or the early years of his son. Obsomer doubts the layer and the stone, and asks whether the pottery can tell the two reigns apart.",
       "origin": "demo"
      },
      {
       "id": "cnb2e5",
-      "text": "Stelae and scarabs join the names of the two kings.",
-      "kind": "textual",
+      "text": "Reliefs from the same temple bear the names of the son, in the same style of carving. One puts the names of both kings side by side.",
+      "kind": "archaeological",
       "refs": [
        {
-        "publicationId": "cnpmurnane",
-        "locator": "pp. 9–13"
-       },
-       {
-        "publicationId": "cnpneale",
-        "locator": "p. 61"
+        "publicationId": "cnphaney",
+        "locator": "p. 74"
        }
       ],
       "sourceRefs": [],
@@ -4026,24 +4180,91 @@
       "ratings": {
        "cnb2h0": "compatible",
        "cnb2h1": "favours",
-       "cnb2h2": "compatible"
+       "cnb2h2": "favours"
       },
-      "why": "Names together do not prove a joint reign. Both Murnane and Neale say so.",
+      "why": "The son had a part in the decoration. That is what one expects of a partner, and also of an heir who finishes the work.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb2e6",
+      "text": "The moon dates of the Lahun papyri fit a reign of 30 years before the next count, and not one of 19.",
+      "kind": "scientific",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 79–83"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb2h0": "against",
+       "cnb2h1": "against",
+       "cnb2h2": "favours"
+      },
+      "why": "This is the main ground for the third answer. The computation depends on which papyri belong to which king, and that is part of the question.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb2e7",
+      "text": "The Turin king list gave thirty years or more to one king of the middle of the dynasty.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnpmurnane",
+        "locator": "p. 12"
+       },
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 77–78, 82"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb2h0": "compatible",
+       "cnb2h1": "favours",
+       "cnb2h2": "favours"
+      },
+      "why": "The line is damaged. It is usually given to Senwosret III. Krauss and Franke give the high number to Amenemhat II and nineteen years to Senwosret III.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb2e8",
+      "text": "Reliefs show or mention his jubilee, a feast that was normally held after thirty years.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 70, 544"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb2h0": "compatible",
+       "cnb2h1": "favours",
+       "cnb2h2": "favours"
+      },
+      "why": "Obsomer objects that other kings held it earlier. Without a date the feast does not give a length.",
       "origin": "demo"
      }
     ],
     "history": [
      {
       "id": "cnb2s0",
-      "year": 1977,
-      "yearLabel": "1977",
-      "view": "Murnane allows at most a few years of joint reign.",
-      "cause": "criticism",
-      "why": "The names together are commemorative in many cases.",
+      "year": 1899,
+      "yearLabel": "1899",
+      "view": "Borchardt publishes the papyri from Lahun and gives year 19 and year 1 to Senwosret II and III.",
+      "cause": "new-evidence",
+      "why": "The moon and Sothis dates enter the debate with them.",
       "refs": [
        {
-        "publicationId": "cnpmurnane",
-        "locator": "p. 228"
+        "publicationId": "cnphaney",
+        "locator": "p. 66"
        }
       ],
       "sourceRefs": [],
@@ -4051,12 +4272,36 @@
      },
      {
       "id": "cnb2s1",
-      "year": 1996,
-      "yearLabel": "1992–1996",
-      "view": "Arnold and Wegner publish notes with years 30 and 39 from Dahshur and Abydos.",
-      "cause": "new-evidence",
-      "why": "Excavation of the king’s own buildings brings dates higher than any on his monuments.",
+      "year": 1977,
+      "yearLabel": "1977",
+      "view": "Murnane finds no proof of a long joint reign.",
+      "cause": "criticism",
+      "why": "The names of the two kings together are commemorative in many cases. The builders’ notes were not known.",
       "refs": [
+       {
+        "publicationId": "cnpmurnane",
+        "locator": "p. 228"
+       },
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 132"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb2s2",
+      "year": 1992,
+      "yearLabel": "1992–1996",
+      "view": "Felix Arnold and Wegner publish the notes of years 30 and 39 from Dahshur and Abydos.",
+      "cause": "new-evidence",
+      "why": "Excavation of the king’s own buildings brings dates higher than any on his monuments. Scholars who had doubted the long reign reconsider it.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 72–77, 132"
+       },
        {
         "publicationId": "cnpneale",
         "locator": "pp. 58–59"
@@ -4066,13 +4311,49 @@
       "claimIds": []
      },
      {
-      "id": "cnb2s2",
+      "id": "cnb2s3",
+      "year": 2002,
+      "yearLabel": "2002–2005",
+      "view": "Obsomer and Tallet reject the notes as proof.",
+      "cause": "criticism",
+      "why": "Neither note names a king. For Tallet the burden of proof lies with those who assume a joint reign.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 76–78, 133"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb2s4",
+      "year": 2011,
+      "yearLabel": "2011",
+      "view": "Gautschy recalculates the moon dates and arrives at thirty years.",
+      "cause": "new-method",
+      "why": "Her result contradicts both older answers and revives Borchardt’s view of pBerlin 10055.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 79–83"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb2s5",
       "year": 2018,
       "yearLabel": "2018",
-      "view": "Vogel suggests that later work by Amenemhat III may explain the notes.",
+      "view": "Haney sets all kinds of evidence side by side and finds a joint reign of 9 or 19 years unavoidable. In the same year Vogel suggests that work under Amenemhat III may explain the notes.",
       "cause": "rereading",
-      "why": "A date on a stone tells when it was delivered and not who reigned when the building was planned.",
+      "why": "Haney relies on the order of the building phases at Dahshur, Abydos and Hawara.",
       "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 78–79, 133–134"
+       },
        {
         "publicationId": "cnpneale",
         "locator": "pp. 58–59"
@@ -4082,9 +4363,10 @@
       "claimIds": []
      }
     ],
-    "assessment": "The matter is open. The short reign has the monuments on its side, the long one the building sites. The notes would decide the question if they named the king. The third answer, a long reign without overlap, has the least support, because it makes the silence of twenty years harder to explain.",
+    "assessment": "The matter is open. The short reign has the dated monuments on its side, and the joint reign the building sites. No single document decides: the papyrus, the notes and the king list all lack the name. What tips the scale for Haney is the order in which the two kings’ tombs were planned and changed, which needs both of them at work together. The moon dates speak against nineteen years and leave ten years without documents. A user should therefore keep three layouts and say which one a date depends on.",
     "unresolved": [
-     "To whom the years on the control notes belong.",
+     "To whom the years 30 and 39 on the stones belong.",
+     "Which kings pBerlin 10055 means.",
      "Whether the “year 7” of the Sothic letter is his. The letter names no king."
     ],
     "steps": [
@@ -4098,20 +4380,25 @@
      },
      {
       "id": "cnb2t2",
-      "text": "See which layout agrees with the radiocarbon dates of Erdil and colleagues."
+      "text": "For each piece of evidence ask what it says if the king’s name is left out."
      },
      {
       "id": "cnb2t3",
-      "text": "Read Wegner’s article of 1996 on the hieratic note."
+      "text": "See which layout agrees with the radiocarbon dates of Erdil and colleagues."
+     },
+     {
+      "id": "cnb2t4",
+      "text": "Read Wegner (1996) and Obsomer (2002) against each other."
      }
     ],
     "decisive": [
      "A note with a year above 19 and the king’s name.",
-     "A dated document of the son that calls the father living."
+     "A dated document of the son that calls the father living.",
+     "A join or a parallel that names the kings of pBerlin 10055."
     ],
     "inaccessible": [
-     "Wegner, The Nature and Chronology of the Senwosret III–Amenemhat III Regnal Succession (1996): the repository was not reachable.",
-     "Arnold’s and Vogel’s works are known here through Neale."
+     "Wegner, The Nature and Chronology of the Senwosret III–Amenemhat III Regnal Succession (1996), Obsomer (2002), Tallet (2005) and Gautschy (2011) are known here through Haney.",
+     "Vogel (2018) is known here through Neale."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -4178,7 +4465,7 @@
        ]
       },
       {
-       "label": "Sesostris I",
+       "label": "Senwosret I",
        "cells": [
         "15",
         "43",
@@ -4194,7 +4481,7 @@
        ]
       },
       {
-       "label": "Sesostris II",
+       "label": "Senwosret II",
        "cells": [
         "4",
         "6",
@@ -4202,7 +4489,7 @@
        ]
       },
       {
-       "label": "Sesostris III",
+       "label": "Senwosret III",
        "cells": [
         "5",
         "16",
@@ -4252,13 +4539,13 @@
      ],
      "method": "Year dates (rnp.t-zp, lemma 850581, followed by a number) in texts that the corpus dates to one king alone. The number may belong to an event told in the text and not to its writing. For the Old Kingdom it counts the cattle census, not single years."
     },
-    "reading": "For Sesostris III the corpus ends with year 16, for Amenemhat III with year 38. The gap between the two is what the dispute is about: his son and successor is well dated to the end of his reign, and he himself is not. For Sesostris I the last date is year 43, one or two years short of the length usually given.",
+    "reading": "For Senwosret III the corpus ends with year 16, for Amenemhat III with year 38. The gap between the two is what the dispute is about: his son and successor is well dated to the end of his reign, and he himself is not. For Senwosret I the last date is year 43, one or two years short of the length usually given.",
     "limits": "A highest date is a minimum. The corpus lacks most quarry marks and control notes, and these carry the disputed years 30 and 39. Ramesses II ends at year 34 in this count: the one text with his year 56 is dated in the corpus to two reigns and was left out.",
     "known": "Lists of highest dates are a standard tool. This one shows how far a corpus of texts alone would mislead.",
     "examples": [
      {
       "oraec": "1091",
-      "note": "Semna, year 16 of Sesostris III."
+      "note": "Semna, year 16 of Senwosret III."
      },
      {
       "oraec": "1013",
@@ -4266,11 +4553,11 @@
      },
      {
       "oraec": "695",
-      "note": "Year 43 of Sesostris I, equated with year 25 of a governor."
+      "note": "Year 43 of Senwosret I, equated with year 25 of a governor."
      },
      {
       "oraec": "349",
-      "note": "Year 44 of Sesostris I beside year 2 of Amenemhat II."
+      "note": "Year 44 of Senwosret I beside year 2 of Amenemhat II."
      }
     ],
     "refs": [
@@ -4311,10 +4598,10 @@
      "kind": "source",
      "id": "cnoameny"
     },
-    "label": "gives two dates of the same year, unlike",
+    "label": "names two years that are simultaneous, as in",
     "standing": "disputed",
-    "argument": "Both put two years side by side. Only Ameny says that they correspond.",
-    "against": "The custom of the stelae may have been clear without a word.",
+    "argument": "Both put two years side by side, and Ameny says that his two years correspond.",
+    "against": "The stela does not say it. The two years may mark two moments in the life of the owner.",
     "refs": [
      {
       "publicationId": "cnpneale",
@@ -4349,7 +4636,7 @@
     },
     "label": "belongs to the reign of",
     "standing": "inferred",
-    "argument": "The letter is addressed to the staff of the temple of Sesostris II at Lahun and is assigned by its handwriting.",
+    "argument": "The letter is addressed to the staff of the temple of Senwosret II at Lahun and is assigned by its handwriting.",
     "against": "It names no king.",
     "refs": [
      {
@@ -4380,7 +4667,7 @@
      "id": "cnkreckoning"
     },
     "label": "shortens the total of",
-    "standing": "attested",
+    "standing": "supported",
     "argument": "Overlapping years are counted once. The three double dates take away at least fifteen.",
     "against": "Only if the dates are simultaneous.",
     "refs": [
@@ -4415,14 +4702,18 @@
      "kind": "source",
      "id": "cnoturin"
     },
-    "label": "ruled together with his son according to",
-    "standing": "hypothetical",
-    "argument": "The list seems to give thirty years or more, while the monuments give nineteen.",
-    "against": "The list is damaged and says nothing of joint reigns.",
+    "label": "reigned for thirty years or more according to",
+    "standing": "disputed",
+    "argument": "The high number is usually given to him, while his monuments stop at year 19.",
+    "against": "The line is damaged. Krauss and Franke give the number to Amenemhat II. The list says nothing of joint reigns.",
     "refs": [
      {
       "publicationId": "cnpmurnane",
       "locator": "p. 12"
+     },
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 77–78, 82"
      }
     ],
     "sourceRefs": [],
@@ -4442,7 +4733,7 @@
      "kind": "concept",
      "id": "cnkcoregency"
     },
-    "label": "can test the length of",
+    "label": "could test the length of",
     "standing": "hypothetical",
     "argument": "A difference of fifteen years for the first half of the dynasty would show if the dates were precise enough.",
     "against": "The models quoted here give ranges of several decades.",
@@ -4460,12 +4751,12 @@
    {
     "id": "cnd1",
     "projectId": "pcndemo",
-    "title": "Three possible layouts for Sesostris III",
+    "title": "Three possible layouts for Senwosret III",
     "question": "What follows from each answer for neighbouring dates?",
     "units": [
      {
       "id": "cnd1ushort",
-      "label": "About 19 years"
+      "label": "19 years"
      },
      {
       "id": "cnd1ujoint",
@@ -4473,25 +4764,29 @@
      },
      {
       "id": "cnd1ualone",
-      "label": "39 years, alone"
+      "label": "30 years alone, 9 joint"
      }
     ],
     "aspects": [
      {
       "id": "cnd1a0",
-      "label": "Start of Amenemhat III, if year 7 is 1872 BCE"
+      "label": "Year 1 of Amenemhat III, if year 7 is 1872 BCE"
      },
      {
       "id": "cnd1a1",
-      "label": "Death of Sesostris III"
+      "label": "Death of Senwosret III"
      },
      {
       "id": "cnd1a2",
-      "label": "Years 30 and 39 on the control notes"
+      "label": "Years 30 and 39 on the stones"
      },
      {
       "id": "cnd1a3",
       "label": "Why his monuments stop at year 19"
+     },
+     {
+      "id": "cnd1a4",
+      "label": "The moon dates from Lahun"
      }
     ],
     "cells": [
@@ -4516,8 +4811,8 @@
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 132–134"
        }
       ],
       "sourceRefs": [],
@@ -4526,12 +4821,12 @@
      {
       "unitId": "cnd1ualone",
       "aspectId": "cnd1a0",
-      "text": "1839 BCE.",
-      "standing": "hypothetical",
+      "text": "1848 BCE.",
+      "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpparker",
-        "locator": "pp. 177–189"
+        "publicationId": "cnphaney",
+        "locator": "p. 79"
        }
       ],
       "sourceRefs": [],
@@ -4558,8 +4853,8 @@
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "p. 132"
        }
       ],
       "sourceRefs": [],
@@ -4568,12 +4863,12 @@
      {
       "unitId": "cnd1ualone",
       "aspectId": "cnd1a1",
-      "text": "About 1840.",
-      "standing": "hypothetical",
+      "text": "About 1840, if year 39 is his.",
+      "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "p. 79"
        }
       ],
       "sourceRefs": [],
@@ -4586,8 +4881,8 @@
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 77–78"
        }
       ],
       "sourceRefs": [],
@@ -4600,8 +4895,8 @@
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 72–77"
        }
       ],
       "sourceRefs": [],
@@ -4611,11 +4906,11 @@
       "unitId": "cnd1ualone",
       "aspectId": "cnd1a2",
       "text": "His own.",
-      "standing": "hypothetical",
+      "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "p. 79"
        }
       ],
       "sourceRefs": [],
@@ -4628,8 +4923,8 @@
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 76–78"
        }
       ],
       "sourceRefs": [],
@@ -4638,12 +4933,12 @@
      {
       "unitId": "cnd1ujoint",
       "aspectId": "cnd1a3",
-      "text": "Dates were given by the son’s years.",
+      "text": "Dates were given by the years of his son.",
       "standing": "inferred",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "pp. 60–61, 77"
        }
       ],
       "sourceRefs": [],
@@ -4652,20 +4947,62 @@
      {
       "unitId": "cnd1ualone",
       "aspectId": "cnd1a3",
-      "text": "No explanation.",
-      "standing": "hypothetical",
+      "text": "Not explained.",
+      "standing": "disputed",
       "refs": [
        {
-        "publicationId": "cnpneale",
-        "locator": "pp. 58–59"
+        "publicationId": "cnphaney",
+        "locator": "p. 81"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "cnd1ushort",
+      "aspectId": "cnd1a4",
+      "text": "Do not fit.",
+      "standing": "disputed",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 79"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "cnd1ujoint",
+      "aspectId": "cnd1a4",
+      "text": "Do not fit.",
+      "standing": "disputed",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "p. 79"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "cnd1ualone",
+      "aspectId": "cnd1a4",
+      "text": "Fit best.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 79, 83"
        }
       ],
       "sourceRefs": [],
       "claimIds": []
      }
     ],
-    "reading": "The first two layouts give the same date for the son’s first year. The choice between them changes the life of one king and hardly the chronology. Only the third moves everything that comes after.",
-    "limits": "Year 7 = 1872 BCE makes year 1 = 1878 and year 20 = 1859. The dates are arithmetic from Parker’s figure and share its assumptions. A low chronology moves all of them together.",
+    "reading": "The first two layouts give the same date for the son’s first year. The choice between them changes the life of one king and hardly the chronology. Only the third moves everything that comes after, by eleven years.",
+    "limits": "Year 7 = 1872 BCE makes year 1 = 1878, year 20 = 1859 and year 31 = 1848. The dates are arithmetic from Parker’s figure and share its assumptions. A low chronology moves all of them together.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

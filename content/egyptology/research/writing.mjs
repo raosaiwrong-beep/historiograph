@@ -110,9 +110,9 @@ export default {
   ],
   connections: [
     ['source:tombuj', 'was written by the same system as', 'source:potmarks', 'disputed', 'Both use marks on vessels and share some forms.', { against: 'Stauder says that shared forms had different values, that pot marks do not refer to language, and that they went on beside full writing.', refs: [['stauder', 'p. 137']], claims: ['c08'] }],
-    ['source:tombuj', 'serves', 'concept:administration', 'disputed', 'The labels were tied to goods and carry numbers.', { against: 'They were made in series for the tomb, with costly work.', refs: [['stauder', 'pp. 142–144']], claims: ['c13'] }],
+    ['source:tombuj', 'served', 'concept:administration', 'disputed', 'The labels were tied to goods and carry numbers.', { against: 'They were made in series for the tomb, with costly work.', refs: [['stauder', 'pp. 142–144']], claims: ['c13'] }],
     ['source:sinai2', 'has the form of a caption, unlike', 'source:debehen', 'attested', 'The first names and shows; the second tells.', { on: ['sinai2/all', 'debehen/visit'], refs: [['stauder', 'p. 145']] }],
-    ['name:abydos', 'is named on labels from', 'source:tombuj', 'disputed', 'A pair of signs was read as Abydos.', { against: 'Later readers take it as Elephantine, which later spellings support.', refs: [['macarthur', 'p. 121, note 7'], ['stauder', 'p. 141']] }],
+    ['name:abydos', 'is named in', 'source:tombuj', 'disputed', 'A pair of signs was read as Abydos.', { against: 'Later readers take it as Elephantine, which later spellings support.', refs: [['macarthur', 'p. 121, note 7'], ['stauder', 'p. 141']] }],
     ['name:narmer', 'is identified by writing on', 'source:palette', 'attested', 'The name ties a scene of kingship to one king. Stauder describes this as the main use of writing on ceremonial objects.', { on: ['palette/name'], refs: [['stauder', 'p. 144']] }],
   ],
   comparisons: [

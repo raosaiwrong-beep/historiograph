@@ -94,13 +94,13 @@ export default {
       unresolved: ['How many excavated texts from Giza are still unpublished.', 'How the shares for single sites change if words are counted in place of texts.'],
       steps: ['Open the three tables of this project side by side.', 'Take a finding from another project and ask from which site its examples come.', 'Repeat one count without the texts from Giza.', 'Search the excavation diaries of Giza for texts missing here.'],
       decisive: ['A list of all inscribed objects registered in one concession, compared with the corpus.'],
-      inaccessible: ['The Giza archive of Harvard University was not reachable.'],
+      inaccessible: ['The excavation diaries of Giza were not consulted. The archive of Harvard University has a record for each object, and that of Rawer’s stela was read. Its server with older articles could not be reached.'],
     },
     {
       title: 'What happened to Rawer?', question: 'The king’s sceptre touched the foot of a priest, and the king said “Be unharmed!” Was the king’s touch dangerous?',
       background: 'The stela was published by Selim Hassan in 1932. It tells of a few seconds during a ceremony. Whole theories of Egyptian kingship can be hung on the king’s two words.',
       answers: [
-        ['The touch was dangerous', 'The king’s things carried a power that could harm, and his word averted it.', 'The older, religious reading'],
+        ['The touch was dangerous', 'The king’s things carried a power that could harm, and his word averted it.', 'The older, religious reading, as summaries of later studies report it'],
         ['It was a mishap', 'A ceremony was disturbed, and the king put a man at ease.', 'Allen (1992), known here only at second hand'],
         ['It was an honour', 'Whatever happened, Rawer recorded that the king spoke for him.', 'Considered here'],
       ],
@@ -114,8 +114,8 @@ export default {
       ],
       history: [
         [1932, '1932', 'Selim Hassan publishes the stela.', 'new-evidence', 'The text becomes known through the excavations of the Egyptian University.', { on: ['rawer'] }],
-        [1992, '1992', 'Allen restudies it under the title “Reꜥwer’s Accident”.', 'rereading', 'The title already shifts the matter from sacred power to mishap. The article was not read.', { on: ['rawer'] }],
-        [2004, '2004', 'Peust sets the two readings side by side in “Der Vorfall des Rawer”.', 'criticism', 'Known only from the summary of a search result. The article was not read.', { on: ['rawer'] }],
+        [1992, '1992', 'Allen restudies it under the title “Reꜥwer’s Accident”.', 'rereading', 'The title already shifts the matter from sacred power to mishap. The digital archive of Giza now files the text as an “inscription recording accident to Rawer with king’s stick at audience”.', { refs: [[null, 'Allen 1992, pp. 14–20; not read'], [null, 'Digital Giza, Harvard University, object 54466']], on: ['rawer'] }],
+        [2004, '2004', 'Peust sets the two readings side by side in “Der Vorfall des Rawer”.', 'criticism', 'Known only from the summary of a search result.', { refs: [[null, 'Peust 2004; not read']], on: ['rawer'] }],
       ],
       assessment: 'The words allow the first two readings, and nothing in the text demands the first. The third is not a rival but explains why the stela exists. A theory of dangerous kingship should not be built on this text alone.',
       unresolved: ['Whether the sceptre struck the foot or the foot met the sceptre.', 'What “blow” means here.', 'Whether other texts of the Old Kingdom speak of harm from the king’s regalia.'],
@@ -126,11 +126,11 @@ export default {
   ],
   connections: [
     ['name:hassanp', 'published', 'source:rawer', 'attested', 'The corpus cites his report of 1932 as the first edition.', { on: ['rawer'] }],
-    ['name:hassanp', 'carries a large part of', 'source:dataset', 'attested', 'His editions are cited for 1,640 texts, 1,297 of them from Giza.', { against: 'A citation is not a measure of influence.', on: ['dataset'] }],
+    ['name:hassanp', 'edited a large part of the Old Kingdom texts in', 'source:dataset', 'attested', 'His editions are cited for 1,640 texts, 1,297 of them from Giza.', { against: 'A citation is not a measure of influence.', on: ['dataset'] }],
     ['name:petriep', 'left out the names of', 'concept:invisible', 'supported', 'He describes how to choose, train and pay workers over a whole chapter. The names in it, Ibrahim and Aly, stand for any worker.', { against: 'In another book he praises Ali Gabri by name.', refs: [['methods', 'Chapter III, pp. 20–40'], ['tenyears', 'p. 13']] }],
     ['name:breastedp', 'set the aim later taken up by', 'concept:corpus', 'inferred', 'He asked for all texts in reliable copies.', { against: 'The corpus rests on the Berlin dictionary, and no direct line from Breasted’s preface was looked for.', claims: ['c04'] }],
     ['name:kamalp', 'is missing from', 'source:dataset', 'attested', 'No bibliography in the corpus gives his name.', { against: 'His catalogues may be cited by title only, and the count looks for the name.', on: ['dataset'], refs: [['egschools', 'abstract']] }],
-    ['source:rawer', 'proves that touching the king was dangerous, a view about', 'concept:evidence', 'disputed', 'The text has been used in this way.', { against: 'It names no danger.', on: ['rawer/incident'] }],
+    ['source:rawer', 'has been used to prove that touching the king was dangerous, a question of', 'concept:evidence', 'disputed', 'The older reading takes the king’s “Be unharmed!” as a protection against his own power.', { against: 'It names no danger.', on: ['rawer/incident'] }],
   ],
   comparisons: [
     {

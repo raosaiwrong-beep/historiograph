@@ -4,10 +4,10 @@ Written by `scripts/build-projects.mjs`. Do not edit by hand.
 
 | Project | Claims | Publications | of them read in abstract only | Relations | of them documented | Primary sources | Names |
 |---|---|---|---|---|---|---|---|
-| Which year was it? Competing chronologies of ancient Egypt | 18 | 22 | 11 | 21 | 1 | 11 | 10 |
-| The workmen of Deir el-Medina | 16 | 16 | 9 | 18 | 1 | 11 | 14 |
-| Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 20 | 22 | 12 | 17 | 1 | 13 | 13 |
-| What did the Greeks learn in Egypt? | 22 | 20 | 5 | 20 | 4 | 13 | 7 |
+| Which year was it? Competing chronologies of ancient Egypt | 18 | 23 | 11 | 21 | 1 | 11 | 10 |
+| The workmen of Deir el-Medina | 16 | 17 | 9 | 18 | 1 | 11 | 14 |
+| Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 20 | 24 | 12 | 17 | 1 | 15 | 13 |
+| What did the Greeks learn in Egypt? | 22 | 22 | 5 | 20 | 4 | 14 | 7 |
 | Who made Egyptology? Rival schools, methods and aims | 16 | 19 | 7 | 15 | 1 | 6 | 13 |
 | Maat: truth, justice and the balance | 18 | 13 | 3 | 17 | 2 | 8 | 5 |
 | Was Egyptian mathematics only practical? | 25 | 15 | 4 | 19 | 4 | 7 | 7 |
@@ -35,6 +35,7 @@ Quotations were matched word for word against the transcription or scan. "Year" 
 | 1898 | Petrie | *Syria and Egypt from the Tell el Amarna Letters* | [Internet Archive](https://archive.org/details/syriaandegyptfr00petrgoog) | 1 |
 | 1903 | Sayce | *The Religions of Ancient Egypt and Babylonia* | [Project Gutenberg](https://www.gutenberg.org/ebooks/35856) | 6 |
 | 1904 | Petrie | *Methods & Aims in Archaeology* | [Internet Archive](https://archive.org/details/methodsaimsinarc00petruoft) | 2 |
+| 1904 | Budge | *The Decrees of Memphis and Canopus III: The Decree of Canopus* | [Internet Archive](https://archive.org/details/decreesofmemphis03budg) | 0 |
 | 1904 | Budge | *The Gods of the Egyptians, or Studies in Egyptian Mythology* | [Internet Archive](https://archive.org/details/godsofegyptianso00budg) | 2 |
 | 1905 | Erman | *A Handbook of Egyptian Religion* (1907) | [Internet Archive](https://archive.org/details/handbookofegypti00erma) | 2 |
 | 1905 | Breasted | *A History of Egypt from the Earliest Times to the Persian Conquest* (1909) | [Internet Archive](https://archive.org/details/historyofegyptfr00brea) | 8 |
@@ -138,9 +139,11 @@ These were consulted in December 2026 to check particular points. They are cited
 | 5th–4th century BCE | Hippocratic Corpus | [Œuvres complètes d’Hippocrate VIII](https://archive.org/details/oeuvrescompltes00hippgoog) | Des maladies des femmes, pp. 178–179, and Des femmes stériles § 214, pp. 416–417 |
 | early 4th century BCE | Isocrates | [Busiris (Oration 11)](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0144:speech=11:section=28) | section 28, in the Perseus Digital Library |
 | 1898 | Griffith | [The Petrie Papyri: Hieratic Papyri from Kahun and Gurob](https://archive.org/details/the-petrie-papyri.-hieratic-papyri-from-kahun-and-gurob-principally-of-the-middle-kingdom-text) | the medical papyrus, pp. 5–11, and the notes on pp. 57–58 and 97 |
+| 1904 | Budge | [The Decrees of Memphis and Canopus I: The Rosetta Stone](https://archive.org/details/decreesofmemphis01budg) | pp. 167 and 183 |
 | 1906 | Breasted | Ancient Records of Egypt I: The First to the Seventeenth Dynasties | §§ 210–211, pp. 94–95 |
 | 1908 | Davies | [The Rock Tombs of El Amarna VI](https://archive.org/details/cu31924020525394) | the hymns, pp. 25–31 |
 | 1911 | Gardiner | Egyptian Hieratic Texts I: The Papyrus Anastasi I and the Papyrus Koller | pp. 16* and 31*–34* |
+| 1916 | Gardiner | [An Ancient List of the Fortresses of Nubia](https://archive.org/details/in.ernet.dli.2015.70975), The Journal of Egyptian Archaeology 3 | pp. 184–190 |
 | 1917 | Sayce | [The Discovery of the Tel El-Amarna Tablets](https://archive.org/details/jstor-528273), The American Journal of Semitic Languages and Literatures 33 | whole article |
 | 1923 | Gunn | [Notes on the Aten and His Names](https://doi.org/10.2307/3854036), The Journal of Egyptian Archaeology 9 | whole article |
 | 1923 | Hall | [Notice of E. A. Wallis Budge, Tutankhamen, Amenism, Atenism, and Egyptian Monotheism](https://archive.org/details/in.ernet.dli.2015.70982), The Journal of Egyptian Archaeology 9 | pp. 257–258 |
@@ -157,6 +160,7 @@ These were consulted in December 2026 to check particular points. They are cited
 | 1976 | Parker | [The Sothic Dating of the Twelfth and Eighteenth Dynasties](https://isac-assets.s3.amazonaws.com/isac-publications/saoc39.pdf), Studies in Honor of George R. Hughes | pp. 177–186 |
 | 1977 | Murnane | [Ancient Egyptian Coregencies](https://isac.uchicago.edu/research/publications/saoc/saoc-40-ancient-egyptian-coregencies) | pp. 1–13, 199–200 and 224–229 |
 | 1980 | Eyre | [Employment and Labour Relations in the Theban Necropolis in the Ramesside Period](https://doi.org/10.5287/ora-9gx7bvqxq) | pp. 21, 193–210, 229–231, 244–246 |
+| 1984 | Reeves | [Studies in the Archaeology of the Valley of the Kings, with Particular Reference to Tomb Robbery and the Caching of the Royal Mummies](https://etheses.durham.ac.uk/id/eprint/958/) | the abstract, the conclusions (pp. 297–302) and their notes 40–53 |
 | 1997 | Teeter | [The Presentation of Maat: Ritual and Legitimacy in Ancient Egypt](https://isac.uchicago.edu/research/publications/saoc/saoc-57-presentation-maat-ritual-and-legitimacy-ancient-egypt) | pp. 1–10 |
 | 2002 | Sass | Wenamun and His Levant: 1075 BC or 925 BC?, Ägypten und Levante 12 | whole article |
 | 2010 | Woods | [Introduction. Visible Language: The Earliest Writing Systems](https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and), Visible Language: Inventions of Writing in the Ancient Middle East and Beyond | p. 20 |
@@ -165,10 +169,12 @@ These were consulted in December 2026 to check particular points. They are cited
 | 2013 | Dee, Wengrow, Shortland, Stevenson, Brock, Girdland Flink, Bronk Ramsey | [An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling](https://doi.org/10.1098/rspa.2013.0395), Proceedings of the Royal Society A 469 | whole article |
 | 2015 | Reid | [Egyptian Egyptology and Pharaonism in the Wake of Tutankhamun, 1922–1930](https://doi.org/10.2307/j.ctv2ks70j9.13), Contesting Antiquity in Egypt | abstract only, in OpenAlex |
 | 2017 | Yehia | [Educational Institutions of Egyptology in Egypt the 1865 – 1928](https://doi.org/10.21608/thalexu.2017.48783), Scientific Journal of the Faculty of Tourism and Hotels, Alexandria University 14 | abstract only, in OpenAlex |
+| 2018 | Haney | [Visualizing Coregency: An Exploration of the Link between Royal Image and Co-Rule during the Reign of Senwosret III and Amenemhet III](https://repository.upenn.edu/handle/20.500.14332/29855) | pp. 58–62, 66, 70–83, 107–109, 132–134 and 544 |
 | 2019 | Lull | A Chronological Perspective on the Transition from Amenhotep III to Amenhotep IV / Akhenaten, Aula Orientalis 37 | whole article |
 | 2020 | Mohamed, Yehia, Abd El-Maksoud | [Egyptology Schools in Egypt during the Nineteenth Century](https://doi.org/10.21608/mjthr.2020.139587), Minia Journal of Tourism and Hospitality Research 9 | abstract only, in OpenAlex |
 | 2023 | Hollings, Parkinson | [Contrasting aims and approaches in the study of ancient Egyptian mathematics in the 1920s](https://doi.org/10.24033/rhm.240), Revue d’histoire des mathématiques | the authors’ copy; the sections on the papyri and on Struve |
 | 2024 | Neale | [“The Kings who were after the Children of Sehotepibre”: The Early Thirteenth Dynasty and Amenemhat III](https://ora.ox.ac.uk/objects/uuid:0ff2c1dd-59c5-4bb3-80d8-ad6c8496ad66) | pp. 39 and 57–62 |
+| 2025 | Eller | [Borders and Frontiers of Ptolemaic and Roman Egypt. The Case of Lower Nubia](https://doi.org/10.12775/EtudTrav.38.003), Études et Travaux 38 | pp. 61–66 and 73–78 |
 | 2025 | Hollings, Parkinson | [Triangulating Ancient Egyptian Mathematics](https://doi.org/10.1090/noti3139), Notices of the American Mathematical Society 72 | the authors’ copy, whole article; pages are those of the copy |
 
 ## Egyptian texts
@@ -181,7 +187,7 @@ Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English
 | Calendar on the verso of Papyrus Ebers | [oraec439](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec439.json) | Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439) |
 | Stela of Wepwawet-aa | [oraec349](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec349.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec349) |
 | Biography of Amenemhat, called Ameny, at Beni Hasan | [oraec695](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec695.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec695) |
-| Boundary stela of Sesostris III at Semna, year 16 | [oraec1091](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1091.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091) |
+| Boundary stela of Senwosret III at Semna, year 16 | [oraec1091](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1091.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091) |
 | Letter of the scribe Neferhotep to the vizier To | [oraec852](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec852.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec852) |
 | Letter of the vizier Khay to the foreman Nebnefer | [oraec2815](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2815.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2815) |
 | Letter of Butehamon and the crew to General Piankh | [oraec424](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec424.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec424) |
@@ -194,6 +200,8 @@ Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English
 | Stela of Sepedher from Buhen | [oraec2534](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2534.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2534) |
 | Stela of Haankhef from Edfu | [oraec1482](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1482.json) | Alexander Schütze, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1482) |
 | Letter of Pepi II to Harkhuf | [oraec345](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec345.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec345) |
+| Smaller boundary stela of Senwosret III from Semna | [oraec1101](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1101.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1101) |
+| Semna Dispatches | [oraec1280](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1280.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1280) |
 | Speech of Amun to Sety I at Karnak | [oraec394](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec394.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec394) |
 | Kahun gynaecological papyrus | [oraec55](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec55.json) | Ines Köhler, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec55) |
 | Papyrus Carlsberg VIII, birth prognoses | [oraec605](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec605.json) | Anne Herzberg, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec605) |

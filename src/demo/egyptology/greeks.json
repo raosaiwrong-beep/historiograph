@@ -302,6 +302,49 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "gkpcanopus",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Decrees of Memphis and Canopus III: The Decree of Canopus",
+    "year": 1904,
+    "publisher": "Kegan Paul, Trench, Trübner & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/decreesofmemphis03budg",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkprosettadecree",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Decrees of Memphis and Canopus I: The Rosetta Stone",
+    "year": 1904,
+    "publisher": "Kegan Paul, Trench, Trübner & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/decreesofmemphis01budg",
+    "notes": "Consulted for the source review of December 2026: pp. 167 and 183. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "gkpburnet",
     "projectId": "pgkdemo",
     "authors": [
@@ -3032,6 +3075,67 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "gkocanopusdecree",
+    "projectId": "pgkdemo",
+    "title": "Decree of Canopus",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Egyptian and Greek",
+    "script": "Hieroglyphic, Demotic and Greek",
+    "genre": "Decree of the priests",
+    "dynasty": "Ptolemaic",
+    "reign": "Ptolemy III, year 9",
+    "dateLabel": "238 BCE",
+    "dateNotBefore": -238,
+    "dateNotAfter": -238,
+    "description": "The assembled priests of Egypt honour Ptolemy III and Berenice and order that the text be set up in three scripts.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgcanopusdecreescripts",
+      "label": "Line 37",
+      "versions": [
+       {
+        "id": "gkvcanopusdecreescripts0",
+        "kind": "translation",
+        "language": "English",
+        "text": "of stone or bronze in the writing of the House of Life, and in the writing of the books, and in the writing of the Greeks",
+        "credit": "E. A. Wallis Budge, 1904",
+        "publicationId": "gkpcanopus",
+        "locator": "p. 35",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmcanopusdecreescripts0",
+        "text": "The three scripts are hieroglyphs, Demotic and Greek. For “Greeks” the text has the old expression Ḥꜣ.w-nb.wt, in Budge’s transcription “Ha nebu”.",
+        "kind": "textual",
+        "publicationId": "gkpcanopus",
+        "locator": "pp. 35, 83",
+        "origin": "demo"
+       },
+       {
+        "id": "gkmcanopusdecreescripts1",
+        "text": "The House of Life and the Greeks stand in one sentence, and the sentence is about writing. The priests who wrote it worked with Greek beside them. It says nothing of teaching.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Translation by Budge (1904). The stone is not in the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "gkocarlsberg8",
     "projectId": "pgkdemo",
     "title": "Papyrus Carlsberg VIII, birth prognoses",
@@ -3848,7 +3952,11 @@
       "view": "Iversen publishes Papyrus Carlsberg VIII and argues for an Egyptian origin of popular birth prognoses.",
       "cause": "new-evidence",
       "why": "The new papyrus preserves the word “mouth”. His argument is known here only from its title.",
-      "refs": [],
+      "refs": [
+       {
+        "locator": "Iversen, Papyrus Carlsberg No. VIII (1939); not read"
+       }
+      ],
       "sourceRefs": [
        {
         "sourceId": "gkocarlsberg8",
@@ -3937,9 +4045,14 @@
     "evidence": [
      {
       "id": "gkb2e0",
-      "text": "The corpus has no text from Naukratis, where Greeks lived in Egypt, and no word for “Greek”.",
+      "text": "The corpus has no text from Naukratis, where Greeks lived in Egypt, and never names Greeks. The expression ḥꜣ.w-nb.wt, used of them in Ptolemaic decrees, ends in the corpus with the Ramesside period.",
       "kind": "textual",
-      "refs": [],
+      "refs": [
+       {
+        "publicationId": "gkprosettadecree",
+        "locator": "pp. 167, 183"
+       }
+      ],
       "sourceRefs": [],
       "claimIds": [],
       "findingIds": [
@@ -3954,6 +4067,25 @@
      },
      {
       "id": "gkb2e1",
+      "text": "In 238 BCE the priests order a text to be cut “in the writing of the House of Life … and in the writing of the Greeks”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkocanopusdecree",
+        "passageId": "gkgcanopusdecreescripts"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "gkb2h1": "favours"
+      },
+      "why": "By then Egyptian priests worked with Greek. The contact is proved for the third century, long after Pythagoras and Plato, by a decree that is not in the corpus.",
+      "origin": "demo"
+     },
+     {
+      "id": "gkb2e2",
       "text": "Only 308 of its 13,026 texts are later than about 664 BCE, most of them ritual books, copies of the Book of the Dead and temple texts.",
       "kind": "textual",
       "refs": [],
@@ -3970,8 +4102,8 @@
       "origin": "demo"
      },
      {
-      "id": "gkb2e2",
-      "text": "The House of Life is named in texts of all periods from the Middle Kingdom on, never with a foreign pupil.",
+      "id": "gkb2e3",
+      "text": "The House of Life is named in texts from the Middle Kingdom to the Roman period, never with a foreign pupil.",
       "kind": "textual",
       "refs": [],
       "sourceRefs": [],
@@ -3987,7 +4119,7 @@
       "origin": "demo"
      },
      {
-      "id": "gkb2e3",
+      "id": "gkb2e4",
       "text": "The oldest statement that Pythagoras studied in Egypt is in Isocrates, in the fourth century, in a speech that Burnet does not take as history.",
       "kind": "textual",
       "refs": [
@@ -4009,7 +4141,7 @@
       "origin": "demo"
      },
      {
-      "id": "gkb2e4",
+      "id": "gkb2e5",
       "text": "Strabo was shown the house where Plato was said to have lived in Heliopolis, almost four centuries later.",
       "kind": "textual",
       "refs": [],
@@ -4205,9 +4337,29 @@
        6,
        0
       ]
+     },
+     {
+      "id": "gkfhouseoflifeq1",
+      "label": "Ḥꜣ.w-nb.wt, islands or coasts of the north",
+      "all": [
+       [
+        "100460",
+        "854979"
+       ]
+      ],
+      "counts": [
+       1,
+       0,
+       2,
+       0,
+       11,
+       0,
+       0,
+       0
+      ]
      }
     ],
-    "reading": "The House of Life appears in 14 texts. 6 of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no lemma of the corpus means “Greek”.",
+    "reading": "The House of Life appears in 14 texts. 6 of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no text of the corpus names Greeks. The old expression ḥꜣ.w-nb.wt, with which Ptolemaic decrees name the Greeks, occurs in 14 texts, from the Pyramid Texts to the Ramesside period. There it stands for far-off islands or coasts and the people there. Outside the corpus, the decree of Canopus sets the House of Life and the Greeks side by side, as names of two scripts.",
     "limits": "The silence weighs little. The corpus has only 6 such texts for the time in question, it has no Demotic documents, and it has nothing from Naukratis.",
     "known": "The institution has a literature of its own, beginning with Gardiner’s article of 1938, which was not read for this project.",
     "examples": [
@@ -4224,8 +4376,18 @@
       "note": "The Bentresh stela, of the Ptolemaic period: the king asks for the staff of the House of Life."
      }
     ],
-    "refs": [],
-    "sourceRefs": [],
+    "refs": [
+     {
+      "publicationId": "gkprosettadecree",
+      "locator": "p. 167"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkocanopusdecree",
+      "passageId": "gkgcanopusdecreescripts"
+     }
+    ],
     "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",

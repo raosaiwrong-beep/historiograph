@@ -86,7 +86,7 @@ export default {
     },
     sums: {
       title: 'Do the totals come out right?', question: 'When a letter or account gives both the entries and the total, do they agree?', table: 'sums',
-      reading: 'Of the six sums that could be checked, four agree and one agrees once a missing figure is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.',
+      reading: 'Of the six sums that could be checked, three agree as they stand. Two agree once a missing figure or price is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.',
       limits: 'Six sums are a trial and not a sample. They were chosen because all entries are preserved. Damaged accounts, which are the majority, cannot be tested, and an error in the modern transcription would look like an error of the scribe.',
       known: 'Editors check such totals as a matter of course. No survey across the corpus was found among the works read.',
       examples: [['150', 'The ration list of Heqanakht, ten too high.'], ['1316', 'Sale of an ox in the reign of Ramesses V or XI: the total holds if the grain is worth ten deben.'], ['216', 'A contract of year 3 of Akhenaten, with halves written as a word.']],
@@ -123,7 +123,7 @@ export default {
         [1898, '1898', 'The sizes of oipe and sack are worked out from the papyri of Kahun and Gurob.', 'new-evidence', 'Without the ratio of 40 hin the letter can be read but not recomputed.', { refs: [['kahunpap', 'p. 97']] }],
         [1967, '1967', 'Wente translates the men’s words as three full sacks which they had measured for themselves, “leaving” 72½.', 'rereading', 'He starts from the sum: the number 2½ must be used three times.', { refs: [['wente', 'pp. 71–72']] }],
       ],
-      assessment: 'The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction of between a thirteenth and an eleventh, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.',
+      assessment: 'The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction, about a thirteenth the first time and an eleventh the second,, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.',
       unresolved: ['Was a deduction for the carriers customary? The letter does not say.', 'Which grain is meant in the second delivery is not stated beyond “grain” (jt).', 'The oipe of 40 hin is the usual value. That the granary of Amun kept to it is assumed.'],
       steps: ['Recompute both deliveries with 40 and 41 hin to the oipe.', 'Search the corpus for other letters with khar and look for amounts announced and received.', 'Read Papyrus Turin 1895 + 2006, the grain account of the same years, for deductions by boatmen.', 'Compare the rates with those of the Ramesside grain accounts.'],
       decisive: ['An account of the same years that names a share for the crew of a grain boat.', 'A measuring vessel of the period with a known content.'],
@@ -149,7 +149,7 @@ export default {
       ],
       history: [
         [1911, '1911', 'Gardiner, with Borchardt’s help, treats the three tasks as real problems of building.', 'new-evidence', 'Excavated ramps at Giza and Abusir could now be compared with the words.', { refs: [['hieratictexts', 'pp. 31*–34*']] }],
-        [1983, '1983–1992', 'Fischer-Elfert publishes all copies under the title “The Satirical Polemic of Papyrus Anastasi I”.', 'framing', 'The question moves from engineering to literature: what was such a text for? Only the titles are known here, from the bibliography of the corpus.', { on: ['anastasi'] }],
+        [1983, '1983–1992', 'Fischer-Elfert publishes all copies under the title “The Satirical Polemic of Papyrus Anastasi I”.', 'framing', 'The question moves from engineering to literature: what was such a text for? Only the titles are known here, from the bibliography of the corpus.', { refs: [[null, 'Fischer-Elfert 1983, 1986 and 1992; not read']], on: ['anastasi'] }],
       ],
       assessment: 'The setting is realistic and some figures were lost or spoiled in copying, as the list of troops shows. The 7 cubits cannot be put down to one careless copy. Whether the author ever computed the answer is open. Gardiner’s remark that the task would sorely tax a modern builder remains the fairest summary.',
       unresolved: ['The meaning of several building terms, above all “ns.t”: end wall or floor.', 'Whether the compartments lay along or across the ramp.'],

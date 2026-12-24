@@ -207,7 +207,7 @@ const EXCHANGE = 'Egypt and its neighbours: Nubia, Mesopotamia and the Mediterra
 test('a case weighs evidence against rival answers and keeps the reader’s own judgement', async ({ page, url }) => {
   await openEgyptology(page, url, EXCHANGE);
   await visit(page, 'cases');
-  equal(await page.locator('.index li').count(), 2, 'cases');
+  equal(await page.locator('.index li').count(), 3, 'cases');
   await page.locator('.index a').first().click();
   await page.getByRole('heading', { name: 'Rival answers' }).waitFor();
   const totals = () => page.locator('.weigh tfoot td').allTextContents();
@@ -223,6 +223,16 @@ test('a case weighs evidence against rival answers and keeps the reader’s own 
   await page.getByText('You have judged 1 cell.').waitFor();
   equal(await page.getByLabel('Your conclusion').inputValue(), 'Open for me.');
   equal(await totals(), recorded, 'the recorded judgement is not changed by the reader’s');
+});
+
+test('on a phone every answer is visible below its piece of evidence', { phone: true }, async ({ page, url }) => {
+  await openEgyptology(page, url, EXCHANGE);
+  await visit(page, 'cases-exb1');
+  await page.getByRole('heading', { name: 'Rival answers' }).waitFor();
+  const table = page.getByRole('table'); equal(await table.count(), 1, 'still a table for screen readers');
+  equal(await table.getByRole('columnheader').count(), 4, 'headings');
+  const outside = await page.locator('.weigh td').evaluateAll((all) => all.filter((x) => { const r = x.getBoundingClientRect(); return r.left < 0 || r.right > innerWidth; }).length);
+  equal(outside, 0, 'cells outside the screen');
 });
 
 test('the corpus is searched by word, and a result is kept as a finding with its limits', async ({ page, url }) => {
@@ -261,6 +271,8 @@ test('connections are sorted by how they are known and can be centred on one rec
 test('comparisons and graded research openings are shown, and the case table is exported', async ({ page, url }) => {
   await openEgyptology(page, url, EXCHANGE);
   await visit(page, 'comparisons');
+  equal(await page.locator('.index li').count(), 2, 'comparisons');
+  await page.locator('.index a').first().click();
   await page.getByRole('heading', { name: 'What it cannot show' }).waitFor();
   await visit(page, 'gaps');
   await page.getByRole('heading', { name: 'What is known already' }).first().waitFor();

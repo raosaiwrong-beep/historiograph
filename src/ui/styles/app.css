@@ -363,3 +363,11 @@ input[type='checkbox'], input[type='radio'] { width: 16px; height: 16px; margin:
 @media (prefers-reduced-motion: no-preference) { .g-node, .g-edge { transition: opacity .15s; } }
 @media print { .side, .topbar, .tabbar, .actions, .toasts, .filters, .zoom { display: none !important; } .shell { display: block; } .view, .view-wide { max-width: none; padding: 0; } .split-list { display: none; } .source-text { max-height: none; } }
 @media (forced-colors: active) { .btn-primary { border: 2px solid; } .mark-fill { fill: CanvasText; } .mark-ring { stroke: CanvasText; } }
+.matrix-wrap + .hint + .matrix-wrap { margin-top: 28px; }
+/* On a phone every piece of evidence is a block with the answers side by side below it. The roles in the markup keep it a table for screen readers. */
+@media (max-width: 859px) {
+  .matrix.weigh, .matrix.weigh tbody, .matrix.weigh tfoot { display: block; } .matrix.weigh thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .matrix.weigh tr { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .matrix.weigh tbody th, .matrix.weigh tfoot th { grid-column: 1 / -1; width: auto; min-width: 0; padding: 0 0 8px; border: 0; } .matrix.weigh tr td:not(:first-child) { min-width: 0; width: auto; padding: 0 8px 0 0; border: 0; }
+  .matrix.weigh td::before { content: attr(data-letter); display: block; font-weight: 600; } .matrix.weigh td select { width: 100%; min-width: 0; }
+}

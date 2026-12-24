@@ -33,18 +33,24 @@
     },
     {
      "id": "exh5",
-     "text": "Does “wretched Kush” express contempt, or is it a formula for any enemy?",
+     "text": "Did the border at Semna shut Nubians out?",
      "status": "partial",
-     "note": "The corpus allows a count. See the first case."
+     "note": "The stela forbids and permits in one sentence. The letters of the forts show how it was applied. See the first case."
     },
     {
      "id": "exh6",
-     "text": "On which side of the Red Sea was Punt?",
+     "text": "Does “wretched Kush” express contempt, or is it a formula for any enemy?",
      "status": "partial",
-     "note": "See the second case. The animal remains point to Africa."
+     "note": "The corpus allows a count. See the second case."
     },
     {
      "id": "exh7",
+     "text": "On which side of the Red Sea was Punt?",
+     "status": "partial",
+     "note": "See the third case. The animal remains point to Africa."
+    },
+    {
+     "id": "exh8",
      "text": "Did Egyptians serve the ruler of Kush?",
      "status": "partial",
      "note": "Sepedher of Buhen says so on his stela. How many did, is open."
@@ -203,6 +209,29 @@
     "place": "Manchester",
     "language": "English",
     "url": "https://www.gutenberg.org/ebooks/62164",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expgardinerforts",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "An Ancient List of the Fortresses of Nubia",
+    "year": 1916,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "3",
+    "pages": "184–192",
+    "language": "English",
+    "url": "https://archive.org/details/in.ernet.dli.2015.70975",
+    "notes": "Consulted for the source review of December 2026: pp. 184–190. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -644,6 +673,30 @@
     "tags": [],
     "recordSource": "crossref",
     "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expeller",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Eller",
+      "given": "Audrey"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Borders and Frontiers of Ptolemaic and Roman Egypt. The Case of Lower Nubia",
+    "year": 2025,
+    "containerTitle": "Études et Travaux",
+    "volume": "38",
+    "pages": "61–84",
+    "doi": "10.12775/EtudTrav.38.003",
+    "language": "English",
+    "url": "https://doi.org/10.12775/EtudTrav.38.003",
+    "notes": "Consulted for the source review of December 2026: pp. 61–66 and 73–78. Cited for particular points, not quoted.",
+    "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2130,7 +2183,7 @@
       "term": "ẖs.t",
       "language": "Egyptian",
       "tradition": "Royal stela",
-      "periodLabel": "Sesostris III",
+      "periodLabel": "Senwosret III",
       "periodStart": -1870,
       "periodEnd": -1820,
       "meaning": "Cowardice: what a man shows when he gives way.",
@@ -2298,6 +2351,26 @@
     "projectId": "pexdemo",
     "key": "demo-ex-1",
     "kind": "custom",
+    "title": "Who kept the border for Egypt",
+    "reasoning": "One dispatch sends seventy Medjay after a track, another sends seven Medjay away. If the people named in the texts from the forts were collected with their titles and origins, one could ask who was let in, and as what.",
+    "limitations": "The dispatches are few and damaged. Seals and pottery from the forts, which have been excavated, are not in the corpus.",
+    "nextStep": "List every person in the eight dispatches, then add the graffiti of Semna and Kumma and the finds from the cemeteries of the forts.",
+    "claimIds": [],
+    "conceptIds": [
+     "exkegyptianisation"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "The Medjay and the forts have a large literature. A list that joins texts and cemeteries was not found in the works read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exu2",
+    "projectId": "pexdemo",
+    "key": "demo-ex-2",
+    "kind": "custom",
     "title": "Neighbours heard only through Egypt",
     "reasoning": "In this project the Nubians, the Hyksos king and the prince of Byblos all speak in Egyptian texts. Only Tushratta writes for himself, and he is read here in a summary.",
     "limitations": "This is a gap in the project. The Amarna letters have been fully edited and translated since.",
@@ -2318,13 +2391,13 @@
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exu2",
+    "id": "exu3",
     "projectId": "pexdemo",
-    "key": "demo-ex-2",
+    "key": "demo-ex-3",
     "kind": "custom",
     "title": "Lands that are never called wretched",
     "reasoning": "In the corpus the word falls on opponents in war and spares Punt, Byblos and Wawat. If this holds in a full count, the word can show whom Egypt counted as an enemy in a given reign.",
-    "limitations": "The royal texts of the Eighteenth Dynasty are mostly missing from the corpus. A recent article on the word was not accessible.",
+    "limitations": "The royal texts of the Eighteenth Dynasty are mostly missing from the corpus.",
     "nextStep": "Repeat the count in the full Thesaurus Linguae Aegyptiae, by reign and by genre.",
     "claimIds": [
      "exc13"
@@ -2340,13 +2413,13 @@
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exu3",
+    "id": "exu4",
     "projectId": "pexdemo",
-    "key": "demo-ex-3",
+    "key": "demo-ex-4",
     "kind": "custom",
     "title": "Egyptians in the service of the ruler of Kush",
     "reasoning": "Sepedher and Haankhef stand for people whose loyalty did not follow the border.",
-    "limitations": "The stelae of Buhen are published and have been studied. That literature was not read.",
+    "limitations": "The literature on the stelae of Buhen was not read.",
     "nextStep": "Collect the stelae of Buhen from this period, and note who is named as lord.",
     "claimIds": [
      "exc09",
@@ -2360,7 +2433,7 @@
     "status": "pursuing",
     "origin": "demo",
     "state": "partly-studied",
-    "known": "The stelae are cited in all modern accounts of Kush in this period.",
+    "known": "The stelae are published. How far they have been studied together was not established.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
@@ -2377,7 +2450,7 @@
     "id": "exz2",
     "projectId": "pexdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Senwosret III set up boundary stelae in year 16 at Semna and at Uronarti (Porter and Moss VII, 1952, pp. 143, 151).\n- The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.\n- The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).\n- Two baboons of the New Kingdom had lived in the region of the southern Red Sea [[claim:exc19]].\n- An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).\n\n#### Widely accepted interpretation\n\n- Punt lay on the African side of the Red Sea [[claim:exc18]]. Meeks (2003) and Tallet (2013) disagree, as Dominy and colleagues report.\n- Kush was a power in its own right before the Egyptian conquest [[claim:exc09]].\n- The abuse of foreigners in royal texts is a convention [[claim:exc13]].\n- Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).\n- Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).\n\n#### Disputed\n\n- The date and the painters of the Aegean-style frescoes at Tell el-Dab‘a [[claim:exc15]] [[claim:exc16]].\n- How Egyptian Nubia became under Egyptian rule [[claim:exc06]] [[claim:exc10]] [[claim:exc11]].\n- Whether Punt was the later Adulis [[claim:exc20]].\n- When Wenamun was composed (Sass 2002, pp. 247–248).\n- Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).\n\n#### Without sufficient support\n\n- That conquerors from Babylonia founded the Egyptian state [[claim:exc01]]. The authors themselves call the early connection “very problematical”.\n- That one culture carried embalming round the world [[claim:exc04]].\n- That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).\n- That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Senwosret III set up boundary stelae in year 16 at Semna and at Uronarti (Porter and Moss VII, 1952, pp. 143, 151).\n- The Hyksos king proposed an alliance to the ruler of Kush, according to the stela of Kamose.\n- The story of Wenamun is known from one papyrus, bought in Cairo in the winter of 1891–92 (Sass 2002, p. 247).\n- Two baboons of the New Kingdom had lived in the region of the southern Red Sea [[claim:exc19]].\n- In year 3 of Amenemhat III Nubians came to the fort of Semna to trade and left within a day, and seven Medjay who asked for service were sent back (pBM EA 10752, dispatches 1 and 5).\n- An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).\n\n#### Widely accepted interpretation\n\n- Punt lay on the African side of the Red Sea [[claim:exc18]]. Meeks (2003) and Tallet (2013) disagree, as Dominy and colleagues report.\n- Kush was a power in its own right before the Egyptian conquest [[claim:exc09]].\n- The abuse of foreigners in royal texts is a convention [[claim:exc13]].\n- Wenamun is a work of literature, perhaps made from a report (Sass 2002, pp. 247–248).\n- Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).\n\n#### Disputed\n\n- The date and the painters of the Aegean-style frescoes at Tell el-Dab‘a [[claim:exc15]] [[claim:exc16]].\n- How Egyptian Nubia became under Egyptian rule [[claim:exc06]] [[claim:exc10]] [[claim:exc11]].\n- Whether Punt was the later Adulis [[claim:exc20]].\n- When Wenamun was composed (Sass 2002, pp. 247–248).\n- Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).\n\n#### Without sufficient support\n\n- That conquerors from Babylonia founded the Egyptian state [[claim:exc01]]. The authors themselves call the early connection “very problematical”.\n- That one culture carried embalming round the world [[claim:exc04]].\n- That Tadukhipa was Nefertiti (Petrie 1898, p. 33). Nefertiti’s nurse was the wife of the Egyptian official Ay (ORAEC 1339).\n- That Senwosret III closed the border to all Nubians. His stela of year 8 exempts traders and envoys.\n- That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -3009,8 +3082,8 @@
     "genre": "Tomb biography",
     "findspot": "Beni Hasan",
     "dynasty": "12",
-    "reign": "Sesostris I",
-    "dateLabel": "Year 43 of Sesostris I",
+    "reign": "Senwosret I",
+    "dateLabel": "Year 43 of Senwosret I",
     "dateNotBefore": -1915,
     "dateNotAfter": -1911,
     "description": "A governor tells how he followed the king to Kush and later brought gold.",
@@ -3121,7 +3194,7 @@
       "commentary": [
        {
         "id": "exmsepedherruler0",
-        "text": "He writes in Egyptian, prays to Egyptian gods and to the deified Sesostris III, who had conquered this land, and names a Kushite as his lord.",
+        "text": "He writes in Egyptian, prays to Egyptian gods and to the deified Senwosret III, who had conquered this land, and names a Kushite as his lord.",
         "kind": "interpretation",
         "origin": "demo"
        }
@@ -3302,6 +3375,289 @@
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exosemna8",
+    "projectId": "pexdemo",
+    "title": "Smaller boundary stela of Senwosret III from Semna",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Berlin ÄM 14753",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Royal decree",
+    "findspot": "Semna",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "12",
+    "reign": "Senwosret III, year 8",
+    "dateLabel": "Year 8 of Senwosret III",
+    "dateNotBefore": -1870,
+    "dateNotAfter": -1820,
+    "description": "The king closes the river to Nubians going north, and lets in those who come to trade or on a mission.",
+    "ids": {
+     "oraec": "oraec1101",
+     "tla": "5T4B6X547VHFJE3CU2JBK2YQTE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgsemna8rule",
+      "label": "The whole text",
+      "versions": [
+       {
+        "id": "exvsemna8ruleli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "tꜣš rs(,j) jri̯.y m rnp,t-zp 8 ḫr ḥm n(,j) nswt-bj,tj Ḫꜥi̯-⸢kꜣ,w⸣-Rꜥ ḏi̯ ꜥnḫ ḏ,t r-nḥḥ r tm rḏi̯ sni̯ sw nḥs(,j) nb m-ḫd m ḥrti̯ m kꜣj mnmn,t nb.t n(,j).t nḥs(,j).pl wpw-ḥr nḥs(,j) jwi̯.t(j)=f(j) r jri̯.t swn,t m Jqn m wpw,t rʾ-pw jri̯.{t}tw ⟨(j)ḫ,t⟩ nb.t nfr(.t) ḥnꜥ=sn nn swt rḏi̯.t swꜣi̯ kꜣj n(,j) nḥs(,j).pl m-ḫd ḥr Ḥḥ r-nḥḥ",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1101)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemna8rulela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Südliche Grenze, eingerichtet im Regierungsjahr 8 unter der Majestät des Königs von Ober- und Unterägypten 𓍹Cha⸢kau⸣re𓍺, beschenkt mit Leben ewiglich und immerdar, um zu verhindern, dass irgendein Nubier sie in nördlicher Richtung überquert, sei es zu Lande (lit. im Reisen zu Lande), sei es in einem kꜣj-Schiff, (sei es) irgendwelches Vieh der Nubier, außer dem Nubier, der kommen wird, um Handel zu treiben in Jqen oder (der kommt) in Mission, indem man jede gute ⟨Sache⟩ tut zusammen mit ihnen (d.h. sie gut behandelt), ohne freilich zuzulassen, dass ein kꜣj-Schiff der Nubier nordwärts Heh (=Semna) passiert, ewiglich.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1101)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemna8ruleen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Southern border, made in year 8 under the majesty of the King of Upper and Lower Egypt Khakaure, given life for ever and ever, to prevent any Nubian from passing it on the way north, by land or in a boat, and any herd of the Nubians, except a Nubian who will come to trade at Iqen or on a mission. Every good thing shall be done with them, yet without letting a boat of the Nubians pass Heh on the way north, for ever.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmsemna8rule0",
+        "text": "One sentence forbids and permits. Boats of the Nubians are shut out without exception; traders and envoys are not.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "exmsemna8rule1",
+        "text": "Gardiner translated the text in 1916 because it names Iken, one of the forts of his list. He placed it at Mirgissa or on the island of Dabnarti; the corpus has Mirgissa.",
+        "kind": "textual",
+        "publicationId": "expgardinerforts",
+        "locator": "pp. 189–190",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "exxsemna8rule0",
+        "kind": "interpretation",
+        "at": "r tm rḏi̯ sni̯ sw nḥs(,j) nb",
+        "question": "Whom does the rule shut out?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "exxsemna8rule0o0",
+          "text": "People: no Nubian may settle or travel north of the line",
+          "proposedBy": "The plain sense of the first clause",
+          "argument": "“Any Nubian” is general."
+         },
+         {
+          "id": "exxsemna8rule0o1",
+          "text": "Boats and herds: goods must be unloaded and traded at the Egyptian post",
+          "proposedBy": "Considered here",
+          "argument": "The exception covers everyone who comes with goods or a message, and the ban on boats is repeated at the end."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exodispatches",
+    "projectId": "pexdemo",
+    "title": "Semna Dispatches",
+    "aliases": [
+     "pBM EA 10752",
+     "pRamesseum C"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10752",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Copies of official letters",
+    "findspot": "Thebes, tomb under the Ramesseum",
+    "holding": "British Museum, London",
+    "dynasty": "12",
+    "reign": "Amenemhat III, year 3",
+    "dateLabel": "Year 3 of Amenemhat III",
+    "dateNotBefore": -1850,
+    "dateNotAfter": -1800,
+    "description": "Copies of reports that the forts at the Second Cataract sent to each other and to a superior: who came, what they brought, whose tracks were found.",
+    "ids": {
+     "oraec": "oraec1280",
+     "tla": "4LXFA6MLBRDOFD67QO5WRA2DFA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgdispatchestraders",
+      "label": "Dispatch 1",
+      "versions": [
+       {
+        "id": "exvdispatchestradersli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "⸢nḥs,j⸣ [...] [spr] [m] [rnp,t-zp] [3] [ꜣbd] 4 pr,t sw 7 [ḥr] tr n(,j) m[šr,w] r jri̯.t swn,t [j]w swn jni̯[.t] [=sn] [...] swn,t jr(,j) jw ḫnti̯ r bw jy.n=sn jm rḏi̯ n=s[n] tʾ.pl ḥ(n)q,t.pl mj [...] [m] rnp,t-zp 3 ꜣbd 4 pr,t sw 8 ḥr tr n(,j) dwꜣ(,w) […] [j]w ky nḥs(,j) 6 spr r mn,w Sḫm-Ḫꜥi̯-kꜣ(,w)-Rʾw-mꜣꜥ-ḫrw r jri̯.t swn,t mj [...] pn [m] ꜣbd 4 pr,t sw 8 jw swn jni̯.t.n=sn jw ḫn.t r bw jy.n=sn jm m hrw pn",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1280)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchestradersla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Nubier ... [kam(en) an im Jahr 3, Monat] der Peret-Zeit, am Tag 7 zur Zeit des Nachmittags, um Handel zu treiben. Das was [sie] gebracht hatten war, was man handelt ... zum Handel gehörig. Es wurde südwärts gesegelt zum Ort, woher sie gekommen waren, nachdem ihnen Brote und Bier(rationen) gegeben worden waren, wie ... im Jahr 3, Monat 4 der Peret-zeit, Tag 8 zur Zeit des Morgens. […] Sechs andere Nubier erreichten die Festung 'Stark ist Chau-kau-Re', um Handel zu treiben wie diesen ... [im] Monat 4 der Peret-zeit, Tag 8. Das, was sie gebracht hatten, war was man handelt. Es wurde südwärts gesegelt zum Ort, woher sie gekommen waren an diesem Tag.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1280)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchestradersen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Nubians … arrived in year 3, month 4 of peret, day 7, in the evening, to trade. What they had brought was traded … They sailed south to the place from which they had come, after bread and beer had been given to them like … in year 3, month 4 of peret, day 8, in the morning. […] Six other Nubians reached the fort “Khakaure, justified, is powerful” to trade like these … in month 4 of peret, day 8. What they had brought was traded. They sailed south to the place from which they had come on the same day.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmdispatchestraders0",
+        "text": "The first lines are damaged, and the corpus restores the year and the month from the later ones.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "exmdispatchestraders1",
+        "text": "The fort named here is Semna itself, on the west bank. A graffito on the spot proves it.",
+        "kind": "textual",
+        "publicationId": "expgardinerforts",
+        "locator": "p. 188",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "exgdispatchesmedjay",
+      "label": "Dispatch 5, from Elephantine",
+      "versions": [
+       {
+        "id": "exvdispatchesmedjayli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "swḏꜣ jb=k snb.t(j) ꜥnḫ.t(j) r-n,tt m[ḏꜣ],y 2 mḏꜣ,yt 3 [ḥr(,j)-]ꜥ 2 hꜣ.w ḥr ḫꜣs,t m rnp,t-zp 3 ꜣbd 3 pr,t [sw] ⸢27⸣ ḏd.n=sn jy.n=n r bꜣk n pr pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ⸢w⸣šd ḥr z[ḫr] ḫꜣs,t ꜥḥꜥ,n ḏd.n=sn n sḏm=n (j)ḫ,t.pl nb.t jw tꜣ ḫꜣs,t ḥr ⸢mw,t⸣ m-ꜥ ḥqr ḫru̯-fj s[t] ⸢ꜥḥ⸣ꜥ,n rḏi̯.n bꜣk-jm hd=t(w) r ḫꜣs,t=sn m hrw pn",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2243)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchesmedjayla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Informiert sei dein Herz, indem du gesund und wohlauf bist, darüber, dass 2 Medja-Männer, 3 Medja-Frauen und 2 Kinder aus der Wüste herabgestiegen sind im Regierungsjahr 3, Monat 3 der Peret-Zeit, Tag 27 und sie sagten: Wir sind gekommen um dem Haus des Palastes, l.h.g., zu dienen. Befragt nach der Angelegenheit der Wüste sagten sie auch gleich: Wir hören keinerlei Sachen, aber die Wüste stirbt infolge des Hungers, so sagen sie. Da veranlasste der Diener, dass man (sie) (zurück)weisen soll in ihre Wüsten(gebiete) (noch gleich) an diesem Tag.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2243)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchesmedjayen",
+        "kind": "translation",
+        "language": "English",
+        "text": "May your heart be informed, being well and alive, that two Medjay men, three Medjay women and two children came down from the desert in year 3, month 3 of peret, day 27. They said: “We have come to serve the Great House, may it live, prosper and be healthy.” Asked about the state of the desert they said: “We have heard nothing, but the desert is dying of hunger.” So they said. Then this servant had them sent back to their desert on the same day.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmdispatchesmedjay0",
+        "text": "The word for the children means “who is on the arm”. Its beginning is restored.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "exmdispatchesmedjay1",
+        "text": "The post asks for news before it sends them away. The interview was worth more to it than the people.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "exgdispatchespatrol",
+      "label": "Dispatch 3, from Iqen",
+      "versions": [
+       {
+        "id": "exvdispatchespatrolli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "sw⸢ḏ⸣ꜣ-jb pw n zẖꜣ(,w)=k ꜥnḫ-wḏꜣ-s(nb) r-n,tt pꜣ ꜥḥꜣ,wtj 2 mḏꜣ,y 70 š⸢mi̯⸣ m-sꜣ pꜣ ꜥ m ꜣbd 4 pr,t sw 4 jwi̯ r smj.t n=j m hrw pn ḥr tr n(,j) mšr,w jni̯.n=sn mḏꜣ,y 3 ḥr(,j)-ꜥ ḥr,(j)t-ꜥ 4 r-ḏd gmi̯.n=n st ḥr rs(,j) pꜣ ꜥḏ ḥr-ẖr.w tꜣ ḫt,t n(,j).t šm,w mj,tt z,t 3 ḫru̯-fj st ꜥḥꜥ,n wšd.n=j nꜣ-n mḏꜣ,y.wpl r-ḏd jy.n=ṯn tnj ꜥḥꜥ,n ḏd.n=sn jy.n=n ḥr ẖnm,t Jbhy,t",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1243)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchespatrolla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Eine Mitteilung ist dies an deinen Schreiber, l.h.g., darüber, dass die 2 Kämpfer und 70 Medja-Leute, die der Spur entlang folgten im Monat 4 der Peret-Zeit, zu mir zurückgekommen sind, um zu berichten an diesem Tag zur Zeit des Nachmittags, dass sie 3 Medja-Leute gebracht haben und 4 männliche und weibliche Kinder mit den Worten: Wir fanden sie in (Richtung) Süden des Wüstenrandes unter der Inschrift der Schemu-Zeit (?), und ebenso 3 Frauen - so sagten sie. Da befragte ich diese Medja-Leuten mit den Worten: Woher seid ihr gekommen? Und sie sagten: Wir sind vom Brunnen von Ibehat gekommen.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1243)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvdispatchespatrolen",
+        "kind": "translation",
+        "language": "English",
+        "text": "This is a message to your scribe, may he live, prosper and be healthy: the two fighters and seventy Medjay who had gone after that track in month 4 of peret, day 4, came to report to me today in the evening, and brought three Medjay men and four boys and girls, saying: “We found them south of the desert edge, below the inscription of the summer, and also three women.” So they said. Then I asked these Medjay: “Where have you come from?” They said: “We have come from the well of Ibhat.”",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmdispatchespatrol0",
+        "text": "Medjay track Medjay. The desert patrol of the fort is made up of the same people whom it looks for.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann), after Smither (1945) and Wente (1990), which were not read.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -3759,12 +4115,326 @@
    {
     "id": "exb1",
     "projectId": "pexdemo",
+    "title": "How closed was the border at Semna?",
+    "question": "A stela of year 8 forbids Nubians to pass. Letters from the forts, of year 3 of his successor, report who came. Do rule and practice agree?",
+    "background": "The stela is one of the best-known texts on Egypt and its neighbours and is often quoted for its first clause. The dispatches are office copies. Together they allow a comparison that is rare in Egypt: a royal rule beside the daily reports of those who had to keep it.",
+    "hypotheses": [
+     {
+      "id": "exb1h0",
+      "label": "A closed line",
+      "summary": "The king shut the valley, and the garrison sent people back.",
+      "heldBy": "Close to Breasted (1905), who speaks of a boundary held by “a constant display of force”",
+      "refs": [
+       {
+        "publicationId": "exphistory",
+        "locator": "p. 184"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb1h1",
+      "label": "A controlled gate",
+      "summary": "Goods and messages came in, people and boats did not stay.",
+      "heldBy": "The reading of the whole sentence, exception included",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna8",
+        "passageId": "exgsemna8rule"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "exb1h2",
+      "label": "A zone that the forts tried to watch",
+      "summary": "The line was a text. Control reached as far as the patrols, and most of the men on patrol were Nubians.",
+      "heldBy": "Considered here, after the idea of a borderscape that Eller applies to later Nubia",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "pp. 61–62, 76–78"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "evidence": [
+     {
+      "id": "exb1e0",
+      "text": "The stela forbids “any Nubian” to pass by land or in a boat, “except a Nubian who will come to trade at Iqen or on a mission”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna8",
+        "passageId": "exgsemna8rule"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "compatible"
+      },
+      "why": "The exception belongs to the rule. Whoever quotes the first clause alone quotes half of the sentence.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e1",
+      "text": "“Every good thing shall be done with them.”",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna8",
+        "passageId": "exgsemna8rule"
+       },
+       {
+        "sourceId": "exosemna",
+        "passageId": "exgsemnanubians"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "compatible"
+      },
+      "why": "Traders were to be received well. In year 16 the same king calls Nubians “wretches”. The two stelae speak to different ends.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e2",
+      "text": "Nubians arrive in the evening of day 7, trade, receive bread and beer and sail south the next morning.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchestraders"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "favours",
+       "exb1h2": "compatible"
+      },
+      "why": "This is the rule at work, down to the “good things”. They did not stay longer than a night.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e3",
+      "text": "They trade at the fort of Semna. The stela names Iqen, farther north.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "expgardinerforts",
+        "locator": "pp. 186–190"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchestraders"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "compatible",
+       "exb1h1": "against",
+       "exb1h2": "favours"
+      },
+      "why": "Practice had moved the market to the border itself, or allowed both. Iqen lay north of Semna in the list of forts.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e4",
+      "text": "Seven Medjay who offer to serve the palace, because “the desert is dying of hunger”, are sent back the same day.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchesmedjay"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "favours",
+       "exb1h1": "favours",
+       "exb1h2": "against"
+      },
+      "why": "They had neither goods nor a message, and the rule was applied to the letter. This happened at Elephantine and not at Semna: the line was kept all along the valley.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e5",
+      "text": "Two Egyptian fighters go out with seventy Medjay to follow a track and bring back ten people.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchespatrol"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "against",
+       "exb1h1": "compatible",
+       "exb1h2": "favours"
+      },
+      "why": "Medjay served the forts in numbers. Others were not let in. Origin alone did not decide.",
+      "origin": "demo"
+     },
+     {
+      "id": "exb1e6",
+      "text": "The forts copied their reports to each other “as one fort gives to another”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchespatrol"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "exb1h0": "compatible",
+       "exb1h1": "compatible",
+       "exb1h2": "favours"
+      },
+      "why": "What was watched was the whole stretch of desert and river between the posts.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "exb1s0",
+      "year": 1905,
+      "yearLabel": "1905",
+      "view": "Breasted translates the stela and stresses the forts.",
+      "cause": "framing",
+      "why": "He speaks of “turbulent Nubian tribes” and takes the frontier as a military line. The dispatches were not known.",
+      "refs": [
+       {
+        "publicationId": "exphistory",
+        "locator": "p. 184"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb1s1",
+      "year": 1916,
+      "yearLabel": "1916",
+      "view": "Gardiner publishes a list of the Nubian forts from the papyri found under the Ramesseum.",
+      "cause": "new-evidence",
+      "why": "The names in the royal texts can now be placed on the map. The dispatches come from the same find.",
+      "refs": [
+       {
+        "publicationId": "expgardinerforts",
+        "locator": "pp. 184–190"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "exb1s2",
+      "year": 1945,
+      "yearLabel": "1945",
+      "view": "Smither’s edition of the Semna Dispatches appears.",
+      "cause": "new-evidence",
+      "why": "For the first time the border is seen from the office. The edition is named in the corpus and was not read.",
+      "refs": [
+       {
+        "locator": "Smither, Journal of Egyptian Archaeology 31 (1945); not read"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "id": "exb1s3",
+      "year": 2025,
+      "yearLabel": "2025",
+      "view": "Eller describes the later frontier in Lower Nubia as a zone of contact.",
+      "cause": "framing",
+      "why": "She follows Gatto and Siegel, who use the idea of a borderscape for older periods. Siegel’s article was not read.",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "pp. 61–62"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The second answer explains most. The stela regulates trade and does not end it, and the dispatches show that the clause was obeyed: traders were fed and sent home, and seven people without goods or a message were sent back the same day. What the stela does not show is the third point. The border was kept by Nubians too, and the forts knew the desert mainly by tracks and questions.",
+    "unresolved": [
+     "Whether the Medjay of the patrols lived in the forts with their families.",
+     "What was traded. The dispatches do not name the goods.",
+     "Whether hunger in the desert brought more people to the posts in these years. One letter speaks of it.",
+     "Why trade took place at Semna and not only at Iqen."
+    ],
+    "steps": [
+     {
+      "id": "exb1t0",
+      "text": "Read the stela once without the exception and once with it."
+     },
+     {
+      "id": "exb1t1",
+      "text": "Go through the eight dispatches in the corpus (ORAEC 1280, 8277, 1243, 382, 2243, 2548, 2847, 9004) and note for each group: number, origin, purpose, answer."
+     },
+     {
+      "id": "exb1t2",
+      "text": "Compare the word “to trade” in stela and letters. See the finding on trade."
+     },
+     {
+      "id": "exb1t3",
+      "text": "Read Smither (1945) for the damaged lines before building on them."
+     }
+    ],
+    "decisive": [
+     "Accounts from Mirgissa or Semna that name goods, amounts and sellers.",
+     "Burials of Medjay inside or beside the forts, dated to these decades."
+    ],
+    "inaccessible": [
+     "Smither, The Semnah Despatches, Journal of Egyptian Archaeology 31 (1945), and Wente, Letters from Ancient Egypt (1990), are used through the corpus only.",
+     "Siegel’s article on boundaries in the same volume as Eller’s (2025) was not read."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exb2",
+    "projectId": "pexdemo",
     "title": "What does “wretched Kush” tell us?",
     "question": "Kings speak of “wretched Kush”. Is that what Egyptians thought of Nubians?",
     "background": "The phrase is quoted in many modern books as proof of contempt. The corpus shows in which texts it stands, who else gets the word, and how Egyptians who lived beside Kush spoke.",
     "hypotheses": [
      {
-      "id": "exb1h0",
+      "id": "exb2h0",
       "label": "Contempt",
       "summary": "Egyptians looked down on Nubians, and the word says so.",
       "heldBy": "The reading suggested by the usual translations",
@@ -3773,7 +4443,7 @@
       "claimIds": []
      },
      {
-      "id": "exb1h1",
+      "id": "exb2h1",
       "label": "A formula of war",
       "summary": "Any opponent of the king is “wretched”, that is, weak and bound to lose.",
       "heldBy": "Supported by the count in this project",
@@ -3787,7 +4457,7 @@
       "claimIds": []
      },
      {
-      "id": "exb1h2",
+      "id": "exb2h2",
       "label": "Royal ideology beside practice",
       "summary": "Kings used the word. Others served, traded and married across the border.",
       "heldBy": "Close to the recent archaeology of Nubia",
@@ -3802,7 +4472,7 @@
     ],
     "evidence": [
      {
-      "id": "exb1e0",
+      "id": "exb2e0",
       "text": "The word is attached to Asiatics, Retjenu, Naharina, Kadesh and Hatti as well as Kush.",
       "kind": "textual",
       "refs": [],
@@ -3812,15 +4482,15 @@
        "exfwretched"
       ],
       "ratings": {
-       "exb1h0": "against",
-       "exb1h1": "favours",
-       "exb1h2": "favours"
+       "exb2h0": "against",
+       "exb2h1": "favours",
+       "exb2h2": "favours"
       },
       "why": "It does not single out Nubians.",
       "origin": "demo"
      },
      {
-      "id": "exb1e1",
+      "id": "exb2e1",
       "text": "Punt, Byblos and Wawat are never called so in the corpus.",
       "kind": "textual",
       "refs": [],
@@ -3830,15 +4500,15 @@
        "exfwretched"
       ],
       "ratings": {
-       "exb1h0": "against",
-       "exb1h1": "favours",
-       "exb1h2": "favours"
+       "exb2h0": "against",
+       "exb2h1": "favours",
+       "exb2h2": "favours"
       },
       "why": "Foreignness alone did not earn the word. The numbers are small.",
       "origin": "demo"
      },
      {
-      "id": "exb1e2",
+      "id": "exb2e2",
       "text": "In the Semna stela the same root names cowardice, also that of an Egyptian who gives up the border.",
       "kind": "textual",
       "refs": [],
@@ -3851,15 +4521,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb1h0": "compatible",
-       "exb1h1": "favours",
-       "exb1h2": "compatible"
+       "exb2h0": "compatible",
+       "exb2h1": "favours",
+       "exb2h2": "compatible"
       },
       "why": "The word describes failure in war.",
       "origin": "demo"
      },
      {
-      "id": "exb1e3",
+      "id": "exb2e3",
       "text": "The same stela says of Nubians: “They are not people to respect. They are wretches with broken hearts.”",
       "kind": "textual",
       "refs": [],
@@ -3872,15 +4542,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb1h0": "favours",
-       "exb1h1": "against",
-       "exb1h2": "compatible"
+       "exb2h0": "favours",
+       "exb2h1": "against",
+       "exb2h2": "compatible"
       },
       "why": "Here contempt is spelled out, with another word. The king does generalise about a people.",
       "origin": "demo"
      },
      {
-      "id": "exb1e4",
+      "id": "exb2e4",
       "text": "Sepedher built a temple “to the satisfaction of the ruler of Kush”.",
       "kind": "textual",
       "refs": [],
@@ -3893,15 +4563,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb1h0": "against",
-       "exb1h1": "compatible",
-       "exb1h2": "favours"
+       "exb2h0": "against",
+       "exb2h1": "compatible",
+       "exb2h2": "favours"
       },
       "why": "An Egyptian officer was proud to say on his monument that he had served him.",
       "origin": "demo"
      },
      {
-      "id": "exb1e5",
+      "id": "exb2e5",
       "text": "Kamose insults Apophis as a “wretched Asiatic” and names the ruler of Kush without the word.",
       "kind": "textual",
       "refs": [],
@@ -3918,15 +4588,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb1h0": "against",
-       "exb1h1": "favours",
-       "exb1h2": "compatible"
+       "exb2h0": "against",
+       "exb2h1": "favours",
+       "exb2h2": "compatible"
       },
       "why": "In that speech the opponent before the walls gets the word. Kush was a danger too, but was not the target.",
       "origin": "demo"
      },
      {
-      "id": "exb1e6",
+      "id": "exb2e6",
       "text": "Cooking pots and burials in Nubian towns show mutual influence.",
       "kind": "archaeological",
       "refs": [],
@@ -3937,9 +4607,9 @@
       ],
       "findingIds": [],
       "ratings": {
-       "exb1h0": "against",
-       "exb1h1": "compatible",
-       "exb1h2": "favours"
+       "exb2h0": "against",
+       "exb2h1": "compatible",
+       "exb2h2": "favours"
       },
       "why": "Daily life did not follow the royal phrase.",
       "origin": "demo"
@@ -3947,7 +4617,7 @@
     ],
     "history": [
      {
-      "id": "exb1s0",
+      "id": "exb2s0",
       "year": 1905,
       "yearLabel": "1905",
       "view": "Breasted calls the peoples of the south barbarians in his own voice.",
@@ -3963,7 +4633,7 @@
       "claimIds": []
      },
      {
-      "id": "exb1s1",
+      "id": "exb2s1",
       "year": 2003,
       "yearLabel": "From about 2000",
       "view": "Excavators compare town, cemetery and kitchen instead of inscriptions.",
@@ -3977,7 +4647,7 @@
       ]
      },
      {
-      "id": "exb1s2",
+      "id": "exb2s2",
       "year": 2021,
       "yearLabel": "2010s–2020s",
       "view": "Kush is described as a power of its own.",
@@ -4000,19 +4670,19 @@
     ],
     "steps": [
      {
-      "id": "exb1t0",
+      "id": "exb2t0",
       "text": "Open the finding and read the six texts with “wretched Kush”."
      },
      {
-      "id": "exb1t1",
+      "id": "exb2t1",
       "text": "Note for each who speaks and whether a war is being told."
      },
      {
-      "id": "exb1t2",
+      "id": "exb2t2",
       "text": "Search for the texts with Kush that lack the word and compare their genres."
      },
      {
-      "id": "exb1t3",
+      "id": "exb2t3",
       "text": "Add the royal inscriptions of the Eighteenth Dynasty from another edition."
      }
     ],
@@ -4021,21 +4691,21 @@
      "The word used of a trading partner in peace."
     ],
     "inaccessible": [
-     "An article of 2025 on the word, on the journal server apcz.umk.pl, was found in a search and could not be opened."
+     "No special study of the word was found in the open. Those behind subscriptions were not read."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exb2",
+    "id": "exb3",
     "projectId": "pexdemo",
     "title": "Where was Punt?",
     "question": "Egyptians sailed to Punt for more than a thousand years, and no text says how to get there. Which evidence can place it?",
     "background": "Dominy and colleagues list the proposals: the Somali coast, the coast of Eritrea and Sudan, the inland of Ethiopia and the Arabian side. Each proposal rests on another kind of evidence.",
     "hypotheses": [
      {
-      "id": "exb2h0",
+      "id": "exb3h0",
       "label": "African coast of the southern Red Sea",
       "summary": "Eritrea, eastern Sudan and northern Ethiopia.",
       "heldBy": "Kitchen and most scholars today",
@@ -4048,7 +4718,7 @@
       ]
      },
      {
-      "id": "exb2h1",
+      "id": "exb3h1",
       "label": "The Somali coast",
       "summary": "Further out, along the Gulf of Aden.",
       "heldBy": "Mariette and Breasted",
@@ -4062,7 +4732,7 @@
       "claimIds": []
      },
      {
-      "id": "exb2h2",
+      "id": "exb3h2",
       "label": "Arabia, or both shores",
       "summary": "The name covered lands on both sides of the sea.",
       "heldBy": "Meeks and Tallet, as reported by Dominy and colleagues",
@@ -4078,7 +4748,7 @@
     ],
     "evidence": [
      {
-      "id": "exb2e0",
+      "id": "exb3e0",
       "text": "Isotopes of two mummified baboons point to a region of Eritrea, Ethiopia and Somalia.",
       "kind": "scientific",
       "refs": [],
@@ -4088,15 +4758,15 @@
       ],
       "findingIds": [],
       "ratings": {
-       "exb2h0": "favours",
-       "exb2h1": "favours",
-       "exb2h2": "against"
+       "exb3h0": "favours",
+       "exb3h1": "favours",
+       "exb3h2": "against"
       },
       "why": "It places the animals in Africa. The region is wide, and the authors call the result provisional.",
       "origin": "demo"
      },
      {
-      "id": "exb2e1",
+      "id": "exb3e1",
       "text": "The mitochondrial genome of a later baboon belongs with animals of Eritrea and eastern Sudan.",
       "kind": "scientific",
       "refs": [],
@@ -4106,15 +4776,15 @@
       ],
       "findingIds": [],
       "ratings": {
-       "exb2h0": "favours",
-       "exb2h1": "against",
-       "exb2h2": "compatible"
+       "exb3h0": "favours",
+       "exb3h1": "against",
+       "exb3h2": "compatible"
       },
       "why": "It narrows the place and concerns one animal of the Late Period.",
       "origin": "demo"
      },
      {
-      "id": "exb2e2",
+      "id": "exb3e2",
       "text": "A dwarf from Punt and one brought over Yam are “alike” in Harkhuf’s letter.",
       "kind": "textual",
       "refs": [],
@@ -4127,15 +4797,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb2h0": "favours",
-       "exb2h1": "compatible",
-       "exb2h2": "compatible"
+       "exb3h0": "favours",
+       "exb3h1": "compatible",
+       "exb3h2": "compatible"
       },
       "why": "It suits a land that could be reached both through Nubia and by sea. The likeness is of the dwarfs and not of the places.",
       "origin": "demo"
      },
      {
-      "id": "exb2e3",
+      "id": "exb3e3",
       "text": "Sety I has Punt in the east.",
       "kind": "textual",
       "refs": [],
@@ -4148,15 +4818,15 @@
       "claimIds": [],
       "findingIds": [],
       "ratings": {
-       "exb2h0": "compatible",
-       "exb2h1": "compatible",
-       "exb2h2": "compatible"
+       "exb3h0": "compatible",
+       "exb3h1": "compatible",
+       "exb3h2": "compatible"
       },
       "why": "Every shore of the Red Sea lies east of the Nile.",
       "origin": "demo"
      },
      {
-      "id": "exb2e4",
+      "id": "exb3e4",
       "text": "A list of the same king has Punt after Arzawa in a row of northern names.",
       "kind": "textual",
       "refs": [],
@@ -4166,15 +4836,15 @@
        "exfpunt"
       ],
       "ratings": {
-       "exb2h0": "against",
-       "exb2h1": "compatible",
-       "exb2h2": "favours"
+       "exb3h0": "against",
+       "exb3h1": "compatible",
+       "exb3h2": "favours"
       },
       "why": "If the row were ordered by place, Punt would not be African. But Arzawa lies in Anatolia, and the row mixes distant names. The labels “north” and “south” are those of modern editors.",
       "origin": "demo"
      },
      {
-      "id": "exb2e5",
+      "id": "exb3e5",
       "text": "The snake of the tale rules Punt from an island that will vanish.",
       "kind": "textual",
       "refs": [],
@@ -4184,7 +4854,7 @@
        "exfpunt"
       ],
       "ratings": {
-       "exb2h2": "compatible"
+       "exb3h2": "compatible"
       },
       "why": "It is a story. It shows that Punt was thought of as far across the sea.",
       "origin": "demo"
@@ -4192,7 +4862,7 @@
     ],
     "history": [
      {
-      "id": "exb2s0",
+      "id": "exb3s0",
       "year": 1875,
       "yearLabel": "1875",
       "view": "Mariette places Punt on the Somali coast.",
@@ -4208,7 +4878,7 @@
       "claimIds": []
      },
      {
-      "id": "exb2s1",
+      "id": "exb3s1",
       "year": 1905,
       "yearLabel": "1905",
       "view": "Breasted takes the Somali coast for granted.",
@@ -4224,7 +4894,7 @@
       "claimIds": []
      },
      {
-      "id": "exb2s2",
+      "id": "exb3s2",
       "year": 1968,
       "yearLabel": "1968–1971",
       "view": "Herzog and Kitchen move Punt to the Sudan, Ethiopia and Eritrea.",
@@ -4240,7 +4910,7 @@
       "claimIds": []
      },
      {
-      "id": "exb2s3",
+      "id": "exb3s3",
       "year": 2003,
       "yearLabel": "2003–2013",
       "view": "Meeks and Tallet argue for the Arabian side.",
@@ -4256,7 +4926,7 @@
       "claimIds": []
      },
      {
-      "id": "exb2s4",
+      "id": "exb3s4",
       "year": 2020,
       "yearLabel": "2020–2023",
       "view": "Isotopes and genomes of baboons are measured.",
@@ -4278,15 +4948,15 @@
     ],
     "steps": [
      {
-      "id": "exb2t0",
+      "id": "exb3t0",
       "text": "Read all texts with Punt in the corpus and sort them: place, goods, scent."
      },
      {
-      "id": "exb2t1",
+      "id": "exb3t1",
       "text": "Mark in each argument which step leads from a thing to a place."
      },
      {
-      "id": "exb2t2",
+      "id": "exb3t2",
       "text": "Compare the ranges given by isotopes and by genomes on a map."
      }
     ],
@@ -4303,6 +4973,118 @@
    }
   ],
   "findings": [
+   {
+    "id": "exftrade",
+    "projectId": "pexdemo",
+    "title": "Trade and tribute: two words for foreign goods",
+    "question": "Where do Egyptian texts say that Egyptians traded with foreigners, and where do they say that foreigners delivered?",
+    "queries": [
+     {
+      "id": "exftradeq0",
+      "label": "trade, price (swn.t) or to trade (swn)",
+      "all": [
+       [
+        "130160",
+        "130110"
+       ]
+      ],
+      "counts": [
+       1,
+       0,
+       5,
+       2,
+       10,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "id": "exftradeq1",
+      "label": "deliveries, tribute (jn.w)",
+      "all": [
+       [
+        "27040"
+       ]
+      ],
+      "counts": [
+       16,
+       1,
+       12,
+       1,
+       50,
+       2,
+       2,
+       11
+      ]
+     },
+     {
+      "id": "exftradeq2",
+      "label": "Medjay",
+      "all": [
+       [
+        "854516",
+        "850954",
+        "78410"
+       ]
+      ],
+      "counts": [
+       0,
+       1,
+       4,
+       3,
+       33,
+       0,
+       2,
+       4
+      ]
+     }
+    ],
+    "reading": "The words for trade and price stand in 18 texts, and the word for deliveries or tribute in 95. Foreigners as partners in trade appear, as far as the damaged lines show, only in the border texts from Nubia: the smaller Semna stela and four of the eight dispatches. The rest are bills, contracts, letters and tales about purchases among Egyptians. A corpus read for “trade” would therefore find hardly any trade with foreigners. It is recorded where an official had to report it.",
+    "limits": "The meaning of jn.w is debated, from gift to tax, and the corpus gives one gloss for all uses. In two texts of the first search the word is uncertain or belongs to another verb. Exchange can also be described without either word.",
+    "known": "That Egyptian kings present foreign goods as tribute is well established. The count of the two words was made for this project.",
+    "examples": [
+     {
+      "oraec": "1101",
+      "note": "Semna stela, year 8: “except a Nubian who will come to trade at Iqen”."
+     },
+     {
+      "oraec": "1280",
+      "note": "Dispatch 1: Nubians come to trade and leave the next day."
+     },
+     {
+      "oraec": "2243",
+      "note": "Dispatch 5: a broken remark of a Medjay man with the word for trade."
+     },
+     {
+      "oraec": "619",
+      "note": "Gurob: a herdsman pays for days of work of a servant, reign of Akhenaten."
+     },
+     {
+      "oraec": "20",
+      "note": "Annals of Amenemhat II: what foreign lands bring."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosemna8",
+      "passageId": "exgsemna8rule"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchestraders"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchesmedjay"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
    {
     "id": "exfwretched",
     "projectId": "pexdemo",
@@ -4462,7 +5244,7 @@
     },
     "reading": "Six of the 43 texts with Kush call it wretched. Asiatics, Retjenu, Naharina and Kadesh are called so as well. Punt, Byblos and Wawat never are in this corpus. The word is most often attached to “the chief” or “the enemy” of Hatti, in the texts about the battle of Kadesh. It marks an opponent in war. Lands with which Egypt traded do not get it, and neither does Wawat, which Egypt held.",
     "limits": "The corpus has few royal inscriptions of the Eighteenth Dynasty, in which the word is frequent. The names are few, and a count of zero in ten texts for Byblos proves little. The table looks two words after the name.",
-    "known": "That the word is a set epithet is common knowledge among Egyptologists. The contrast with Punt and Byblos was counted for this project. An article of 2025 on the word could not be read and may already have it.",
+    "known": "That the word is a set epithet can be read off the texts and is not new. The contrast with Punt and Byblos was counted for this project. It was not found in the works read, which do not include a special study of the word.",
     "examples": [
      {
       "oraec": "3039",
@@ -4474,7 +5256,7 @@
      },
      {
       "oraec": "1974",
-      "note": "Canal inscription of Sesostris III at Sehel."
+      "note": "Canal inscription of Senwosret III at Sehel."
      },
      {
       "oraec": "123",
@@ -4614,15 +5396,81 @@
     "projectId": "pexdemo",
     "from": {
      "kind": "source",
+     "id": "exodispatches"
+    },
+    "to": {
+     "kind": "source",
+     "id": "exosemna8"
+    },
+    "label": "shows in practice the rule of",
+    "standing": "supported",
+    "argument": "Traders are received, fed and sent home. Seven people who come without goods or a message are sent back the same day.",
+    "against": "The letters do not mention the stela, and the trade takes place at Semna and not at Iqen.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchestraders"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchesmedjay"
+     },
+     {
+      "sourceId": "exosemna8",
+      "passageId": "exgsemna8rule"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy2",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "source",
+     "id": "exosemna8"
+    },
+    "to": {
+     "kind": "source",
+     "id": "exosemna"
+    },
+    "label": "orders good treatment for the people whom the same king insults in",
+    "standing": "attested",
+    "argument": "Year 8: “every good thing shall be done with them”. Year 16: “wretches with broken hearts”.",
+    "against": "The first concerns traders and envoys, the second enemies.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosemna8",
+      "passageId": "exgsemna8rule"
+     },
+     {
+      "sourceId": "exosemna",
+      "passageId": "exgsemnanubians"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exy3",
+    "projectId": "pexdemo",
+    "from": {
+     "kind": "source",
      "id": "exosepedher"
     },
     "to": {
      "kind": "name",
      "id": "exnrulerkush"
     },
-    "label": "served",
+    "label": "records that its owner built a temple to the satisfaction of",
     "standing": "attested",
-    "argument": "He says that he built the temple to the ruler’s satisfaction.",
+    "argument": "The commander of Buhen says so himself.",
     "refs": [],
     "sourceRefs": [
      {
@@ -4636,7 +5484,7 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exy2",
+    "id": "exy4",
     "projectId": "pexdemo",
     "from": {
      "kind": "source",
@@ -4646,7 +5494,7 @@
      "kind": "name",
      "id": "exnrulerkush"
     },
-    "label": "served",
+    "label": "may record service to",
     "standing": "inferred",
     "argument": "He was in the south of Kush for years, was paid and brought gold.",
     "against": "He names no lord. He may have fought for Egypt or been a prisoner.",
@@ -4663,7 +5511,7 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exy3",
+    "id": "exy5",
     "projectId": "pexdemo",
     "from": {
      "kind": "name",
@@ -4694,7 +5542,7 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exy4",
+    "id": "exy6",
     "projectId": "pexdemo",
     "from": {
      "kind": "name",
@@ -4721,7 +5569,7 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exy5",
+    "id": "exy7",
     "projectId": "pexdemo",
     "from": {
      "kind": "name",
@@ -4731,7 +5579,7 @@
      "kind": "source",
      "id": "exoharkhuf"
     },
-    "label": "lay on the African coast of",
+    "label": "lay in Africa, to judge by the dwarf in",
     "standing": "supported",
     "argument": "The dwarf from Punt in this letter suits an African land, as do the baboons.",
     "against": "Dwarfs, like baboons, may have been traded over long distances.",
@@ -4751,7 +5599,7 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "exy6",
+    "id": "exy8",
     "projectId": "pexdemo",
     "from": {
      "kind": "name",
@@ -4761,7 +5609,7 @@
      "kind": "source",
      "id": "exosepedher"
     },
-    "label": "was worshipped as a god under Kushite rule at Buhen by",
+    "label": "was invoked as a god at Buhen under Kushite rule, according to",
     "standing": "attested",
     "argument": "The stela invokes Khakaure, justified, among the gods of Wawat.",
     "refs": [],
@@ -4780,48 +5628,235 @@
    {
     "id": "exd1",
     "projectId": "pexdemo",
+    "title": "One valley, two frontiers",
+    "question": "The same stretch of the Nile was a frontier under Senwosret III and again under the Ptolemies and Romans. What is alike?",
+    "units": [
+     {
+      "id": "exd1umk",
+      "label": "Semna",
+      "note": "Twelfth Dynasty"
+     },
+     {
+      "id": "exd1ugr",
+      "label": "Dodekaschoinos",
+      "note": "Ptolemaic and Roman period"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "exd1a0",
+      "label": "Where the limit is said to be"
+     },
+     {
+      "id": "exd1a1",
+      "label": "Who may cross"
+     },
+     {
+      "id": "exd1a2",
+      "label": "How far control reached"
+     },
+     {
+      "id": "exd1a3",
+      "label": "Nubians in the service of the frontier"
+     },
+     {
+      "id": "exd1a4",
+      "label": "What held the zone together"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "exd1umk",
+      "aspectId": "exd1a0",
+      "text": "Heh, at Semna, beyond the Second Cataract.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna8",
+        "passageId": "exgsemna8rule"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ugr",
+      "aspectId": "exd1a0",
+      "text": "Near Maharraqa for administration and army; at Aswan and Philae in poems and in Pliny.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "pp. 76–77"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1umk",
+      "aspectId": "exd1a1",
+      "text": "Traders and envoys, without their boats.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exosemna8",
+        "passageId": "exgsemna8rule"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ugr",
+      "aspectId": "exd1a1",
+      "text": "Meroites, desert people and Egyptians visit the same temples.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "p. 75"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1umk",
+      "aspectId": "exd1a2",
+      "text": "Patrols follow tracks along the desert edge.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchespatrol"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ugr",
+      "aspectId": "exd1a2",
+      "text": "The west bank more than the east bank, which was open to the desert.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "pp. 74, 76"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1umk",
+      "aspectId": "exd1a3",
+      "text": "Seventy Medjay in one patrol.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchespatrol"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ugr",
+      "aspectId": "exd1a3",
+      "text": "Nubian officials share in the revenue of the temples, for some decades.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "p. 73"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1umk",
+      "aspectId": "exd1a4",
+      "text": "Forts that report to each other.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "exodispatches",
+        "passageId": "exgdispatchespatrol"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "exd1ugr",
+      "aspectId": "exd1a4",
+      "text": "Temples, above all that of Isis at Philae, and later a camp at Dakka.",
+      "standing": "supported",
+      "refs": [
+       {
+        "publicationId": "expeller",
+        "locator": "pp. 73–74, 77"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "reading": "In both cases a line in words covered a zone in fact, and trade was the reason why it could not be shut. The difference lies in the institution: the Middle Kingdom worked with forts and reports, the later frontier with temples in which both sides had a part.",
+    "limits": "Sixteen centuries and more lie between the two, and the southern neighbour was not the same people. The likeness comes from the valley and from the trade, and not from a tradition. The right column rests on one modern synthesis.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exd2",
+    "projectId": "pexdemo",
     "title": "Four voices on Kush",
     "question": "How does the speaker’s place change what is said about Kush?",
     "units": [
      {
-      "id": "exd1usemna",
-      "label": "Sesostris III",
+      "id": "exd2usemna",
+      "label": "Senwosret III",
       "note": "Border stela, year 16"
      },
      {
-      "id": "exd1uameny",
+      "id": "exd2uameny",
       "label": "Ameny",
       "note": "Governor in Middle Egypt"
      },
      {
-      "id": "exd1ukamose",
+      "id": "exd2ukamose",
       "label": "Kamose",
       "note": "King at Thebes"
      },
      {
-      "id": "exd1usepedher",
+      "id": "exd2usepedher",
       "label": "Sepedher",
       "note": "Commander at Buhen"
      }
     ],
     "aspects": [
      {
-      "id": "exd1a0",
+      "id": "exd2a0",
       "label": "Word for Kush or its people"
      },
      {
-      "id": "exd1a1",
+      "id": "exd2a1",
       "label": "What he wants from Kush"
      },
      {
-      "id": "exd1a2",
+      "id": "exd2a2",
       "label": "Distance"
      }
     ],
     "cells": [
      {
-      "unitId": "exd1usemna",
-      "aspectId": "exd1a0",
+      "unitId": "exd2usemna",
+      "aspectId": "exd2a0",
       "text": "“Wretches with broken hearts.”",
       "standing": "attested",
       "refs": [],
@@ -4834,8 +5869,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1uameny",
-      "aspectId": "exd1a0",
+      "unitId": "exd2uameny",
+      "aspectId": "exd2a0",
       "text": "“Vile Kush.”",
       "standing": "attested",
       "refs": [],
@@ -4848,8 +5883,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1ukamose",
-      "aspectId": "exd1a0",
+      "unitId": "exd2ukamose",
+      "aspectId": "exd2a0",
       "text": "“The ruler of Kush”, without an insult.",
       "standing": "attested",
       "refs": [],
@@ -4862,8 +5897,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1usepedher",
-      "aspectId": "exd1a0",
+      "unitId": "exd2usepedher",
+      "aspectId": "exd2a0",
       "text": "“The ruler of Kush”, as his lord.",
       "standing": "attested",
       "refs": [],
@@ -4876,8 +5911,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1usemna",
-      "aspectId": "exd1a1",
+      "unitId": "exd2usemna",
+      "aspectId": "exd2a1",
       "text": "A border that holds.",
       "standing": "attested",
       "refs": [],
@@ -4890,8 +5925,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1uameny",
-      "aspectId": "exd1a1",
+      "unitId": "exd2uameny",
+      "aspectId": "exd2a1",
       "text": "Victory, then gold.",
       "standing": "attested",
       "refs": [],
@@ -4904,8 +5939,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1ukamose",
-      "aspectId": "exd1a1",
+      "unitId": "exd2ukamose",
+      "aspectId": "exd2a1",
       "text": "That it does not join Avaris.",
       "standing": "supported",
       "refs": [],
@@ -4918,8 +5953,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1usepedher",
-      "aspectId": "exd1a1",
+      "unitId": "exd2usepedher",
+      "aspectId": "exd2a1",
       "text": "Favour.",
       "standing": "inferred",
       "refs": [],
@@ -4932,8 +5967,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1usemna",
-      "aspectId": "exd1a2",
+      "unitId": "exd2usemna",
+      "aspectId": "exd2a2",
       "text": "He speaks at the frontier to his successors.",
       "standing": "attested",
       "refs": [],
@@ -4946,8 +5981,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1uameny",
-      "aspectId": "exd1a2",
+      "unitId": "exd2uameny",
+      "aspectId": "exd2a2",
       "text": "He looks back from Middle Egypt.",
       "standing": "attested",
       "refs": [],
@@ -4960,8 +5995,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1ukamose",
-      "aspectId": "exd1a2",
+      "unitId": "exd2ukamose",
+      "aspectId": "exd2a2",
       "text": "He speaks at Thebes of both neighbours.",
       "standing": "inferred",
       "refs": [],
@@ -4974,8 +6009,8 @@
       "claimIds": []
      },
      {
-      "unitId": "exd1usepedher",
-      "aspectId": "exd1a2",
+      "unitId": "exd2usepedher",
+      "aspectId": "exd2a2",
       "text": "He lives there.",
       "standing": "attested",
       "refs": [],

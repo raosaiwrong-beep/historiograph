@@ -3563,7 +3563,7 @@
      "kind": "concept",
      "id": "wrkadministration"
     },
-    "label": "serves",
+    "label": "served",
     "standing": "disputed",
     "argument": "The labels were tied to goods and carry numbers.",
     "against": "They were made in series for the tomb, with costly work.",
@@ -3627,7 +3627,7 @@
      "kind": "source",
      "id": "wrotombuj"
     },
-    "label": "is named on labels from",
+    "label": "is named in",
     "standing": "disputed",
     "argument": "A pair of signs was read as Abydos.",
     "against": "Later readers take it as Elephantine, which later spellings support.",

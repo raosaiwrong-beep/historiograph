@@ -17,6 +17,10 @@ const add = (m, k) => { if (k) m.set(k, (m.get(k) ?? 0) + 1); };
 const codes = () => { const list = [], at = new Map(); return { list, of: (v) => { if (!at.has(v)) { at.set(v, list.length); list.push(v); } return at.get(v); } }; };
 const join = (list, key) => (list ?? []).map((x) => x[key]).filter(Boolean).join('; ');
 
+/** The titles come from web pages and still hold a few of their escapes. */
+const ESCAPES = { quot: '"', apos: "'", lt: '<', gt: '>', amp: '&' };
+const plain = (s) => s.replace(/&(#\d+|\w+);/g, (m, e) => (e[0] === '#' ? String.fromCodePoint(+e.slice(1)) : ESCAPES[e] ?? m));
+
 const files = readdirSync(DIR).filter((f) => /^oraec\d+\.json$/.test(f)).sort((a, b) => parseInt(a.slice(5), 10) - parseInt(b.slice(5), 10));
 const dates = codes(), places = codes(), types = codes();
 const texts = [], lemmas = new Map(), words = PERIODS.map(() => 0);
@@ -26,13 +30,13 @@ for (const f of files) {
   j = Array.isArray(j) ? j[0] : j.sentences ? j : Object.values(j)[0];
   if (!j) continue;
   const n = texts.length, date = join(j.date, 'date'), p = periodOf(date), tokens = [j.sentences ?? []].flat().flatMap((s) => [s.token ?? []].flat());
-  texts.push([parseInt(f.slice(5), 10), (j.title ?? '').replace(/\s+/g, ' ').trim().slice(0, 110), p, dates.of(date), places.of(join(j.origplace, 'origplace').split(';')[0]), types.of(join(j.objecttype, 'objecttype').split(';')[0])]);
+  texts.push([parseInt(f.slice(5), 10), plain(j.title ?? '').replace(/\s+/g, ' ').trim().slice(0, 110), p, dates.of(date), places.of(join(j.origplace, 'origplace').split(';')[0]), types.of(join(j.objecttype, 'objecttype').split(';')[0])]);
   words[p] += tokens.length;
   for (const t of tokens) {
     if (!t.lemmaID) continue;
     let l = lemmas.get(t.lemmaID);
     if (!l) lemmas.set(t.lemmaID, (l = { form: new Map(), gloss: new Map(), n: 0, in: [] }));
-    l.n++; add(l.form, t.lemma_form); add(l.gloss, t.cotext_translation);
+    l.n++; add(l.form, t.lemma_form); add(l.gloss, t.cotext_translation && plain(t.cotext_translation));
     if (l.in.at(-1) !== n) l.in.push(n);
   }
 }

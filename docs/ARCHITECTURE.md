@@ -33,6 +33,10 @@ Only `src/ui` knows about React. Everything below it can be tested in Node or re
 | `Controversy` | Central question, positions, disagreements of method, unresolved issues, note on consensus. |
 | `AncientSource` | An original source: category, kinds of evidence, date, dynasty, numbers in databases, `events` (found, published, reread, dated) and `passages`. A passage has signs, `versions`, `commentary` and `cruxes` (disputed places with their proposals). |
 | `NameEntry` | A person, ruler, deity, place, title or institution, with spellings, `roles` by period and `links` to other names. |
+| `ResearchCase` | A question with rival answers (`hypotheses`), `evidence` rated for each answer (`ratings`, and the reader's `own`), a history of the answer, open points and steps. |
+| `Connection` | A tie between two records or names, with a `standing` from attested to hypothetical, reasons, and what speaks against it. |
+| `ComparisonTable` | Units, headings and cells, each with its standing and references. |
+| `CorpusFinding` | Searches in the word index with their counts, a reading and its limits. |
 | `Gap`, `Note`, `Annotation` | Pursued or dismissed prompts, notebook entries, comments on passages. |
 
 - **Origin.** Statements carry an `origin`: `researcher`, `ai`, `heuristic`, `demo` and so on. The interface labels anything made by a machine.
@@ -62,7 +66,7 @@ A project lists its specialised tools in `modules`. Primary sources, names and i
 
 `StorageAdapter` is a small interface. The app ships with IndexedDB and an in-memory fallback, used with a warning when the browser refuses storage. A synchronizing or institutional back end would implement the same interface.
 
-Project files are JSON with a format name and version (`src/storage/backup.ts`). Format 2 adds primary sources, names, chronologies and modules; a project without them is still written as format 1, which version 1.0 reads. The browser database went from version 1 to 2 by adding two empty collections. Newer versions, foreign files and damaged sections are refused with a reason.
+Project files are JSON with a format name and version (`src/storage/backup.ts`). Format 2 adds primary sources, names, chronologies and modules; format 3 adds case studies, connections, comparisons and corpus findings. A project is written in the oldest format that can hold it. The browser database is at version 3; each step only added empty collections. Newer versions, foreign files and damaged sections are refused with a reason.
 
 ## Analysis
 

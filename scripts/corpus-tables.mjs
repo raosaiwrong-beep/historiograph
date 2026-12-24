@@ -83,7 +83,7 @@ const tables = {};
 
 // ---- Highest dates ----
 {
-  const KINGS = [['Pepi I', /Pepi I\.$|Pepi I\.;/], ['Pepi II', /Pepi II\./], ['Mentuhotep II', /Mentuhotep II\./], ['Sesostris I', /^Sesostris I\.$/], ['Amenemhat II', /^Amenemhet II\.$/], ['Sesostris II', /^Sesostris II\.$/], ['Sesostris III', /^Sesostris III\.$/], ['Amenemhat III', /^Amenemhet III\.$/], ['Amenhotep II', /^Amenophis II\.$/], ['Ramesses II', /^Ramses II\.$/], ['Ramesses III', /^Ramses III\.$/], ['Ramesses XI', /^Ramses XI\.$/]];
+  const KINGS = [['Pepi I', /Pepi I\.$|Pepi I\.;/], ['Pepi II', /Pepi II\./], ['Mentuhotep II', /Mentuhotep II\./], ['Senwosret I', /^Sesostris I\.$/], ['Amenemhat II', /^Amenemhet II\.$/], ['Senwosret II', /^Sesostris II\.$/], ['Senwosret III', /^Sesostris III\.$/], ['Amenemhat III', /^Amenemhet III\.$/], ['Amenhotep II', /^Amenophis II\.$/], ['Ramesses II', /^Ramses II\.$/], ['Ramesses III', /^Ramses III\.$/], ['Ramesses XI', /^Ramses XI\.$/]];
   const rows = KINGS.map(([label, rx]) => {
     let best = [0, ''], years = new Set(), count = 0;
     for (const [no, x] of all) { if (!rx.test(x.date.trim())) continue; for (const s of x.s) s.t.forEach((t, k) => { if (t.lemmaID !== '850581') return; const w = s.t[k + 1]?.written_form ?? '', v = w.replace(/[[\]⸢⸣⸮?〈〉{}()]/g, ''); if (!/^\d+(\+\d+)*$/.test(v)) return; const y = v.split('+').reduce((a, b) => a + +b, 0); count++; years.add(y); if (y > best[0]) best = [y, no]; }); }

@@ -1,15 +1,16 @@
 // Research part of the project on exchange: what "wretched" says, where Punt was, and Egyptians in the service of Kush.
 export default {
   questions: [
-    ['Does “wretched Kush” express contempt, or is it a formula for any enemy?', 'partial', 'The corpus allows a count. See the first case.'],
-    ['On which side of the Red Sea was Punt?', 'partial', 'See the second case. The animal remains point to Africa.'],
+    ['Did the border at Semna shut Nubians out?', 'partial', 'The stela forbids and permits in one sentence. The letters of the forts show how it was applied. See the first case.'],
+    ['Does “wretched Kush” express contempt, or is it a formula for any enemy?', 'partial', 'The corpus allows a count. See the second case.'],
+    ['On which side of the Red Sea was Punt?', 'partial', 'See the third case. The animal remains point to Africa.'],
     ['Did Egyptians serve the ruler of Kush?', 'partial', 'Sepedher of Buhen says so on his stela. How many did, is open.'],
   ],
   concepts: {
     wretched: {
       name: '“Wretched” (ẖzj)', note: 'The word that kings add to the names of enemies. It also means weak, cowardly or bad.',
       terms: [
-        { key: 'coward', term: 'ẖs.t', lang: 'Egyptian', tradition: 'Royal stela', period: [-1870, -1820, 'Sesostris III'], means: 'Cowardice: what a man shows when he gives way.', context: 'Semna stela, line 10: “To attack is bravery, to retreat is ẖs.t.” It describes conduct and applies to Egyptians too.', on: ['semna/coward'] },
+        { key: 'coward', term: 'ẖs.t', lang: 'Egyptian', tradition: 'Royal stela', period: [-1870, -1820, 'Senwosret III'], means: 'Cowardice: what a man shows when he gives way.', context: 'Semna stela, line 10: “To attack is bravery, to retreat is ẖs.t.” It describes conduct and applies to Egyptians too.', on: ['semna/coward'] },
         { key: 'epithet', term: 'Kꜣš ẖs.t', lang: 'Egyptian', tradition: 'Royal and official inscriptions', period: [-1920, -1070, 'Middle and New Kingdom'], means: '“Wretched Kush”: an enemy who is to be beaten.', context: 'It is found where a campaign is told or a list of the conquered is given.', on: ['amenybh/kush'] },
         { key: 'modern', term: 'vile, wretched', lang: 'English', tradition: 'Modern translations', period: [1905, 2020, 'Twentieth century onwards'], means: 'Morally low.', context: 'The usual renderings sound like a judgement of character. The corpus has “vile” in English and “elend” in German.', on: ['amenybh/kush'] },
       ],
@@ -20,14 +21,14 @@ export default {
     semna: { passages: [{ key: 'coward', label: 'Lines 10–11', or: [1091, 16, 17], has: 'ẖs,t pw ḥmi̯ ḫti̯', en: 'To attack is bravery, to retreat is cowardice. A true coward is he who is driven back from his border.', com: [['textual', 'The noun ẖs.t belongs to the word used in “wretched Kush”. Three lines later the king calls the Nubians “wretches” with another word, ḥwrw.']] }] },
     kamosestela: { passages: [{ key: 'asiatic', label: 'Lines 3–4 and 11', or: [126, 8, 17], has: 'ꜥꜣm ẖs', en: 'I landed at Per-djed-qen with a glad heart and let Apophis see a miserable moment, the chief of Retjenu, weak of arms, who planned many brave deeds in his heart that did not come to pass for him. […] O witless one, wretched Asiatic!', com: [['textual', 'Here ẖs stands with “arms”: weak of arms. The insult has a bodily sense.'], ['textual', 'The ruler of Kush is named in the same text, as the addressee of the captured letter, without the word.']] }] },
     amenybh: {
-      title: 'Biography of Amenemhat, called Ameny, on the war in Kush', cat: 'tomb', siglum: 'Beni Hasan, tomb 2', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Tomb biography', findspot: 'Beni Hasan', dynasty: '12', reign: 'Sesostris I', date: [-1915, -1911, 'Year 43 of Sesostris I'],
+      title: 'Biography of Amenemhat, called Ameny, on the war in Kush', cat: 'tomb', siglum: 'Beni Hasan, tomb 2', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Tomb biography', findspot: 'Beni Hasan', dynasty: '12', reign: 'Senwosret I', date: [-1915, -1911, 'Year 43 of Senwosret I'],
       about: 'A governor tells how he followed the king to Kush and later brought gold.', from: 'Transliteration and English translation from the corpus.',
       passages: [{ key: 'kush', label: 'Lines 9–13', or: [695, 7, 8, 9], has: 'Kꜣš ẖs.t', corpusLanguage: 'English', com: [['textual', 'War and gold stand side by side. The epithet stands in the sentence about the war.']] }],
     },
     sepedher: {
       title: 'Stela of Sepedher from Buhen', cat: 'stela', siglum: 'Philadelphia E 10984', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Private stela', findspot: 'Buhen', holding: 'Penn Museum, Philadelphia', dynasty: '15–17', date: [-1650, -1550, 'Second Intermediate Period'],
       about: 'An Egyptian commander at the Second Cataract built a temple of Horus and pleased the ruler of Kush.', from: 'Transliteration and German translation from the corpus (Peter Dils).',
-      passages: [{ key: 'ruler', label: 'Lines 7–8', or: [2534, 3, 4, 5], has: 'ḥqꜣ n(,j) Kš', en: 'I am a strong commander of Buhen. No commander did what I did. I built the temple of Horus, lord of Buhen, to the satisfaction of the ruler of Kush.', com: [['interpretation', 'He writes in Egyptian, prays to Egyptian gods and to the deified Sesostris III, who had conquered this land, and names a Kushite as his lord.']] }],
+      passages: [{ key: 'ruler', label: 'Lines 7–8', or: [2534, 3, 4, 5], has: 'ḥqꜣ n(,j) Kš', en: 'I am a strong commander of Buhen. No commander did what I did. I built the temple of Horus, lord of Buhen, to the satisfaction of the ruler of Kush.', com: [['interpretation', 'He writes in Egyptian, prays to Egyptian gods and to the deified Senwosret III, who had conquered this land, and names a Kushite as his lord.']] }],
     },
     haankhef: {
       title: 'Stela of Haankhef from Edfu', cat: 'stela', siglum: 'Cairo JE 52456', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Private stela', findspot: 'Tell Edfu', holding: 'Egyptian Museum, Cairo', dynasty: '15–17', date: [-1650, -1550, 'Second Intermediate Period'],
@@ -41,6 +42,25 @@ export default {
       about: 'The boy king is delighted that Harkhuf brings a dancing dwarf. He compares him with one from Punt.', from: 'Transliteration and German translation from the corpus (Ingelore Hafemann).',
       passages: [{ key: 'punt', label: 'Columns 6–9', or: [345, 5, 6], has: 'm Pwn,t', en: 'You said in this letter of yours that you have brought a dwarf of the god’s dances from the land of the horizon-dwellers, the like of the dwarf whom the god’s treasurer Bawerdjed brought from Punt in the time of Isesi. You said to my majesty that never had his like been brought by any other who had travelled to Yam before.', com: [['interpretation', 'Two dwarfs, two routes: one by ship from Punt, one by land over Yam. The king sees them as alike and does not say that the places were near each other.']] }],
     },
+    semna8: {
+      title: 'Smaller boundary stela of Senwosret III from Semna', cat: 'stela', siglum: 'Berlin ÄM 14753', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Royal decree', findspot: 'Semna', holding: 'Ägyptisches Museum, Berlin', dynasty: '12', reign: 'Senwosret III, year 8', date: [-1870, -1820, 'Year 8 of Senwosret III'],
+      about: 'The king closes the river to Nubians going north, and lets in those who come to trade or on a mission.', from: 'Transliteration and German translation from the corpus.',
+      passages: [{ key: 'rule', label: 'The whole text', or: [1101, 0], has: 'r jri̯.t swn,t m Jqn', en: 'Southern border, made in year 8 under the majesty of the King of Upper and Lower Egypt Khakaure, given life for ever and ever, to prevent any Nubian from passing it on the way north, by land or in a boat, and any herd of the Nubians, except a Nubian who will come to trade at Iqen or on a mission. Every good thing shall be done with them, yet without letting a boat of the Nubians pass Heh on the way north, for ever.',
+        com: [['textual', 'One sentence forbids and permits. Boats of the Nubians are shut out without exception; traders and envoys are not.'], ['textual', 'Gardiner translated the text in 1916 because it names Iken, one of the forts of his list. He placed it at Mirgissa or on the island of Dabnarti; the corpus has Mirgissa.', 'gardinerforts', 'pp. 189–190']],
+        cruxes: [{ kind: 'interpretation', at: 'r tm rḏi̯ sni̯ sw nḥs(,j) nb', q: 'Whom does the rule shut out?', certainty: 'uncertain', options: [{ text: 'People: no Nubian may settle or travel north of the line', by: 'The plain sense of the first clause', why: '“Any Nubian” is general.' }, { text: 'Boats and herds: goods must be unloaded and traded at the Egyptian post', by: 'Considered here', why: 'The exception covers everyone who comes with goods or a message, and the ban on boats is repeated at the end.' }] }] }],
+    },
+    dispatches: {
+      title: 'Semna Dispatches', aliases: ['pBM EA 10752', 'pRamesseum C'], cat: 'papyrus', siglum: 'pBM EA 10752', language: 'Middle Egyptian', script: 'Hieratic', genre: 'Copies of official letters', findspot: 'Thebes, tomb under the Ramesseum', holding: 'British Museum, London', dynasty: '12', reign: 'Amenemhat III, year 3', date: [-1850, -1800, 'Year 3 of Amenemhat III'],
+      about: 'Copies of reports that the forts at the Second Cataract sent to each other and to a superior: who came, what they brought, whose tracks were found.', from: 'Transliteration and German translation from the corpus (Ingelore Hafemann), after Smither (1945) and Wente (1990), which were not read.',
+      passages: [
+        { key: 'traders', label: 'Dispatch 1', or: [1280, 6, 7, 8, 13, 14, 15], has: 'r jri̯.t swn,t', en: 'Nubians … arrived in year 3, month 4 of peret, day 7, in the evening, to trade. What they had brought was traded … They sailed south to the place from which they had come, after bread and beer had been given to them like … in year 3, month 4 of peret, day 8, in the morning. […] Six other Nubians reached the fort “Khakaure, justified, is powerful” to trade like these … in month 4 of peret, day 8. What they had brought was traded. They sailed south to the place from which they had come on the same day.',
+          com: [['textual', 'The first lines are damaged, and the corpus restores the year and the month from the later ones.'], ['textual', 'The fort named here is Semna itself, on the west bank. A graffito on the spot proves it.', 'gardinerforts', 'p. 188']] },
+        { key: 'medjay', label: 'Dispatch 5, from Elephantine', or: [2243, 1, 2, 3], has: 'jw tꜣ ḫꜣs,t ḥr ⸢mw,t⸣ m-ꜥ ḥqr', en: 'May your heart be informed, being well and alive, that two Medjay men, three Medjay women and two children came down from the desert in year 3, month 3 of peret, day 27. They said: “We have come to serve the Great House, may it live, prosper and be healthy.” Asked about the state of the desert they said: “We have heard nothing, but the desert is dying of hunger.” So they said. Then this servant had them sent back to their desert on the same day.',
+          com: [['textual', 'The word for the children means “who is on the arm”. Its beginning is restored.'], ['interpretation', 'The post asks for news before it sends them away. The interview was worth more to it than the people.']] },
+        { key: 'patrol', label: 'Dispatch 3, from Iqen', or: [1243, 1, 2, 3], has: 'mḏꜣ,y 70', en: 'This is a message to your scribe, may he live, prosper and be healthy: the two fighters and seventy Medjay who had gone after that track in month 4 of peret, day 4, came to report to me today in the evening, and brought three Medjay men and four boys and girls, saying: “We found them south of the desert edge, below the inscription of the summer, and also three women.” So they said. Then I asked these Medjay: “Where have you come from?” They said: “We have come from the well of Ibhat.”',
+          com: [['interpretation', 'Medjay track Medjay. The desert patrol of the fort is made up of the same people whom it looks for.']] },
+      ],
+    },
     setipunt: {
       title: 'Speech of Amun to Sety I at Karnak', cat: 'temple', siglum: 'Karnak, gate, east wing', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Triumphal scene', findspot: 'Karnak', dynasty: '19', reign: 'Sety I', date: [-1294, -1279, 'Sety I'],
       about: 'The god turns to the four quarters of the world and gives the king the lands there.', from: 'Transliteration and German translation from the corpus (Ingelore Hafemann).',
@@ -48,13 +68,22 @@ export default {
     },
   },
   findings: {
+    trade: {
+      title: 'Trade and tribute: two words for foreign goods', question: 'Where do Egyptian texts say that Egyptians traded with foreigners, and where do they say that foreigners delivered?',
+      queries: [['trade, price (swn.t) or to trade (swn)', [['swn.t#130160', 'swn#130110']]], ['deliveries, tribute (jn.w)', ['jn.w#27040']], ['Medjay', [['mḏꜣ.y#854516', 'mḏꜣ.yt#850954', 'Mḏꜣ#78410']]]],
+      reading: 'The words for trade and price stand in {0} texts, and the word for deliveries or tribute in {1}. Foreigners as partners in trade appear, as far as the damaged lines show, only in the border texts from Nubia: the smaller Semna stela and four of the eight dispatches. The rest are bills, contracts, letters and tales about purchases among Egyptians. A corpus read for “trade” would therefore find hardly any trade with foreigners. It is recorded where an official had to report it.',
+      limits: 'The meaning of jn.w is debated, from gift to tax, and the corpus gives one gloss for all uses. In two texts of the first search the word is uncertain or belongs to another verb. Exchange can also be described without either word.',
+      known: 'That Egyptian kings present foreign goods as tribute is well established. The count of the two words was made for this project.',
+      examples: [['1101', 'Semna stela, year 8: “except a Nubian who will come to trade at Iqen”.'], ['1280', 'Dispatch 1: Nubians come to trade and leave the next day.'], ['2243', 'Dispatch 5: a broken remark of a Medjay man with the word for trade.'], ['619', 'Gurob: a herdsman pays for days of work of a servant, reign of Akhenaten.'], ['20', 'Annals of Amenemhat II: what foreign lands bring.']],
+      on: ['semna8/rule', 'dispatches/traders', 'dispatches/medjay'],
+    },
     wretched: {
       title: 'Which lands are called wretched', question: 'Is the word tied to Kush, to all foreigners, or to enemies in war?', table: 'wretched',
       queries: [['wretched, weak (ẖz)', ['ẖz#400267']], ['Kush', ['Kꜣš#163680']], ['Punt', ['Pwn.t#59790']], ['Byblos', ['Kbnj#163970']]],
       reading: 'Six of the 43 texts with Kush call it wretched. Asiatics, Retjenu, Naharina and Kadesh are called so as well. Punt, Byblos and Wawat never are in this corpus. The word is most often attached to “the chief” or “the enemy” of Hatti, in the texts about the battle of Kadesh. It marks an opponent in war. Lands with which Egypt traded do not get it, and neither does Wawat, which Egypt held.',
       limits: 'The corpus has few royal inscriptions of the Eighteenth Dynasty, in which the word is frequent. The names are few, and a count of zero in ten texts for Byblos proves little. The table looks two words after the name.',
-      known: 'That the word is a set epithet is common knowledge among Egyptologists. The contrast with Punt and Byblos was counted for this project. An article of 2025 on the word could not be read and may already have it.',
-      examples: [['3039', 'Sarenput of Elephantine: the king goes “to overthrow vile Kush”.'], ['695', 'Ameny, on the same wars.'], ['1974', 'Canal inscription of Sesostris III at Sehel.'], ['123', 'Quban stela of Ramesses II.'], ['126', 'Kamose, against Apophis.'], ['287', 'Naharina, on a scene of Ramesses II.']],
+      known: 'That the word is a set epithet can be read off the texts and is not new. The contrast with Punt and Byblos was counted for this project. It was not found in the works read, which do not include a special study of the word.',
+      examples: [['3039', 'Sarenput of Elephantine: the king goes “to overthrow vile Kush”.'], ['695', 'Ameny, on the same wars.'], ['1974', 'Canal inscription of Senwosret III at Sehel.'], ['123', 'Quban stela of Ramesses II.'], ['126', 'Kamose, against Apophis.'], ['287', 'Naharina, on a scene of Ramesses II.']],
       on: ['amenybh/kush', 'kamosestela/asiatic', 'semna/coward'],
     },
     punt: {
@@ -67,6 +96,35 @@ export default {
     },
   },
   cases: [
+    {
+      title: 'How closed was the border at Semna?', question: 'A stela of year 8 forbids Nubians to pass. Letters from the forts, of year 3 of his successor, report who came. Do rule and practice agree?',
+      background: 'The stela is one of the best-known texts on Egypt and its neighbours and is often quoted for its first clause. The dispatches are office copies. Together they allow a comparison that is rare in Egypt: a royal rule beside the daily reports of those who had to keep it.',
+      answers: [
+        ['A closed line', 'The king shut the valley, and the garrison sent people back.', 'Close to Breasted (1905), who speaks of a boundary held by “a constant display of force”', { refs: [['history', 'p. 184']] }],
+        ['A controlled gate', 'Goods and messages came in, people and boats did not stay.', 'The reading of the whole sentence, exception included', { on: ['semna8/rule'] }],
+        ['A zone that the forts tried to watch', 'The line was a text. Control reached as far as the patrols, and most of the men on patrol were Nubians.', 'Considered here, after the idea of a borderscape that Eller applies to later Nubia', { refs: [['eller', 'pp. 61–62, 76–78']] }],
+      ],
+      evidence: [
+        { t: 'The stela forbids “any Nubian” to pass by land or in a boat, “except a Nubian who will come to trade at Iqen or on a mission”.', r: '-+=', why: 'The exception belongs to the rule. Whoever quotes the first clause alone quotes half of the sentence.', on: ['semna8/rule'] },
+        { t: '“Every good thing shall be done with them.”', r: '-+=', why: 'Traders were to be received well. In year 16 the same king calls Nubians “wretches”. The two stelae speak to different ends.', on: ['semna8/rule', 'semna/nubians'] },
+        { t: 'Nubians arrive in the evening of day 7, trade, receive bread and beer and sail south the next morning.', r: '-+=', why: 'This is the rule at work, down to the “good things”. They did not stay longer than a night.', on: ['dispatches/traders'] },
+        { t: 'They trade at the fort of Semna. The stela names Iqen, farther north.', r: '=-+', why: 'Practice had moved the market to the border itself, or allowed both. Iqen lay north of Semna in the list of forts.', on: ['dispatches/traders'], refs: [['gardinerforts', 'pp. 186–190']] },
+        { t: 'Seven Medjay who offer to serve the palace, because “the desert is dying of hunger”, are sent back the same day.', r: '++-', why: 'They had neither goods nor a message, and the rule was applied to the letter. This happened at Elephantine and not at Semna: the line was kept all along the valley.', on: ['dispatches/medjay'] },
+        { t: 'Two Egyptian fighters go out with seventy Medjay to follow a track and bring back ten people.', r: '-=+', why: 'Medjay served the forts in numbers. Others were not let in. Origin alone did not decide.', on: ['dispatches/patrol'] },
+        { t: 'The forts copied their reports to each other “as one fort gives to another”.', r: '==+', why: 'What was watched was the whole stretch of desert and river between the posts.', on: ['dispatches/patrol'] },
+      ],
+      history: [
+        [1905, '1905', 'Breasted translates the stela and stresses the forts.', 'framing', 'He speaks of “turbulent Nubian tribes” and takes the frontier as a military line. The dispatches were not known.', { refs: [['history', 'p. 184']] }],
+        [1916, '1916', 'Gardiner publishes a list of the Nubian forts from the papyri found under the Ramesseum.', 'new-evidence', 'The names in the royal texts can now be placed on the map. The dispatches come from the same find.', { refs: [['gardinerforts', 'pp. 184–190']] }],
+        [1945, '1945', 'Smither’s edition of the Semna Dispatches appears.', 'new-evidence', 'For the first time the border is seen from the office. The edition is named in the corpus and was not read.', { refs: [[null, 'Smither, Journal of Egyptian Archaeology 31 (1945); not read']], on: ['dispatches'] }],
+        [2025, '2025', 'Eller describes the later frontier in Lower Nubia as a zone of contact.', 'framing', 'She follows Gatto and Siegel, who use the idea of a borderscape for older periods. Siegel’s article was not read.', { refs: [['eller', 'pp. 61–62']] }],
+      ],
+      assessment: 'The second answer explains most. The stela regulates trade and does not end it, and the dispatches show that the clause was obeyed: traders were fed and sent home, and seven people without goods or a message were sent back the same day. What the stela does not show is the third point. The border was kept by Nubians too, and the forts knew the desert mainly by tracks and questions.',
+      unresolved: ['Whether the Medjay of the patrols lived in the forts with their families.', 'What was traded. The dispatches do not name the goods.', 'Whether hunger in the desert brought more people to the posts in these years. One letter speaks of it.', 'Why trade took place at Semna and not only at Iqen.'],
+      steps: ['Read the stela once without the exception and once with it.', 'Go through the eight dispatches in the corpus (ORAEC 1280, 8277, 1243, 382, 2243, 2548, 2847, 9004) and note for each group: number, origin, purpose, answer.', 'Compare the word “to trade” in stela and letters. See the finding on trade.', 'Read Smither (1945) for the damaged lines before building on them.'],
+      decisive: ['Accounts from Mirgissa or Semna that name goods, amounts and sellers.', 'Burials of Medjay inside or beside the forts, dated to these decades.'],
+      inaccessible: ['Smither, The Semnah Despatches, Journal of Egyptian Archaeology 31 (1945), and Wente, Letters from Ancient Egypt (1990), are used through the corpus only.', 'Siegel’s article on boundaries in the same volume as Eller’s (2025) was not read.'],
+    },
     {
       title: 'What does “wretched Kush” tell us?', question: 'Kings speak of “wretched Kush”. Is that what Egyptians thought of Nubians?',
       background: 'The phrase is quoted in many modern books as proof of contempt. The corpus shows in which texts it stands, who else gets the word, and how Egyptians who lived beside Kush spoke.',
@@ -93,7 +151,7 @@ export default {
       unresolved: ['Whether listeners still felt the insult in a fixed phrase.', 'Whether Nubians in Egyptian service read or heard such texts.', 'Why Wawat is spared: because it was held, or by chance.'],
       steps: ['Open the finding and read the six texts with “wretched Kush”.', 'Note for each who speaks and whether a war is being told.', 'Search for the texts with Kush that lack the word and compare their genres.', 'Add the royal inscriptions of the Eighteenth Dynasty from another edition.'],
       decisive: ['A count over all royal and private texts, Eighteenth Dynasty included.', 'The word used of a trading partner in peace.'],
-      inaccessible: ['An article of 2025 on the word, on the journal server apcz.umk.pl, was found in a search and could not be opened.'],
+      inaccessible: ['No special study of the word was found in the open. Those behind subscriptions were not read.'],
     },
     {
       title: 'Where was Punt?', question: 'Egyptians sailed to Punt for more than a thousand years, and no text says how to get there. Which evidence can place it?',
@@ -126,17 +184,32 @@ export default {
     },
   ],
   connections: [
-    ['source:sepedher', 'served', 'name:rulerkush', 'attested', 'He says that he built the temple to the ruler’s satisfaction.', { on: ['sepedher/ruler'] }],
-    ['source:haankhef', 'served', 'name:rulerkush', 'inferred', 'He was in the south of Kush for years, was paid and brought gold.', { against: 'He names no lord. He may have fought for Egypt or been a prisoner.', on: ['haankhef/return'] }],
+    ['source:dispatches', 'shows in practice the rule of', 'source:semna8', 'supported', 'Traders are received, fed and sent home. Seven people who come without goods or a message are sent back the same day.', { against: 'The letters do not mention the stela, and the trade takes place at Semna and not at Iqen.', on: ['dispatches/traders', 'dispatches/medjay', 'semna8/rule'] }],
+    ['source:semna8', 'orders good treatment for the people whom the same king insults in', 'source:semna', 'attested', 'Year 8: “every good thing shall be done with them”. Year 16: “wretches with broken hearts”.', { against: 'The first concerns traders and envoys, the second enemies.', on: ['semna8/rule', 'semna/nubians'] }],
+    ['source:sepedher', 'records that its owner built a temple to the satisfaction of', 'name:rulerkush', 'attested', 'The commander of Buhen says so himself.', { on: ['sepedher/ruler'] }],
+    ['source:haankhef', 'may record service to', 'name:rulerkush', 'inferred', 'He was in the south of Kush for years, was paid and brought gold.', { against: 'He names no lord. He may have fought for Egypt or been a prisoner.', on: ['haankhef/return'] }],
     ['name:kush', 'was called wretched because it was an enemy, as was', 'name:avaris', 'supported', 'The word follows the names of opponents in war, Nubian and Asiatic alike.', { against: 'Kamose gives the word to the king of Avaris and not to the town.', on: ['kamosestela/asiatic', 'amenybh/kush'] }],
     ['name:puntland', 'could be reached overland through', 'name:kush', 'hypothetical', 'Dwarfs came by both routes, and the king compares them.', { against: 'The letter does not say that the lands touched.', on: ['harkhuf/punt'] }],
-    ['name:puntland', 'lay on the African coast of', 'source:harkhuf', 'supported', 'The dwarf from Punt in this letter suits an African land, as do the baboons.', { against: 'Dwarfs, like baboons, may have been traded over long distances.', on: ['harkhuf/punt'], claims: ['c19', 'c20'] }],
-    ['name:senwosret3', 'was worshipped as a god under Kushite rule at Buhen by', 'source:sepedher', 'attested', 'The stela invokes Khakaure, justified, among the gods of Wawat.', { on: ['sepedher'] }],
+    ['name:puntland', 'lay in Africa, to judge by the dwarf in', 'source:harkhuf', 'supported', 'The dwarf from Punt in this letter suits an African land, as do the baboons.', { against: 'Dwarfs, like baboons, may have been traded over long distances.', on: ['harkhuf/punt'], claims: ['c19', 'c20'] }],
+    ['name:senwosret3', 'was invoked as a god at Buhen under Kushite rule, according to', 'source:sepedher', 'attested', 'The stela invokes Khakaure, justified, among the gods of Wawat.', { on: ['sepedher'] }],
   ],
   comparisons: [
     {
+      title: 'One valley, two frontiers', question: 'The same stretch of the Nile was a frontier under Senwosret III and again under the Ptolemies and Romans. What is alike?',
+      units: [['mk', 'Semna', 'Twelfth Dynasty'], ['gr', 'Dodekaschoinos', 'Ptolemaic and Roman period']],
+      rows: [
+        ['Where the limit is said to be', { mk: ['Heh, at Semna, beyond the Second Cataract.', 'attested', { on: ['semna8/rule'] }], gr: ['Near Maharraqa for administration and army; at Aswan and Philae in poems and in Pliny.', 'attested', { refs: [['eller', 'pp. 76–77']] }] }],
+        ['Who may cross', { mk: ['Traders and envoys, without their boats.', 'attested', { on: ['semna8/rule'] }], gr: ['Meroites, desert people and Egyptians visit the same temples.', 'attested', { refs: [['eller', 'p. 75']] }] }],
+        ['How far control reached', { mk: ['Patrols follow tracks along the desert edge.', 'attested', { on: ['dispatches/patrol'] }], gr: ['The west bank more than the east bank, which was open to the desert.', 'supported', { refs: [['eller', 'pp. 74, 76']] }] }],
+        ['Nubians in the service of the frontier', { mk: ['Seventy Medjay in one patrol.', 'attested', { on: ['dispatches/patrol'] }], gr: ['Nubian officials share in the revenue of the temples, for some decades.', 'attested', { refs: [['eller', 'p. 73']] }] }],
+        ['What held the zone together', { mk: ['Forts that report to each other.', 'attested', { on: ['dispatches/patrol'] }], gr: ['Temples, above all that of Isis at Philae, and later a camp at Dakka.', 'supported', { refs: [['eller', 'pp. 73–74, 77']] }] }],
+      ],
+      reading: 'In both cases a line in words covered a zone in fact, and trade was the reason why it could not be shut. The difference lies in the institution: the Middle Kingdom worked with forts and reports, the later frontier with temples in which both sides had a part.',
+      limits: 'Sixteen centuries and more lie between the two, and the southern neighbour was not the same people. The likeness comes from the valley and from the trade, and not from a tradition. The right column rests on one modern synthesis.',
+    },
+    {
       title: 'Four voices on Kush', question: 'How does the speaker’s place change what is said about Kush?',
-      units: [['semna', 'Sesostris III', 'Border stela, year 16'], ['ameny', 'Ameny', 'Governor in Middle Egypt'], ['kamose', 'Kamose', 'King at Thebes'], ['sepedher', 'Sepedher', 'Commander at Buhen']],
+      units: [['semna', 'Senwosret III', 'Border stela, year 16'], ['ameny', 'Ameny', 'Governor in Middle Egypt'], ['kamose', 'Kamose', 'King at Thebes'], ['sepedher', 'Sepedher', 'Commander at Buhen']],
       rows: [
         ['Word for Kush or its people', { semna: ['“Wretches with broken hearts.”', 'attested', { on: ['semna/nubians'] }], ameny: ['“Vile Kush.”', 'attested', { on: ['amenybh/kush'] }], kamose: ['“The ruler of Kush”, without an insult.', 'attested', { on: ['kamosestela/letter'] }], sepedher: ['“The ruler of Kush”, as his lord.', 'attested', { on: ['sepedher/ruler'] }] }],
         ['What he wants from Kush', { semna: ['A border that holds.', 'attested', { on: ['semna/coward'] }], ameny: ['Victory, then gold.', 'attested', { on: ['amenybh/kush'] }], kamose: ['That it does not join Avaris.', 'supported', { on: ['kamosestela/letter'] }], sepedher: ['Favour.', 'inferred', { on: ['sepedher/ruler'] }] }],
@@ -147,14 +220,15 @@ export default {
     },
   ],
   gaps: [
+    { title: 'Who kept the border for Egypt', why: 'One dispatch sends seventy Medjay after a track, another sends seven Medjay away. If the people named in the texts from the forts were collected with their titles and origins, one could ask who was let in, and as what.', limits: 'The dispatches are few and damaged. Seals and pottery from the forts, which have been excavated, are not in the corpus.', next: 'List every person in the eight dispatches, then add the graffiti of Semna and Kumma and the finds from the cemeteries of the forts.', concepts: ['egyptianisation'], state: 'partly-studied', known: 'The Medjay and the forts have a large literature. A list that joins texts and cemeteries was not found in the works read.' },
     { title: 'Neighbours heard only through Egypt', why: 'In this project the Nubians, the Hyksos king and the prince of Byblos all speak in Egyptian texts. Only Tushratta writes for himself, and he is read here in a summary.', limits: 'This is a gap in the project. The Amarna letters have been fully edited and translated since.', next: 'Enter the letters of Tushratta from a modern edition and compare his words about gifts with the Egyptian texts.', claims: ['c07', 'c13', 'c14'], concepts: ['diplomacy'], state: 'well-established', known: 'Editions and translations of the Amarna letters exist.' },
-    { title: 'Lands that are never called wretched', why: 'In the corpus the word falls on opponents in war and spares Punt, Byblos and Wawat. If this holds in a full count, the word can show whom Egypt counted as an enemy in a given reign.', limits: 'The royal texts of the Eighteenth Dynasty are mostly missing from the corpus. A recent article on the word was not accessible.', next: 'Repeat the count in the full Thesaurus Linguae Aegyptiae, by reign and by genre.', claims: ['c13'], concepts: ['wretched'], state: 'promising', known: 'The epithet itself is well known. A count against trading partners was not found in the works read.' },
-    { title: 'Egyptians in the service of the ruler of Kush', why: 'Sepedher and Haankhef stand for people whose loyalty did not follow the border.', limits: 'The stelae of Buhen are published and have been studied. That literature was not read.', next: 'Collect the stelae of Buhen from this period, and note who is named as lord.', claims: ['c09', 'c10'], concepts: ['kushite', 'egyptianisation'], state: 'partly-studied', known: 'The stelae are cited in all modern accounts of Kush in this period.' },
+    { title: 'Lands that are never called wretched', why: 'In the corpus the word falls on opponents in war and spares Punt, Byblos and Wawat. If this holds in a full count, the word can show whom Egypt counted as an enemy in a given reign.', limits: 'The royal texts of the Eighteenth Dynasty are mostly missing from the corpus.', next: 'Repeat the count in the full Thesaurus Linguae Aegyptiae, by reign and by genre.', claims: ['c13'], concepts: ['wretched'], state: 'promising', known: 'The epithet itself is well known. A count against trading partners was not found in the works read.' },
+    { title: 'Egyptians in the service of the ruler of Kush', why: 'Sepedher and Haankhef stand for people whose loyalty did not follow the border.', limits: 'The literature on the stelae of Buhen was not read.', next: 'Collect the stelae of Buhen from this period, and note who is named as lord.', claims: ['c09', 'c10'], concepts: ['kushite', 'egyptianisation'], state: 'partly-studied', known: 'The stelae are published. How far they have been studied together was not established.' },
   ],
   certainty: {
-    established: ['An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).'],
+    established: ['In year 3 of Amenemhat III Nubians came to the fort of Semna to trade and left within a day, and seven Medjay who asked for service were sent back (pBM EA 10752, dispatches 1 and 5).', 'An Egyptian commander of Buhen said that he had built a temple “to the satisfaction of the ruler of Kush” (Philadelphia E 10984, line 8).'],
     accepted: ['Punt is to be sought on the African side of the southern Red Sea (Dominy and colleagues 2020, Discussion, with the dissenting views).'],
     disputed: ['Whether Punt also included the coast of Arabia (Meeks 2003, Tallet 2013, as reported by Dominy and colleagues).'],
-    unsupported: ['That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.'],
+    unsupported: ['That Senwosret III closed the border to all Nubians. His stela of year 8 exempts traders and envoys.', 'That “wretched Kush” by itself proves a general contempt for Nubians. The same word is used of Hatti, Kadesh, Naharina and the Hyksos king.'],
   },
 };
