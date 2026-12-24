@@ -288,6 +288,7 @@ test('an argument is laid out in steps, and falls where its foundation is taken 
   await visit(page, 'cases-mmb3');
   await page.getByText('The argument in 4 steps').click();
   const steps = page.locator('.hypotheses > li').first().locator('.argument-steps > li');
+  await steps.first().waitFor();
   equal(await steps.count(), 4, 'steps');
   await page.getByRole('heading', { name: 'Objections' }).first().waitFor();
   equal(await page.getByText('No longer carried').count(), 0, 'nothing has fallen yet');
@@ -304,7 +305,8 @@ test('a reader writes out an argument, and unfinished steps are not kept', async
   await openEgyptology(page, url, MAAT);
   await visit(page, 'cases-mmb3');
   await page.getByRole('button', { name: 'Edit argument for The lord of the town' }).click();
-  const dialog = page.locator('dialog'), n = await dialog.locator('.step-edit').count();
+  const dialog = page.locator('dialog'); await dialog.locator('.step-edit').first().waitFor();
+  const n = await dialog.locator('.step-edit').count();
   await dialog.getByRole('button', { name: 'Add a step' }).click();
   await dialog.getByLabel(`Step ${n + 1}`, { exact: true }).fill('So the town had a lord of its own.');
   await dialog.getByLabel('How firmly it follows').last().selectOption('leap');
@@ -313,6 +315,7 @@ test('a reader writes out an argument, and unfinished steps are not kept', async
   await page.reload();
   await page.locator('.hypotheses > li').nth(2).locator('summary').click();
   const steps = page.locator('.hypotheses > li').nth(2).locator('.argument-steps > li');
+  await steps.first().waitFor();
   equal(await steps.count(), n + 1, 'the empty step is left out');
   ok((await steps.last().textContent()).includes('So the town had a lord of its own.'), 'the new step');
 });
@@ -323,6 +326,7 @@ test('a foundation shows what rests on it, and a new one is linked and deleted w
   await page.getByRole('heading', { name: 'If it were wrong' }).waitFor();
   ok(await page.getByRole('table').locator('tbody tr').count() > 2, 'effect on the answers');
   await visit(page, 'foundations');
+  await page.locator('.index li').first().waitFor();
   const before = await page.locator('.index li').count();
   await page.getByRole('button', { name: 'New foundation' }).click();
   await page.locator('dialog').getByRole('button', { name: 'Save' }).click();
@@ -333,7 +337,9 @@ test('a foundation shows what rests on it, and a new one is linked and deleted w
   await page.getByRole('heading', { level: 1, name: 'The copies are faithful' }).waitFor();
   await page.getByRole('button', { name: 'Delete foundation' }).click();
   await page.locator('dialog').getByRole('button', { name: 'Delete foundation' }).click();
-  await page.waitForFunction(() => location.hash === '#foundations');
+  // The list opens first and the record goes a moment later.
+  await page.getByText('Foundation deleted.').waitFor();
+  await page.getByText(`${before} foundations, those that carry most first`).waitFor();
   equal(await page.locator('.index li').count(), before);
 });
 
@@ -360,6 +366,7 @@ test('words are searched as a phrase, shown in their sentences and with their ne
   await page.locator('.limits summary').click();
   await page.getByLabel('The words stand').selectOption('phrase');
   await page.locator('.limits summary').getByText('side by side in this order').waitFor();
+  await page.waitForFunction((n) => { const t = [...document.querySelectorAll('.view [role=status]')].find((x) => x.textContent.includes('texts with')); return t && parseInt(t.textContent.replace(/,/g, ''), 10) !== n; }, anywhere);
   const phrase = await found();
   ok(phrase > 0 && phrase < anywhere, `phrase ${phrase}, anywhere ${anywhere}`);
   equal(await page.locator('.concordance li').first().locator('mark').count(), 2, 'both words are marked');
@@ -380,6 +387,7 @@ test('a passage is read word by word, and rival dates of a source stand side by 
   await visit(page, 'sources-cnoberlin10016');
   await page.getByText('Word by word').first().click();
   const table = page.getByRole('region', { name: 'Analysis of each word' }).first();
+  await table.waitFor();
   ok(await table.locator('tbody tr').count() > 10, 'words');
   await page.getByRole('button', { name: 'Add a proposal' }).click();
   await page.locator('dialog input:not([type=checkbox]):not([type=radio])').first().fill('Under Senwosret III');
