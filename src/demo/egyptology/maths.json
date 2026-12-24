@@ -259,7 +259,7 @@
     "place": "Chicago",
     "language": "English",
     "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters",
-    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
+    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37 with the notes, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2978,6 +2978,695 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jri̯.w",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "stꜣ.w",
+        "form": "sṯꜣ",
+        "lemma": "148750",
+        "gloss": "Rampe",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "730",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "wsḫ,t",
+        "form": "wsḫ.t",
+        "lemma": "49850",
+        "gloss": "Breite (als Maßangabe)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨n⟩",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition",
+        "state": "added"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "55",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "120",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "rʾ~gꜣ~tj.pl",
+        "form": "rg.t",
+        "lemma": "96520",
+        "gloss": "Hohlräume (der Ziegelrampe)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨mḥ⟩",
+        "form": "mḥ",
+        "lemma": "854514",
+        "gloss": "füllen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural",
+        "state": "added"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels",
+        "pos": "preposition"
+       },
+       {
+        "w": "gꜣšj",
+        "form": "gꜣš",
+        "lemma": "166570",
+        "gloss": "Schilfrohr",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "und (zur Koordination zweier Subst.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "sꜣy",
+        "form": "zꜣw",
+        "lemma": "126360",
+        "gloss": "Balken",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫy",
+        "form": "ḫy",
+        "lemma": "114470",
+        "gloss": "Höhe",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨n⟩",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective",
+        "state": "added"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "60",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏꜣḏꜣ",
+        "form": "ḏꜣḏꜣ",
+        "lemma": "182330",
+        "gloss": "Spitze",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr,j-{nw}⟨jb⟩",
+        "form": "ḥr.j-jb",
+        "lemma": "107810",
+        "gloss": "Mitte",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "30",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "j:sp",
+        "form": "jzp",
+        "lemma": "64510",
+        "gloss": "Böschung",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨n⟩",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective",
+        "state": "added"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "15",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "tꜣy",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ns,t",
+        "form": "ns.t",
+        "lemma": "87880",
+        "gloss": "Fundament (Teil der Ziegelrampe)",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "jri̯.w",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "nḏnḏ",
+        "form": "nḏnḏ",
+        "lemma": "91600",
+        "gloss": "fragen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "tꜣy",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr,t",
+        "form": "ḫr.t",
+        "lemma": "854534",
+        "gloss": "Bedarf",
+        "pos": "noun"
+       },
+       {
+        "w": "db,t",
+        "form": "ḏb.t",
+        "lemma": "183120",
+        "gloss": "Ziegel",
+        "pos": "noun"
+       },
+       {
+        "w": "m-dj",
+        "form": "m-dj",
+        "lemma": "600056",
+        "gloss": "bei",
+        "pos": "preposition"
+       },
+       {
+        "w": "(j)m(,j)-r(ʾ)-mšꜥ",
+        "form": "jm.j-rʾ-mšꜥ",
+        "lemma": "400043",
+        "gloss": "Vorsteher des Heeres",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zẖꜣ,w.pl",
+        "form": "zẖꜣ.w",
+        "lemma": "550055",
+        "gloss": "Schreiber",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "twt(.w)",
+        "form": "twti̯",
+        "lemma": "170500",
+        "gloss": "versammelt sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "r-ḏr",
+        "form": "r-ḏr",
+        "lemma": "92500",
+        "gloss": "gesamt",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "wegen (Grund, Zweck)",
+        "pos": "preposition"
+       },
+       {
+        "w": "gꜣ,w",
+        "form": "gꜣ.w",
+        "lemma": "166220",
+        "gloss": "Mangel",
+        "pos": "noun"
+       },
+       {
+        "w": "rḫ",
+        "form": "rḫ",
+        "lemma": "95630",
+        "gloss": "Wissender",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m-jri̯",
+        "form": "m-jri̯",
+        "lemma": "600050",
+        "gloss": "[neg. aux. (Neg. Imperativ)]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "zulassen (dass)",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=tw",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "{j}⟨r⟩",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "betreffs",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wn",
+        "form": "wn",
+        "lemma": "855526",
+        "gloss": "[Partikel zur Einleitung des Existenzsatzes]",
+        "pos": "particle"
+       },
+       {
+        "w": "nkt",
+        "form": "nkt",
+        "lemma": "600036",
+        "gloss": "Etwas",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫm",
+        "form": "ḫm",
+        "lemma": "116910",
+        "gloss": "nicht wissen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wšb{t}",
+        "form": "wšb",
+        "lemma": "50340",
+        "gloss": "antworten",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣy",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr,t",
+        "form": "ḫr.t",
+        "lemma": "854534",
+        "gloss": "Bedarf",
+        "pos": "noun"
+       },
+       {
+        "w": "db,t",
+        "form": "ḏb.t",
+        "lemma": "183120",
+        "gloss": "Ziegel",
+        "pos": "noun"
+       },
+       {
+        "w": "ptrj",
+        "form": "ptr",
+        "lemma": "62910",
+        "gloss": "siehe!",
+        "pos": "interjection"
+       },
+       {
+        "w": "nꜣy",
+        "form": "nꜣy=",
+        "lemma": "550008",
+        "gloss": "[Poss.artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨ḫꜣy.pl⟩",
+        "form": "ḫꜣ.y",
+        "lemma": "113430",
+        "gloss": "Maße (eines Gebäudes)",
+        "pos": "noun",
+        "state": "added"
+       },
+       {
+        "w": "m-bꜣḥ",
+        "form": "m-bꜣḥ",
+        "lemma": "64750",
+        "gloss": "vor (lokal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=kwj",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "1-nb",
+        "form": "wꜥ-nb",
+        "lemma": "600044",
+        "gloss": "jeder einzelne",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von (partitiv)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nꜣy",
+        "form": "nꜣy=",
+        "lemma": "550008",
+        "gloss": "[Poss.artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rʾ~gꜣ~tj[.pl]",
+        "form": "rg.t",
+        "lemma": "96520",
+        "gloss": "Hohlräume (der Ziegelrampe)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "n",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "30",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "w⟨s⟩ḫ,t",
+        "form": "wsḫ.t",
+        "lemma": "49850",
+        "gloss": "Breite (als Maßangabe)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨n⟩",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition",
+        "state": "added"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "73330",
+        "gloss": "Elle (Längenmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "7",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       }
+      ],
       "commentary": [
        {
         "id": "mtmanastasiramp0",
@@ -3082,12 +3771,196 @@
         "origin": "demo"
        },
        {
+        "id": "mtvanastasitroopslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "The bowmen of the army who are before you make 1900, Sherden 520, Qeheq 1600, Meshwesh (space), Nubians 880; total 5000 altogether, apart from their leaders.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "mtvanastasitroopsen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "The troops of the army before you amount to: 1900; Sherden 520; Qeheq 1600; Meshwesh (figure missing); Nubians 880. Total: 5000 in all, not counting their officers.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pḏ,t.pl",
+        "form": "pḏ.t",
+        "lemma": "63290",
+        "gloss": "Truppe (von Soldaten)",
+        "pos": "noun"
+       },
+       {
+        "w": "mšꜥ.pl",
+        "form": "mšꜥ",
+        "lemma": "76300",
+        "gloss": "Heer",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-ḥꜣ,t.ṱ",
+        "form": "r-ḥꜣ.t",
+        "lemma": "500053",
+        "gloss": "vor (lokal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[Bildungselement des Präsens I]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯(.t)",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "sich belaufen auf, betragen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "1900",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Šꜣ~jrʾ~dꜣ~nꜣ.pl",
+        "form": "Šrdn",
+        "lemma": "156880",
+        "gloss": "Scherde (auch Sarde, von den Seevölkern)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "520",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Qꜣ~hꜣ~q.pl",
+        "form": "qhq",
+        "lemma": "859061",
+        "gloss": "[libyscher Stamm]",
+        "pos": "noun"
+       },
+       {
+        "w": "1600",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Mꜥ~šꜣ~wꜣ~šꜣ.pl",
+        "form": "Mšwš",
+        "lemma": "76410",
+        "gloss": "Meschwesch (libyscher Stamm)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "_",
+        "form": "_",
+        "lemma": "850840",
+        "gloss": "[Kardinalzahl]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Nḥsy.pl",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "880",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "dmḏ",
+        "form": "dmḏ",
+        "lemma": "179430",
+        "gloss": "Summe",
+        "pos": "noun"
+       },
+       {
+        "w": "5000",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "r-ḏr,w",
+        "form": "r-ḏr",
+        "lemma": "859062",
+        "gloss": "insgesamt",
+        "pos": "adverb"
+       },
+       {
+        "w": "wjꜣ-tw",
+        "form": "wjꜣ",
+        "lemma": "44030",
+        "gloss": "abgesehen von (o. Ä.)",
+        "pos": "verb"
+       },
+       {
+        "w": "nꜣy",
+        "form": "nꜣy=",
+        "lemma": "550008",
+        "gloss": "[Poss.artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥw~tjw.pl",
+        "form": "ḥn.tw",
+        "lemma": "107440",
+        "gloss": "Befehlshaber",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mtianastasitroops0",
+        "topic": "lexicon",
+        "at": "dmḏ",
+        "text": "“Total”, from the verb “to unite”. In accounts the word stands before the sum. A search for it leads to all the sums that were checked in this project.",
         "origin": "demo"
        }
       ],
@@ -3167,6 +4040,294 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "zẖꜣ(,w)",
+        "form": "zẖꜣ.w",
+        "lemma": "450097",
+        "gloss": "Liste",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜥq,w",
+        "form": "ꜥq.w",
+        "lemma": "41470",
+        "gloss": "Einkünfte",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pr",
+        "form": "pr",
+        "lemma": "60220",
+        "gloss": "Haushalt",
+        "pos": "noun"
+       },
+       {
+        "w": "Jpj",
+        "form": "Jpj",
+        "lemma": "450044",
+        "gloss": "Ipi",
+        "pos": "personal name"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "bꜣk,t",
+        "form": "bꜣk.t",
+        "lemma": "53870",
+        "gloss": "Dienerin",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Ḥtp,t",
+        "form": "Ḥtp.t",
+        "lemma": "550115",
+        "gloss": "Hetepet",
+        "pos": "personal name"
+       },
+       {
+        "w": "bꜣk,t",
+        "form": "bꜣk.t",
+        "lemma": "53870",
+        "gloss": "Dienerin",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Ḥt",
+        "gloss": "Het"
+       },
+       {
+        "w": "zꜣ",
+        "form": "zꜣ",
+        "lemma": "125510",
+        "gloss": "Sohn",
+        "pos": "noun"
+       },
+       {
+        "w": "Nḫt",
+        "form": "Nḫt",
+        "lemma": "550087",
+        "gloss": "Nacht",
+        "pos": "personal name"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖr",
+        "form": "ẖr.jw",
+        "lemma": "123930",
+        "gloss": "Angehörige",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Mr-sw",
+        "form": "Mr-sw",
+        "lemma": "550091",
+        "gloss": "Mer-su",
+        "pos": "personal name"
+       },
+       {
+        "w": "ẖr",
+        "form": "ẖr.jw",
+        "lemma": "123930",
+        "gloss": "Angehörige",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Zꜣ-Ḥwt,-Ḥr(,w)",
+        "form": "Zꜣ-Ḥw.t-Ḥr.w",
+        "lemma": "400068",
+        "gloss": "Za-Hathor",
+        "pos": "personal name"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Zꜣ-nb-nʾ,t",
+        "gloss": "Za-neb-nat"
+       },
+       {
+        "w": "7",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Jnp",
+        "form": "Jnpw",
+        "lemma": "550111",
+        "gloss": "Inpu",
+        "pos": "personal name"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Snfr,w",
+        "form": "Snfr.w",
+        "lemma": "550107",
+        "gloss": "Snofru",
+        "pos": "personal name"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Zꜣ-jnw,t",
+        "gloss": "Za-inut"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Mꜥy-zꜣ-ḥtp,t",
+        "gloss": "May-za-Hetepet"
+       },
+       {
+        "w": "5",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Nfr,t",
+        "form": "Nfr.t",
+        "lemma": "550116",
+        "gloss": "Nofret",
+        "pos": "personal name"
+       },
+       {
+        "w": "3+1/2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[HqA.t+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "Zꜣ,t-wr,wt",
+        "gloss": "Zat-werut"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850815",
+        "gloss": "[Zahl/HqA.t]",
+        "pos": "numeral"
+       },
+       {
+        "w": "dmḏ",
+        "form": "dmḏ",
+        "lemma": "179440",
+        "gloss": "Summierung",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "70+9+1/2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[HqA.t+Teile]",
+        "pos": "numeral"
+       }
+      ],
       "commentary": [
        {
         "id": "mtmheqanakhtrations0",
@@ -3237,6 +4398,220 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "siehe!",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "gr,t",
+        "form": "gr.t",
+        "lemma": "167790",
+        "gloss": "ferner [enkl. Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "bd,t",
+        "form": "bd.t",
+        "lemma": "58430",
+        "gloss": "Emmer",
+        "pos": "noun"
+       },
+       {
+        "w": "15",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Ḥw,t-hꜣꜣ",
+        "form": "Ḥw.t-hꜣꜣ",
+        "lemma": "550131",
+        "gloss": "Hut-haa",
+        "pos": "place name"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "in der Hand von",
+        "pos": "preposition"
+       },
+       {
+        "w": "Nnk-sw",
+        "gloss": "Nenek-su"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "und",
+        "pos": "preposition"
+       },
+       {
+        "w": "jt-mḥ(,j)",
+        "form": "jt-mḥ.j",
+        "lemma": "550096",
+        "gloss": "unterägyptische Gerste",
+        "pos": "noun"
+       },
+       {
+        "w": "13+5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "in der Hand von",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jpj-ẖrd",
+        "gloss": "Ipi-chered"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jw-Sbk.w",
+        "form": "Jw-Sbk",
+        "lemma": "550134",
+        "gloss": "Insel des Sobek",
+        "pos": "place name"
+       },
+       {
+        "w": "n,tt",
+        "form": "n.tjt",
+        "lemma": "89760",
+        "gloss": "Das, was ist",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Spꜣ,t-mꜣ,t",
+        "form": "Spꜣ.t-mꜣ.t",
+        "lemma": "550136",
+        "gloss": "Sepat-mat",
+        "pos": "place name"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "in der Hand von",
+        "pos": "preposition"
+       },
+       {
+        "w": "Nḥr",
+        "gloss": "Neher"
+       },
+       {
+        "w": "zꜣ",
+        "form": "zꜣ",
+        "lemma": "125510",
+        "gloss": "Sohn",
+        "pos": "noun"
+       },
+       {
+        "w": "Jpj",
+        "form": "Jpj",
+        "lemma": "450044",
+        "gloss": "Ipi",
+        "pos": "personal name"
+       },
+       {
+        "w": "bd,t",
+        "form": "bd.t",
+        "lemma": "58430",
+        "gloss": "Emmer",
+        "pos": "noun"
+       },
+       {
+        "w": "20",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "sn",
+        "form": "sn",
+        "lemma": "136230",
+        "gloss": "Bruder",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Dšr",
+        "gloss": "Descher"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "dmḏ",
+        "form": "dmḏ",
+        "lemma": "179430",
+        "gloss": "Summe",
+        "pos": "noun"
+       },
+       {
+        "w": "38",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
+       },
+       {
+        "w": "13+5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[XAr+Teile]",
+        "pos": "numeral"
        }
       ],
       "commentary": [
@@ -3326,6 +4701,728 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "mitteilen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "relative form, geminated, masculine"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mdw,t",
+        "form": "mdw.t",
+        "lemma": "78030",
+        "gloss": "Angelegenheit",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pꜣj",
+        "form": "pꜣj",
+        "lemma": "851661",
+        "gloss": "[Verb]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "162.5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "j:ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "relative form, geminated, masculine"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jmi̯",
+        "form": "jmi̯",
+        "lemma": "851706",
+        "gloss": "veranlasse (dass)!",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥn",
+        "form": "ḥn",
+        "lemma": "854531",
+        "gloss": "eilen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "zẖꜣ(,w)",
+        "form": "zẖꜣ.w",
+        "lemma": "550055",
+        "gloss": "Schreiber",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Pꜣ-n-tꜣ-ḥw,t-nḫt",
+        "form": "Pꜣ-n-tꜣ-ḥw.t-nḫt.w",
+        "lemma": "600387",
+        "gloss": "Pa-en-ta-hut-nachtu",
+        "pos": "personal name"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šzp",
+        "form": "šzp",
+        "lemma": "157160",
+        "gloss": "empfangen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jrm",
+        "form": "jrm",
+        "lemma": "29840",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥn,tw.pl",
+        "form": "ḥn.tw",
+        "lemma": "107440",
+        "gloss": "Befehlshaber",
+        "pos": "noun"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jtḥ",
+        "form": "jtḥ",
+        "lemma": "33410",
+        "gloss": "herausziehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels",
+        "pos": "preposition"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "600043",
+        "gloss": "ein [unbestimmter Artikel sg.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "[ein Messgefäß]",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥꜣ.t",
+        "form": "ꜥꜣ",
+        "lemma": "450158",
+        "gloss": "groß",
+        "pos": "adjective"
+       },
+       {
+        "w": "j.n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "gehen lassen (aussenden)",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "jwt",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "jni̯",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "600043",
+        "gloss": "ein [unbestimmter Artikel sg.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥꜣi̯",
+        "form": "ꜥꜣi̯",
+        "lemma": "34750",
+        "gloss": "groß sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "mehr als",
+        "pos": "preposition"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šnw,t",
+        "form": "šnw.t",
+        "lemma": "155970",
+        "gloss": "Scheune",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "44150",
+        "gloss": "eins (Zahl)",
+        "pos": "adjective"
+       },
+       {
+        "w": "hn,w",
+        "form": "hnw",
+        "lemma": "98700",
+        "gloss": "Hin (Hohlmaß, ca. 1/2 Liter)",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šmi̯.t",
+        "form": "šmi̯",
+        "lemma": "154340",
+        "gloss": "gehen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "r-ḥꜥ",
+        "form": "r-ḥꜥ.w",
+        "lemma": "92180",
+        "gloss": "Selbst"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zp-2",
+        "form": "zp-2",
+        "lemma": "70011",
+        "gloss": "sehr, wirklich (Betonung beim Adjektiv/Adverb)",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "šzp",
+        "form": "šzp",
+        "lemma": "157160",
+        "gloss": "empfangen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "betragen (an)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "146.75",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "pꜣj",
+        "form": "pꜣj",
+        "lemma": "851661",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ms-ḫr",
+        "form": "ms-ḫr",
+        "lemma": "854717",
+        "gloss": "Zögling der Königsnekropole",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jrm",
+        "form": "jrm",
+        "lemma": "29840",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wḥꜥ",
+        "form": "wḥꜥ",
+        "lemma": "48790",
+        "gloss": "Fischer und Vogelfänger",
+        "pos": "noun"
+       },
+       {
+        "w": "150",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣi̯",
+        "form": "ḫꜣi̯",
+        "lemma": "113410",
+        "gloss": "wägen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Nutzen]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šnw,t",
+        "form": "šnw.t",
+        "lemma": "155970",
+        "gloss": "Scheune",
+        "pos": "noun"
+       },
+       {
+        "w": "Jmn",
+        "form": "Jmn",
+        "lemma": "26060",
+        "gloss": "Amun",
+        "pos": "god’s name"
+       },
+       {
+        "w": "j.{w}n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mtihenuttawifirst0",
+        "topic": "lexicon",
+        "at": "jp,t ꜥꜣ.t",
+        "text": "“Large oipe”. The adjective is the whole of the warning: the name of the measure is the same, and its content is not.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "mtmhenuttawifirst0",
@@ -3380,6 +5477,748 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣb",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "[Einleitung der direkten Rede]",
+        "pos": "particle"
+       },
+       {
+        "w": "j:šzp",
+        "form": "šzp",
+        "lemma": "157160",
+        "gloss": "ergreifen",
+        "pos": "verb",
+        "verb": "imperative, prefixed"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "80",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥqꜣ,y",
+        "form": "ꜥqꜣ.y",
+        "lemma": "41410",
+        "gloss": "[ein Transportschiff]",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "gehörig zu (Gebrauch außerhalb des Genitivs, possessiv)",
+        "pos": "adjective"
+       },
+       {
+        "w": "wḥꜥ",
+        "form": "wḥꜥ",
+        "lemma": "48790",
+        "gloss": "Fischer und Vogelfänger",
+        "pos": "noun"
+       },
+       {
+        "w": "Jtj-nfr",
+        "form": "Jtj-nfr",
+        "lemma": "853507",
+        "gloss": "Iti-nefer",
+        "pos": "personal name"
+       },
+       {
+        "w": "j.n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣb",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šmi̯.t",
+        "form": "šmi̯",
+        "lemma": "154340",
+        "gloss": "gehen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "šzp",
+        "form": "šzp",
+        "lemma": "157160",
+        "gloss": "empfangen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "gmi̯.t",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "finden",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "72.5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "im Besitz von",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jḫ",
+        "form": "jḫ",
+        "lemma": "30740",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "72.5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "j.n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "denn",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[in nicht-initialem Hauptsatz]",
+        "pos": "particle"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "80",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḫru̯",
+        "form": "ḫru̯",
+        "lemma": "600211",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "durch (etwas)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣy",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šꜥ,t",
+        "form": "šꜥ.t",
+        "lemma": "152350",
+        "gloss": "Brief",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rmṯ.pl",
+        "form": "rmṯ",
+        "lemma": "94530",
+        "gloss": "Mensch",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "mḥ-3",
+        "form": "mḥ-1...n",
+        "lemma": "871421",
+        "gloss": "[zur Bildung von Ordinalzahlen von zwei an (seit NR)",
+        "pos": "numeral"
+       },
+       {
+        "w": "zp-2",
+        "form": "zp-2",
+        "lemma": "70011",
+        "gloss": "sehr, wirklich (Betonung beim Adjektiv/Adverb)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨ṯnf⟩",
+        "form": "ṯnf",
+        "lemma": "175920",
+        "gloss": "messen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "added"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣ,y",
+        "form": "ḫꜣi̯",
+        "lemma": "113410",
+        "gloss": "wägen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "400042",
+        "gloss": "[Einführg. d. log. Subj. b. Pass.]",
+        "pos": "particle"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "wn",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "existieren",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "2.5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "betragen (an)",
+        "pos": "verb"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "72.5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "j.{w}n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "gr",
+        "form": "gr",
+        "lemma": "167750",
+        "gloss": "schweigen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m-rʾ-ꜥ",
+        "form": "m-rʾ-ꜥ",
+        "lemma": "64970",
+        "gloss": "ebenfalls",
+        "pos": "adverb"
+       },
+       {
+        "w": "r-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "dass",
+        "pos": "particle"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, prefixed"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jy",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "wn",
+        "form": "wn",
+        "lemma": "550129",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "jry",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Jmn-ẖnm-nḥḥ",
+        "form": "Jmn-H̱nm.t-nḥḥ",
+        "lemma": "853501",
+        "gloss": "Amun von Medinet Habu",
+        "pos": "god’s name"
+       },
+       {
+        "w": "bjn",
+        "form": "bjn",
+        "lemma": "54620",
+        "gloss": "Böses",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "j:m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[idiomatisch mit Verben verbunden]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
        }
       ],
       "commentary": [],
@@ -3668,7 +6507,77 @@
       "heldBy": "What the vizier’s oipe was perhaps meant to test",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb1h0s1",
+         "text": "Henuttawi measured with an oipe of 41 hin and the granary with one of 40.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [
+          "mtjfortyhin",
+          "mtjfortyone"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h0s2",
+         "text": "162½ sacks become 158½ in the larger measure.",
+         "from": [
+          "mtgb1h0s1"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h0s3",
+         "text": "The larger measure explains the shortage.",
+         "from": [
+          "mtgb1h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb1h0o0",
+         "text": "She counted 146¾. The measure explains four sacks of almost sixteen.",
+         "against": "mtgb1h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtohenuttawi",
+           "passageId": "mtghenuttawifirst"
+          }
+         ]
+        },
+        {
+         "id": "mtgb1h0o1",
+         "text": "No other measure is mentioned for the second delivery.",
+         "against": "mtgb1h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtohenuttawi",
+           "passageId": "mtghenuttawisecond"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The arithmetic refutes it."
+       ]
+      }
      },
      {
       "id": "mtb1h1",
@@ -3677,7 +6586,103 @@
       "heldBy": "The men in the letter; the arithmetic supports their figures",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb1h1s1",
+         "text": "The men say that they measured out 150 sacks with the granary’s oipe.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [
+          "mtjonesided"
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "mtohenuttawi",
+           "passageId": "mtghenuttawifirst"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h1s2",
+         "text": "In the larger oipe 150 sacks are 146⅓. She counted 146¾.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h1s3",
+         "text": "The men gave a true figure.",
+         "from": [
+          "mtgb1h1s1",
+          "mtgb1h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h1s4",
+         "text": "For the second delivery they say that three sacks of 2½ khar are theirs, and 80 − 7½ is 72½.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h1s5",
+         "text": "They kept part of the grain and said so.",
+         "from": [
+          "mtgb1h1s3",
+          "mtgb1h1s4"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb1h1o0",
+         "text": "Someone who knew the ratio of the measures could invent a fitting number.",
+         "against": "mtgb1h1s3",
+         "refs": [],
+         "sourceRefs": []
+        },
+        {
+         "id": "mtgb1h1o1",
+         "text": "Saying so is not the same as being allowed to. Henuttawi feared punishment.",
+         "against": "mtgb1h1s5",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtohenuttawi",
+           "passageId": "mtghenuttawisecond"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "For the first delivery the men do not say where the 12½ sacks went.",
+        "The agreement needs an oipe of exactly 40 hin."
+       ]
+      }
      },
      {
       "id": "mtb1h2",
@@ -3686,7 +6691,79 @@
       "heldBy": "Suggested by Henuttawi’s silence and fear",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb1h2s1",
+         "text": "Nesamenope expected trouble with the measure.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h2s2",
+         "text": "Henuttawi kept silent and was afraid.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb1e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h2s3",
+         "text": "Both shortages are of the same order.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb1h2s4",
+         "text": "The men took as much as would pass.",
+         "from": [
+          "mtgb1h2s1",
+          "mtgb1h2s2",
+          "mtgb1h2s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb1h2o0",
+         "text": "A customary share would be of the same order too.",
+         "against": "mtgb1h2s4",
+         "reply": "No text known here names such a share.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtohenuttawi",
+           "passageId": "mtghenuttawisecond"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It explains the mood of the letter. It does not explain why the men’s figures come out right."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3715,6 +6792,11 @@
        "mtb1h2": "favours"
       },
       "why": "The measure accounts for four sacks. Almost twelve are still missing.",
+      "restsOn": [
+       "mtjfortyhin",
+       "mtjfortyone",
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3740,6 +6822,11 @@
        "mtb1h2": "against"
       },
       "why": "Their figure and hers agree to within half a sack in 150. An invented number would hardly do so, unless the men knew the ratio.",
+      "restsOn": [
+       "mtjfortyhin",
+       "mtjfortyone",
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3767,6 +6854,10 @@
        "mtb1h2": "compatible"
       },
       "why": "The sum is exact. It explains the shortage as something taken, and not as an error of measuring.",
+      "restsOn": [
+       "mtjthreesacks",
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3813,6 +6904,9 @@
        "mtb1h2": "compatible"
       },
       "why": "They are of the same order. A customary share would look like this. So would a habit of stealing about as much as passes.",
+      "restsOn": [
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3833,6 +6927,9 @@
        "mtb1h2": "favours"
       },
       "why": "He expected to be cheated through the measure.",
+      "restsOn": [
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3854,6 +6951,9 @@
        "mtb1h2": "favours"
       },
       "why": "She did not accept the explanation, or she accepted it and knew that others would not.",
+      "restsOn": [
+       "mtjonesided"
+      ],
       "origin": "demo"
      },
      {
@@ -3912,7 +7012,7 @@
       "claimIds": []
      }
     ],
-    "assessment": "The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction, about a thirteenth the first time and an eleventh the second,, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.",
+    "assessment": "The larger oipe does not explain the shortage. The men’s figures do: 150 sacks by the granary’s measure agree with her 146¾ by the larger one, and three sacks of 2½ khar account exactly for the second delivery. The letter therefore records an open deduction, about a thirteenth the first time and an eleventh the second, and a dispute about whether it was allowed. Whether that was a carrier’s share or theft cannot be read from the figures.",
     "unresolved": [
      "Was a deduction for the carriers customary? The letter does not say.",
      "Which grain is meant in the second delivery is not stated beyond “grain” (jt).",
@@ -3941,6 +7041,7 @@
      "A measuring vessel of the period with a known content."
     ],
     "inaccessible": [
+     "Sweeney, “Henuttawy’s Guilty Conscience (Gods and Grain in Late Ramesside Letter No. 37)”, Journal of Egyptian Archaeology 80 (1994), pp. 208–212, deals with this very letter and could not be read. It may already contain the calculation made here.",
      "Janssen, Grain Transport in the Ramesside Period (2004), which treats boats and their crews, was not available.",
      "Gardiner’s article on Ramesside texts relating to the taxation and transport of corn (Journal of Egyptian Archaeology 27, 1941) was not available."
     ],
@@ -3967,7 +7068,96 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb2h0s1",
+         "text": "The letter says that the measures lie before the reader.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h0s2",
+         "text": "Ramps of this kind and slope existed.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb2e3",
+          "mtb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h0s3",
+         "text": "A practised builder could supply what is missing.",
+         "from": [
+          "mtgb2h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h0s4",
+         "text": "The task was meant to be solved.",
+         "from": [
+          "mtgb2h0s1",
+          "mtgb2h0s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb2h0o0",
+         "text": "120 compartments of 7 cubits do not fit into 730 cubits.",
+         "against": "mtgb2h0s4",
+         "reply": "They fit if they stand five abreast.",
+         "refs": [
+          {
+           "publicationId": "mtphieratictexts",
+           "locator": "p. 31*"
+          }
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "mtoanastasi",
+           "passageId": "mtganastasiramp"
+          }
+         ]
+        },
+        {
+         "id": "mtgb2h0o1",
+         "text": "The size of the bricks is not given and has to be assumed.",
+         "against": "mtgb2h0s3",
+         "refs": [
+          {
+           "publicationId": "mtphieratictexts",
+           "locator": "p. 33*, note 1"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "No solution was handed down with the text."
+       ]
+      }
      },
      {
       "id": "mtb2h1",
@@ -3976,7 +7166,84 @@
       "heldBy": "Follows from the satire of the letter; not argued in the works read",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb2h1s1",
+         "text": "The whole letter mocks a colleague.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtoanastasi"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h1s2",
+         "text": "The figures of the ramp do not fit and the brick is not given.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb2e1",
+          "mtb2e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h1s3",
+         "text": "The obelisk is larger than any that survives.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb2e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h1s4",
+         "text": "The tasks were meant to defeat the reader.",
+         "from": [
+          "mtgb2h1s1",
+          "mtgb2h1s2",
+          "mtgb2h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb2h1o0",
+         "text": "The list of troops comes out exactly when one lost figure is supplied. There the author reckoned well.",
+         "against": "mtgb2h1s4",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtoanastasi",
+           "passageId": "mtganastasitroops"
+          }
+         ],
+         "findingIds": [
+          "mtfsums"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "A joke of this kind works best when a clever reader can find the answer."
+       ]
+      }
      },
      {
       "id": "mtb2h2",
@@ -3990,7 +7257,79 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb2h2s1",
+         "text": "In the list of troops a figure is lost, and the total proves it.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb2e7"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h2s2",
+         "text": "The pyramidion of the obelisk is too small for its shaft.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb2e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h2s3",
+         "text": "Figures in this text were spoiled in copying.",
+         "from": [
+          "mtgb2h2s1",
+          "mtgb2h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb2h2s4",
+         "text": "The ramp could once be calculated.",
+         "from": [
+          "mtgb2h2s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb2h2o0",
+         "text": "Three copies agree on the figure that makes the trouble.",
+         "against": "mtgb2h2s4",
+         "reply": "They may share one faulty ancestor.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mtoanastasi",
+           "passageId": "mtganastasiramp"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Every inconvenient figure can be explained in this way.",
+        "No copy has a better number."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4039,6 +7378,10 @@
        "mtb2h2": "favours"
       },
       "why": "Gardiner calls the figure impossible. An arrangement of 24 rows of five avoids the contradiction, but leaves almost nothing for the cross walls.",
+      "restsOn": [
+       "mtjsevencubits",
+       "mtjgardinerramp"
+      ],
       "origin": "demo"
      },
      {
@@ -4060,6 +7403,10 @@
        "mtb2h2": "against"
       },
       "why": "If the figure is wrong, it was wrong before these copies were made. A slip of one scribe is excluded.",
+      "restsOn": [
+       "mtjsevencubits",
+       "mtjarchetype"
+      ],
       "origin": "demo"
      },
      {
@@ -4082,6 +7429,9 @@
        "mtb2h2": "compatible"
       },
       "why": "The construction and the measure existed at the time of the letter.",
+      "restsOn": [
+       "mtjgardinerramp"
+      ],
       "origin": "demo"
      },
      {
@@ -4103,6 +7453,9 @@
        "mtb2h2": "favours"
       },
       "why": "Length and height are realistic.",
+      "restsOn": [
+       "mtjgardinerramp"
+      ],
       "origin": "demo"
      },
      {
@@ -4124,6 +7477,9 @@
        "mtb2h2": "compatible"
       },
       "why": "Gardiner supposes that it was common knowledge.",
+      "restsOn": [
+       "mtjgardinerramp"
+      ],
       "origin": "demo"
      },
      {
@@ -4149,6 +7505,9 @@
        "mtb2h2": "favours"
       },
       "why": "The first figure looks like exaggeration, the second like an error.",
+      "restsOn": [
+       "mtjgardinerramp"
+      ],
       "origin": "demo"
      },
      {
@@ -4341,6 +7700,26 @@
     "reading": "Almost every fraction outside the mathematical papyri is a half, or a half of a half. The parts of the grain measure appear in 81 texts, most of them medical. Fractions such as 1/3, 1/6 or 1/12 occur in a handful of texts, and the corpus shows no sum of unit fractions of the kind that fills the table at the head of the Rhind Papyrus. The difference between school and use is therefore not one of skill. The measures were halved, so the fractions needed were halves.",
     "limits": "The corpus has no mathematical papyrus, so the comparison is with Peet’s edition. Medical texts supply most of the fractions. Large account papyri such as Papyrus Bulaq 18 and Papyrus Harris I are missing or only partly present, and they are where other fractions would be expected.",
     "known": "That grain was measured in halvings is well established. The count over the whole corpus was made for this project.",
+    "weight": "established",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [
+      {
+       "label": "Grain-measure notation (half, quarter, down to 1/64)",
+       "value": "850815: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "The word gs, “half”",
+       "value": "863636: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "240",
@@ -4432,18 +7811,119 @@
       {
        "label": "The same, second payment",
        "cells": [
-        "10",
-        "10",
+        "120 + 10",
         "130",
-        "Agrees: 120 + 10"
+        "130",
+        "Agrees with the first total"
+       ]
+      },
+      {
+       "label": "pAnastasi VI, linen taken away",
+       "cells": [
+        "87 + 64 + 27",
+        "178",
+        "178",
+        "Agrees"
+       ]
+      },
+      {
+       "label": "pAnastasi IV, people of a vineyard",
+       "cells": [
+        "7 + 4 + 4 + 6",
+        "21",
+        "21",
+        "Agrees, although a word is lost between the entries"
+       ]
+      },
+      {
+       "label": "pAnastasi IV, dogs and wolfhounds(?)",
+       "cells": [
+        "200 + 300",
+        "500",
+        "500",
+        "Agrees; a literary complaint"
+       ]
+      },
+      {
+       "label": "pBologna 1086, men on a field",
+       "cells": [
+        "3 + 1",
+        "4",
+        "4",
+        "Agrees"
+       ]
+      },
+      {
+       "label": "The same, their grain",
+       "cells": [
+        "200 + 200 + 100",
+        "500",
+        "500",
+        "Agrees if a man owes 200 and a boy 100: two men and a boy give 500, three men and a boy 700 as written before"
+       ]
+      },
+      {
+       "label": "pBologna 1094, plants",
+       "cells": [
+        "50 + 40",
+        "90",
+        "90",
+        "Agrees"
+       ]
+      },
+      {
+       "label": "pSallier IV verso, grain of a second threshing floor",
+       "cells": [
+        "155 + 177",
+        "332",
+        "332",
+        "Agrees"
+       ]
+      },
+      {
+       "label": "Offering list of Akhenaten, loaves",
+       "cells": [
+        "240 + 87 + 12 + 12 + 12 + 14 + 4",
+        "381",
+        "379",
+        "Two less than the entries"
+       ]
+      },
+      {
+       "label": "The same, jars of beer",
+       "cells": [
+        "12 + 23",
+        "35",
+        "34",
+        "One less than the entries"
+       ]
+      },
+      {
+       "label": "Stela of Akhenaten at Buhen, captives",
+       "cells": [
+        "145 + 225",
+        "370",
+        "361",
+        "Nine less than the entries; the passage has gaps"
        ]
       }
      ],
-     "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column."
+     "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316, 190, 612, 278, 207, 12830, 2265, 350, 570), added up anew. The word “total” (dmḏ) stands before a number in 64 places of the corpus. Listed are those where the entries could be read completely, and one with gaps. Accounts whose entries are lost were left out. Halves written with the word gs are not marked as numbers there and are named in the last column."
     },
-    "reading": "Of the six sums that could be checked, three agree as they stand. Two agree once a missing figure or price is supplied. The one that fails, in Heqanakht’s second letter, is wrong by exactly ten.",
-    "limits": "Six sums are a trial and not a sample. They were chosen because all entries are preserved. Damaged accounts, which are the majority, cannot be tested, and an error in the modern transcription would look like an error of the scribe.",
+    "reading": "Of sixteen sums, nine agree as they stand. Three agree once a missing figure or price is supplied. Four fail. Heqanakht’s second letter is wrong by exactly ten. The other three failures stand on monuments of Akhenaten: an offering list with 379 loaves for 381 and 34 jars for 35, and a list of captives with 361 for 370. On papyrus, apart from Heqanakht, every total that can be tested is right. This looks like a difference between those who reckoned and those who carved, but three sums from one reign cannot prove it.",
+    "limits": "Sixteen sums are a trial and not a sample. They were chosen because their entries are preserved; the list of captives has gaps, which may hide a further entry or a different grouping. Damaged accounts, which are the majority, cannot be tested, and an error in the modern transcription would look like an error of the scribe.",
     "known": "Editors check such totals as a matter of course. No survey across the corpus was found among the works read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "150",
@@ -4548,6 +8028,29 @@
     "reading": "Only 5 texts of the corpus name both measures, and Henuttawi’s letter is the one in which two sizes of oipe are compared.",
     "limits": "The count takes the words, not the signs for the measures in accounts.",
     "known": "The sizes themselves are given in the handbooks. A dispute that can be recomputed is rare.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "oipe",
+       "value": "24120: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "khar, “sack”",
+       "value": "122580: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Both in one text",
+       "value": "24120; 122580: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "261",
@@ -5053,6 +8556,207 @@
     ],
     "reading": "The letters need little of the theory of the school texts: halves, addition and one conversion. They need something the school texts do not teach, namely to judge whether another person’s figures can be true.",
     "limits": "Four texts from about a thousand years. The table compares uses of number, not levels of knowledge.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "mtjfortyhin",
+    "projectId": "pmtdemo",
+    "kind": "assumption",
+    "title": "The granary’s oipe held 40 hin",
+    "statement": "The granary of Amun used the usual oipe of 40 hin.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "mtjfortyhina0",
+      "text": "The granary had a measure of its own.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The agreement of 150 and 146⅓ sacks disappears, and the men’s figures are no longer supported.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtpkahunpap",
+      "locator": "p. 97"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjfortyone",
+    "projectId": "pmtdemo",
+    "kind": "reading",
+    "title": "The larger oipe held 41 hin",
+    "statement": "The letter gives the content of the other measure as 41 hin.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "mtjfortyonea0",
+      "text": "The figure is misread or a slip.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The effect of the larger measure would have another size.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjthreesacks",
+    "projectId": "pmtdemo",
+    "kind": "reading",
+    "title": "The three full sacks",
+    "statement": "The “three” of the men are three sacks of 2½ khar each that they kept.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "mtjthreesacksa0",
+      "text": "It means the third measuring.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The sum for the second delivery would have no explanation, and the men would have given none.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtpwente",
+      "locator": "p. 72"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawisecond"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjonesided",
+    "projectId": "pmtdemo",
+    "kind": "source",
+    "title": "Henuttawi alone reports the dispute",
+    "statement": "All figures and the words of the men are known from her letter.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "A second report could show whether the men gave these figures.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawifirst"
+     },
+     {
+      "sourceId": "mtohenuttawi",
+      "passageId": "mtghenuttawisecond"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjsevencubits",
+    "projectId": "pmtdemo",
+    "kind": "reading",
+    "title": "Compartments of 30 by 7 cubits",
+    "statement": "Three copies have the same measures for the compartments of the ramp.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "With a smaller figure the compartments fit into the length of the ramp.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtphieratictexts",
+      "locator": "p. 31*"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtoanastasi",
+      "passageId": "mtganastasiramp"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjarchetype",
+    "projectId": "pmtdemo",
+    "kind": "assumption",
+    "title": "The copies are independent",
+    "statement": "The three copies do not all go back to one faulty school copy.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "mtjarchetypea0",
+      "text": "All go back to one copy that already had the error.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Their agreement on the 7 cubits proves nothing about the original.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtphieratictexts",
+      "locator": "p. 31*"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjgardinerramp",
+    "projectId": "pmtdemo",
+    "kind": "source",
+    "title": "Gardiner’s commentary",
+    "statement": "The ancient ramps, the architect’s reckoning and the judgment on the figures are known here through Gardiner’s notes of 1911.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "The parallels of Khafre and Niuserre would have to be checked in the excavation reports.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtphieratictexts",
+      "locator": "pp. 31*–34*"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

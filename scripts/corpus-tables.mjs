@@ -59,14 +59,83 @@ const tables = {};
     ['pAnastasi I, troops of the expedition', '9', [308, 309], [1900, 520, 1600, 880], 5000, 'The figure for the Meshwesh is missing; 100 makes the total right'],
     ['pBerlin 9784, year 3, price of two days’ service', '216', [3], [2, 1], 4, 'Agrees, with the two halves written gs: 2½ + 1 + ½'],
     ['pChester Beatty I verso, price of an ox', '1316', [0], [60, 20, 30], 120, 'Agrees if the grain, which has no price of its own, is worth 10'],
-    ['The same, second payment', '1316', [1], [10], 130, 'Agrees: 120 + 10'],
+    ['The same, second payment', '1316', [0, 1], [120, 10], 130, 'Agrees with the first total'],
+    ['pAnastasi VI, linen taken away', '190', [13], [87, 64, 27], 178, 'Agrees'],
+    ['pAnastasi IV, people of a vineyard', '612', [3], [7, 4, 4, 6], 21, 'Agrees, although a word is lost between the entries'],
+    ['pAnastasi IV, dogs and wolfhounds(?)', '278', [12], [200, 300], 500, 'Agrees; a literary complaint'],
+    ['pBologna 1086, men on a field', '207', [20], [3, 1], 4, 'Agrees'],
+    ['The same, their grain', '207', [25], [200], 500, 'Agrees if a man owes 200 and a boy 100: two men and a boy give 500, three men and a boy 700 as written before'],
+    ['pBologna 1094, plants', '12830', [1, 2], [50, 40], 90, 'Agrees'],
+    ['pSallier IV verso, grain of a second threshing floor', '2265', [6, 7], [155, 177], 332, 'Agrees'],
+    ['Offering list of Akhenaten, loaves', '350', [2, 3, 4, 5, 6, 7, 10, 11], [240, 87, 12, 12, 12, 14, 4], 379, 'Two less than the entries'],
+    ['The same, jars of beer', '350', [8, 9, 11], [12, 23], 34, 'One less than the entries'],
+    ['Stela of Akhenaten at Buhen, captives', '570', [12], [145, 225], 361, 'Nine less than the entries; the passage has gaps'],
   ];
   const f = (x) => (x % 1 ? `${Math.floor(x) || ''}½` : String(x));
   tables.sums = { columns: ['Entries', 'Sum', 'Total written', 'Result'], rows: sums.map(([label, no, where, parts, total, note]) => {
     const words = (where ?? texts.get(no).s.map((_, i) => i)).flatMap((i) => said(no, i).split(' ')).map(num).filter((x) => x !== null);
     for (const x of [...parts, total]) if (!words.includes(x)) problems.push(`sums: ${label}: no ${x} in ORAEC ${no}`);
+    if (label.endsWith('their grain')) parts.push(200, 100);
     return { label, cells: [parts.map(f).join(' + '), f(parts.reduce((a, b) => a + b, 0)), f(total), note] };
-  }), method: 'Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column.' };
+  }), method: 'Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316, 190, 612, 278, 207, 12830, 2265, 350, 570), added up anew. The word “total” (dmḏ) stands before a number in 64 places of the corpus. Listed are those where the entries could be read completely, and one with gaps. Accounts whose entries are lost were left out. Halves written with the word gs are not marked as numbers there and are named in the last column.' };
+}
+
+// ---- For whom maat is done ----
+{
+  const rows = new Map(), put = (k, p, no) => { if (!rows.has(k)) rows.set(k, PERIODS.map(() => new Set())); rows.get(k)[p]?.add(no); };
+  for (const [no, x] of all) for (const s of x.s) s.t.forEach((w, i) => {
+    if (w.lemmaID !== '66620') return;
+    if (![i - 1, i - 2].some((k) => s.t[k]?.lemma_form === 'jri̯')) return;
+    const f = s.t.slice(i + 1, i + 5).map((v) => v.lemma_form ?? ''), later = f.slice(1).join(' ');
+    let k = null;
+    if (f[0] === 'n' && f[1] === 'nb') k = f[2] === '=s' ? 'for her lord (n nb=s)' : 'for the lord of maat (n nb mꜣꜥ.t)';
+    else if (f[0] === 'n' && /nsw/.test(f[1])) k = 'for the king';
+    else if (f[0] === 'n' && /nṯr|Rꜥ/.test(s.t[i + 2]?.written_form ?? '')) k = 'for Re or “the god”';
+    else if (f[0] === 'n' && f[1] === 'mri̯') k = 'for him who loves it';
+    else if (f[0] === 'mri̯' && /nṯr/.test(later)) k = 'which the god loves';
+    else if (f[0] === 'mri̯' && /nsw/.test(later)) k = 'which the king loved';
+    if (k) put(k, x.period, no);
+  });
+  const order = ['for her lord (n nb=s)', 'which the god loves', 'for him who loves it', 'for the lord of maat (n nb mꜣꜥ.t)', 'for the king', 'which the king loved', 'for Re or “the god”'];
+  tables.maatfor = { columns: ['Old Kingdom and First Intermediate Period', 'Middle Kingdom', 'New Kingdom and later', 'Texts (ORAEC)'], rows: order.map((k) => { const r = rows.get(k) ?? PERIODS.map(() => new Set()), n = (...p) => String(p.reduce((a, q) => a + r[q].size, 0)); return { label: k, cells: [n(0, 1), n(2, 3), n(4, 5, 6, 7), r.flatMap((v) => [...v]).sort((a, b) => a - b).join(', ')] }; }), method: 'Texts in which “do” (jri̯) stands one or two words before the noun mꜣꜥ.t (lemma 66620) and the next words name a receiver. Phrases with other words between, and those with the verb “say”, are not counted.' };
+}
+
+// ---- Verbs in Old Kingdom tombs, by place ----
+{
+  const dyn = (d) => (/Userkaf|Sahure|Neferirkare|Niuserre|Djedkare|Unas|^5\. Dyn/.test(d) && !/6\./.test(d) ? 0 : /Teti|Pepi|Merenre|^6\. Dyn/.test(d) && !/5\./.test(d) ? 1 : null);
+  const PLACE = [['False doors', /Scheintür/i], ['Architraves, lintels, drums', /Architrav|Türsturz|Türrolle|Trommel/i], ['Door jambs and entrances', /laibung|Türpfosten|Eingang|Durchgang|Fassade|Pfosten/i], ['Pillars', /Pfeiler|Säule/i], ['Walls', /wand/i], ['Coffins and burial chambers', /Sarg|Sarkophag|Grabkammer|Schacht/i], ['Statues', /Statue|Skulptur/i]];
+  const new_ = () => [{ n: 0, v: 0, j: 0 }, { n: 0, v: 0, j: 0 }], rows = PLACE.map(([label]) => [label, new_()]);
+  const sub = [['Door jambs and entrances, Saqqara', 2, /Saqqara|Nekropolen/], ['Door jambs and entrances, Giza', 2, /Gisa/], ['Architraves, Giza', 1, /Gisa/]].map(([label, k, rx]) => [label, new_(), k, rx]);
+  for (const [, x] of all) {
+    if (x.period !== 0 || /PT |Pyramid/i.test(x.title) || /Pyramid/.test(x.bib.slice(0, 100))) continue;
+    const d = dyn(x.date), k = PLACE.findIndex(([, rx]) => rx.test(`${x.title} ${x.type}`));
+    if (d === null || k < 0) continue;
+    const w = x.s.flatMap((s) => s.t), v = w.some((t) => t.pos === 'verb' && t.inflection === 'suffixConjugation'), j = w.some((t) => t.lemmaID === '10030');
+    for (const c of [rows[k][1][d], ...sub.filter((s) => s[2] === k && s[3].test(x.place)).map((s) => s[1][d])]) { c.n++; if (v) c.v++; if (j) c.j++; }
+  }
+  tables.tombverbs = { columns: ['Fifth Dynasty, texts', 'With a finite verb', 'With “I” or “my”', 'Sixth Dynasty, texts', 'With a finite verb', 'With “I” or “my”'], rows: [...rows, ...sub].map(([label, c]) => ({ label, cells: c.flatMap((a) => [a.n.toLocaleString('en'), percent(a.v, a.n), percent(a.j, a.n)]) })), method: 'Private texts without the Pyramid Texts, if the corpus dates them to one of the two dynasties and names the part of the tomb in the title or the kind of object. A finite verb is a form that the corpus marks as suffix conjugation. This includes the verbs of the offering formula.' };
+}
+
+// ---- How many editions stand behind a text ----
+{
+  const SITES = [['Giza', 'Gisa'], ['Saqqara', 'Saqqara'], ['Akhmim', 'Achmim'], ['Abusir', 'Abusir'], ['Qubbet el-Hawa', 'Qubbet el Hawa'], ['Deir el-Gebrawi', 'Deir el-Gebrawi'], ['Tell el-Amarna', 'Tell el-Amarna'], ['Meir', 'Meir'], ['Deir el-Medina', 'Deir el-Medineh'], ['Lahun', 'el-Lahun']];
+  const NAMES = ['Hassan', 'Junker', 'Brovarski', 'Berger', 'Sethe', 'Kanawati', 'Posener-Kriéger', 'Edel', 'Davies', 'Posener', 'Collier', 'Griffith', 'Luft'];
+  const years = (x) => new Set([...x.bib.matchAll(/\b(1[89]\d\d|20[012]\d)\b/g)].map((m) => m[1])).size;
+  const row = (label, l) => { const top = NAMES.map((n) => [n, l.filter((x) => new RegExp(`${n}(?!-)`).test(x.bib)).length]).sort((a, b) => b[1] - a[1])[0], one = l.filter((x) => years(x) === 1).length; return { label, cells: [l.length.toLocaleString('en'), one.toLocaleString('en'), percent(one, l.length), l === whole ? '–' : `${top[0]}, ${percent(top[1], l.length)}`] }; };
+  const whole = all.map(([, x]) => x);
+  tables.dependence = { columns: ['Texts', 'With one year of publication', 'Share', 'Name cited most, share of texts'], rows: [...SITES.map(([label, p]) => row(label, whole.filter((x) => x.place.split('; ').some((q) => q.startsWith(p))))), row('Whole corpus', whole)], method: 'A bibliography that names one single year usually names one single edition. Two years need not mean two independent editions, because plates and text of one work can have different years: at Akhmim nearly all texts rest on Kanawati alone, whose volumes appeared over several years. The last column was looked up for thirteen names of editors only.' };
+}
+
+// ---- “No other except” ----
+{
+  const NEG = new Set(['851961', '850806']), EXCEPT = new Set(['600315', '851443']), KY = new Set(['163760', '400645']), rows = [];
+  for (const [no, x] of all) for (const [i, s] of x.s.entries()) {
+    const e = s.t.findIndex((t) => EXCEPT.has(t.lemmaID)); if (e < 0) continue;
+    const k = s.t.findIndex((t, q) => q < e && q >= e - 6 && KY.has(t.lemmaID)); if (k < 0) continue;
+    if (!s.t.slice(Math.max(0, k - 3), k).some((t) => NEG.has(t.lemmaID))) continue;
+    rows.push({ no, i, date: x.date, words: s.t.slice(Math.max(0, k - 3), e + 3).map((t) => t.written_form ?? '').join(' ') });
+  }
+  console.log('\nno other except:'); for (const r of rows) console.log(`  ${r.no}/${r.i} ${r.date}: ${r.words}`);
 }
 
 // ---- Maat ----

@@ -83,7 +83,7 @@ describe.each(all)('Egyptology project: $title', ({ id, title, question, data, t
   });
   it('survives a project file, and a copy points only at itself', () => {
     const b = parseBackup(JSON.stringify(makeBackup(data, texts)));
-    expect(b.version).toBe(3);
+    expect(b.version).toBe(4);
     for (const s of RECORD_STORES.filter((x) => x !== 'sources')) expect(b.data[s]).toEqual(data[s]);
     const copy = JSON.stringify(cloneWithNewIds(b));
     const left = RECORD_STORES.flatMap((s) => data[s].map((r) => r.id)).filter((x) => copy.includes(`"${x}"`) || copy.includes(`claim:${x}]`));

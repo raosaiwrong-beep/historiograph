@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import type { CaseEvidence, Hypothesis, Rating, ResearchCase } from '../../domain/types';
+import type { CaseEvidence, Hypothesis, ID, Rating, ResearchCase } from '../../domain/types';
 import { causeLabel, EVIDENCE_KINDS, RATINGS, ratingLabel } from '../../domain/vocab';
 import { formatYear } from '../../domain/dates';
 import { newId, now, plural } from '../../domain/util';
-import { ratingOf, separates, tally } from '../../analysis/cases';
+import { ratingOf, separates } from '../../analysis/cases';
+import { isDropped, tallyWithout, closure } from '../../analysis/dependencies';
 import { useAct, useData, useStore } from '../state';
 import { go, href } from '../router';
-import { Button, Confirm, Dialog, Empty, Field, PageHeader, Select, Switch } from '../components/basics';
+import { ArgumentEditor, ArgumentView, FoundationLinks, Independence, RestsOn } from '../components/arguments';
+import { Button, Confirm, cx, Dialog, Empty, Field, PageHeader, Select, Switch } from '../components/basics';
 import { KindTag, LinkList, PublicationSelect } from '../components/ancient';
 import { Grounds } from '../components/research';
 
@@ -36,8 +38,11 @@ export const RatingMark = ({ rating }: { rating: Rating }) => (
 );
 
 function CaseView({ c }: { c: ResearchCase }) {
+  const data = useData();
   const store = useStore();
   const act = useAct();
+  const [aside, setAside] = useState<ID[]>([]);
+  const [arguing, setArguing] = useState<Hypothesis | null>(null);
   const [mode, setMode] = useState<'recorded' | 'own'>('recorded');
   const [dialog, setDialog] = useState<'edit' | 'evidence' | 'delete' | CaseEvidence | null>(null);
   const [conclusion, setConclusion] = useState(c.conclusion ?? '');
@@ -50,6 +55,8 @@ function CaseView({ c }: { c: ResearchCase }) {
   };
   const upsert = (e: CaseEvidence) => save({ evidence: c.evidence.some((x) => x.id === e.id) ? c.evidence.map((x) => (x.id === e.id ? e : x)) : [...c.evidence, e] }, 'Evidence saved.').then((ok) => { if (ok) setDialog(null); });
   const letter = (i: number) => String.fromCharCode(65 + i);
+  // Foundations that this case uses, directly or by way of others.
+  const here = closure(data.foundations, [...c.evidence.flatMap((e) => e.restsOn ?? []), ...c.hypotheses.flatMap((h) => h.argument?.steps.flatMap((s) => s.restsOn) ?? [])]), bases = data.foundations.filter((f) => here.has(f.id));
   const own = mode === 'own', judged = c.evidence.reduce((n, e) => n + Object.keys(e.own ?? {}).length, 0);
   return (
     <div className="view view-wide">
@@ -57,20 +64,26 @@ function CaseView({ c }: { c: ResearchCase }) {
       {c.background && c.background.split('\n\n').map((p, i) => <p key={i} className="description">{p}</p>)}
 
       <section className="block"><h2>Rival answers</h2>
-        <ol className="hypotheses">{c.hypotheses.map((h, i) => <li key={h.id}><span className="hyp-letter">{letter(i)}</span><div><h3>{h.label}</h3><p>{h.summary}</p>{h.heldBy && <p className="hint">{h.heldBy}</p>}<Grounds refs={h.refs} claimIds={h.claimIds} /></div></li>)}</ol>
+        {bases.length > 0 && <div className="suppose"><Field label="Suppose this were wrong" hint="Evidence and steps that rest on it are set aside below. Nothing is changed in the project.">{(p) => <select {...p} value="" onChange={(e) => { if (e.target.value) setAside([...aside, e.target.value]); }}><option value="">Choose a foundation…</option>{bases.filter((f) => !aside.includes(f.id)).map((f) => <option key={f.id} value={f.id}>{f.title}</option>)}</select>}</Field>
+          {aside.length > 0 && <div className="tags" role="status">{aside.map((x) => { const f = bases.find((y) => y.id === x); return f && <span key={x} className="tag">Set aside: {f.title}<button type="button" aria-label={`Count ${f.title} again`} onClick={() => setAside(aside.filter((y) => y !== x))}>×</button></span>; })}</div>}</div>}
+        <ol className="hypotheses">{c.hypotheses.map((h, i) => <li key={h.id}><span className="hyp-letter">{letter(i)}</span><div><h3>{h.label}</h3><p>{h.summary}</p>{h.heldBy && <p className="hint">{h.heldBy}</p>}<Grounds refs={h.refs} claimIds={h.claimIds} />
+          {h.argument && <details className="argument-open" open={aside.length > 0 || undefined}><summary>The argument in {plural(h.argument.steps.length, 'step')}</summary><ArgumentView c={c} h={h} aside={aside} /></details>}
+          <p className="actions actions-start"><a href={href('trace', `${c.id}.${h.id}`)}>Trace to its sources</a><Button kind="quiet" aria-label={`${h.argument ? 'Edit argument' : 'Write out the argument'} for ${h.label}`} onClick={() => setArguing(h)}>{h.argument ? 'Edit argument' : 'Write out the argument'}</Button></p></div></li>)}</ol>
       </section>
 
       <section className="block"><div className="block-head"><h2>Evidence weighed against each answer</h2><div className="actions"><Switch label="Whose judgement" value={mode} onChange={setMode} options={[{ value: 'recorded', label: 'As recorded' }, { value: 'own', label: 'Your judgement' }]} /><Button small onClick={() => setDialog('evidence')}>Add evidence</Button></div></div>
         <p className="hint">{own ? 'Choose for every answer whether the evidence favours it, fits it, or counts against it. Cells you leave alone keep the recorded judgement.' : RATINGS.map((r) => `${r.label}: ${r.description.replace(/^./, (x) => x.toLowerCase())}`).join(' ')}</p>
         {c.evidence.length > 0 && <div className="matrix-wrap" tabIndex={0} role="region" aria-label="Evidence and answers">
           <table className="matrix weigh" role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Evidence</th>{c.hypotheses.map((h, i) => <th key={h.id} scope="col" role="columnheader"><strong>{letter(i)}</strong> {h.label}</th>)}</tr></thead>
-            <tbody role="rowgroup">{c.evidence.map((e) => <tr key={e.id} role="row"><th scope="row" role="rowheader"><p>{e.text}</p><p className="meta"><KindTag kind={e.kind} />{!separates(e, c.hypotheses, own) && <span>Does not separate the answers</span>}<Button kind="quiet" aria-label={`Edit evidence: ${e.text.slice(0, 60)}`} onClick={() => setDialog(e)}>Edit</Button></p>{e.why && <p className="hint">{e.why}</p>}<Grounds refs={e.refs} sourceRefs={e.sourceRefs} claimIds={e.claimIds} findingIds={e.findingIds} /></th>
+            <tbody role="rowgroup">{c.evidence.map((e) => <tr key={e.id} role="row" className={cx(isDropped(data, e.restsOn, aside) && 'dropped')}><th scope="row" role="rowheader"><p>{e.text}</p><p className="meta"><KindTag kind={e.kind} />{isDropped(data, e.restsOn, aside) && <strong>Set aside</strong>}{!separates(e, c.hypotheses, own) && <span>Does not separate the answers</span>}<Button kind="quiet" aria-label={`Edit evidence: ${e.text.slice(0, 60)}`} onClick={() => setDialog(e)}>Edit</Button></p>{e.why && <p className="hint">{e.why}</p>}<Grounds refs={e.refs} sourceRefs={e.sourceRefs} claimIds={e.claimIds} findingIds={e.findingIds} /><RestsOn ids={e.restsOn} aside={aside} /></th>
               {c.hypotheses.map((h, i) => { const r = ratingOf(e, h.id, own), differs = !!e.own?.[h.id] && e.own[h.id] !== e.ratings[h.id]; return <td key={h.id} role="cell" data-letter={letter(i)}>{own ? <>
                 <select aria-label={`Answer ${letter(i)}, evidence: ${e.text.slice(0, 60)}`} value={e.own?.[h.id] ?? ''} onChange={(x) => rate(e, h, x.target.value)}><option value="">{ratingLabel(ratingOf(e, h.id, false))} (recorded)</option>{RATINGS.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}</select>{differs && <span className="hint-line">Recorded: {ratingLabel(ratingOf(e, h.id, false)).toLowerCase()}</span>}</>
                 : <span className={`rating rating-${r}`}><RatingMark rating={r} />{ratingLabel(r)}</span>}</td>; })}</tr>)}</tbody>
-            <tfoot role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Pieces against / in favour</th>{c.hypotheses.map((h, i) => { const t = tally(c, h.id, own); return <td key={h.id} role="cell" data-letter={letter(i)}>{t.against} / {t.favours}</td>; })}</tr></tfoot></table></div>}
+            <tfoot role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Pieces against / in favour{aside.length > 0 && `, without ${c.evidence.filter((e) => isDropped(data, e.restsOn, aside)).length} set aside`}</th>{c.hypotheses.map((h, i) => { const t = tallyWithout(data, c, h.id, aside, own); return <td key={h.id} role="cell" data-letter={letter(i)}>{t.against} / {t.favours}</td>; })}</tr></tfoot></table></div>}
         <p className="hint">The sums do not decide the question, because the pieces differ in weight and may depend on each other. An answer is in trouble when one strong piece speaks against it.{judged > 0 && ` You have judged ${plural(judged, 'cell')}.`}</p>
       </section>
+
+      <Independence c={c} />
 
       {c.history.length > 0 && <section className="block"><h2>How the answer has changed</h2><ol className="events">{[...c.history].sort((a, b) => a.year - b.year).map((s) => <li key={s.id}><span className="yr">{s.yearLabel ?? formatYear(s.year)}</span><div><p><strong>{s.view}</strong></p><p>{s.why}</p><p className="meta"><span className="kind-cause">{causeLabel(s.cause)}</span></p><Grounds refs={s.refs} claimIds={s.claimIds} /></div></li>)}</ol></section>}
 
@@ -88,9 +101,10 @@ function CaseView({ c }: { c: ResearchCase }) {
       </section>
       <p><Button kind="danger" onClick={() => setDialog('delete')}>Delete case</Button></p>
 
+      {arguing && <ArgumentEditor c={c} h={arguing} onClose={() => setArguing(null)} onSave={(argument) => void save({ hypotheses: c.hypotheses.map((x) => (x.id === arguing.id ? { ...x, argument } : x)) }, argument ? 'Argument saved.' : 'Argument deleted.').then((ok) => { if (ok) setArguing(null); })} />}
       {dialog === 'edit' && <CaseEditor c={c} onClose={() => setDialog(null)} />}
       {dialog === 'delete' && <Confirm title={`Delete “${c.title}”?`} action="Delete case" onClose={() => setDialog(null)} onConfirm={() => { void act(() => store.removeResearch('cases', c.id), 'Case deleted.'); go('cases'); }}><p>Its answers, evidence and your judgements are deleted with it. Claims, sources and findings stay.</p></Confirm>}
-      {(dialog === 'evidence' || (dialog && typeof dialog === 'object')) && <EvidenceEditor c={c} e={dialog === 'evidence' ? undefined : dialog} onClose={() => setDialog(null)} onSave={(e) => void upsert(e)} onDelete={dialog === 'evidence' ? undefined : () => { const gone = dialog.id; void save({ evidence: c.evidence.filter((x) => x.id !== gone) }, 'Evidence deleted.').then((ok) => { if (ok) setDialog(null); }); }} />}
+      {(dialog === 'evidence' || (dialog && typeof dialog === 'object')) && <EvidenceEditor c={c} e={dialog === 'evidence' ? undefined : dialog} onClose={() => setDialog(null)} onSave={(e) => void upsert(e)} onDelete={dialog === 'evidence' ? undefined : () => { const gone = dialog.id; void save({ evidence: c.evidence.filter((x) => x.id !== gone), hypotheses: c.hypotheses.map((h) => (h.argument ? { ...h, argument: { ...h.argument, steps: h.argument.steps.map((s) => ({ ...s, evidenceIds: s.evidenceIds.filter((x) => x !== gone) })) } } : h)) }, 'Evidence deleted.').then((ok) => { if (ok) setDialog(null); }); }} />}
     </div>
   );
 }
@@ -127,12 +141,12 @@ function CaseEditor({ c, onClose, onSaved }: { c?: ResearchCase; onClose: () => 
 
 function EvidenceEditor({ c, e, onClose, onSave, onDelete }: { c: ResearchCase; e?: CaseEvidence; onClose: () => void; onSave: (e: CaseEvidence) => void; onDelete?: () => void }) {
   const data = useData();
-  const [f, setF] = useState({ text: e?.text ?? '', why: e?.why ?? '', kind: e?.kind ?? ('textual' as CaseEvidence['kind']), ratings: e?.ratings ?? {}, sourceRefs: e?.sourceRefs ?? [], findingIds: e?.findingIds ?? [], publicationId: e?.refs[0]?.publicationId, locator: e?.refs[0]?.locator ?? '' });
+  const [f, setF] = useState({ text: e?.text ?? '', why: e?.why ?? '', kind: e?.kind ?? ('textual' as CaseEvidence['kind']), ratings: e?.ratings ?? {}, sourceRefs: e?.sourceRefs ?? [], findingIds: e?.findingIds ?? [], restsOn: e?.restsOn ?? [], publicationId: e?.refs[0]?.publicationId, locator: e?.refs[0]?.locator ?? '' });
   const [error, setError] = useState('');
   const save = () => {
     if (!f.text.trim()) { setError('Say what the evidence is.'); return; }
     const first = f.publicationId || f.locator.trim() ? [{ ...e?.refs[0], publicationId: f.publicationId, locator: f.locator.trim() || undefined }] : [];
-    onSave({ ...(e ?? { id: newId('e'), claimIds: [], origin: 'researcher' }), text: f.text.trim(), why: f.why.trim() || undefined, kind: f.kind, ratings: f.ratings, sourceRefs: f.sourceRefs, findingIds: f.findingIds, refs: [...first, ...(e?.refs.slice(1) ?? [])] });
+    onSave({ ...(e ?? { id: newId('e'), claimIds: [], origin: 'researcher' }), text: f.text.trim(), why: f.why.trim() || undefined, kind: f.kind, ratings: f.ratings, sourceRefs: f.sourceRefs, findingIds: f.findingIds, restsOn: f.restsOn.length ? f.restsOn : undefined, refs: [...first, ...(e?.refs.slice(1) ?? [])] });
   };
   return <Dialog wide title={e ? 'Edit evidence' : 'Add evidence'} onClose={onClose} onSubmit={save} footer={<>{onDelete && <Button kind="danger" onClick={onDelete}>Delete</Button>}<Button onClick={onClose}>Cancel</Button><Button type="submit" kind="primary">Save</Button></>}>
     <Field label="Evidence" error={error}>{(p) => <textarea {...p} rows={3} value={f.text} onChange={(x) => setF({ ...f, text: x.target.value })} />}</Field>
@@ -141,6 +155,7 @@ function EvidenceEditor({ c, e, onClose, onSave, onDelete }: { c: ResearchCase; 
     <Field label="Reasoning">{(p) => <textarea {...p} rows={2} value={f.why} onChange={(x) => setF({ ...f, why: x.target.value })} />}</Field>
     {data.ancientSources.length > 0 && <Field label="Primary sources">{() => <LinkList label="Link a primary source" items={f.sourceRefs.map((r) => ({ key: r.sourceId, text: data.ancientSources.find((s) => s.id === r.sourceId)?.title ?? '' }))} options={data.ancientSources.map((s) => ({ value: s.id, label: s.title }))} onAdd={(v) => setF({ ...f, sourceRefs: [...f.sourceRefs, { sourceId: v }] })} onRemove={(v) => setF({ ...f, sourceRefs: f.sourceRefs.filter((r) => r.sourceId !== v) })} />}</Field>}
     {data.findings.length > 0 && <Field label="Corpus findings">{() => <LinkList label="Link a finding" items={f.findingIds.map((i) => ({ key: i, text: data.findings.find((x) => x.id === i)?.title ?? '' }))} options={data.findings.map((x) => ({ value: x.id, label: x.title }))} onAdd={(v) => setF({ ...f, findingIds: [...f.findingIds, v] })} onRemove={(v) => setF({ ...f, findingIds: f.findingIds.filter((i) => i !== v) })} />}</Field>}
+    {data.foundations.length > 0 && <Field label="Rests on" hint="What must hold for this piece to count.">{() => <FoundationLinks value={f.restsOn} onChange={(restsOn) => setF({ ...f, restsOn })} />}</Field>}
     <Field label="Stated in">{(p) => <PublicationSelect {...p} value={f.publicationId} onChange={(publicationId) => setF({ ...f, publicationId })} />}</Field>
     <Field label="Page or locator">{(p) => <input {...p} value={f.locator} onChange={(x) => setF({ ...f, locator: x.target.value })} />}</Field>
   </Dialog>;

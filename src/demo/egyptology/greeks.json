@@ -3024,6 +3024,309 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "zp",
+        "form": "zp",
+        "lemma": "854543",
+        "gloss": "Fall; Angelegenheit; Wesen; Mal; Heilmittel, Mittel",
+        "pos": "noun"
+       },
+       {
+        "w": "rḏi̯.ḫr",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ṯꜣ",
+        "form": "ṯꜣ",
+        "lemma": "173960",
+        "gloss": "Knolle (?)",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥḏ,w",
+        "form": "ḥḏ.w",
+        "lemma": "112710",
+        "gloss": "Zwiebel; Knoblauch",
+        "pos": "noun"
+       },
+       {
+        "w": "___"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in; zu; an; aus; [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖ,t",
+        "form": "ẖ.t",
+        "lemma": "122080",
+        "gloss": "Leib; Bauch",
+        "pos": "noun"
+       },
+       {
+        "w": "_[_]_",
+        "state": "damaged"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "s"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[⸮jr?]",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional); wenn (temporal); als (temporal)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[___]",
+        "state": "restored"
+       },
+       {
+        "w": "gmi̯.y",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "vorfinden",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "ihn [Enkl. Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in; zu; an; aus; [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏd.ḫr",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "betreffs",
+        "pos": "preposition"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "gmi̯",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "vorfinden",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "⸮šr,t?",
+        "form": "šr.t",
+        "lemma": "156610",
+        "gloss": "Nase; Nasenloch",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "[msi̯]",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "[=s]",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[r]",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu (temp.); bis (temp.); lang (Dauer); [temporal]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[nḥḥ]",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun",
+        "state": "restored"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkikahungynbulb0",
+        "topic": "script",
+        "at": "⸮šr,t?=s",
+        "text": "The reading “her nose” is marked as uncertain in the corpus. Griffith thought of it with a question mark. The sense of the whole test depends on it.",
+        "publicationId": "gkpkahunpap",
+        "locator": "p. 11",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "gkmkahungynbulb0",
@@ -3067,6 +3370,406 @@
         ]
        }
       ]
+     },
+     {
+      "id": "gkgkahungyndregs",
+      "label": "Column 3.15–16, test with beer dregs",
+      "signs": "𓎡𓇋𓇋 𓊃𓊪𓊗 𓂋𓂞𓐍𓂋 𓎡 𓈞𓊃𓁒 𓋴 𓁷𓏤 𓅭𓏏𓅱𓈇𓏥 𓊃𓄡𓂋𓌕𓂡 𓅓 𓏏𓍔𓄿𓎛𓏏𓏊𓏥 𓈖𓏏 𓎛𓈎𓏏𓏊𓏥 𓇛𓅓𓏏𓏛𓏥 𓂋𓂞 [⯑] [⯑] 𓈎𓇋𓋴𓀁 𓇋𓅱 𓋴 𓂋 𓄟𓋴𓏏𓁒 𓇋𓂋 𓎼𓂋𓏏 𓏏𓈖𓏌𓅱𓌙𓅯𓏛𓏥 𓈎𓇋𓋴𓀁 𓎟 𓈖𓏏𓏭 𓂋 𓉐𓂋𓏏𓂻 𓅓 𓂋𓏤 𓋴 [⯑] [⯑] [⯑] 𓍃𓅓 𓂜𓈖 𓄟𓋴𓁒 𓋴 𓂋 𓈖𓎛𓎛𓇳",
+      "versions": [
+       {
+        "id": "gkvkahungyndregsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ky sp rḏi̯.ḫr=k ḥmsi̯=s ḥr sꜣt,w sẖr m tꜣḥ,t n(,j).t ḥ(n)q,t nḏm.t rḏi̯ dq⸢ꜣ⸣(,w) ⸢bnj.w⸣ [...] [...] qjs jw=s r msi̯.t jr gr,t tnw qjs nb ntj r pri̯.t m rʾ=s tnw ms[w,t] ⸮[=s]? [pw] [jr] gr,t ⸢tm⸣ [=s] [qjs] nn msi̯=s r nḥḥ",
+        "credit": "Ines Köhler, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec55)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvkahungyndregsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Eine andere Methode. So veranlasst du, dass sie sich setzt auf den Fußboden, der mit Bodensatz von süßem Bier bestrichen ist und [auf dem] Mehl (?) von Datteln gegeben ist. [Wenn sie wiederholt (?)] erbricht, so wird sie gebären. Was nun die Anzahl jedes Erbrechens angeht, das aus ihrem Mund kommen wird: die Anzahl der (oder: [ihrer]) Gebur[ten bedeutet das]! [Wenn] [sie] nun nicht [erbricht], wird sie niemals gebären.",
+        "credit": "Ines Köhler, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec55)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvkahungyndregsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Another method: you shall let her sit on the ground, smeared with the dregs of sweet beer, with date meal put […]. [If she] vomits, she will give birth. As to the number of every vomiting that will come out of her mouth, it is the number of her births. But if she does not vomit, she will never give birth.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "sp",
+        "form": "zp",
+        "lemma": "854543",
+        "gloss": "Fall",
+        "pos": "noun"
+       },
+       {
+        "w": "rḏi̯.ḫr",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥmsi̯",
+        "form": "ḥmsi̯",
+        "lemma": "105780",
+        "gloss": "sitzen; sich setzen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "sꜣt,w",
+        "form": "zꜣṯ.w",
+        "lemma": "127650",
+        "gloss": "Erdboden; Fußboden; Erde",
+        "pos": "noun"
+       },
+       {
+        "w": "sẖr",
+        "form": "sšr",
+        "lemma": "854550",
+        "gloss": "bestreichen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels; durch (etwas); [instrumental]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣḥ,t",
+        "form": "tꜣḥ.t",
+        "lemma": "169590",
+        "gloss": "Bodensatz",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥ(n)q,t",
+        "form": "ḥnq.t",
+        "lemma": "110300",
+        "gloss": "Bier",
+        "pos": "noun"
+       },
+       {
+        "w": "nḏm.t",
+        "form": "nḏm",
+        "lemma": "91410",
+        "gloss": "süß; angenehm",
+        "pos": "adjective"
+       },
+       {
+        "w": "rḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb"
+       },
+       {
+        "w": "dq⸢ꜣ⸣(,w)",
+        "form": "dq.w",
+        "lemma": "180940",
+        "gloss": "Pulver; Mehl",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢bnj.w⸣",
+        "form": "bnj",
+        "lemma": "55930",
+        "gloss": "Dattel",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "qjs",
+        "form": "qjs",
+        "lemma": "159720",
+        "gloss": "sich erbrechen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft (vorangestellt zur Betonung eines Satzgliedes)",
+        "pos": "preposition"
+       },
+       {
+        "w": "gr,t",
+        "form": "gr.t",
+        "lemma": "167790",
+        "gloss": "[enkl.Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "tnw",
+        "form": "ṯnw",
+        "lemma": "175830",
+        "gloss": "Zahl; Anzahl",
+        "pos": "noun"
+       },
+       {
+        "w": "qjs",
+        "form": "qjs",
+        "lemma": "159730",
+        "gloss": "Erbrechen",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder; alle; irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "ntj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pri̯.t",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herauskommen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tnw",
+        "form": "ṯnw",
+        "lemma": "175830",
+        "gloss": "Zahl; Anzahl",
+        "pos": "noun"
+       },
+       {
+        "w": "ms[w,t]",
+        "form": "msw.t",
+        "lemma": "75070",
+        "gloss": "Geburt; das Gebären",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸮[=s]?",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[pw]",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[jr]",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft (vorangestellt zur Betonung eines Satzgliedes)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "gr,t",
+        "form": "gr.t",
+        "lemma": "167790",
+        "gloss": "[enkl.Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "⸢tm⸣",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "[=s]",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[qjs]",
+        "form": "qjs",
+        "lemma": "159720",
+        "gloss": "sich erbrechen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "restored"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu (temp.); bis (temp.); lang (Dauer); [temporal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmkahungyndregs0",
+        "text": "The sign is again something that rises and comes out of the mouth.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Ines Köhler), compared with Griffith’s first edition of 1898. The edition of Collier and Quirke (2004) and the study of Lopes and Pereira (2021) could not be read.",
@@ -3195,8 +3898,19 @@
         "origin": "demo"
        },
        {
+        "id": "gkvcarlsberg8garliclit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "[(An)other knowing (of) one who gives birth] from one who does [not give birth]. You shall let spend-the-night (a) tooth of white, moistened […] her flesh until whitening-of-the-land. If smell comes-into-being in her mouth, she is to give birth. If … […] she [does not give birth], for ever.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "gkvcarlsberg8garlicen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "[Another way to know one who will give birth] from one who will not [give birth]. You shall let a clove of garlic, moistened […], spend the night […] her flesh until daybreak. If smell comes into being in her mouth, she will give birth. If … […] she will never [give birth].",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
@@ -3204,10 +3918,656 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "[ky]",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[rḫ]",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "erkennen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "restored"
+       },
+       {
+        "w": "[msi̯.t]",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "participle, feminine",
+        "state": "restored"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "(trennen, unterscheiden etc.) von",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm[.t]",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "nicht sein (aux.); [Negationsverb]",
+        "pos": "verb",
+        "verb": "participle, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "[msi̯.t]",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form",
+        "state": "restored"
+       },
+       {
+        "w": "rḏi̯{.t}.ḫr",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sḏr",
+        "form": "sḏr",
+        "lemma": "150740",
+        "gloss": "die Nacht zubringen (ohne e. Tun)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ṯꜣ",
+        "form": "ṯꜣ",
+        "lemma": "173960",
+        "gloss": "Zehe, Knolle",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥḏ",
+        "form": "ḥḏ.w",
+        "lemma": "112710",
+        "gloss": "Knoblauch",
+        "pos": "noun"
+       },
+       {
+        "w": "tḫ[b]",
+        "form": "tḫb",
+        "lemma": "173210",
+        "gloss": "eintauchen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "jwf",
+        "form": "jwf",
+        "lemma": "22520",
+        "gloss": "Intimbereich",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥḏ-tꜣ",
+        "form": "ḥḏ-tꜣ",
+        "lemma": "112630",
+        "gloss": "Morgen",
+        "pos": "noun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸢ḫpr⸣",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "entstehen",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "sṯj",
+        "form": "sṯj",
+        "lemma": "148990",
+        "gloss": "Geruch",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Bildungselement des Futur III]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯(.t)",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "___"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[nn]",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle",
+        "state": "restored"
+       },
+       {
+        "w": "[msi̯]",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥ⟨ḥ⟩",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkicarlsberg8garlic0",
+        "topic": "lexicon",
+        "at": "ṯꜣ n(,j) ḥḏ",
+        "text": "ṯꜣ is a small round thing, a pellet or a clove. ḥḏ, “white”, is short for the name of the bulb. The word is thus “a clove of the white one”.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "gkmcarlsberg8garlic0",
         "text": "The words “smell in her mouth” are preserved. The heading and most of the negative half are restored from the other tests on the same sheet.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "gkgcarlsberg8smoke",
+      "label": "Verso A, x+6 – B+C, 1, test with smoke",
+      "signs": "𓎡𓇋𓇋 𓂋𓐍𓏛 𓄟𓋴𓏏𓀗𓁐 𓂋 𓏏𓍃𓅓 𓄟𓋴𓏏𓀗𓁐 𓊶𓊪𓅱𓂡𓏛𓐍𓂋 𓎡 𓋴 𓁷𓂋𓏤 [⯑] 𓇋𓅱𓆑𓄹 𓋴 𓇋𓂋 𓁹𓇋𓇋 𓋴 𓈎𓇋𓋴𓂐𓏥 𓅓 𓂋𓏤 𓋴 𓅓 𓁶𓏤 𓈖 𓆼𓄿𓂝𓂻 𓂜𓈖 [⯑] 𓋴 𓂋 𓈖𓎛𓇳𓎛 𓇋𓂋 𓁹𓇋𓇋 𓋴 [⯑] 𓅓 𓄖𓏏𓄹 𓋴 [⯑] 𓇋𓅱 𓋴 𓂋 𓄟𓋴𓏏𓀗𓁑𓁐",
+      "versions": [
+       {
+        "id": "gkvcarlsberg8smokeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ky rḫ msi̯.t r tm(.t) msi̯.t kꜣp.ḫr=k s(j) ḥr ḥ[s] [...] jwf=s jr jri̯.y=s qjs m rʾ=s m tp n(,j) ḫꜣꜥ nn msi̯=s r nḥḥ jr jri̯.y=s {w}ḏꜥ ⸢m⸣ pḥ,(wy)t=s [m] [tp] [n(,j)] [ḫ]ꜣꜥ jw=s r msi̯.t",
+        "credit": "Anne Herzberg, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec605)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvcarlsberg8smokela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ein anderes Unterscheiden einer, die gebären wird, von einer, die nicht gebären wird. Du sollst sie mit K[ot von ...] beräuchern [... ... ...] ihren Intimbereich. Wenn sie sich vor dem Ausscheiden (?) aus ihrem Mund erbricht, dann wird sie niemals gebären. Wenn sie [vor dem] Ausscheiden (?) Winde aus ihrem After lässt, dann wird sie gebären.",
+        "credit": "Anne Herzberg, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec605)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvcarlsberg8smokeen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Another way to know one who will give birth from one who will not give birth. You shall smoke her with d[ung …] her flesh. If she vomits from her mouth before(?) letting go, she will never give birth. If she passes wind from her behind [before(?)] letting go, she will give birth.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "rḫ",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "erkennen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "participle, feminine"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "(trennen, unterscheiden etc.) von",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm(.t)",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "participle, feminine"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "kꜣp.ḫr",
+        "form": "kꜣp",
+        "lemma": "163310",
+        "gloss": "beräuchern",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "s(j)",
+        "form": "st",
+        "lemma": "400960",
+        "gloss": "sie [Enkl. Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥ[s]",
+        "form": "ḥs",
+        "lemma": "109370",
+        "gloss": "Exkremente, Kot",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "jwf",
+        "form": "jwf",
+        "lemma": "22520",
+        "gloss": "Intimbereich",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.y",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "qjs",
+        "form": "qjs",
+        "lemma": "159730",
+        "gloss": "Erbrechen",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "am",
+        "pos": "preposition"
+       },
+       {
+        "w": "tp",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Anfang (eines Zeitabschnittes)",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḫꜣꜥ",
+        "form": "ḫꜣꜥ",
+        "lemma": "113560",
+        "gloss": "ausscheiden",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.y",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "{w}ḏꜥ",
+        "form": "ḏꜥ",
+        "lemma": "182480",
+        "gloss": "Blähung",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢m⸣",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "an",
+        "pos": "preposition",
+        "state": "damaged"
+       },
+       {
+        "w": "pḥ,(wy)t",
+        "form": "pḥ.wyt",
+        "lemma": "61520",
+        "gloss": "After",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[m]",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "am",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[tp]",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Anfang (eines Zeitabschnittes)",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[n(,j)]",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[ḫ]ꜣꜥ",
+        "form": "ḫꜣꜥ",
+        "lemma": "113560",
+        "gloss": "ausscheiden",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Bildungselement des Futur III]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmcarlsberg8smoke0",
+        "text": "Vomiting is a bad sign here and a good one in the draught test of the Berlin papyrus. The procedures differ, so this need not be a mistake in copying: both smoke tests count what leaves the body below as good.",
         "kind": "textual",
         "origin": "demo"
        }
@@ -3281,6 +4641,355 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "mꜣꜣ",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "feststellen",
+        "pos": "verb",
+        "verb": "infinitive, geminated"
+       },
+       {
+        "w": "msi̯.y",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯.y",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Gerste",
+        "pos": "noun"
+       },
+       {
+        "w": "bd,t",
+        "form": "bd.t",
+        "lemma": "58430",
+        "gloss": "Emmer",
+        "pos": "noun"
+       },
+       {
+        "w": "jwḥ",
+        "form": "jwḥ",
+        "lemma": "23000",
+        "gloss": "befeuchten",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels",
+        "pos": "preposition"
+       },
+       {
+        "w": "m,t",
+        "form": "mw.yt",
+        "lemma": "69240",
+        "gloss": "Harn",
+        "pos": "noun"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rꜥw-nb",
+        "form": "rꜥw-nb",
+        "lemma": "93320",
+        "gloss": "täglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "bnrj",
+        "form": "bnj",
+        "lemma": "55930",
+        "gloss": "Dattel",
+        "pos": "noun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "šꜥ",
+        "form": "šꜥy",
+        "lemma": "152280",
+        "gloss": "Sand",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥrf",
+        "form": "ꜥrf",
+        "lemma": "39490",
+        "gloss": "Beutel",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd",
+        "form": "rd",
+        "lemma": "96610",
+        "gloss": "wachsen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851657",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-ꜣw",
+        "form": "r-ꜣw",
+        "lemma": "91930",
+        "gloss": "ganz, insgesamt",
+        "pos": "preposition"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Bildungselement des Futur III]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯.t",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd",
+        "form": "rd",
+        "lemma": "96610",
+        "gloss": "wachsen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Gerste",
+        "pos": "noun"
+       },
+       {
+        "w": "ṯꜣ,y",
+        "form": "ṯꜣ.y",
+        "lemma": "174240",
+        "gloss": "Mann",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd",
+        "form": "rd",
+        "lemma": "96610",
+        "gloss": "wachsen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "bd,t",
+        "form": "bd.t",
+        "lemma": "58430",
+        "gloss": "Emmer",
+        "pos": "noun"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Kopula (dreigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "nicht sein (aux.)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rd",
+        "form": "rd",
+        "lemma": "96610",
+        "gloss": "wachsen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯.y",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären; erzeugen; schaffen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "gkmberlin3038grain0",
@@ -3296,6 +5005,795 @@
        }
       ],
       "cruxes": []
+     },
+     {
+      "id": "gkgberlin3038gourd",
+      "label": "Verso 1.3–4, test with a plant and milk",
+      "signs": "[⯑] 𓊃𓏏𓁐 𓄟𓋴𓂸𓏤𓏏 𓂋 𓊃𓏏𓁐 𓄟𓋴𓇋𓇋 𓊃 𓃀𓂧𓂧𓅱𓆰𓏥𓂓𓃒𓂸𓅱𓆰𓏥 𓐩𓏌𓂡 𓐍𓏏𓅓𓅱𓋨𓂡 𓁷𓏤 𓇋𓁹𓂋𓏏𓈒𓏥 𓈖𓏏𓏭 𓄟𓋴𓀗 𓅷𓄿𓂸𓏤 𓁹𓅱 𓅓 𓊃𓂝𓅓𓅱𓀁𓈅𓏥 𓂝𓅓𓅱𓀁 𓇋𓈖 𓊃𓏏𓁐 𓇋𓂋 𓈎𓂋𓇋𓄿𓂐 𓊃 𓄟𓋴𓀗 𓋴𓏏 𓇋𓂋 𓆓𓂝𓊡 𓋴 𓂜 𓄟𓋴𓀗 𓋴𓏏 𓂋 𓎛𓇳𓎛",
+      "versions": [
+       {
+        "id": "gkvberlin3038gourdli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "[sjꜣ] ⸢z,t⸣ msi̯⸢.t⸣ r ⸢z,t⸣ [nn] ⸢msi̯.y⸣=⸢s⸣ bdd,w-kꜣ nḏ ḫtm ḥr jrt n(,j).t msi̯(.t) ṯꜣ jri̯.w m sꜥm,w ꜥm jn z,t jr qrjꜣ=s msi̯=st jr ḏꜥ=s n msi̯=st r nḥḥ",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec231)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlin3038gourdla",
+        "kind": "translation",
+        "language": "German",
+        "text": "[Unterscheiden] ⸢einer Frau⸣, die gebären wird, von ⸢einer Frau⸣, ⸢die⸣ [nicht] ⸢gebären wird⸣: bdd.w-kꜣ-Pflanzen. Werde zerrieben; werde eingeschlossen in Milch einer (Frau), die einen Jungen geboren hat; werde zu einem Schluckmittel gemacht. Werde von der Frau geschluckt. Wenn sie erbricht, so wird sie gebären. Wenn sie Winde lässt, wird sie niemals gebären.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec231)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlin3038gourden",
+        "kind": "translation",
+        "language": "English",
+        "text": "[Telling] a woman who will give birth from a woman who will [not give birth]: bededu-ka plant, ground, enclosed in the milk of a woman who has borne a boy, made into a draught, swallowed by the woman. If she vomits, she will give birth. If she passes wind, she will never give birth.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "[sjꜣ]",
+        "form": "sjꜣ",
+        "lemma": "127840",
+        "gloss": "unterscheiden",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "restored"
+       },
+       {
+        "w": "⸢z,t⸣",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "msi̯⸢.t⸣",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "participle, prefixed, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "(trennen, unterscheiden etc.) von",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸢z,t⸣",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[nn]",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle",
+        "state": "restored"
+       },
+       {
+        "w": "⸢msi̯.y⸣",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form",
+        "state": "damaged"
+       },
+       {
+        "w": "=⸢s⸣",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "bdd,w-kꜣ",
+        "form": "bdd.w-kꜣ",
+        "lemma": "861516",
+        "gloss": "[Pflanze]",
+        "pos": "noun"
+       },
+       {
+        "w": "nḏ",
+        "form": "nḏ",
+        "lemma": "90880",
+        "gloss": "zerreiben",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "ḫtm",
+        "form": "ḫtm",
+        "lemma": "121710",
+        "gloss": "umschließen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jrt",
+        "form": "jrṯ.t",
+        "lemma": "854491",
+        "gloss": "Milch (der Mutter oder der Tiere)",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "msi̯(.t)",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "participle, feminine"
+       },
+       {
+        "w": "ṯꜣ",
+        "form": "ṯꜣ.y",
+        "lemma": "174240",
+        "gloss": "Mann",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.w",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, w-form"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[idiomatisch mit Verben verbunden]",
+        "pos": "preposition"
+       },
+       {
+        "w": "sꜥm,w",
+        "form": "sꜥm.w",
+        "lemma": "862961",
+        "gloss": "Schluckmittel",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥm",
+        "form": "ꜥm",
+        "lemma": "37500",
+        "gloss": "verschlucken",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "26660",
+        "gloss": "seitens (jmds.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "qrjꜣ",
+        "form": "qjs",
+        "lemma": "159720",
+        "gloss": "sich erbrechen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏꜥ",
+        "form": "ḏꜥ",
+        "lemma": "182490",
+        "gloss": "Winde lassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiberlin3038gourd0",
+        "topic": "grammar",
+        "at": "jr qrjꜣ=s msi̯=st",
+        "text": "jr with a suffix conjugation states the condition, and a bare form gives the verdict. All the tests are built in this way.",
+        "origin": "demo"
+       },
+       {
+        "id": "gkiberlin3038gourd1",
+        "topic": "lexicon",
+        "at": "sꜥm,w",
+        "text": "A thing to be swallowed, from ꜥm, “to swallow”. The same verb follows in the next clause. The substance is drunk and not chewed or worn.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmberlin3038gourd0",
+        "text": "Lines 5–6 repeat the recipe as an injection, with the same two signs and the same meanings.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "gkmberlin3038gourd1",
+        "text": "The corpus leaves the name of the plant untranslated here. In the entries for other medical texts it gives “bottle gourd” as a possible sense.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "gkxberlin3038gourd0",
+        "kind": "translation",
+        "at": "bdd,w-kꜣ",
+        "question": "Which plant is ground for the draught?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The question matters because the Greek test with milk had a gourd in the common text before Littré.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "gkxberlin3038gourd0o0",
+          "text": "A plant that cannot be named",
+          "proposedBy": "Marc Brose, in this entry of the corpus"
+         },
+         {
+          "id": "gkxberlin3038gourd0o1",
+          "text": "A gourd or melon",
+          "proposedBy": "Other entries of the corpus, with a question mark",
+          "argument": "The name occurs in the medical papyri among fruits."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gkgberlin3038dung",
+      "label": "Verso 1.7–8, test with smoke",
+      "signs": "𓎡𓇋𓇋 𓌳𓂂𓂂 𓊃𓏏𓁐 𓂜𓈖 𓄟𓋴𓀗𓅱𓆇 𓅓 𓅘 𓅓 𓐍𓏏𓏛𓏥 𓎟𓏏 𓊶𓊪𓅱𓏏𓊮𓐍𓂋𓏏𓅱 𓋴𓏏 𓁷𓏤 𓎛𓋴𓐎𓆇𓏥 𓂧𓃀𓇋𓅱𓄛 𓇋𓂋 [⯑] 𓋴𓏏 𓅓𓂝𓇋𓇋𓏏𓈗 𓁷𓏤 𓎛𓋴𓃀𓐎𓆇 𓂋𓏤𓊪𓅱 𓆓𓂝𓊡𓐎 𓂋𓏤𓊪𓅱 𓅓 𓏏𓄿𓇋 𓄿𓏏𓀗𓇳𓏤 𓇋𓅱 𓋴𓏏 𓂋 𓄟𓋴𓀗𓀔 𓇋𓂋 𓏏𓍃𓅓𓏏𓏛 𓂋 𓊃 𓂜𓈖 𓇋𓅱 𓋴𓏏 𓂋 𓄟𓋴𓀗𓀔 𓅓𓂝𓈖𓏏𓏭 𓋴𓏏 𓊢𓂝𓂻 𓈖 𓊃 𓐍𓏏𓏛𓏥 𓎟",
+      "versions": [
+       {
+        "id": "gkvberlin3038dungli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "⸢ky⸣ mꜣꜣ z,t nn msi̯ m ⸮⸢___⸣? m (j)ḫ,t ⸮nb.t? kꜣp.ḫr.tw=st ḥr ḥs dbj jr [wzš]=st m,yt ḥr ḥs{b} rʾ-pw ḏꜥ rʾ-pw m tꜣj ꜣ,t jw=st r msi̯ jr tm r=s nn jw=st r msi̯ m-ꜥ-n,t(j)t st ꜥḥꜥ n=s (j)ḫ,t nb",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec231)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlin3038dungla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ein anderes Feststellen einer Frau, die nicht gebären kann in […] in / durch irgendeine Sache: Sie soll beräuchert werden mit Nilpferdkot. Wenn sie Harn [ausscheidet] und Kot oder Winde zur gleichen Zeit, so wird sie gebären. Wenn (sich) nichts davon tut, so wird sie nicht gebären, denn sie ist eine, der sich irgendwelche Dinge (in den Weg) gestellt haben.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec231)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlin3038dunglit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(An)other seeing (of a) woman who does not give birth in … in anything(?): one shall smoke her on dung of hippopotamus. If she passes urine with excrement or wind at the same moment, she is to give birth. If (it) does not (come) of it, she is not to give birth, because she (is one for whom) all things stand.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlin3038dungen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Another way to see a woman who will not give birth […]: she shall be smoked with hippopotamus dung. If she passes urine with excrement or wind at once, she will give birth. If nothing of this happens, she will not give birth, because she is one in whom things have come to a stop.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "⸢ky⸣",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective",
+        "state": "damaged"
+       },
+       {
+        "w": "mꜣꜣ",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "feststellen",
+        "pos": "verb",
+        "verb": "infinitive, geminated"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸮⸢___⸣?",
+        "form": "_",
+        "lemma": "850831",
+        "gloss": "[Wort]",
+        "state": "damaged"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "durch (etwas)",
+        "pos": "preposition"
+       },
+       {
+        "w": "(j)ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "⸮nb.t?",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "kꜣp.ḫr.tw",
+        "form": "kꜣp",
+        "lemma": "163310",
+        "gloss": "beräuchern",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "mittels",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥs",
+        "form": "ḥs",
+        "lemma": "109370",
+        "gloss": "Exkremente, Kot",
+        "pos": "noun"
+       },
+       {
+        "w": "dbj",
+        "form": "dbj",
+        "lemma": "178280",
+        "gloss": "Nilpferd",
+        "pos": "noun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "[wzš]",
+        "form": "wzš",
+        "lemma": "49950",
+        "gloss": "ausscheiden",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m,yt",
+        "form": "mw.yt",
+        "lemma": "69240",
+        "gloss": "Harn",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "und (zur Koordination zweier Subst.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥs{b}",
+        "form": "ḥs",
+        "lemma": "109370",
+        "gloss": "Exkremente, Kot",
+        "pos": "noun"
+       },
+       {
+        "w": "rʾ-pw",
+        "form": "rʾ-pw",
+        "lemma": "92850",
+        "gloss": "oder",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏꜥ",
+        "form": "ḏꜥ",
+        "lemma": "182480",
+        "gloss": "Wind",
+        "pos": "noun"
+       },
+       {
+        "w": "rʾ-pw",
+        "form": "rʾ-pw",
+        "lemma": "92850",
+        "gloss": "oder",
+        "pos": "particle"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣj",
+        "form": "tꜣj",
+        "lemma": "851662",
+        "gloss": "diese [Dem.Pron. sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜣ,t",
+        "form": "ꜣ.t",
+        "lemma": "5",
+        "gloss": "Zeitpunkt",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Bildungselement des Futur III]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "zu Ende sein",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "von",
+        "pos": "preposition"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Bildungselement des Futur III]",
+        "pos": "preposition"
+       },
+       {
+        "w": "msi̯",
+        "form": "msi̯",
+        "lemma": "74950",
+        "gloss": "gebären",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m-ꜥ-n,t(j)t",
+        "form": "m-ꜥ-n.tjt",
+        "lemma": "851143",
+        "gloss": "weil",
+        "pos": "preposition"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "851204",
+        "gloss": "sie/es [Präs.I-Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥḥꜥ",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "aufstehen",
+        "pos": "verb",
+        "verb": "relative form, feminine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "(j)ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiberlin3038dung0",
+        "topic": "grammar",
+        "at": "nn jw=st r msi̯",
+        "text": "The future with jw … r is negated by nn before it, a construction of Late Egyptian. The verdicts of the older Kahun papyrus use nn msi̯=s.",
+        "origin": "demo"
+       },
+       {
+        "id": "gkiberlin3038dung1",
+        "topic": "lexicon",
+        "at": "ꜥḥꜥ",
+        "text": "“To stand”, of water or a boat also “to stand still”. Here it gives the ground of the verdict.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmberlin3038dung0",
+        "text": "This is the only test in the three papyri that gives a reason. The body of the woman who will not bear is blocked.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "gkxberlin3038dung0",
+        "kind": "translation",
+        "at": "st ꜥḥꜥ n=s (j)ḫ,t nb",
+        "question": "What stands still or stands in the way?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "gkxberlin3038dung0o0",
+          "text": "Things have been put in her way",
+          "proposedBy": "Marc Brose, translated from the German of the corpus"
+         },
+         {
+          "id": "gkxberlin3038dung0o1",
+          "text": "Things have come to a stop in her",
+          "proposedBy": "Rendering used here",
+          "argument": "ꜥḥꜥ is “to stand, to stand still”. The clause gives the reason for the lack of any discharge."
+         }
+        ]
+       }
+      ]
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Marc Brose). The editions of Wreszinski (1909) and Grapow (1958) are named there and were not read.",
@@ -3407,6 +5905,202 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḏd.jn",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, jn-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "betreffs",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ẖr,j",
+        "form": "ẖr.j",
+        "lemma": "124220",
+        "gloss": "befindlich unter",
+        "pos": "adjective"
+       },
+       {
+        "w": "wbn,w",
+        "form": "wbn.w",
+        "lemma": "45190",
+        "gloss": "offene Wunde",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "kf,t",
+        "form": "kf.t",
+        "lemma": "863016",
+        "gloss": "Klaff (einer Wunde)",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "tp",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Kopf",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "(j)ꜥr",
+        "form": "jꜥr",
+        "lemma": "21770",
+        "gloss": "heranreichen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "qs",
+        "form": "qs",
+        "lemma": "162200",
+        "gloss": "Knochen",
+        "pos": "noun"
+       },
+       {
+        "w": "sd",
+        "form": "sḏ",
+        "lemma": "150110",
+        "gloss": "zerbrechen",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "ḏnn,t",
+        "form": "ḏnn.t",
+        "lemma": "184340",
+        "gloss": "Schädel",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mn",
+        "form": "mn",
+        "lemma": "69660",
+        "gloss": "leiden (an)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ṯs,w",
+        "form": "ṯz.w",
+        "lemma": "177260",
+        "gloss": "Versteifung (im Nacken)",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥb,t",
+        "form": "nḥb.t",
+        "lemma": "86210",
+        "gloss": "Nacken",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mr",
+        "form": "mr",
+        "lemma": "71810",
+        "gloss": "Krankheit",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "jri̯.w",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, w-form"
+       },
+       {
+        "w": "nj",
+        "form": "n.y",
+        "lemma": "79970",
+        "gloss": "dafür",
+        "pos": "adverb"
        }
       ],
       "commentary": [
@@ -3709,7 +6403,99 @@
       "heldBy": "Iversen, as the title of his edition of 1939 states; not read",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb1h0s1",
+         "text": "Substance, place, time and sign of the test agree.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb1e0",
+          "gkb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h0s2",
+         "text": "A second test beside it shares the milk of a boy’s mother, the draught and the upward sign.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb1e7"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h0s3",
+         "text": "So many arbitrary features do not meet by chance.",
+         "from": [
+          "gkgb1h0s1",
+          "gkgb1h0s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h0s4",
+         "text": "The Egyptian texts are older by at least six centuries.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb1e2",
+          "gkb1e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h0s5",
+         "text": "The Greek tests go back to Egyptian practice.",
+         "from": [
+          "gkgb1h0s3",
+          "gkgb1h0s4"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb1h0o0",
+         "text": "If both cultures looked for an open passage, a strong smell and the mouth are the natural choices and not arbitrary ones.",
+         "against": "gkgb1h0s3",
+         "reply": "The milk of a boy’s mother does not follow from that idea.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "gkfpassagetests"
+         ]
+        },
+        {
+         "id": "gkgb1h0o1",
+         "text": "Older does not mean source. Both could go back to something older still.",
+         "against": "gkgb1h0s5",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "No copy bridges the time between the Twentieth Dynasty and the Hippocratic books.",
+        "The two shared tests stand next to each other in one Greek chapter and count as one witness for the contact."
+       ]
+      }
      },
      {
       "id": "gkb1h1",
@@ -3718,7 +6504,104 @@
       "heldBy": "Considered here as the main alternative",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb1h1s1",
+         "text": "A Greek writer explains such tests by a smell that travels from the womb to the mouth or the head.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "gkplittre8",
+           "locator": "§ 219, pp. 424–425"
+          }
+         ]
+        },
+        {
+         "id": "gkgb1h1s2",
+         "text": "From this idea the test with garlic can be invented.",
+         "from": [
+          "gkgb1h1s1"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [
+          "gkjpassageidea"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h1s3",
+         "text": "No source or route of a borrowing is named.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb1e3",
+          "gkb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h1s4",
+         "text": "The Greek test may be a Greek invention.",
+         "from": [
+          "gkgb1h1s2",
+          "gkgb1h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb1h1o0",
+         "text": "The same idea is written down in Egypt much earlier. It explains why the test made sense in both places and not where it began.",
+         "against": "gkgb1h1s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "gkoberlin3038",
+           "passageId": "gkgberlin3038dung"
+          }
+         ],
+         "findingIds": [
+          "gkfpassagetests"
+         ]
+        },
+        {
+         "id": "gkgb1h1o1",
+         "text": "It leaves the milk of a boy’s mother unexplained.",
+         "against": "gkgb1h1s4",
+         "refs": [
+          {
+           "publicationId": "gkplittre8",
+           "locator": "§ 214, pp. 414–417"
+          }
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "gkoberlin3038",
+           "passageId": "gkgberlin3038gourd"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The argument shows what was possible.",
+        "It has to assume two inventions for two tests that stand together in both cultures."
+       ]
+      }
      },
      {
       "id": "gkb1h2",
@@ -3727,7 +6610,74 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb1h2s1",
+         "text": "The test was in use in Egypt for centuries, in more than one version.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h2s2",
+         "text": "The Greek writers give no source.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h2s3",
+         "text": "Such tests may have passed by word of mouth among healers and midwives.",
+         "from": [
+          "gkgb1h2s1",
+          "gkgb1h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb1h2s4",
+         "text": "They belonged to a common stock without one origin.",
+         "from": [
+          "gkgb1h2s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb1h2o0",
+         "text": "No example is known here from any third region.",
+         "against": "gkgb1h2s4",
+         "reply": "None was looked for in Mesopotamian texts.",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It can hardly be refuted, since oral use leaves no text.",
+        "It does not exclude that the stock itself was Egyptian."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3755,6 +6705,10 @@
        "gkb1h2": "favours"
       },
       "why": "Four features agree. The more arbitrary features agree, the less likely is chance.",
+      "restsOn": [
+       "gkjbulbgarlic",
+       "gkjonecompilation"
+      ],
       "origin": "demo"
      },
      {
@@ -3785,6 +6739,9 @@
        "gkb1h2": "favours"
       },
       "why": "The point is exactly the one that the Hippocratic text makes. For the Kahun papyrus it is uncertain.",
+      "restsOn": [
+       "gkjkahunnose"
+      ],
       "origin": "demo"
      },
      {
@@ -3812,6 +6769,10 @@
        "gkb1h2": "favours"
       },
       "why": "Twelfth Dynasty and Nineteenth or Twentieth Dynasty: it was a lasting tradition and could be met by later visitors.",
+      "restsOn": [
+       "gkjbulbgarlic",
+       "gkjkahunnose"
+      ],
       "origin": "demo"
      },
      {
@@ -3832,6 +6793,9 @@
        "gkb1h2": "compatible"
       },
       "why": "No Demotic or Late Period version is known to this project. The gap is where the transmission would have happened.",
+      "restsOn": [
+       "gkjgreekdate"
+      ],
       "origin": "demo"
      },
      {
@@ -3857,7 +6821,7 @@
      },
      {
       "id": "gkb1e5",
-      "text": "Hippocratic writers think of a passage that leads from the womb through the body, as their other tests with scents show.",
+      "text": "Both sides think of an open way through the body. A Greek author says so of the scents, and an Egyptian one says that a woman without a sign will not bear “because things have come to a stop”.",
       "kind": "interpretation",
       "refs": [
        {
@@ -3866,24 +6830,34 @@
         "note": "a scented wool pessary, with the smell looked for in the mouth"
        },
        {
-        "publicationId": "gkplittre7",
-        "locator": "pp. 412–415"
+        "publicationId": "gkplittre8",
+        "locator": "§ 219, pp. 424–425"
        }
       ],
-      "sourceRefs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlin3038",
+        "passageId": "gkgberlin3038dung"
+       }
+      ],
       "claimIds": [],
-      "findingIds": [],
+      "findingIds": [
+       "gkfpassagetests"
+      ],
       "ratings": {
        "gkb1h0": "compatible",
-       "gkb1h1": "favours",
+       "gkb1h1": "compatible",
        "gkb1h2": "compatible"
       },
-      "why": "With that idea a Greek could invent the test. But an Egyptian writer could share the idea, and the idea can travel with the test.",
+      "why": "The idea explains why the test made sense to both. An earlier version of this case counted it for a Greek invention. It cannot count so, because the Egyptian statement is some eight centuries older.",
+      "restsOn": [
+       "gkjpassageidea"
+      ],
       "origin": "demo"
      },
      {
       "id": "gkb1e6",
-      "text": "The Egyptian barley and emmer test, which stands beside the garlic test in two New Kingdom papyri, was not found in the two Hippocratic sections read.",
+      "text": "The Egyptian barley and emmer test, which stands beside the garlic test in two New Kingdom papyri, was not found in the Hippocratic sections read.",
       "kind": "textual",
       "refs": [
        {
@@ -3908,7 +6882,41 @@
        "gkb1h1": "favours",
        "gkb1h2": "compatible"
       },
-      "why": "If the collection had been taken over, more of it might be expected. Only two sections were read, so this is weak.",
+      "why": "If the whole collection had been taken over, more of it might be expected. Only a few sections were read, so this is weak.",
+      "restsOn": [
+       "gkjonecompilation"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkb1e7",
+      "text": "A second test in Barren Women, a draught with the milk of a woman nursing a boy and belching as the good sign, has a close parallel in the Berlin papyrus.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 414–415"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlin3038",
+        "passageId": "gkgberlin3038gourd"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "gkfmilk"
+      ],
+      "ratings": {
+       "gkb1h0": "favours",
+       "gkb1h1": "against",
+       "gkb1h2": "favours"
+      },
+      "why": "There the milk is that of a woman who has borne a boy, and vomiting is the good sign. The milk does not follow from the idea of an open way. It is a detail of the recipe.",
+      "restsOn": [
+       "gkjonecompilation"
+      ],
       "origin": "demo"
      }
     ],
@@ -3979,7 +6987,7 @@
       ]
      }
     ],
-    "assessment": "Of the parallels in this project this is the strongest. The likeness is in arbitrary details, the Egyptian texts are much older, and one of them preserves the decisive word. The step from likeness to transmission is an inference: the texts nearest in time are more than six centuries apart, and no route is attested.",
+    "assessment": "Of the parallels in this project this is the strongest. The likeness is in arbitrary details, the Egyptian texts are much older, and one of them preserves the decisive word. A second test from the same Greek chapter, with the milk of a boy’s mother, has an Egyptian parallel too. That makes a contact more likely than the garlic alone did. The common idea of an open way does not count for either side. The step from likeness to transmission is an inference: the texts nearest in time are more than six centuries apart, and no route is attested.",
     "unresolved": [
      "Whether a Demotic or Late Period copy exists.",
      "Whether the test was also known in Mesopotamia. No Mesopotamian text was examined.",
@@ -4000,7 +7008,11 @@
      },
      {
       "id": "gkb1t3",
-      "text": "List all fertility tests in Barren Women and see how many have an Egyptian counterpart."
+      "text": "Compare the tests listed in the corpus finding with §§ 214–219 of Barren Women in a modern edition."
+     },
+     {
+      "id": "gkb1t4",
+      "text": "Check the word for the gourd in the manuscripts of § 214."
      }
     ],
     "decisive": [
@@ -4010,7 +7022,8 @@
     "inaccessible": [
      "Iversen, Papyrus Carlsberg No. VIII (1939).",
      "Collier and Quirke, The UCL Lahun Papyri (2004).",
-     "Lopes and Pereira on the Kahun papyrus (2021): the server that holds it was not reachable."
+     "Lopes and Pereira on the Kahun papyrus (2021): the server that holds it was not reachable.",
+     "A modern critical edition of Barren Women. Littré’s apparatus was read in a poor machine-made text."
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -4030,7 +7043,74 @@
       "heldBy": "The form of argument that has to be tested",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb2h0s1",
+         "text": "Egyptian texts name the House of Life and never a foreign pupil.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb2e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb2h0s2",
+         "text": "A foreign pupil would have been worth a mention.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "gkfhouseoflife"
+         ]
+        },
+        {
+         "id": "gkgb2h0s3",
+         "text": "There was none.",
+         "from": [
+          "gkgb2h0s1",
+          "gkgb2h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb2h0o0",
+         "text": "The texts name the House of Life in passing. None describes any teaching.",
+         "against": "gkgb2h0s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "gkfhouseoflife"
+         ]
+        },
+        {
+         "id": "gkgb2h0o1",
+         "text": "The same corpus never names the Greeks of Naukratis, who certainly existed.",
+         "against": "gkgb2h0s3",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "gkfhouseoflife"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The second premise has no source."
+       ]
+      }
      },
      {
       "id": "gkb2h1",
@@ -4039,7 +7119,74 @@
       "heldBy": "The reading favoured by the corpus",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb2h1s1",
+         "text": "Greeks lived at Naukratis, and the corpus has nothing from there.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb2h1s2",
+         "text": "Its few late texts are ritual and funerary.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb2e2"
+         ],
+         "restsOn": [
+          "gkjcorpuswindow"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb2h1s3",
+         "text": "These texts would not mention a visitor.",
+         "from": [
+          "gkgb2h1s1",
+          "gkgb2h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb2h1s4",
+         "text": "Their silence says nothing about Pythagoras or Plato.",
+         "from": [
+          "gkgb2h1s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb2h1o0",
+         "text": "Demotic papyri and temple archives outside the corpus might have spoken. They were not searched.",
+         "against": "gkgb2h1s4",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It removes an argument against the visits and gives none for them."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4063,6 +7210,9 @@
        "gkb2h1": "favours"
       },
       "why": "Greeks certainly lived there. If the corpus does not show even them, it cannot be used to deny a few visitors.",
+      "restsOn": [
+       "gkjcorpuswindow"
+      ],
       "origin": "demo"
      },
      {
@@ -4099,6 +7249,9 @@
        "gkb2h1": "favours"
       },
       "why": "Such texts do not report visits.",
+      "restsOn": [
+       "gkjcorpuswindow"
+      ],
       "origin": "demo"
      },
      {
@@ -4116,6 +7269,9 @@
        "gkb2h1": "compatible"
       },
       "why": "This would be the place. But the texts mention the institution in passing.",
+      "restsOn": [
+       "gkjcorpuswindow"
+      ],
       "origin": "demo"
      },
      {
@@ -4286,6 +7442,17 @@
     "reading": "Breasted’s observation holds in the whole corpus. “A disease that cannot be treated” is found only in the book of wounds. “I will contend with it” is found twice elsewhere, both times in Papyrus Ebers. The first verdict is common in both.",
     "limits": "The corpus contains the large medical papyri, but not every fragment. The count found 51 of the 52 verdicts that Breasted lists.",
     "known": "Breasted stated the result in 1930 from the papyri then known. The count confirms it on more texts.",
+    "weight": "established",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "13",
@@ -4362,6 +7529,25 @@
     "reading": "The House of Life appears in 14 texts. 6 of them are from the Late Period or after. It copies ritual books, records annals and advises the king. No text of the corpus describes the teaching of a foreigner there, and no text of the corpus names Greeks. The old expression ḥꜣ.w-nb.wt, with which Ptolemaic decrees name the Greeks, occurs in 14 texts, from the Pyramid Texts to the Ramesside period. There it stands for far-off islands or coasts and the people there. Outside the corpus, the decree of Canopus sets the House of Life and the Greeks side by side, as names of two scripts.",
     "limits": "The silence weighs little. The corpus has only 6 such texts for the time in question, it has no Demotic documents, and it has nothing from Naukratis.",
     "known": "The institution has a literature of its own, beginning with Gardiner’s article of 1938, which was not read for this project.",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "House of Life (pr-ꜥnḫ)",
+       "value": "550421: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Ḥꜣ.w-nb.wt, islands or coasts of the north",
+       "value": "100460 or 854979: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "82",
@@ -4425,6 +7611,21 @@
     "reading": "The bulb and the verb “to give birth” meet in 8 texts. The test itself is found in two of them, the Kahun papyrus and Papyrus Carlsberg VIII.",
     "limits": "The word for the bulb is rendered “onion” or “garlic” by different editors.",
     "known": "Both papyri are listed together in the bibliography of the corpus.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "garlic or onion (ḥḏ.w) and “to give birth”",
+       "value": "112710; 74950: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "55",
@@ -4444,6 +7645,211 @@
      {
       "sourceId": "gkocarlsberg8",
       "passageId": "gkgcarlsberg8garlic"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkfpassagetests",
+    "projectId": "pgkdemo",
+    "title": "Most Egyptian tests ask whether the way through the body is open",
+    "question": "Did Egyptian practitioners have the idea of a passage through the body, on which the Greek tests rely?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Procedure",
+      "Good sign",
+      "Bad sign",
+      "What it tries"
+     ],
+     "rows": [
+      {
+       "label": "Kahun 3.12–14",
+       "cells": [
+        "oil on the breast",
+        "vessels full; beating means late birth",
+        "like skin(?)",
+        "state of the vessels"
+       ],
+       "oraec": "55"
+      },
+      {
+       "label": "Kahun 3.15–16",
+       "cells": [
+        "sitting on beer dregs and dates",
+        "vomiting, once for each birth",
+        "no vomiting",
+        "way upward"
+       ],
+       "oraec": "55"
+      },
+      {
+       "label": "Kahun 3.17–18",
+       "cells": [
+        "bulb at the belly",
+        "smell found, perhaps at the nose",
+        "not found",
+        "way upward"
+       ],
+       "oraec": "55"
+      },
+      {
+       "label": "Berlin vs. 1.3–4 and 5–6",
+       "cells": [
+        "plant and milk, drunk or injected",
+        "vomiting",
+        "wind",
+        "way upward"
+       ],
+       "oraec": "231"
+      },
+      {
+       "label": "Berlin vs. 1.7–8",
+       "cells": [
+        "smoke of dung",
+        "urine, excrement or wind at once",
+        "nothing: “things have come to a stop”",
+        "way downward"
+       ],
+       "oraec": "231"
+      },
+      {
+       "label": "Berlin vs. 1.9–13",
+       "cells": [
+        "oil at night; feeling the arm",
+        "vessels fresh, beating",
+        "sunken",
+        "state of the vessels"
+       ],
+       "oraec": "231"
+      },
+      {
+       "label": "Berlin vs. 2.1–2 = Carlsberg",
+       "cells": [
+        "eyes seen in a doorway",
+        "one colour",
+        "two colours",
+        "look"
+       ],
+       "oraec": "231"
+      },
+      {
+       "label": "Berlin vs. 2.2–4 = Carlsberg",
+       "cells": [
+        "urine on barley and emmer",
+        "growth",
+        "no growth",
+        "power of the urine"
+       ],
+       "oraec": "231"
+      },
+      {
+       "label": "Carlsberg A x+4–5",
+       "cells": [
+        "garlic in the body overnight",
+        "smell in the mouth",
+        "no smell",
+        "way upward"
+       ],
+       "oraec": "605"
+      },
+      {
+       "label": "Carlsberg A x+6",
+       "cells": [
+        "smoke of dung",
+        "wind from below",
+        "vomiting",
+        "way downward"
+       ],
+       "oraec": "605"
+      }
+     ],
+     "method": "All tests for birth in the Kahun, Berlin and Carlsberg papyri that preserve procedure and sign, from the corpus. The last column is an interpretation made for this project."
+    },
+    "reading": "Six of the ten rows ask whether something can pass through the body, upward or downward. One of them gives the reason in words: a woman who shows no sign will not give birth, “because things have come to a stop” in her. The idea of an open way was thus written down in Egypt some eight centuries before the Hippocratic books. It cannot serve as a sign that the Greeks found the test by themselves.",
+    "limits": "The Egyptian texts do not name a channel from womb to mouth. The classification is ours. The reason rests on one clause, whose translation is not certain.",
+    "known": "That the Egyptian tests and vessels belong together has been discussed by historians of medicine. Those works were not accessible, so nothing is claimed about novelty.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Read every test in ORAEC 55, 231 and 605.",
+      "Note procedure, sign and verdict.",
+      "Sort the tests by what the sign shows."
+     ],
+     "parameters": [],
+     "coverage": "Three papyri from the Twelfth to the Twentieth Dynasty. Damaged tests without a sign were left out."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "gkpkahunpap",
+      "locator": "pp. 5–11"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoberlin3038",
+      "passageId": "gkgberlin3038dung"
+     },
+     {
+      "sourceId": "gkoberlin3038",
+      "passageId": "gkgberlin3038gourd"
+     },
+     {
+      "sourceId": "gkokahungyn",
+      "passageId": "gkgkahungyndregs"
+     },
+     {
+      "sourceId": "gkocarlsberg8",
+      "passageId": "gkgcarlsberg8smoke"
+     },
+     {
+      "sourceId": "gkocarlsberg8",
+      "passageId": "gkgcarlsberg8garlic"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkfmilk",
+    "projectId": "pgkdemo",
+    "title": "A second parallel: the milk of a woman who bore a boy",
+    "question": "Is the garlic test the only one that Barren Women shares with Egypt?",
+    "queries": [],
+    "reading": "Barren Women § 214 opens with another test. The woman drinks butter and the milk of a woman who is nursing a boy, fasting, in the morning. If she belches, she will conceive. In the Berlin papyrus the woman swallows a ground plant in the milk of a woman who has borne a boy, and vomiting is the good sign. The milk of the mother of a boy, the draught and the upward sign agree. In the common Greek text before Littré the first substance was a gourd “or butter”, as far as his apparatus can be read in the scan. If the Egyptian plant is a gourd too, the two recipes agree in their main substance as well.",
+    "limits": "Milk of a woman who bore a boy is a common ingredient in Egyptian medicine, and Greek medicine knows it too. Belching is not vomiting. The apparatus was read in a poor machine-made text, and the identity of the plant is open.",
+    "known": "That Egyptian and Hippocratic recipes share this milk is known in the literature. Studies by Iversen and others were not accessible, and this comparison may have been made before.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Compare all tests of Barren Women §§ 214–215 and 219 with the tests of the Kahun, Berlin and Carlsberg papyri.",
+      "Count as shared only what is said in both texts."
+     ],
+     "parameters": [],
+     "coverage": "The tests of three papyri, and three sections of one Hippocratic book in Littré’s Greek and French."
+    },
+    "examples": [
+     {
+      "oraec": "231",
+      "note": "Berlin, verso 1.3–4: the draught."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "gkplittre8",
+      "locator": "§ 214, pp. 414–417"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoberlin3038",
+      "passageId": "gkgberlin3038gourd"
      }
     ],
     "claimIds": [],
@@ -4648,56 +8054,288 @@
    {
     "id": "gkd1",
     "projectId": "pgkdemo",
+    "title": "Three procedures on both sides",
+    "question": "Which tests of Barren Women have a counterpart in Egypt, and where do they part?",
+    "units": [
+     {
+      "id": "gkd1usmell",
+      "label": "Smell in the mouth"
+     },
+     {
+      "id": "gkd1umilk",
+      "label": "Draught with milk"
+     },
+     {
+      "id": "gkd1ueyes",
+      "label": "Look of the eyes"
+     }
+    ],
+    "aspects": [
+     {
+      "id": "gkd1a0",
+      "label": "Egypt"
+     },
+     {
+      "id": "gkd1a1",
+      "label": "Barren Women"
+     },
+     {
+      "id": "gkd1a2",
+      "label": "Good sign"
+     },
+     {
+      "id": "gkd1a3",
+      "label": "Question asked"
+     }
+    ],
+    "cells": [
+     {
+      "unitId": "gkd1usmell",
+      "aspectId": "gkd1a0",
+      "text": "Garlic in the body overnight.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkocarlsberg8",
+        "passageId": "gkgcarlsberg8garlic"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1umilk",
+      "aspectId": "gkd1a0",
+      "text": "Plant and milk of a woman who bore a boy, swallowed.",
+      "standing": "attested",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlin3038",
+        "passageId": "gkgberlin3038gourd"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1ueyes",
+      "aspectId": "gkd1a0",
+      "text": "Eyes of two colours: she will not bear.",
+      "standing": "attested",
+      "refs": [
+       {
+        "locator": "ORAEC 231, verso 2.1–2; ORAEC 605, B+C 2–3"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1usmell",
+      "aspectId": "gkd1a1",
+      "text": "Garlic, or a scented ointment, overnight.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 414–417"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1umilk",
+      "aspectId": "gkd1a1",
+      "text": "Butter and milk of a woman nursing a boy, drunk fasting.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 414–415"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1ueyes",
+      "aspectId": "gkd1a1",
+      "text": "Eyes drawn and sunken, the white livid: she is pregnant.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 215, pp. 416–417"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1usmell",
+      "aspectId": "gkd1a2",
+      "text": "The same.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 416–417"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "gkocarlsberg8",
+        "passageId": "gkgcarlsberg8garlic"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1umilk",
+      "aspectId": "gkd1a2",
+      "text": "Vomiting and belching: both go upward.",
+      "standing": "inferred",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 414–415"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlin3038",
+        "passageId": "gkgberlin3038gourd"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1ueyes",
+      "aspectId": "gkd1a2",
+      "text": "Different.",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 215, pp. 416–417"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1usmell",
+      "aspectId": "gkd1a3",
+      "text": "Will she bear? Will she conceive?",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 416–417"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "gkocarlsberg8",
+        "passageId": "gkgcarlsberg8garlic"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1umilk",
+      "aspectId": "gkd1a3",
+      "text": "Will she bear? Will she conceive?",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 214, pp. 414–415"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlin3038",
+        "passageId": "gkgberlin3038gourd"
+       }
+      ],
+      "claimIds": []
+     },
+     {
+      "unitId": "gkd1ueyes",
+      "aspectId": "gkd1a3",
+      "text": "Can she bear? Is she pregnant?",
+      "standing": "attested",
+      "refs": [
+       {
+        "publicationId": "gkplittre8",
+        "locator": "§ 215, pp. 416–417"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "reading": "Two tests agree in substance and logic. The third agrees only in that somebody looks at the eyes, and it should not be counted as a parallel.",
+    "limits": "Littré’s text of 1853 was used. Tests that fail to match are as important as those that do: the grain test, the smoke and the feeling of the vessels have no counterpart in the sections read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkd2",
+    "projectId": "pgkdemo",
     "title": "Four versions of one test",
     "question": "Which features of the bulb test are shared, and which are lost or different?",
     "units": [
      {
-      "id": "gkd1ukahun",
+      "id": "gkd2ukahun",
       "label": "Kahun papyrus",
       "note": "Twelfth Dynasty"
      },
      {
-      "id": "gkd1ucarls",
+      "id": "gkd2ucarls",
       "label": "Carlsberg VIII",
       "note": "19th–20th Dynasty"
      },
      {
-      "id": "gkd1unat",
+      "id": "gkd2unat",
       "label": "Nature of Women § 96",
       "note": "about 400 BCE"
      },
      {
-      "id": "gkd1uster",
+      "id": "gkd2uster",
       "label": "Barren Women § 214",
       "note": "about 400 BCE"
      }
     ],
     "aspects": [
      {
-      "id": "gkd1a0",
+      "id": "gkd2a0",
       "label": "Substance"
      },
      {
-      "id": "gkd1a1",
+      "id": "gkd2a1",
       "label": "Place"
      },
      {
-      "id": "gkd1a2",
+      "id": "gkd2a2",
       "label": "Time"
      },
      {
-      "id": "gkd1a3",
+      "id": "gkd2a3",
       "label": "Where the smell is sought"
      },
      {
-      "id": "gkd1a4",
+      "id": "gkd2a4",
       "label": "What a positive sign means"
      }
     ],
     "cells": [
      {
-      "unitId": "gkd1ukahun",
-      "aspectId": "gkd1a0",
+      "unitId": "gkd2ukahun",
+      "aspectId": "gkd2a0",
       "text": "Bulb of onion or garlic.",
       "standing": "attested",
       "refs": [],
@@ -4710,8 +8348,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ucarls",
-      "aspectId": "gkd1a0",
+      "unitId": "gkd2ucarls",
+      "aspectId": "gkd2a0",
       "text": "Clove of garlic, moistened.",
       "standing": "attested",
       "refs": [],
@@ -4724,8 +8362,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1unat",
-      "aspectId": "gkd1a0",
+      "unitId": "gkd2unat",
+      "aspectId": "gkd2a0",
       "text": "Garlic, crushed.",
       "standing": "attested",
       "refs": [
@@ -4738,8 +8376,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1uster",
-      "aspectId": "gkd1a0",
+      "unitId": "gkd2uster",
+      "aspectId": "gkd2a0",
       "text": "Garlic, cleaned and peeled.",
       "standing": "attested",
       "refs": [
@@ -4752,8 +8390,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ukahun",
-      "aspectId": "gkd1a1",
+      "unitId": "gkd2ukahun",
+      "aspectId": "gkd2a1",
       "text": "In or on the belly; damaged.",
       "standing": "inferred",
       "refs": [],
@@ -4766,8 +8404,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ucarls",
-      "aspectId": "gkd1a1",
+      "unitId": "gkd2ucarls",
+      "aspectId": "gkd2a1",
       "text": "In her “flesh”; the verb is lost.",
       "standing": "inferred",
       "refs": [],
@@ -4780,8 +8418,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1unat",
-      "aspectId": "gkd1a1",
+      "unitId": "gkd2unat",
+      "aspectId": "gkd2a1",
       "text": "Applied to the womb.",
       "standing": "attested",
       "refs": [
@@ -4794,8 +8432,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1uster",
-      "aspectId": "gkd1a1",
+      "unitId": "gkd2uster",
+      "aspectId": "gkd2a1",
       "text": "As a pessary.",
       "standing": "attested",
       "refs": [
@@ -4808,16 +8446,16 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ukahun",
-      "aspectId": "gkd1a2",
+      "unitId": "gkd2ukahun",
+      "aspectId": "gkd2a2",
       "text": "Not preserved.",
       "refs": [],
       "sourceRefs": [],
       "claimIds": []
      },
      {
-      "unitId": "gkd1ucarls",
-      "aspectId": "gkd1a2",
+      "unitId": "gkd2ucarls",
+      "aspectId": "gkd2a2",
       "text": "A night, until daybreak.",
       "standing": "attested",
       "refs": [],
@@ -4830,8 +8468,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1unat",
-      "aspectId": "gkd1a2",
+      "unitId": "gkd2unat",
+      "aspectId": "gkd2a2",
       "text": "Until the next day.",
       "standing": "attested",
       "refs": [
@@ -4844,8 +8482,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1uster",
-      "aspectId": "gkd1a2",
+      "unitId": "gkd2uster",
+      "aspectId": "gkd2a2",
       "text": "Until the next day.",
       "standing": "attested",
       "refs": [
@@ -4858,8 +8496,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ukahun",
-      "aspectId": "gkd1a3",
+      "unitId": "gkd2ukahun",
+      "aspectId": "gkd2a3",
       "text": "Perhaps the nose.",
       "standing": "disputed",
       "refs": [
@@ -4877,8 +8515,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ucarls",
-      "aspectId": "gkd1a3",
+      "unitId": "gkd2ucarls",
+      "aspectId": "gkd2a3",
       "text": "The mouth.",
       "standing": "attested",
       "refs": [],
@@ -4891,8 +8529,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1unat",
-      "aspectId": "gkd1a3",
+      "unitId": "gkd2unat",
+      "aspectId": "gkd2a3",
       "text": "The mouth.",
       "standing": "attested",
       "refs": [
@@ -4905,8 +8543,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1uster",
-      "aspectId": "gkd1a3",
+      "unitId": "gkd2uster",
+      "aspectId": "gkd2a3",
       "text": "The mouth.",
       "standing": "attested",
       "refs": [
@@ -4919,8 +8557,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ukahun",
-      "aspectId": "gkd1a4",
+      "unitId": "gkd2ukahun",
+      "aspectId": "gkd2a4",
       "text": "She will give birth.",
       "standing": "attested",
       "refs": [],
@@ -4933,8 +8571,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1ucarls",
-      "aspectId": "gkd1a4",
+      "unitId": "gkd2ucarls",
+      "aspectId": "gkd2a4",
       "text": "She will give birth.",
       "standing": "attested",
       "refs": [],
@@ -4947,8 +8585,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1unat",
-      "aspectId": "gkd1a4",
+      "unitId": "gkd2unat",
+      "aspectId": "gkd2a4",
       "text": "It is good; if not, repeat.",
       "standing": "attested",
       "refs": [
@@ -4961,8 +8599,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd1uster",
-      "aspectId": "gkd1a4",
+      "unitId": "gkd2uster",
+      "aspectId": "gkd2a4",
       "text": "She will conceive.",
       "standing": "attested",
       "refs": [
@@ -4982,42 +8620,42 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
-    "id": "gkd2",
+    "id": "gkd3",
     "projectId": "pgkdemo",
     "title": "Cases in Papyrus Edwin Smith and in the Epidemics",
     "question": "Both texts consist of cases. Do they use cases in the same way?",
     "units": [
      {
-      "id": "gkd2usmith",
+      "id": "gkd3usmith",
       "label": "Papyrus Edwin Smith"
      },
      {
-      "id": "gkd2uepi",
+      "id": "gkd3uepi",
       "label": "Epidemics I and III"
      }
     ],
     "aspects": [
      {
-      "id": "gkd2a0",
+      "id": "gkd3a0",
       "label": "Number of cases"
      },
      {
-      "id": "gkd2a1",
+      "id": "gkd3a1",
       "label": "The patient"
      },
      {
-      "id": "gkd2a2",
+      "id": "gkd3a2",
       "label": "Outcome"
      },
      {
-      "id": "gkd2a3",
+      "id": "gkd3a3",
       "label": "Hopeless cases"
      }
     ],
     "cells": [
      {
-      "unitId": "gkd2usmith",
-      "aspectId": "gkd2a0",
+      "unitId": "gkd3usmith",
+      "aspectId": "gkd3a0",
       "text": "48.",
       "standing": "attested",
       "refs": [
@@ -5030,8 +8668,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2uepi",
-      "aspectId": "gkd2a0",
+      "unitId": "gkd3uepi",
+      "aspectId": "gkd3a0",
       "text": "42.",
       "standing": "attested",
       "refs": [
@@ -5044,8 +8682,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2usmith",
-      "aspectId": "gkd2a1",
+      "unitId": "gkd3usmith",
+      "aspectId": "gkd3a1",
       "text": "“A man with a gaping wound”: a type.",
       "standing": "attested",
       "refs": [],
@@ -5058,8 +8696,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2uepi",
-      "aspectId": "gkd2a1",
+      "unitId": "gkd3uepi",
+      "aspectId": "gkd3a1",
       "text": "Individual patients.",
       "standing": "attested",
       "refs": [
@@ -5072,8 +8710,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2usmith",
-      "aspectId": "gkd2a2",
+      "unitId": "gkd3usmith",
+      "aspectId": "gkd3a2",
       "text": "Not told. The verdict says whether to treat.",
       "standing": "attested",
       "refs": [
@@ -5086,8 +8724,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2uepi",
-      "aspectId": "gkd2a2",
+      "unitId": "gkd3uepi",
+      "aspectId": "gkd3a2",
       "text": "Told day by day; 25 of the 42 died.",
       "standing": "attested",
       "refs": [
@@ -5100,8 +8738,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2usmith",
-      "aspectId": "gkd2a3",
+      "unitId": "gkd3usmith",
+      "aspectId": "gkd3a3",
       "text": "Recorded although nothing is to be done.",
       "standing": "attested",
       "refs": [
@@ -5114,8 +8752,8 @@
       "claimIds": []
      },
      {
-      "unitId": "gkd2uepi",
-      "aspectId": "gkd2a3",
+      "unitId": "gkd3uepi",
+      "aspectId": "gkd3a3",
       "text": "Recorded with their course to death.",
       "standing": "attested",
       "refs": [
@@ -5130,6 +8768,184 @@
     ],
     "reading": "What the two share is the decision to write down cases that could not be helped. The direction is different: the Egyptian text tells the reader what to do with the next patient of this kind, and the Greek text reports what happened to this one.",
     "limits": "The Epidemics are known here through Breasted’s comparison and were not read. No influence is claimed.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "gkjonecompilation",
+    "projectId": "pgkdemo",
+    "kind": "source",
+    "title": "The Greek tests come from one collection",
+    "statement": "The tests that agree with Egypt stand side by side in Barren Women § 214.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "Two parallels in one list are not two independent borrowings. If the list was taken over, both came with it.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "gkplittre8",
+      "locator": "§ 214, pp. 414–417"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjbulbgarlic",
+    "projectId": "pgkdemo",
+    "kind": "reading",
+    "title": "The Egyptian bulb is garlic",
+    "statement": "The word ḥḏ.w and its short form in the papyri mean garlic.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "gkjbulbgarlica0",
+      "text": "It means onion.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The substance of the test is similar and no longer the same.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkocarlsberg8",
+      "passageId": "gkgcarlsberg8garlic"
+     },
+     {
+      "sourceId": "gkokahungyn",
+      "passageId": "gkgkahungynbulb"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "gkftests"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjkahunnose",
+    "projectId": "pgkdemo",
+    "kind": "reading",
+    "title": "The Kahun test ends at the nose or mouth",
+    "statement": "The broken words of the Kahun papyrus name a place in the face where the smell is sought.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "gkjkahunnosea0",
+      "text": "The words are too damaged for any reading.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Only one Egyptian papyrus has the decisive feature, and the test cannot be followed back to the Twelfth Dynasty in this form.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "gkpkahunpap",
+      "locator": "p. 11"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkokahungyn",
+      "passageId": "gkgkahungynbulb"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjpassageidea",
+    "projectId": "pgkdemo",
+    "kind": "assumption",
+    "title": "A free passage as the shared idea",
+    "statement": "Both traditions think that a woman can bear a child if there is an open way through her body.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "gkjpassageideaa0",
+      "text": "The Egyptian tests follow no common idea.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The likeness of the tests would be more arbitrary, and that speaks for borrowing.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "gkplittre8",
+      "locator": "§ 219, pp. 424–425"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoberlin3038",
+      "passageId": "gkgberlin3038dung"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "gkfpassagetests"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjgreekdate",
+    "projectId": "pgkdemo",
+    "kind": "dating",
+    "title": "The Hippocratic books on women belong to about 400 BCE",
+    "statement": "Nature of Women and Barren Women were written in the late fifth or early fourth century BCE.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "gkjgreekdatea0",
+      "text": "They contain older material of unknown age.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The gap to the latest Egyptian copy changes.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkohippocratic"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjcorpuswindow",
+    "projectId": "pgkdemo",
+    "kind": "edition",
+    "title": "What the corpus covers after 664 BCE",
+    "statement": "Only 308 of 13,026 texts are of the Late Period or after, and none is Demotic.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "The silence of the corpus would weigh more.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "gkfhouseoflife"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

@@ -1906,9 +1906,9 @@
     "key": "demo-hg-2",
     "kind": "custom",
     "title": "What a corpus inherits from its editions",
-    "reasoning": "For Giza the numbers show that two excavations supply three quarters of the texts. The same count can be made for every site and would tell users how far a frequency depends on one editor.",
+    "reasoning": "For Giza the numbers show that two excavations supply three quarters of the texts. A second count shows that more than a third of all texts name one year of publication only, and that whole sites depend on one editor.",
     "limitations": "The makers of the corpus know this well and may have published on it.",
-    "nextStep": "Count editors and first publications for Saqqara, Deir el-Medina and Akhmim, and add the result to each finding.",
+    "nextStep": "Take a site with two independent editions, such as Meir with Blackman and Kanawati, and count how many readings differ.",
     "claimIds": [
      "hgc04",
      "hgc05"
@@ -1920,7 +1920,7 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
-    "state": "promising",
+    "state": "partly-studied",
     "known": "No such count was found in the works read.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2234,6 +2234,441 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "nswt-bj,tj-Nfr-jr-kꜣ-Rꜥw",
+        "form": "Nswt-bj.tj-Nfr-jr-kꜣ-Rꜥw",
+        "lemma": "450132",
+        "gloss": "König von Ober- und Unterägypten Neferirkare (opferemfangende Institution)",
+        "pos": "name of an institution"
+       },
+       {
+        "w": "ḫꜥ",
+        "form": "ḫꜥi̯",
+        "lemma": "114740",
+        "gloss": "erscheinen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "bj,tj",
+        "form": "bj.tj",
+        "lemma": "54240",
+        "gloss": "König von Unterägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "šzp.t",
+        "form": "šzp",
+        "lemma": "157160",
+        "gloss": "ergreifen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "ḥꜣ,t(jt)",
+        "form": "ḥꜣ.tjt",
+        "lemma": "100450",
+        "gloss": "vorderes Tau",
+        "pos": "noun"
+       },
+       {
+        "w": "dp,t-nṯr",
+        "form": "dp.t-nṯr",
+        "lemma": "500272",
+        "gloss": "Gottesschiff",
+        "pos": "noun"
+       },
+       {
+        "w": "(j)sk",
+        "form": "jsk",
+        "lemma": "851438",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "sm",
+        "form": "sm",
+        "lemma": "134020",
+        "gloss": "Sem-Priester",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Rꜥw-wr",
+        "form": "Rꜥw-wr",
+        "lemma": "450178",
+        "gloss": "Ra-wer",
+        "pos": "personal name"
+       },
+       {
+        "w": "tp-rd,wj",
+        "form": "tp-rd.wj",
+        "lemma": "600419",
+        "gloss": "vor (jmdm.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in (Zustand)",
+        "pos": "preposition"
+       },
+       {
+        "w": "sꜥḥ",
+        "form": "sꜥḥ",
+        "lemma": "129070",
+        "gloss": "Würde",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "sm",
+        "form": "sm",
+        "lemma": "134020",
+        "gloss": "Sem-Priester",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "[⸮_?]",
+        "form": "_",
+        "lemma": "850831",
+        "gloss": "[Wort]",
+        "state": "restored"
+       },
+       {
+        "w": "(j)r(,j)-ḥr(,j)-ꜥ,wj",
+        "form": "jr.j-ḥr.j-ꜥ.wj",
+        "lemma": "852005",
+        "gloss": "Hüter des Taschentuches",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḫsf",
+        "form": "ḫsf",
+        "lemma": "854535",
+        "gloss": "(jmdm.) entgegen gehen; sich nähern",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ꜣms",
+        "form": "ꜣms",
+        "lemma": "150",
+        "gloss": "[ein keulenartiges Zepter]",
+        "pos": "noun"
+       },
+       {
+        "w": "wn",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "sein",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥ",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Hand",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "gegen (Personen)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd",
+        "form": "rd",
+        "lemma": "96600",
+        "gloss": "Fuß",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "sm",
+        "form": "sm",
+        "lemma": "134020",
+        "gloss": "Sem-Priester",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Rꜥw-wr",
+        "form": "Rꜥw-wr",
+        "lemma": "450178",
+        "gloss": "Ra-wer",
+        "pos": "personal name"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wḏꜣ.tj",
+        "form": "wḏꜣ",
+        "lemma": "52090",
+        "gloss": "unversehrt sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḫru̯",
+        "form": "ḫru̯",
+        "lemma": "600211",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "(j)sk",
+        "form": "jsk",
+        "lemma": "851438",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mri̯.y",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "wünschen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wḏꜣ",
+        "form": "wḏꜣ",
+        "lemma": "52090",
+        "gloss": "unversehrt sein",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wr,t",
+        "form": "wr.t",
+        "lemma": "450161",
+        "gloss": "sehr",
+        "pos": "adverb"
+       },
+       {
+        "w": "ny",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "indem nicht",
+        "pos": "particle"
+       },
+       {
+        "w": "sqr",
+        "form": "sqr",
+        "lemma": "854551",
+        "gloss": "schlagen; auftreten; darreichen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "hgirawerincident0",
+        "topic": "grammar",
+        "at": "wḏꜣ.tj",
+        "text": "The ending .tj marks the old perfective, the second person here. It names a state, “be (and stay) unharmed”, and can be a wish. The same form stands in greetings.",
+        "origin": "demo"
+       },
+       {
+        "id": "hgirawerincident1",
+        "topic": "lexicon",
+        "at": "ḫsf",
+        "text": "The verb means “to turn back, to oppose, to punish”. The first sense gives a sceptre that bars the way, and the others give a blow.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [],
       "cruxes": [
        {
@@ -2308,12 +2743,382 @@
         "origin": "demo"
        },
        {
+        "id": "hgvrawerwritinglit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "He (was) indeed noble with his majesty more than any man. His majesty commanded to put (it) as writing on his tomb which is in the god’s-under-place. His majesty caused a document to be made for him of it, written beside the king himself upon the ground(?) of the great house, to write according to what was said, in his tomb which is in the god’s-under-place.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "hgvrawerwritingen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "For he was esteemed by his majesty more than any man. His majesty commanded that it be put in writing on his tomb in the necropolis. His majesty had a document of it made, written beside the king himself in the precinct of the palace, to be written in his tomb in the necropolis as it had been said.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "(j)sk",
+        "form": "jsk",
+        "lemma": "851438",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "er",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šp[ss]",
+        "form": "špss",
+        "lemma": "851689",
+        "gloss": "herrlich sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "damaged"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "850795",
+        "gloss": "bei (jmdm.) (meist Höhergestelltem)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Komparativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "z",
+        "form": "z",
+        "lemma": "125010",
+        "gloss": "Mann",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "wḏ",
+        "form": "wḏ",
+        "lemma": "51970",
+        "gloss": "befehlen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wdi̯.t",
+        "form": "wdi̯",
+        "lemma": "854503",
+        "gloss": "legen; setzen",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "[zẖꜣ,w]",
+        "form": "zẖꜣ.w",
+        "lemma": "450097",
+        "gloss": "Schriftstück",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf; über; vor; hinter; [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jz",
+        "form": "jz",
+        "lemma": "31010",
+        "gloss": "Grab",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,t(j)",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖr-nṯr",
+        "form": "ẖr.t-nṯr",
+        "lemma": "500066",
+        "gloss": "Nekropole",
+        "pos": "noun"
+       },
+       {
+        "w": "rḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[jri̯.t]",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "fertigen",
+        "pos": "verb",
+        "verb": "infinitive, t-form",
+        "state": "restored"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "=[f]",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "ꜥ",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Schriftstück",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "davon",
+        "pos": "adverb"
+       },
+       {
+        "w": "zẖꜣ",
+        "form": "zẖꜣ",
+        "lemma": "600375",
+        "gloss": "schreiben",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "r-gs",
+        "form": "r-gs",
+        "lemma": "851526",
+        "gloss": "in Gegenwart von (einer höher gestellten Person)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nswt",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏs",
+        "form": "ḏs",
+        "lemma": "854591",
+        "gloss": "Selbst",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf; über; vor; hinter; [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "š",
+        "form": "š",
+        "lemma": "854557",
+        "gloss": "Revier",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pr-ꜥꜣ",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Palast",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "zẖꜣ",
+        "form": "zẖꜣ",
+        "lemma": "600375",
+        "gloss": "schreiben",
+        "pos": "verb"
+       },
+       {
+        "w": "ḫft",
+        "form": "ḫft",
+        "lemma": "116761",
+        "gloss": "gemäß (einem Befehl)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏ[dd!.t]",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "participle, passive, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "jz",
+        "form": "jz",
+        "lemma": "31010",
+        "gloss": "Grab",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,t(j)",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖr-nṯr",
+        "form": "ẖr.t-nṯr",
+        "lemma": "500066",
+        "gloss": "Nekropole",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "hgirawerwriting0",
+        "topic": "lexicon",
+        "at": "ꜥ",
+        "text": "“Document”. The text knows two steps: a document made beside the king, and its copy on the stone of the tomb.",
         "origin": "demo"
        }
       ],
@@ -2710,7 +3515,64 @@
       "heldBy": "The naive reading",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb1h0s1",
+         "text": "Tombs of the Old Kingdom carry hundreds of short captions and titles.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h0s2",
+         "text": "This habit belongs to the period and not to its excavators.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "hgb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h0s3",
+         "text": "Part of the great number is ancient.",
+         "from": [
+          "hggb1h0s1",
+          "hggb1h0s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb1h0o0",
+         "text": "The number of texts is not the amount of writing. The Old Kingdom has three quarters of the texts and less than a third of the words.",
+         "against": "hggb1h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgodataset"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "No estimate of what was lost is possible, and so no share can be given."
+       ]
+      }
      },
      {
       "id": "hgb1h1",
@@ -2722,7 +3584,102 @@
       "claimIds": [
        "hgc05",
        "hgc07"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb1h1s1",
+         "text": "At Giza the texts follow the borders of two concessions.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h1s2",
+         "text": "They were published in the decades of the great excavations.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "hgb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h1s3",
+         "text": "An excavator who is not cited leaves no trace.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h1s4",
+         "text": "The picture of Giza is a picture of its publications.",
+         "from": [
+          "hggb1h1s1",
+          "hggb1h1s2",
+          "hggb1h1s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h1s5",
+         "text": "The same holds for the Old Kingdom as a whole.",
+         "from": [
+          "hggb1h1s4"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "hgfdependence"
+         ]
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb1h1o0",
+         "text": "The first two premises are not independent. Both count the same reports of Hassan and Junker.",
+         "against": "hggb1h1s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "hgfeditors",
+          "hgfdecades"
+         ]
+        },
+        {
+         "id": "hggb1h1o1",
+         "text": "Saqqara has 2,004 texts and a much broader bibliography, because of the Pyramid Texts.",
+         "against": "hggb1h1s5",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "hgfdependence"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The names of editors come from bibliographies made for another purpose."
+       ]
+      }
      },
      {
       "id": "hgb1h2",
@@ -2731,7 +3688,65 @@
       "heldBy": "Follows from the lists of the corpus",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb1h2s1",
+         "text": "One scholar entered half of the corpus and worked on tombs of the Old Kingdom.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb1e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb1h2s2",
+         "text": "A corpus begins where its makers have plans, money and editions.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "hgfencoders"
+         ]
+        },
+        {
+         "id": "hggb1h2s3",
+         "text": "The share of the Old Kingdom reflects the plan of the work.",
+         "from": [
+          "hggb1h2s1",
+          "hggb1h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb1h2o0",
+         "text": "The plan could follow the evidence: a scholar enters what there is.",
+         "against": "hggb1h2s3",
+         "reply": "Then Reisner’s finds from Giza should be there as well.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "hgfeditors"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The plan of the corpus was inferred from the result. No statement of its makers was read."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -2751,6 +3766,9 @@
        "hgb1h2": "compatible"
       },
       "why": "The count follows the borders of the concessions.",
+      "restsOn": [
+       "hgjconcessions"
+      ],
       "origin": "demo"
      },
      {
@@ -2769,6 +3787,10 @@
        "hgb1h2": "compatible"
       },
       "why": "They come in the decades of the great excavations.",
+      "restsOn": [
+       "hgjfirstyear",
+       "hgjconcessions"
+      ],
       "origin": "demo"
      },
      {
@@ -2787,6 +3809,9 @@
        "hgb1h2": "favours"
       },
       "why": "Whatever an excavator found, it is absent if it was not published or not entered.",
+      "restsOn": [
+       "hgjconcessions"
+      ],
       "origin": "demo"
      },
      {
@@ -2805,6 +3830,9 @@
        "hgb1h2": "favours"
       },
       "why": "The plan of the work shaped the mass of the texts.",
+      "restsOn": [
+       "hgjoneencoder"
+      ],
       "origin": "demo"
      },
      {
@@ -2944,7 +3972,95 @@
       "heldBy": "The older, religious reading, as summaries of later studies report it",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb2h0s1",
+         "text": "The sceptre came against the foot of a priest.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [
+          "hgb2e1"
+         ],
+         "restsOn": [
+          "hgjblowread"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h0s2",
+         "text": "The king at once says “Be unharmed!”.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h0s3",
+         "text": "A wish of this kind is needed only where there is harm.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgorawer",
+           "passageId": "hggrawerincident"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "hggb2h0s4",
+         "text": "Touching the king’s things was dangerous.",
+         "from": [
+          "hggb2h0s1",
+          "hggb2h0s2",
+          "hggb2h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb2h0o0",
+         "text": "The same verb is part of an everyday greeting.",
+         "against": "hggb2h0s3",
+         "reply": "The greeting is attested much later than the stela.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "hgfwedja"
+         ]
+        },
+        {
+         "id": "hggb2h0o1",
+         "text": "The text names no danger.",
+         "against": "hggb2h0s4",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgorawer",
+           "passageId": "hggrawerincident"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The key premise is what has to be shown.",
+        "If the sceptre only barred the way, there was no touch at all."
+       ]
+      }
      },
      {
       "id": "hgb2h1",
@@ -2953,7 +4069,82 @@
       "heldBy": "Allen (1992), known here only at second hand",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb2h1s1",
+         "text": "A ceremony was disturbed by a contact or an obstacle.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "hgb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h1s2",
+         "text": "The king wishes that there be no blow for Rawer.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgorawer",
+           "passageId": "hggrawerincident"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "hggb2h1s3",
+         "text": "The wish frees him of blame or punishment.",
+         "from": [
+          "hggb2h1s1",
+          "hggb2h1s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h1s4",
+         "text": "The king put a man at ease.",
+         "from": [
+          "hggb2h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb2h1o0",
+         "text": "The blow may be the one that had just been given by the sceptre.",
+         "against": "hggb2h1s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgorawer",
+           "passageId": "hggrawerincident"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It explains the words and says little about why they were worth a monument."
+       ]
+      }
      },
      {
       "id": "hgb2h2",
@@ -2962,7 +4153,65 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb2h2s1",
+         "text": "The king had the event written down beside him, for the tomb.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h2s2",
+         "text": "The text closes the report with the esteem in which Rawer was held.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb2e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb2h2s3",
+         "text": "For Rawer the point of the story was the king’s favour.",
+         "from": [
+          "hggb2h2s1",
+          "hggb2h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb2h2o0",
+         "text": "This explains the monument. It leaves open what the king meant.",
+         "against": "hggb2h2s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgorawer",
+           "passageId": "hggrawerwriting"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "All statements come from the man who gained by them."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -2985,6 +4234,10 @@
        "hgb2h2": "compatible"
       },
       "why": "The word fits a spell and it fits a kindly phrase.",
+      "restsOn": [
+       "hgjonestela",
+       "hgjblowread"
+      ],
       "origin": "demo"
      },
      {
@@ -3006,6 +4259,10 @@
        "hgb2h2": "compatible"
       },
       "why": "A blow can be the harm of the sceptre or a punishment. If it is a punishment, Rawer was thought to be at fault.",
+      "restsOn": [
+       "hgjonestela",
+       "hgjblowread"
+      ],
       "origin": "demo"
      },
      {
@@ -3045,6 +4302,9 @@
        "hgb2h2": "compatible"
       },
       "why": "Silence is weak evidence. A danger known to all need not be explained.",
+      "restsOn": [
+       "hgjonestela"
+      ],
       "origin": "demo"
      },
      {
@@ -3066,6 +4326,9 @@
        "hgb2h2": "favours"
       },
       "why": "The document is the longest part of the story. It is what Rawer wanted visitors to read.",
+      "restsOn": [
+       "hgjonestela"
+      ],
       "origin": "demo"
      },
      {
@@ -3086,6 +4349,9 @@
        "hgb2h2": "favours"
       },
       "why": "The incident is told as proof of favour.",
+      "restsOn": [
+       "hgjonestela"
+      ],
       "origin": "demo"
      }
     ],
@@ -3301,6 +4567,17 @@
     "reading": "Of 3,369 texts from Giza, 1,297 cite Selim Hassan and 1,249 cite Hermann Junker. No text cites both. Three quarters of what the corpus knows of Giza thus comes from two excavations, one Egyptian and one Austrian. Reisner is cited for two texts. Ahmed Kamal and Abu-Bakr are not cited at all.",
     "limits": "A name in the bibliography shows whose book was used. It does not show who dug, copied or first saw the text. Workers and copyists have no place in such references.",
     "known": "That the corpus depends on published editions is stated by its makers. The count was made for this project.",
+    "weight": "established",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "806",
@@ -3413,6 +4690,17 @@
     "reading": "Two waves stand out: 1900 to 1919, with Sethe’s Pyramid Texts and collections of inscriptions, and 1920 to 1939, with the excavations at Giza. For Giza more than two thirds of the texts were first published between 1920 and 1959.",
     "limits": "The earliest year named in the bibliography is not always the year of the first publication. Reprints and series can mislead the count.",
     "known": "The waves agree with the known history of the great publications.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "349",
@@ -3465,6 +4753,21 @@
     "reading": "The verb is found in 241 texts. In letters of the New Kingdom it stands in the greeting “in life, prosperity and health”.",
     "limits": "The greeting is centuries later than Rawer. The corpus often gives “life, prosperity, health” as one entry of its own, so the count of the verb is too low.",
     "known": "The meaning of the word is not in dispute.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "to be sound, unharmed (wḏꜣ)",
+       "value": "52090: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "806",
@@ -3568,6 +4871,17 @@
     "reading": "One scholar, Stefan Grunert, is named for 6,677 texts, just over half. Four names cover four fifths. Decisions about word division, readings and translation are therefore consistent, and where they are debatable, they are debatable in thousands of places at once.",
     "limits": "The name marks responsibility for the entry. Others checked and revised. By number of words the shares would differ, since many Old Kingdom texts are short.",
     "known": "The corpus names its authors text by text. The sum was made for this project.",
+    "weight": "established",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "806",
@@ -3584,6 +4898,145 @@
       "sourceId": "hgodataset"
      }
     ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgfdependence",
+    "projectId": "phgdemo",
+    "title": "Many texts rest on one edition",
+    "question": "For how many texts could a reading be checked against a second edition?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Texts",
+      "With one year of publication",
+      "Share",
+      "Name cited most, share of texts"
+     ],
+     "rows": [
+      {
+       "label": "Giza",
+       "cells": [
+        "3,369",
+        "1,624",
+        "48.2%",
+        "Hassan, 38.5%"
+       ]
+      },
+      {
+       "label": "Saqqara",
+       "cells": [
+        "2,004",
+        "169",
+        "8.4%",
+        "Sethe, 51.1%"
+       ]
+      },
+      {
+       "label": "Akhmim",
+       "cells": [
+        "1,078",
+        "3",
+        "0.3%",
+        "Kanawati, 99.9%"
+       ]
+      },
+      {
+       "label": "Abusir",
+       "cells": [
+        "659",
+        "657",
+        "99.7%",
+        "Posener-Kriéger, 99.7%"
+       ]
+      },
+      {
+       "label": "Qubbet el-Hawa",
+       "cells": [
+        "483",
+        "5",
+        "1.0%",
+        "Edel, 98.8%"
+       ]
+      },
+      {
+       "label": "Deir el-Gebrawi",
+       "cells": [
+        "299",
+        "299",
+        "100.0%",
+        "Kanawati, 70.2%"
+       ]
+      },
+      {
+       "label": "Tell el-Amarna",
+       "cells": [
+        "267",
+        "38",
+        "14.2%",
+        "Davies, 79.8%"
+       ]
+      },
+      {
+       "label": "Meir",
+       "cells": [
+        "223",
+        "220",
+        "98.7%",
+        "Kanawati, 96.0%"
+       ]
+      },
+      {
+       "label": "Deir el-Medina",
+       "cells": [
+        "192",
+        "38",
+        "19.8%",
+        "Posener, 47.4%"
+       ]
+      },
+      {
+       "label": "Lahun",
+       "cells": [
+        "117",
+        "63",
+        "53.8%",
+        "Collier, 73.5%"
+       ]
+      },
+      {
+       "label": "Whole corpus",
+       "cells": [
+        "13,026",
+        "4,844",
+        "37.2%",
+        "–"
+       ]
+      }
+     ],
+     "method": "A bibliography that names one single year usually names one single edition. Two years need not mean two independent editions, because plates and text of one work can have different years: at Akhmim nearly all texts rest on Kanawati alone, whose volumes appeared over several years. The last column was looked up for thirteen names of editors only."
+    },
+    "reading": "More than a third of all texts name a single year of publication. At Abusir, Deir el-Gebrawi and Meir nearly every text does. There the editor of one book decided the reading, and the corpus repeats it. At Akhmim and Qubbet el-Hawa the share is close to zero, and yet one editor stands behind almost everything, because the volumes appeared over several years. Any statement about these places in this program is at the same time a statement about Kanawati, Posener-Kriéger or Edel.",
+    "limits": "The bibliographies are not complete. Older editions may exist that the corpus does not name: Blackman worked at Meir and Newberry at Akhmim before Kanawati. The makers of the corpus often checked photographs, which the count does not show.",
+    "known": "Every editor of a corpus knows this problem. No count by site was found in the works read.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Collect all years between 1800 and 2029 in the bibliography of each text.",
+      "Count the texts with one year only, by site.",
+      "Look up which editor is cited most at each site.",
+      "Read a sample of entries at sites with an unexpected share."
+     ],
+     "parameters": [],
+     "coverage": "The bibliographies of all 13,026 texts, 333 of which name no year.",
+     "script": "scripts/corpus-tables.mjs, section “How many editions stand behind a text”"
+    },
+    "examples": [],
+    "refs": [],
+    "sourceRefs": [],
     "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -3967,6 +5420,131 @@
     ],
     "reading": "A name enters the record through trust in 1892 and through print in the corpus. Whoever neither published nor stood close to an author remains unnamed.",
     "limits": "Passages were read and not whole books. Prefaces and lists of thanks may have more names.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "hgjconcessions",
+    "projectId": "phgdemo",
+    "kind": "source",
+    "title": "Two excavations at Giza",
+    "statement": "What the corpus has from Giza comes mainly from the reports of Selim Hassan and Junker.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "The shares within Giza would describe the cemetery and not the reports.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "hgfeditors"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjfirstyear",
+    "projectId": "phgdemo",
+    "kind": "computation",
+    "title": "The earliest year stands for the first publication",
+    "statement": "The first year in a bibliography is taken as the year of first publication.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "hgjfirstyeara0",
+      "text": "Older publications are missing in many entries.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The waves of publication would lie earlier or be flatter.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "hgfdecades",
+     "hgfdependence"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjoneencoder",
+    "projectId": "phgdemo",
+    "kind": "edition",
+    "title": "One scholar entered half of the texts",
+    "statement": "Stefan Grunert is named as author of 6,677 entries, mostly of the Old Kingdom.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "Agreement among these entries is one opinion repeated and not many opinions that agree.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "hgfencoders"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjonestela",
+    "projectId": "phgdemo",
+    "kind": "source",
+    "title": "One stela tells the story",
+    "statement": "Only the stela from Rawer’s own tomb reports the event.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "With a second witness the motives of Rawer could be told apart from the event.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorawer",
+      "passageId": "hggrawerincident"
+     },
+     {
+      "sourceId": "hgorawer",
+      "passageId": "hggrawerwriting"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjblowread",
+    "projectId": "phgdemo",
+    "kind": "reading",
+    "title": "What the word ḫsf says",
+    "statement": "The sceptre came against the foot of Rawer.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "hgjblowreada0",
+      "text": "The sceptre barred the way, and nobody was touched.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "If nobody was touched, there was no contact that could be dangerous.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorawer",
+      "passageId": "hggrawerincident"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

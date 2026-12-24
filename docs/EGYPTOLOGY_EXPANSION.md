@@ -1,6 +1,6 @@
 # Research content added to the nine Egyptology projects
 
-December 2026, on the branch `claude/egyptological-review`. This is the record of the expansion that followed the [source review](EGYPTOLOGICAL_REVIEW.md).
+December 2026, on the branch `claude/egyptological-review`. This is the record of the expansion that followed the [source review](EGYPTOLOGICAL_REVIEW.md). Figures and grades are those of that round; the [next round](EGYPTOLOGY_ARGUMENTS.md) added to them and changed some.
 
 **The work was done by an AI assistant and has not been checked by an Egyptologist.** Every statement has a reference to a passage, a page or a count that can be repeated. The weighing of the evidence is a proposal. In the program each reader can replace it with their own.
 

@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { plural, slugify } from '../../domain/util';
 import { layoutGenealogy, type Orientation } from '../../analysis/genealogy';
 import { toBibtex, toRis } from '../../export/bibliography';
-import { casesCsv, connectionsCsv, findingsCsv, claimsCsv, controversiesCsv, controversyMarkdown, DEFAULT_REPORT, graphJson, graphMl, markdownReport, relationsCsv, sourcesCsv, timelineCsv, type ReportOptions } from '../../export/reports';
+import { foundationsCsv, tracesCsv, casesCsv, connectionsCsv, findingsCsv, claimsCsv, controversiesCsv, controversyMarkdown, DEFAULT_REPORT, graphJson, graphMl, markdownReport, relationsCsv, sourcesCsv, timelineCsv, type ReportOptions } from '../../export/reports';
 import { PERIODS } from '../../egyptology/corpus';
 import { reportHtml } from '../../export/html';
 import { saveFile, standaloneSvg, svgToPng } from '../../export/download';
@@ -32,7 +32,8 @@ export function Export() {
     { key: 'controversies', title: 'Controversies', text: 'Positions, proponents, evidence, counterarguments and unresolved issues.', disabled: !data.controversies.length, formats: [{ label: 'Markdown', ext: 'md', mime: 'text/markdown', make: () => data.controversies.map((c) => controversyMarkdown(c, data, 2)).join('\n') }, { label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => controversiesCsv(data) }] },
     { key: 'relations', title: 'Relations', text: 'The genealogy as data, with basis, rationale and evidence for every link. GraphML opens in Gephi and yEd.', disabled: !data.relations.length, formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => relationsCsv(data) }, { label: 'GraphML', ext: 'graphml', mime: 'application/xml', make: () => graphMl(data) }, { label: 'JSON', ext: 'json', mime: 'application/json', make: () => graphJson(data) }] },
     ...(data.ancientSources.length ? [{ key: 'primary-sources', title: 'Primary sources', text: 'Every passage with its signs, transliterations, translations and disputed places.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => sourcesCsv(data) }] }] : []),
-    ...(data.cases.length ? [{ key: 'cases', title: 'Case studies', text: 'Every piece of evidence with the recorded judgement and yours, answer by answer.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => casesCsv(data) }] }] : []),
+    ...(data.cases.length ? [{ key: 'cases', title: 'Case studies', text: 'Every piece of evidence with the recorded judgement and yours, answer by answer.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => casesCsv(data) }] }, { key: 'traces', title: 'Traced conclusions', text: 'Every answer followed step by step down to passages, pages and searches.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => tracesCsv(data) }] }] : []),
+    ...(data.foundations.length ? [{ key: 'foundations', title: 'Foundations', text: 'What several arguments take for granted, and everything that rests on it.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => foundationsCsv(data) }] }] : []),
     ...(data.connections.length ? [{ key: 'connections', title: 'Connections', text: 'Ties between names, sources and ideas, with the grounds for each and what speaks against it.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => connectionsCsv(data) }] }] : []),
     ...(data.findings.some((f) => f.queries.length) ? [{ key: 'corpus-findings', title: 'Corpus findings', text: 'Numbers of texts by period for every search that is kept.', formats: [{ label: 'CSV', ext: 'csv', mime: 'text/csv', make: () => findingsCsv(data, PERIODS) }] }] : []),
   ];

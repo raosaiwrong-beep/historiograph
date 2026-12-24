@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import type { AncientSource, Claim, Crux, SourceEvent, SourcePassage, TextVersion } from '../../domain/types';
-import { categoryLabel, CERTAINTIES, cruxKindLabel, EVIDENCE_KINDS, eventKindLabel, SOURCE_CATEGORIES, versionKindLabel } from '../../domain/vocab';
+import type { AncientSource, Claim, Crux, Proposal, SourceEvent, SourcePassage, SourceWord, TextVersion } from '../../domain/types';
+import { categoryLabel, CERTAINTIES, cruxKindLabel, EVIDENCE_KINDS, eventKindLabel, LANGUAGE_TOPICS, SOURCE_CATEGORIES, versionKindLabel } from '../../domain/vocab';
 import { formatYear } from '../../domain/dates';
 import { groupBy, matchesQuery, plural } from '../../domain/util';
 import { compareWordings, type Piece } from '../../analysis/wordDiff';
@@ -8,8 +8,8 @@ import { useAct, useData, useIndex, useStore } from '../state';
 import { go, href } from '../router';
 import { Button, ClaimLine, Confirm, Empty, PageHeader, Switch } from '../components/basics';
 import { Cite, dateOf, Glyphs, KindTag, OutLinks, sourceLinks, Translit } from '../components/ancient';
-import { CruxEditor, EventEditor, PassageEditor, SourceEditor } from '../components/SourceEditors';
-import { ConnectionsOf } from '../components/research';
+import { CruxEditor, EventEditor, PassageEditor, ProposalEditor, SourceEditor } from '../components/SourceEditors';
+import { ConnectionsOf, Grounds } from '../components/research';
 import { OraecImport } from '../components/OraecImport';
 import type { Change } from '../../storage/store';
 
@@ -46,7 +46,7 @@ export function Sources({ id }: { id?: string }) {
   );
 }
 
-type Open = { what: 'edit' | 'delete' } | { what: 'event'; event?: SourceEvent } | { what: 'passage'; passage?: SourcePassage } | { what: 'crux'; passage: SourcePassage; crux?: Crux } | null;
+type Open = { what: 'edit' | 'delete' } | { what: 'event'; event?: SourceEvent } | { what: 'passage'; passage?: SourcePassage } | { what: 'crux'; passage: SourcePassage; crux?: Crux } | { what: 'proposal'; proposal?: Proposal } | null;
 
 function SourceView({ s }: { s: AncientSource }) {
   const data = useData();
@@ -76,6 +76,11 @@ function SourceView({ s }: { s: AncientSource }) {
       <dl className="facts">{facts.filter(([, v]) => v).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
       {s.provenance && <p className="hint">{s.provenance}</p>}
 
+      <section className="block"><div className="block-head"><h2>Date and attribution</h2><Button small onClick={() => setDialog({ what: 'proposal' })}>Add a proposal</Button></div>
+        {s.proposals?.length ? <><p className="hint">Rival proposals stand side by side. The one the record follows is marked. The others are not wrong because of that.</p><ul className="proposals">{s.proposals.map((p) => <li key={p.id}><p><strong>{p.text}</strong>{p.proposedBy && ` (${p.proposedBy})`}{p.argument && <>. {p.argument}</>}</p><p className="meta"><span>{p.kind === 'date' ? 'Date' : 'Attribution'}</span>{p.kind === 'date' && (p.notBefore != null || p.notAfter != null) && <span>{dateOf({ dateNotBefore: p.notBefore ?? p.notAfter, dateNotAfter: p.notAfter ?? p.notBefore })}</span>}<span>{CERTAINTIES.find((x) => x.value === p.certainty)?.label}</span>{p.followed && <strong>Followed here</strong>}<Button kind="quiet" aria-label={`Edit proposal: ${p.text}`} onClick={() => setDialog({ what: 'proposal', proposal: p })}>Edit</Button></p><Grounds refs={p.refs} /></li>)}</ul></>
+          : <p className="dim">No rival date or attribution is recorded.</p>}
+      </section>
+
       <section className="block"><div className="block-head"><h2>Text</h2><div className="actions">{several && <Switch label="Layout of the text" value={layout} onChange={setLayout} options={[{ value: 'parallel', label: 'In parallel' }, { value: 'compare', label: 'Compare versions' }]} />}<Button small onClick={() => setDialog({ what: 'passage' })}>Add passage</Button></div></div>
         {!s.passages.length && <p className="dim">No passage is recorded.</p>}
         {layout === 'compare' && several ? <Compare s={s} /> : s.passages.slice(0, limit).map((p) => <Passage key={p.id} p={p} claims={claims.filter((c) => c.sourceRefs!.some((r) => r.passageId === p.id))} onEdit={() => setDialog({ what: 'passage', passage: p })} onCrux={(crux) => setDialog({ what: 'crux', passage: p, crux })} />)}
@@ -96,6 +101,7 @@ function SourceView({ s }: { s: AncientSource }) {
       {dialog?.what === 'edit' && <SourceEditor source={s} onClose={close} />}
       {dialog?.what === 'event' && <EventEditor event={dialog.event} onClose={close} onSave={(e) => save({ events: upsert(s.events, e) }, 'Event saved.')} onDelete={dialog.event && (() => removeEvent(dialog.event!))} />}
       {dialog?.what === 'passage' && <PassageEditor passage={dialog.passage} onClose={close} onSave={(p) => save({ passages: upsert(s.passages, p) }, 'Passage saved.')} onDelete={dialog.passage && (() => removePassage(dialog.passage!))} />}
+      {dialog?.what === 'proposal' && <ProposalEditor proposal={dialog.proposal} onClose={close} onSave={(p) => save({ proposals: upsert(s.proposals ?? [], p).map((x) => (p.followed && x.id !== p.id && x.kind === p.kind ? { ...x, followed: undefined } : x)) }, 'Proposal saved.')} onDelete={dialog.proposal && (() => save({ proposals: s.proposals!.filter((x) => x.id !== dialog.proposal!.id) }, 'Proposal deleted.'))} />}
       {dialog?.what === 'crux' && <CruxEditor crux={dialog.crux} onClose={close} onSave={(c) => save({ passages: s.passages.map((p) => (p.id === dialog.passage.id ? { ...p, cruxes: upsert(p.cruxes, c) } : p)) }, 'Disputed place saved.')}
         onDelete={dialog.crux && (() => save({ passages: s.passages.map((p) => (p.id === dialog.passage.id ? { ...p, cruxes: p.cruxes.filter((c) => c.id !== dialog.crux!.id) } : p)) }, 'Disputed place deleted.'))} />}
       {dialog?.what === 'delete' && <Confirm title={`Delete “${s.title}”?`} action="Delete source" onClose={close} onConfirm={() => { void act(() => store.removeAncientSource(s.id), 'Source deleted. The claims are kept.'); go('sources'); }}><p>Its passages, versions and disputed places are deleted with it. Claims stay, without the link to this source.</p></Confirm>}
@@ -119,11 +125,25 @@ function Passage({ p, claims, onEdit, onCrux }: { p: SourcePassage; claims: Clai
     <div className="block-head"><h3>{p.label}</h3><span className="meta"><Button kind="quiet" aria-label={`Edit passage ${p.label}`} onClick={onEdit}>Edit</Button><Button kind="quiet" aria-label={`Record a disputed place in ${p.label}`} onClick={() => onCrux()}>Record a disputed place</Button></span></div>
     {p.signs && <p><Glyphs big>{p.signs}</Glyphs></p>}
     {p.encoding && <p className="hint code">{p.encoding}</p>}
-    {p.versions.length > 0 && <div className={`parallel parallel-${count}`}>{p.versions.map((v) => <div key={v.id}><h4>{versionKindLabel(v.kind)}{v.language && v.kind !== 'transliteration' ? `, ${v.language}` : ''}</h4><Body v={v} /><Credit v={v} /></div>)}</div>}
+    {p.versions.length > 0 && <div className={`parallel parallel-${count}`}>{p.versions.map((v) => <div key={v.id}><h4>{versionKindLabel(v.kind)}{v.language && v.kind !== 'transliteration' ? `, ${v.language}` : ''}{v.style && `, ${v.style === 'literal' ? 'literal' : 'in context'}`}</h4><Body v={v} /><Credit v={v} /></div>)}</div>}
+    {!!p.words?.length && <Words words={p.words} />}
+    {!!p.language?.length && <div className="commentary"><h4>Language</h4><ul className="plain">{p.language.map((n) => <li key={n.id}><span className="kind">{LANGUAGE_TOPICS.find((t) => t.value === n.topic)?.label}</span> {n.at && <><Translit>{n.at}</Translit>. </>}{n.text} <Cite publicationId={n.publicationId} locator={n.locator} /></li>)}</ul></div>}
     {p.commentary.length > 0 && <div className="commentary"><h4>Commentary</h4><ul className="plain">{p.commentary.map((c) => <li key={c.id}><KindTag kind={c.kind} /> {c.text} <Cite publicationId={c.publicationId} locator={c.locator} /></li>)}</ul></div>}
     {p.cruxes.map((c) => <CruxCard key={c.id} c={c} onEdit={() => onCrux(c)} />)}
     {claims.length > 0 && <p className="hint">Discussed in {claims.map((c, i) => <span key={c.id}>{i > 0 && '; '}<a href={href('claims', c.id)}>{pubs.get(c.publicationId)?.authors[0]?.family ?? 'Unknown'} {pubs.get(c.publicationId)?.year}</a></span>)}</p>}
   </article>;
+}
+
+const STATE = { restored: 'supplied by an editor', damaged: 'damaged', added: 'added by an editor' };
+/** Each word with its dictionary form, so that a reader can see what is written, what is supplied, and what is analysis. */
+function Words({ words }: { words: SourceWord[] }) {
+  const data = useData(), search = !!data.project.modules?.includes('egyptology');
+  const n = (s: SourceWord['state']) => words.filter((w) => w.state === s).length, lost = n('restored') + n('added');
+  const note = [lost && `${lost} supplied by an editor`, n('damaged') && `${n('damaged')} damaged`].filter(Boolean).join(', ');
+  return <details className="words"><summary>Word by word <span className="dim">{plural(words.length, 'word')}{note && `: ${note}`}</span></summary>
+    <div className="matrix-wrap" tabIndex={0} role="region" aria-label="Analysis of each word"><table className="matrix word-table"><thead><tr><th scope="col">Written</th><th scope="col">Dictionary form</th><th scope="col">Meaning here, as in the corpus</th><th scope="col">Form</th></tr></thead>
+      <tbody>{words.map((w, i) => <tr key={i} className={w.state && `word-${w.state}`}><th scope="row"><Translit>{w.w}</Translit>{w.state && <span className="hint-line">{STATE[w.state]}</span>}</th><td>{w.form && (search && w.lemma ? <a href={href('corpus', `word.${w.lemma}`)}><Translit>{w.form}</Translit></a> : <Translit>{w.form}</Translit>)}</td><td>{w.gloss}</td><td>{[w.pos, w.verb].filter(Boolean).join(': ')}</td></tr>)}</tbody></table></div>
+    <p className="hint">Analysis by the editors of the corpus, not by this project. {search && 'A dictionary form opens the search of the corpus for that word.'}</p></details>;
 }
 
 export function CruxCard({ c, onEdit, where }: { c: Crux; onEdit?: () => void; where?: ReactNode }) {

@@ -2528,6 +2528,241 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḏr-n,tjt",
+        "form": "ḏr-n.tjt",
+        "lemma": "184810",
+        "gloss": "denn",
+        "pos": "particle"
+       },
+       {
+        "w": "⸢sḏ⸣m",
+        "form": "sḏm",
+        "lemma": "150560",
+        "gloss": "hören",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "nḥs(,j)",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119610",
+        "gloss": "fallen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜣd.t(w)",
+        "form": "ꜣd",
+        "lemma": "342",
+        "gloss": "angreifen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "gegen (Personen)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏḏ",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "zeigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, geminated"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sꜣ",
+        "form": "sꜣ",
+        "lemma": "125670",
+        "gloss": "Rücken",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Partikel in der diskontinuierlichen Negation n ... js]",
+        "pos": "particle"
+       },
+       {
+        "w": "rmṯ(,t)",
+        "form": "rmṯ.t",
+        "lemma": "94550",
+        "gloss": "Leute",
+        "pos": "noun"
+       },
+       {
+        "w": "js",
+        "form": "js",
+        "lemma": "31130",
+        "gloss": "[Partikel der diskontinuierlichen Negation n ... js]",
+        "pos": "particle"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "šfi̯.t",
+        "form": "šfi̯",
+        "lemma": "859866",
+        "gloss": "respektieren",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "400960",
+        "gloss": "sie [Enkl. Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥwrw.pl",
+        "form": "ḥwrw",
+        "lemma": "103150",
+        "gloss": "Elendiger",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sḏ.w.pl",
+        "form": "sḏ",
+        "lemma": "150110",
+        "gloss": "zerbrechen",
+        "pos": "verb",
+        "verb": "masculine, plural"
+       },
+       {
+        "w": "jb,pl",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "mꜣ.n",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "147350",
+        "gloss": "es [Enkl. Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⸢nn⸣",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[identifizierend]",
+        "pos": "preposition"
+       },
+       {
+        "w": "j(w)ms",
+        "form": "jwms",
+        "lemma": "22550",
+        "gloss": "Unwahrheit",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "exmsemnanubians0",
@@ -2612,6 +2847,127 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "qn,t",
+        "form": "qn.t",
+        "lemma": "161030",
+        "gloss": "Tapferkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Kopula (dreigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜣd",
+        "form": "ꜣd",
+        "lemma": "342",
+        "gloss": "angreifen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ẖs,t",
+        "form": "ẖzi̯",
+        "lemma": "124600",
+        "gloss": "schwach sein",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Kopula (dreigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥmi̯",
+        "form": "ḥmi̯",
+        "lemma": "105200",
+        "gloss": "weichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ḫti̯",
+        "form": "ḫti̯",
+        "lemma": "854832",
+        "gloss": "zurückweichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104630",
+        "gloss": "Feigling",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Kopula (dreigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ",
+        "form": "mꜣꜥ",
+        "lemma": "66460",
+        "gloss": "wahr",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜣr.w",
+        "form": "ꜣr",
+        "lemma": "155",
+        "gloss": "verdrängen",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "von ... her (Herkunft)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣš",
+        "form": "tꜣš",
+        "lemma": "169650",
+        "gloss": "Grenze",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "exisemnacoward0",
+        "topic": "lexicon",
+        "at": "ẖs,t",
+        "text": "A noun from the same root as the word that the epithet “wretched” is made of. Here it is defined: retreat.",
+        "origin": "demo"
+       },
+       {
+        "id": "exisemnacoward1",
+        "topic": "lexicon",
+        "at": "ḥm",
+        "text": "The corpus gives “Feigling”, coward, and in the running translation a coarser word. The English “coward” may soften the insult.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "exmsemnacoward0",
@@ -2688,6 +3044,428 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "kfꜥ.n",
+        "form": "kfꜥ",
+        "lemma": "164220",
+        "gloss": "erbeuten",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wp(w),t",
+        "form": "wpw.t",
+        "lemma": "45750",
+        "gloss": "Botschaft",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "an",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥr,t",
+        "form": "ḥr.t",
+        "lemma": "107630",
+        "gloss": "Oberseite",
+        "pos": "noun"
+       },
+       {
+        "w": "wḥꜣ,t",
+        "form": "wḥꜣ.t",
+        "lemma": "48700",
+        "gloss": "Oase",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫnt.yt",
+        "form": "ḫnti̯",
+        "lemma": "119140",
+        "gloss": "südwärts fahren",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "Kšj",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Kusch (Nubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "šꜥ,t",
+        "form": "šꜥ.t",
+        "lemma": "152350",
+        "gloss": "Brief",
+        "pos": "noun"
+       },
+       {
+        "w": "zẖꜣ.w",
+        "form": "zẖꜣ",
+        "lemma": "600375",
+        "gloss": "schreiben",
+        "pos": "verb"
+       },
+       {
+        "w": "ꜥꜣ-⸢wsr⸣-Rꜥ",
+        "form": "Ꜥꜣ-wsr-Rꜥw",
+        "lemma": "400961",
+        "gloss": "[ein Thronname Apophis']",
+        "pos": "king’s name",
+        "state": "damaged"
+       },
+       {
+        "w": "zꜣ-Rꜥ",
+        "form": "zꜣ-Rꜥw",
+        "lemma": "126020",
+        "gloss": "Sohn des Re (Eigenname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Jppj",
+        "form": "Jpp",
+        "lemma": "400949",
+        "gloss": "Apophis",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[Bildungselement des Präsens I]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḏ",
+        "form": "nḏ",
+        "lemma": "90910",
+        "gloss": "begrüßen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ḫr,t",
+        "form": "ḫr.t",
+        "lemma": "854534",
+        "gloss": "Bedarf",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "zꜣ",
+        "form": "zꜣ",
+        "lemma": "125510",
+        "gloss": "Sohn",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥqꜣ",
+        "form": "ḥqꜣ",
+        "lemma": "110360",
+        "gloss": "Herrscher",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Kšj",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Kusch (Nubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "ḥr-m",
+        "gloss": "weshalb?"
+       },
+       {
+        "w": "ꜥḥꜥ",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "aufstehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥqꜣ",
+        "form": "ḥqꜣ",
+        "lemma": "110360",
+        "gloss": "Herrscher",
+        "pos": "noun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "rḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "rḫ",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "wissen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Partikel zur Einleitung der Frage]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "gmḥ",
+        "form": "gmḥ",
+        "lemma": "167270",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.t.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "relative form, feminine"
+       },
+       {
+        "w": "Km,t",
+        "form": "Km.t",
+        "lemma": "164430",
+        "gloss": "Das Schwarze Land (Ägypten)",
+        "pos": "place name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "gegen (Personen)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "67770",
+        "gloss": "komm!",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "ḫdi̯",
+        "form": "ḫdi̯",
+        "lemma": "122000",
+        "gloss": "nordwärts reisen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64410",
+        "gloss": "nicht (Imperativ des Negativverbs jmi̯)",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "ꜣꜥ",
+        "form": "ꜣꜥ",
+        "lemma": "400964",
+        "gloss": "Angst haben (?)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "kꜣ",
+        "form": "kꜣ",
+        "lemma": "162840",
+        "gloss": "[nichtenkl. Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "psš",
+        "form": "psš",
+        "lemma": "62280",
+        "gloss": "teilen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nꜣ-n",
+        "form": "nꜣ-n",
+        "lemma": "852471",
+        "gloss": "die [Artikel pl.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dmj.w.pl",
+        "form": "dmj",
+        "lemma": "179330",
+        "gloss": "Stadt",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "diese [Dem.Pron. sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Km,t",
+        "form": "Km.t",
+        "lemma": "164430",
+        "gloss": "Das Schwarze Land (Ägypten)",
+        "pos": "place name"
+       },
+       {
+        "w": "⸢wn⸣[n]",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "sein",
+        "pos": "verb",
+        "verb": "suffix conjugation, geminated",
+        "state": "damaged"
+       },
+       {
+        "w": "[Ḫnt-ḥn]-nfr",
+        "form": "Ḫnt-ḥn-nfr",
+        "lemma": "118940",
+        "gloss": "Chenet-chen-nefer (in Nubien)",
+        "pos": "place name",
+        "state": "damaged"
+       },
+       {
+        "w": "ẖr",
+        "form": "ẖr",
+        "lemma": "850794",
+        "gloss": "unter (etwas sein) (etwas tragend)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rš,wt",
+        "form": "ršw.t",
+        "lemma": "96220",
+        "gloss": "Freude",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "exmkamosestelaletter0",
@@ -2742,6 +3520,267 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m(j)ni̯.kwj",
+        "form": "mjni̯",
+        "lemma": "854513",
+        "gloss": "landen",
+        "pos": "verb",
+        "verb": "old perfective (stative), commonGender"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "an (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "Pr-ḏd-qn",
+        "form": "Pr-ḏd-qn",
+        "lemma": "400948",
+        "gloss": "Per-djed-qen",
+        "pos": "place name"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜣwi̯",
+        "form": "ꜣwi̯",
+        "lemma": "49",
+        "gloss": "fröhlich sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣ",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Jppj",
+        "form": "Jpp",
+        "lemma": "400949",
+        "gloss": "Apophis",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜣ,t",
+        "form": "ꜣ.t",
+        "lemma": "5",
+        "gloss": "Augenblick",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥwr.t",
+        "form": "ḥwrw",
+        "lemma": "400950",
+        "gloss": "elend",
+        "pos": "adjective"
+       },
+       {
+        "w": "wr",
+        "form": "wr",
+        "lemma": "47280",
+        "gloss": "der Große",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Rṯn,w",
+        "form": "Rṯn.w",
+        "lemma": "96590",
+        "gloss": "Retjenu (Syrien-Palästina)",
+        "pos": "place name"
+       },
+       {
+        "w": "ẖs",
+        "form": "ẖz",
+        "lemma": "400267",
+        "gloss": "elend",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜥ,wj",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Arm",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫmt",
+        "form": "ḫmt",
+        "lemma": "117340",
+        "gloss": "planen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "qn,w.pl",
+        "form": "qn.w",
+        "lemma": "161070",
+        "gloss": "die Vielen",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "werden",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wh{m}⟨ꜣ⟩",
+        "form": "whi̯",
+        "lemma": "48330",
+        "gloss": "verfehlen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Partikel (nachgestellt zur Betonung)]",
+        "pos": "particle"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥꜣm",
+        "form": "ꜥꜣm",
+        "lemma": "35400",
+        "gloss": "Asiat",
+        "pos": "noun"
+       },
+       {
+        "w": "ẖs",
+        "form": "ẖz",
+        "lemma": "400267",
+        "gloss": "elend",
+        "pos": "adjective"
        }
       ],
       "commentary": [
@@ -2905,6 +3944,425 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "Jmn",
+        "form": "Jmn",
+        "lemma": "26060",
+        "gloss": "Amun",
+        "pos": "god’s name"
+       },
+       {
+        "w": "grg",
+        "form": "grg",
+        "lemma": "854571",
+        "gloss": "gründen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨tꜣ⟩.pl",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨r-⟩ḏr.w.pl",
+        "form": "r-ḏr",
+        "lemma": "859062",
+        "gloss": "ganz",
+        "pos": "adverb"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "grg",
+        "form": "grg",
+        "lemma": "854571",
+        "gloss": "gründen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "grg",
+        "form": "grg",
+        "lemma": "854571",
+        "gloss": "gründen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.)",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Km,t",
+        "form": "Km.t",
+        "lemma": "164430",
+        "gloss": "Das Schwarze Land (Ägypten)",
+        "pos": "place name"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jwi̯",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n-jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "davon",
+        "pos": "adverb"
+       },
+       {
+        "w": "ẖrj-ḥꜣ,t",
+        "form": "ẖr-ḥꜣ.t",
+        "lemma": "500034",
+        "gloss": "vorher",
+        "pos": "adverb"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "mnḫ,t",
+        "form": "mnḫ.t",
+        "lemma": "71140",
+        "gloss": "Technik (im Gegensatz zu Weisheit)",
+        "pos": "noun"
+       },
+       {
+        "w": "pri̯",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herauskommen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pḥ",
+        "form": "pḥ",
+        "lemma": "61370",
+        "gloss": "erreichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tw≡j",
+        "form": "tw=j",
+        "lemma": "851200",
+        "gloss": "ich [Präs.I-Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "sbꜣ,jw",
+        "form": "sbꜣ.w",
+        "lemma": "131330",
+        "gloss": "Lehre",
+        "pos": "noun"
+       },
+       {
+        "w": "pri̯",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herauskommen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n-jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pḥ",
+        "form": "pḥ",
+        "lemma": "61370",
+        "gloss": "erreichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tw≡j",
+        "form": "tw=j",
+        "lemma": "851200",
+        "gloss": "ich [Präs.I-Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       },
+       {
+        "w": "jḫ",
+        "form": "jḫ",
+        "lemma": "30740",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mšꜥ",
+        "form": "mšꜥ",
+        "lemma": "600594",
+        "gloss": "Reise",
+        "pos": "noun"
+       },
+       {
+        "w": "swgꜣ",
+        "form": "swgꜣ",
+        "lemma": "130800",
+        "gloss": "töricht sein",
+        "pos": "verb",
+        "verb": "participle, masculine, plural"
+       },
+       {
+        "w": "j:ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "relative form, geminated, masculine, plural"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jry",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "exmwenamuncrafts0",
@@ -2952,7 +4410,42 @@
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
-    "updatedAt": "2026-12-22T09:00:00.000Z"
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "proposals": [
+     {
+      "id": "exiwenamunp0",
+      "kind": "date",
+      "text": "Written close to the events, in the Twenty-First Dynasty",
+      "notBefore": -1076,
+      "notAfter": -944,
+      "argument": "The story is set in the last years of the Ramessides and knows the persons of that time.",
+      "certainty": "uncertain",
+      "refs": [
+       {
+        "publicationId": "expsass",
+        "locator": "pp. 247–255"
+       }
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "exiwenamunp1",
+      "kind": "date",
+      "text": "Written in the tenth century or later",
+      "notBefore": -960,
+      "notAfter": -900,
+      "proposedBy": "Sass (2002)",
+      "argument": "The Levant of the story fits the time around 925 better.",
+      "certainty": "uncertain",
+      "refs": [
+       {
+        "publicationId": "expsass",
+        "locator": "pp. 247–255"
+       }
+      ],
+      "origin": "demo"
+     }
+    ]
    },
    {
     "id": "exokerma",
@@ -3117,6 +4610,292 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ꜥḥꜥ.n",
+        "form": "ꜥḥꜥ.n",
+        "lemma": "40111",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wḏꜣ",
+        "form": "wḏꜣ",
+        "lemma": "52130",
+        "gloss": "(in der Prozession) schreiten",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "m-ḥtp",
+        "gloss": "zufrieden"
+       },
+       {
+        "w": "sḫr.n",
+        "form": "sḫr",
+        "lemma": "142780",
+        "gloss": "niederwerfen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫft(,j).pl",
+        "form": "ḫft.j",
+        "lemma": "116800",
+        "gloss": "Feind",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Kꜣš",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Kusch (Nubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "ẖs.t",
+        "form": "ẖz",
+        "lemma": "400267",
+        "gloss": "elend",
+        "pos": "adjective"
+       },
+       {
+        "w": "jyi̯.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "šms(,w)",
+        "form": "šms.w",
+        "lemma": "155040",
+        "gloss": "Gefolge",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[identifizierend]",
+        "pos": "preposition"
+       },
+       {
+        "w": "spd-ḥr",
+        "form": "spd-ḥr",
+        "lemma": "450322",
+        "gloss": "der aufmerksam ist",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr",
+        "lemma": "854383",
+        "gloss": "entstehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "nh,w",
+        "form": "nh.w",
+        "lemma": "85420",
+        "gloss": "Verlust",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mšꜥ",
+        "form": "mšꜥ",
+        "lemma": "76300",
+        "gloss": "Truppe",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫnti̯.k(w)j",
+        "form": "ḫnti̯",
+        "lemma": "119140",
+        "gloss": "südwärts fahren",
+        "pos": "verb",
+        "verb": "old perfective (stative), commonGender"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jni̯.t",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "bjꜣ.w.pl",
+        "form": "bjꜣ.w",
+        "lemma": "54440",
+        "gloss": "wunderbare Dinge",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nbw.pl",
+        "form": "nbw",
+        "lemma": "81680",
+        "gloss": "Gold",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nswt-bj,tj",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḫpr-kꜣ-Rꜥ",
+        "form": "Ḫpr-kꜣ-Rꜥw",
+        "lemma": "400021",
+        "gloss": "[Thronname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nwḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "exmamenybhkush0",
@@ -3191,6 +4970,176 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich [Selbst. Pron. sg.1.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ṯ(ꜣ)s,w",
+        "form": "ṯꜣz.w",
+        "lemma": "177110",
+        "gloss": "Befehlshaber",
+        "pos": "noun"
+       },
+       {
+        "w": "qni̯",
+        "form": "qn",
+        "lemma": "550122",
+        "gloss": "stark; tüchtig; tapfer",
+        "pos": "adjective"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Bhnj",
+        "form": "Bhn",
+        "lemma": "854023",
+        "gloss": "Buhen",
+        "pos": "place name"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "jr⸮r?",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ṯ(ꜣ)s(,w)",
+        "form": "ṯꜣz.w",
+        "lemma": "177110",
+        "gloss": "Befehlshaber",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "jr⸮r?",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "qd{.w}",
+        "form": "qd",
+        "lemma": "162420",
+        "gloss": "bauen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥw,t-nṯr",
+        "form": "ḥw.t-nṯr",
+        "lemma": "99940",
+        "gloss": "Tempel",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḥr",
+        "form": "Ḥr.w",
+        "lemma": "107500",
+        "gloss": "Horus",
+        "pos": "god’s name"
+       },
+       {
+        "w": "nb-Bhn",
+        "form": "nb-Bhn",
+        "lemma": "858500",
+        "gloss": "Herr von Buhen",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "hrw(,t)",
+        "form": "hr.t",
+        "lemma": "98990",
+        "gloss": "Zufriedenheit",
+        "pos": "noun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥqꜣ",
+        "form": "ḥqꜣ",
+        "lemma": "110360",
+        "gloss": "Herrscher",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Kš",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Nubien",
+        "pos": "place name"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       }
+      ],
       "commentary": [
        {
         "id": "exmsepedherruler0",
@@ -3263,6 +5212,172 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "s{ḫ}f⟨ḫ⟩",
+        "form": "sfḫ",
+        "lemma": "133780",
+        "gloss": "lösen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥm,t",
+        "form": "ḥm.t",
+        "lemma": "104730",
+        "gloss": "Ehefrau",
+        "pos": "noun"
+       },
+       {
+        "w": "ẖrd.pl",
+        "form": "ẖrd",
+        "lemma": "854539",
+        "gloss": "Kind",
+        "pos": "noun"
+       },
+       {
+        "w": "⸮rḫt?.pl",
+        "form": "rḫt",
+        "lemma": "95680",
+        "gloss": "Besitz",
+        "pos": "noun"
+       },
+       {
+        "w": "=⸮j?",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "rsj",
+        "form": "rs.j",
+        "lemma": "96011",
+        "gloss": "Süden",
+        "pos": "noun"
+       },
+       {
+        "w": "Kšj",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Kusch (Nubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[temporal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "13",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "jni̯.n",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "erwerben",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nbw",
+        "form": "nbw",
+        "lemma": "81680",
+        "gloss": "Gold",
+        "pos": "noun"
+       },
+       {
+        "w": "26",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḏbꜣ.tw",
+        "form": "ḏbꜣ",
+        "lemma": "854590",
+        "gloss": "bezahlen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.) gehörig (poss.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "für (Grund)",
+        "pos": "preposition"
+       },
+       {
+        "w": "rnp,t",
+        "form": "rnp.t",
+        "lemma": "94920",
+        "gloss": "Jahr",
+        "pos": "noun"
+       },
+       {
+        "w": "6",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
        }
       ],
       "commentary": [
@@ -3363,6 +5478,287 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḏꜣ,t",
+        "form": "mḏꜣ.t",
+        "lemma": "78470",
+        "gloss": "Schriftstück",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "dein (pron. suff. 2. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tn",
+        "form": "tn",
+        "lemma": "172360",
+        "gloss": "[pron. dem. fem. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wnt",
+        "form": "wn.t",
+        "lemma": "851621",
+        "gloss": "daß",
+        "pos": "particle"
+       },
+       {
+        "w": "jni̯.n",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dng",
+        "form": "dng",
+        "lemma": "179980",
+        "gloss": "Zwerg",
+        "pos": "noun"
+       },
+       {
+        "w": "jbꜣ,w",
+        "form": "jbꜣ.w",
+        "lemma": "23530",
+        "gloss": "Tänze",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ-ꜣḫ,tw",
+        "form": "tꜣ-ꜣḫ.tjw",
+        "lemma": "168990",
+        "gloss": "Land der Horizontbewohner",
+        "pos": "noun"
+       },
+       {
+        "w": "mj,t(j)",
+        "form": "mj.tj",
+        "lemma": "67930",
+        "gloss": "Gleicher",
+        "pos": "noun"
+       },
+       {
+        "w": "dng",
+        "form": "dng",
+        "lemma": "179980",
+        "gloss": "Zwerg",
+        "pos": "noun"
+       },
+       {
+        "w": "jn.n",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "ḫtm(,w)-nṯr",
+        "form": "ḫtm.w-nṯr",
+        "lemma": "400008",
+        "gloss": "Gottessiegler",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Bꜣ-wr-ḏd(,w)",
+        "form": "Bꜣ-wr-ḏd.w",
+        "lemma": "711665",
+        "gloss": "Ba-wer-djedu",
+        "pos": "personal name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "Pwn,t",
+        "form": "Pwn.t",
+        "lemma": "59790",
+        "gloss": "Punt",
+        "pos": "place name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "rk",
+        "form": "rk",
+        "lemma": "96390",
+        "gloss": "Regierungszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "Jzzj",
+        "form": "Jzzj",
+        "lemma": "600070",
+        "gloss": "Djedkare-Isesi",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "850795",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "(=j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "mein (pron. suff. 1. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw,t-zp",
+        "form": "jw.t-zp",
+        "lemma": "600357",
+        "gloss": "[Negation]",
+        "pos": "noun"
+       },
+       {
+        "w": "jni̯.t(j)",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "mj,t(j)",
+        "form": "mj.tj",
+        "lemma": "67930",
+        "gloss": "Gleicher",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "sein",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "26660",
+        "gloss": "seitens",
+        "pos": "preposition"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "Anderer",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "bereisen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "Jꜣm",
+        "form": "Jꜣm",
+        "lemma": "850200",
+        "gloss": "Yam (Land in Unternubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "ḏr-bꜣḥ",
+        "form": "ḏr-bꜣḥ",
+        "lemma": "184800",
+        "gloss": "früher",
+        "pos": "adverb"
+       }
+      ],
       "commentary": [
        {
         "id": "exmharkhufpunt0",
@@ -3429,12 +5825,474 @@
         "origin": "demo"
        },
        {
+        "id": "exvsemna8rulelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(The) southern border made in year 8 under (the) person of (the) King of Upper and Lower Egypt Khakaure, given life for ever (and) eternity, for not letting pass it any Nubian northward by going overland (or) in (a) kai-boat, (or) any herd of (the) Nubians, except (a) Nubian who will come to do trade in Iqen, or on (a) mission; one does every good (thing) with them, but not letting pass (a) kai-boat of (the) Nubians northward by Heh, eternally.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "exvsemna8ruleen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "Southern border, made in year 8 under the majesty of the King of Upper and Lower Egypt Khakaure, given life for ever and ever, to prevent any Nubian from passing it on the way north, by land or in a boat, and any herd of the Nubians, except a Nubian who will come to trade at Iqen or on a mission. Every good thing shall be done with them, yet without letting a boat of the Nubians pass Heh on the way north, for ever.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "tꜣš",
+        "form": "tꜣš",
+        "lemma": "169650",
+        "gloss": "Grenze",
+        "pos": "noun"
+       },
+       {
+        "w": "rs(,j)",
+        "form": "rs.j",
+        "lemma": "96010",
+        "gloss": "südlich",
+        "pos": "adjective"
+       },
+       {
+        "w": "jri̯.y",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "850795",
+        "gloss": "unter (der Majestät)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nswt-bj,tj",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḫꜥi̯-⸢kꜣ,w⸣-Rꜥ",
+        "form": "Ḫꜥi̯-kꜣ.w-Rꜥw",
+        "lemma": "400108",
+        "gloss": "[Thronname Sesostris' III.]",
+        "pos": "king’s name",
+        "state": "damaged"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38540",
+        "gloss": "Leben",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "r-nḥḥ",
+        "gloss": "ewiglich"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "nicht sein (aux.)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "rḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "zulassen (dass)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "sni̯",
+        "form": "zni̯",
+        "lemma": "854546",
+        "gloss": "vorbeigehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "ihn [Enkl. Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nḥs(,j)",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "m-ḫd",
+        "form": "m-ḫd",
+        "lemma": "65350",
+        "gloss": "nordwärts",
+        "pos": "adverb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "an",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥrti̯",
+        "form": "ḥrti̯",
+        "lemma": "107720",
+        "gloss": "zu Lande reisen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "kꜣj",
+        "form": "kꜣj",
+        "lemma": "163240",
+        "gloss": "[ein Schiff der Nubier]",
+        "pos": "noun"
+       },
+       {
+        "w": "mnmn,t",
+        "form": "mnmn.t",
+        "lemma": "70730",
+        "gloss": "Herde; Vieh",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nḥs(,j).pl",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "wpw-ḥr",
+        "form": "wpw-ḥr",
+        "lemma": "851443",
+        "gloss": "außer",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥs(,j)",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "jwi̯.t(j)",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f(j)",
+        "form": "=fj",
+        "lemma": "851172",
+        "gloss": "[Suffix Pron. sg.3.m. (Verbaladj.)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "tun",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "swn,t",
+        "form": "swn.t",
+        "lemma": "130160",
+        "gloss": "Handel",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jqn",
+        "form": "Jqn",
+        "lemma": "850947",
+        "gloss": "Iqen (Festungsanlage Mirgissa)",
+        "pos": "place name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in (Zustand)",
+        "pos": "preposition"
+       },
+       {
+        "w": "wpw,t",
+        "form": "wpw.t",
+        "lemma": "45750",
+        "gloss": "Botschaft",
+        "pos": "noun"
+       },
+       {
+        "w": "rʾ-pw",
+        "form": "rʾ-pw",
+        "lemma": "92850",
+        "gloss": "oder",
+        "pos": "particle"
+       },
+       {
+        "w": "jri̯.{t}tw",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "tun",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "⟨(j)ḫ,t⟩",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun",
+        "state": "added"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "nfr(.t)",
+        "form": "nfr",
+        "lemma": "550034",
+        "gloss": "gut; schön; vollkommen",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "swt",
+        "form": "swt",
+        "lemma": "130840",
+        "gloss": "[enkl. Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "rḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "zulassen (dass)",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "swꜣi̯",
+        "form": "swꜣi̯",
+        "lemma": "129740",
+        "gloss": "passieren",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "kꜣj",
+        "form": "kꜣj",
+        "lemma": "163240",
+        "gloss": "[ein Schiff der Nubier]",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nḥs(,j).pl",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "m-ḫd",
+        "form": "m-ḫd",
+        "lemma": "65350",
+        "gloss": "nordwärts",
+        "pos": "adverb"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "über",
+        "pos": "preposition"
+       },
+       {
+        "w": "Ḥḥ",
+        "form": "Ḥḥ",
+        "lemma": "860893",
+        "gloss": "Heh",
+        "pos": "place name"
+       },
+       {
+        "w": "r-nḥḥ",
+        "gloss": "ewiglich"
+       }
+      ],
+      "language": [
+       {
+        "id": "exisemna8rule0",
+        "topic": "grammar",
+        "at": "r tm rḏi̯",
+        "text": "“For not letting”: the infinitive negated by the verb tm after the preposition r states the purpose of the border.",
+        "origin": "demo"
+       },
+       {
+        "id": "exisemna8rule1",
+        "topic": "grammar",
+        "at": "wpw-ḥr",
+        "text": "The exception hangs on the ban within one sentence. To quote the ban without it changes what the stela says.",
+        "origin": "demo"
+       },
+       {
+        "id": "exisemna8rule2",
+        "topic": "lexicon",
+        "at": "nḥs(,j)",
+        "text": "A name for people of the south, translated “Nubian”. The letters from the forts use another name, mḏꜣ.y, for people of the desert. Whether the stela means both is open.",
         "origin": "demo"
        }
       ],
@@ -3548,6 +6406,618 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "⸢nḥs,j⸣",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[spr]",
+        "form": "spr",
+        "lemma": "132830",
+        "gloss": "ankommen",
+        "pos": "verb",
+        "state": "restored"
+       },
+       {
+        "w": "[m]",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[rnp,t-zp]",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[3]",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral",
+        "state": "restored"
+       },
+       {
+        "w": "[ꜣbd]",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "7",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "[ḥr]",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "zur (Zeit von)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "tr",
+        "form": "tr",
+        "lemma": "172700",
+        "gloss": "Zeit",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "m[šr,w]",
+        "form": "mšr.w",
+        "lemma": "76470",
+        "gloss": "Nachmittag",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "swn,t",
+        "form": "swn.t",
+        "lemma": "130160",
+        "gloss": "Handel",
+        "pos": "noun"
+       },
+       {
+        "w": "[j]w",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "swn",
+        "form": "swn",
+        "lemma": "130110",
+        "gloss": "Handel treiben",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "jni̯[.t]",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "relative form, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "[=sn]",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "swn,t",
+        "form": "swn.t",
+        "lemma": "130160",
+        "gloss": "Handel",
+        "pos": "noun"
+       },
+       {
+        "w": "jr(,j)",
+        "form": "jr.j",
+        "lemma": "851428",
+        "gloss": "zugehörig zu",
+        "pos": "adjective"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫnti̯",
+        "form": "ḫnti̯",
+        "lemma": "119140",
+        "gloss": "stromauf fahren",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "bw",
+        "form": "bw",
+        "lemma": "55110",
+        "gloss": "Ort",
+        "pos": "noun"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "da",
+        "pos": "adverb"
+       },
+       {
+        "w": "rḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=s[n]",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "tʾ.pl",
+        "form": "tʾ",
+        "lemma": "168810",
+        "gloss": "Brot (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥ(n)q,t.pl",
+        "form": "ḥnq.t",
+        "lemma": "110300",
+        "gloss": "Bier",
+        "pos": "noun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "so wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[m]",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "zur (Zeit von)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tr",
+        "form": "tr",
+        "lemma": "172700",
+        "gloss": "Zeit",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "dwꜣ(,w)",
+        "form": "dwꜣ.w",
+        "lemma": "178000",
+        "gloss": "der Morgen",
+        "pos": "noun"
+       },
+       {
+        "w": "[j]w",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "nḥs(,j)",
+        "form": "nḥs.j",
+        "lemma": "86650",
+        "gloss": "Nubier",
+        "pos": "noun"
+       },
+       {
+        "w": "6",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "spr",
+        "form": "spr",
+        "lemma": "132830",
+        "gloss": "erreichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "mn,w",
+        "form": "mnn.w",
+        "lemma": "70790",
+        "gloss": "Festung",
+        "pos": "noun"
+       },
+       {
+        "w": "Sḫm-Ḫꜥi̯-kꜣ(,w)-Rʾw-mꜣꜥ-ḫrw",
+        "form": "Sḫm-Ḫꜥi̯-kꜣ.w-Rꜥw-mꜣꜥ-ḫrw",
+        "lemma": "850948",
+        "gloss": "Stark ist Chakaure, der Gerechtfertigte (Festung Semna West)",
+        "pos": "place name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "swn,t",
+        "form": "swn.t",
+        "lemma": "130160",
+        "gloss": "Handel",
+        "pos": "noun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser (pron. dem. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[m]",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Zeit",
+        "pos": "noun"
+       },
+       {
+        "w": "8",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "swn",
+        "form": "swn",
+        "lemma": "130110",
+        "gloss": "Handel treiben",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "jni̯.t.n",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "relative form, feminine"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫn.t",
+        "form": "ḫnti̯",
+        "lemma": "119140",
+        "gloss": "südwärts fahren",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "bw",
+        "form": "bw",
+        "lemma": "55110",
+        "gloss": "Ort",
+        "pos": "noun"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "da",
+        "pos": "adverb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "am (temporal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser (pron. dem. masc. sg.)",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "exmdispatchestraders0",
@@ -3598,6 +7068,494 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "swḏꜣ",
+        "form": "swḏꜣ",
+        "lemma": "130960",
+        "gloss": "informieren",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "dein (pron. suff. 2. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "snb.t(j)",
+        "form": "snb",
+        "lemma": "851676",
+        "gloss": "gesund sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ꜥnḫ.t(j)",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "r-n,tt",
+        "form": "r-n.tjt",
+        "lemma": "550016",
+        "gloss": "bezüglich",
+        "pos": "particle"
+       },
+       {
+        "w": "m[ḏꜣ],y",
+        "form": "mḏꜣ.y",
+        "lemma": "854516",
+        "gloss": "Medja-Leute (Wüstennubier aus Medja)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "mḏꜣ,yt",
+        "form": "mḏꜣ.yt",
+        "lemma": "850954",
+        "gloss": "Medja-Frau (Nubierin)",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "[ḥr(,j)-]ꜥ",
+        "form": "ḥr.j-ꜥ",
+        "lemma": "108600",
+        "gloss": "(männl.) Kind",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "hꜣ.w",
+        "form": "hꜣi̯",
+        "lemma": "97350",
+        "gloss": "herabsteigen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "von ... her",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫꜣs,t",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Wüste",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "[sw]",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "⸢27⸣",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral",
+        "state": "damaged"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "wir",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "bꜣk",
+        "form": "bꜣk",
+        "lemma": "53800",
+        "gloss": "arbeiten",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pr",
+        "form": "pr",
+        "lemma": "60220",
+        "gloss": "Haus",
+        "pos": "noun"
+       },
+       {
+        "w": "pr-ꜥꜣ",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Palast",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-s(nb)",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "lebend, heil, gesund (Abk. l.h.g.)",
+        "pos": "adjective"
+       },
+       {
+        "w": "⸢w⸣šd",
+        "form": "wšd",
+        "lemma": "50700",
+        "gloss": "befragen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive",
+        "state": "damaged"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "wegen",
+        "pos": "preposition"
+       },
+       {
+        "w": "z[ḫr]",
+        "form": "sḫr",
+        "lemma": "142800",
+        "gloss": "Angelegenheit",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "ḫꜣs,t",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Wüste",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥḥꜥ,n",
+        "form": "ꜥḥꜥ.n",
+        "lemma": "40111",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "mitteilen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "sḏm",
+        "form": "sḏm",
+        "lemma": "150560",
+        "gloss": "hören",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "wir",
+        "pos": "pronoun"
+       },
+       {
+        "w": "(j)ḫ,t.pl",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣs,t",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Wüste",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Inf./gramm.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸢mw,t⸣",
+        "form": "mwt",
+        "lemma": "69300",
+        "gloss": "sterben",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "von (etwas)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥqr",
+        "form": "ḥqr",
+        "lemma": "110560",
+        "gloss": "Hunger",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫru̯-fj",
+        "form": "ḫru̯",
+        "lemma": "600211",
+        "gloss": "sagt (er, N.N.)",
+        "pos": "verb"
+       },
+       {
+        "w": "s[t]",
+        "form": "st",
+        "lemma": "400960",
+        "gloss": "sie, [pron. enkl. 3. pl.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢ꜥḥ⸣ꜥ,n",
+        "form": "ꜥḥꜥ.n",
+        "lemma": "40111",
+        "gloss": "[aux.]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "rḏi̯.n",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "bꜣk-jm",
+        "form": "bꜣk-jm",
+        "lemma": "550024",
+        "gloss": "der Diener da (Selbstbezeichnung des Sprechers)",
+        "pos": "noun"
+       },
+       {
+        "w": "hd",
+        "form": "hd",
+        "lemma": "854527",
+        "gloss": "abweisen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=t(w)",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "man (pron. suff. 3. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫꜣs,t",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Wüste",
+        "pos": "noun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "ihr (pron. suff. 3. pl.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "am (temporal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser (pron. dem. masc. sg.)",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "exidispatchesmedjay0",
+        "topic": "lexicon",
+        "at": "bꜣk",
+        "text": "To work or to serve. The visitors offer service and do not ask for food. The hunger comes up only when they are questioned about the desert.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "exmdispatchesmedjay0",
@@ -3644,6 +7602,551 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "sw⸢ḏ⸣ꜣ-jb",
+        "form": "swḏꜣ-jb",
+        "lemma": "550025",
+        "gloss": "Mitteilung (in Briefformeln)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Seminomen (Subjekt i. NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu, für, an [Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "zẖꜣ(,w)",
+        "form": "zẖꜣ.w",
+        "lemma": "855553",
+        "gloss": "Schreiber",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "dein (pron. suff. 2. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-s(nb)",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "lebend, heil, gesund (Abk. l.h.g.)",
+        "pos": "adjective"
+       },
+       {
+        "w": "r-n,tt",
+        "form": "r-n.tjt",
+        "lemma": "550016",
+        "gloss": "wie folgt (zur Einleitung der direkten Rede)",
+        "pos": "particle"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥḥꜣ,wtj",
+        "form": "ꜥḥꜣ.wtj",
+        "lemma": "40060",
+        "gloss": "Krieger",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "mḏꜣ,y",
+        "form": "mḏꜣ.y",
+        "lemma": "854516",
+        "gloss": "Medja-Leute (Wüstennubier aus Medja)",
+        "pos": "noun"
+       },
+       {
+        "w": "70",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "š⸢mi̯⸣",
+        "form": "šmi̯",
+        "lemma": "154340",
+        "gloss": "durchziehen",
+        "pos": "verb",
+        "verb": "participle, masculine, plural",
+        "state": "damaged"
+       },
+       {
+        "w": "m-sꜣ",
+        "form": "m-sꜣ",
+        "lemma": "851454",
+        "gloss": "hinter (lokal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥ",
+        "form": "ꜥ",
+        "lemma": "34400",
+        "gloss": "Spur",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "jwi̯",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "smj.t",
+        "form": "smj",
+        "lemma": "134820",
+        "gloss": "berichten",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu, für, an [Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "am (temporal)",
+        "pos": "preposition"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser (pron. dem. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "zur (Zeit von)",
+        "pos": "preposition"
+       },
+       {
+        "w": "tr",
+        "form": "tr",
+        "lemma": "172700",
+        "gloss": "Zeit",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mšr,w",
+        "form": "mšr.w",
+        "lemma": "76470",
+        "gloss": "Nachmittag",
+        "pos": "noun"
+       },
+       {
+        "w": "jni̯.n",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mḏꜣ,y",
+        "form": "mḏꜣ.y",
+        "lemma": "854516",
+        "gloss": "Medja-Leute (Wüstennubier aus Medja)",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḥr(,j)-ꜥ",
+        "form": "ḥr.j-ꜥ",
+        "lemma": "108600",
+        "gloss": "(männl.) Kind",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr,(j)t-ꜥ",
+        "form": "ḥr.jt-ꜥ",
+        "lemma": "108610",
+        "gloss": "(weibl.) Kind",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "r-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "mit den Worten",
+        "pos": "particle"
+       },
+       {
+        "w": "gmi̯.n",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "finden",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "wir",
+        "pos": "pronoun"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "147350",
+        "gloss": "es, [pron. enkl. 3. sg.",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "hinzu",
+        "pos": "preposition"
+       },
+       {
+        "w": "rs(,j)",
+        "form": "rs.j",
+        "lemma": "96011",
+        "gloss": "Süden",
+        "pos": "noun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥḏ",
+        "form": "ꜥḏ",
+        "lemma": "41960",
+        "gloss": "Randzone",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr-ẖr.w",
+        "form": "ḥr-ẖr.w",
+        "lemma": "108140",
+        "gloss": "unter",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫt,t",
+        "form": "ḫt.t",
+        "lemma": "121910",
+        "gloss": "Gravur, Inschrift",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "šm,w",
+        "form": "šm.w",
+        "lemma": "154850",
+        "gloss": "Schemu-Jahreszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "mj,tt",
+        "form": "mj.tjt-jr.j",
+        "lemma": "67980",
+        "gloss": "ebenso",
+        "pos": "adverb"
+       },
+       {
+        "w": "z,t",
+        "form": "z.t",
+        "lemma": "125040",
+        "gloss": "Frau",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḫru̯-fj",
+        "form": "ḫru̯",
+        "lemma": "600211",
+        "gloss": "sagt (er, N.N.)",
+        "pos": "verb"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "400960",
+        "gloss": "sie, [pron. enkl. 3. pl.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥḥꜥ,n",
+        "form": "ꜥḥꜥ.n",
+        "lemma": "40111",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "wšd.n",
+        "form": "wšd",
+        "lemma": "50700",
+        "gloss": "befragen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nꜣ-n",
+        "form": "nꜣ-n",
+        "lemma": "852471",
+        "gloss": "diese [Dem.Pron. pl.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mḏꜣ,y.wpl",
+        "form": "mḏꜣ.y",
+        "lemma": "854516",
+        "gloss": "Medja-Leute (Wüstennubier aus Medja)",
+        "pos": "noun"
+       },
+       {
+        "w": "r-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "mit den Worten",
+        "pos": "particle"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=ṯn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "ihr",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tnj",
+        "form": "ṯnj",
+        "lemma": "175740",
+        "gloss": "woher?",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥḥꜥ,n",
+        "form": "ꜥḥꜥ.n",
+        "lemma": "40111",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "wir",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "von ... her",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖnm,t",
+        "form": "ẖnm.t",
+        "lemma": "123550",
+        "gloss": "Brunnen",
+        "pos": "noun"
+       },
+       {
+        "w": "Jbhy,t",
+        "form": "Jbhꜣ.t",
+        "lemma": "850946",
+        "gloss": "Ibhat (in Nubien)",
+        "pos": "place name"
        }
       ],
       "commentary": [
@@ -3718,6 +8221,272 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "[ḏi̯]",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "Aufmerksamkeit schenken",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "[=j]",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[ḥr]",
+        "form": "ḥr",
+        "lemma": "107510",
+        "gloss": "Aufmerksamkeit",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[=j]",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[r]",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[in Richtung auf (e. Ort, e. Sache, e. Person)]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[jꜣb,tt]",
+        "form": "jꜣb.tjt",
+        "lemma": "20590",
+        "gloss": "Osten",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[bjꜣi̯]",
+        "form": "bjꜣi̯",
+        "lemma": "54470",
+        "gloss": "freudig staunen",
+        "pos": "verb",
+        "state": "restored"
+       },
+       {
+        "w": "(=j)"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[idiomatisch mit Verben verbunden]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[=k]",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[n]wḥ",
+        "form": "nwḥ",
+        "lemma": "81410",
+        "gloss": "fesseln, binden",
+        "pos": "verb",
+        "verb": "participle, passive, masculine",
+        "state": "damaged"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-ꜣw",
+        "form": "r-ꜣw",
+        "lemma": "91930",
+        "gloss": "ganz, insgesamt",
+        "pos": "preposition"
+       },
+       {
+        "w": "dmḏ",
+        "form": "dmḏ",
+        "lemma": "179420",
+        "gloss": "vereinigt sein",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫfꜥ",
+        "form": "ḫfꜥ",
+        "lemma": "116640",
+        "gloss": "Faust",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sḥw",
+        "form": "sḥwi̯",
+        "lemma": "140540",
+        "gloss": "zusammenfassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣs,t.pl",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Fremdland",
+        "pos": "noun"
+       },
+       {
+        "w": "[nb.t]",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[n.t]",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[Pwn,t]",
+        "form": "Pwn.t",
+        "lemma": "59790",
+        "gloss": "Punt",
+        "pos": "place name",
+        "state": "restored"
+       },
+       {
+        "w": "[jn,w.pl]",
+        "form": "jn.w",
+        "lemma": "27040",
+        "gloss": "Abgaben",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[=s]n",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (Eigenschaft, Material)",
+        "pos": "preposition"
+       },
+       {
+        "w": "qmy,t",
+        "form": "qmy.t",
+        "lemma": "160800",
+        "gloss": "Gummi",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnt,w",
+        "form": "ꜥnt.w",
+        "lemma": "39010",
+        "gloss": "Myrrhenharz (für Salböl und Weihrauch)",
+        "pos": "noun"
+       },
+       {
+        "w": "špss",
+        "form": "špss",
+        "lemma": "153940",
+        "gloss": "Kostbarkeiten",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫꜣ,w.pl",
+        "form": "ḫꜣ.w",
+        "lemma": "113320",
+        "gloss": "Kräuter",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "nḏm",
+        "form": "nḏm",
+        "lemma": "91410",
+        "gloss": "angenehm",
+        "pos": "adjective"
+       },
+       {
+        "w": "n.w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "tꜣ-nṯr",
+        "form": "tꜣ-nṯr",
+        "lemma": "169180",
+        "gloss": "Gottesland (Punt, Weihrauchländer)",
+        "pos": "noun"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
        }
       ],
       "commentary": [
@@ -4131,7 +8900,80 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb1h0s1",
+         "text": "The stela forbids every Nubian to pass northward by land or by boat.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e0"
+         ],
+         "restsOn": [
+          "exjnehesyword"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h0s2",
+         "text": "Medjay without goods were sent back the same day.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h0s3",
+         "text": "The rule was meant and applied as a closure.",
+         "from": [
+          "exgb1h0s1",
+          "exgb1h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb1h0o0",
+         "text": "The sentence goes on with an exception for traders and envoys.",
+         "against": "exgb1h0s1",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exosemna8",
+           "passageId": "exgsemna8rule"
+          }
+         ]
+        },
+        {
+         "id": "exgb1h0o1",
+         "text": "They were sent back at Elephantine, far north of the line. If the border had been closed at Semna, they came round it.",
+         "against": "exgb1h0s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exodispatches",
+           "passageId": "exgdispatchesmedjay"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The premise quotes half of a sentence.",
+        "If the stela speaks of river people only, the second step does not concern it."
+       ]
+      }
      },
      {
       "id": "exb1h1",
@@ -4145,7 +8987,89 @@
         "passageId": "exgsemna8rule"
        }
       ],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb1h1s1",
+         "text": "The stela excepts those who come to trade or on a mission, and promises them good treatment.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e0",
+          "exb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h1s2",
+         "text": "Letters report traders who arrive, trade, receive bread and beer and leave.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h1s3",
+         "text": "The letters follow the clause of the stela step by step.",
+         "from": [
+          "exgb1h1s1",
+          "exgb1h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [
+          "exjdispatchesking"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h1s4",
+         "text": "The border let in goods and messages and kept out settlers.",
+         "from": [
+          "exgb1h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb1h1o0",
+         "text": "The stela names Iqen as the place of trade. The letters show it at Semna.",
+         "against": "exgb1h1s2",
+         "reply": "Both posts belong to the same line of forts.",
+         "refs": [
+          {
+           "publicationId": "expgardinerforts",
+           "locator": "pp. 186–190"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "exgb1h1o1",
+         "text": "Eleven days in one year do not show what was usual.",
+         "against": "exgb1h1s3",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "All reports of practice come from one papyrus.",
+        "The letters report what the forts wished to be seen doing."
+       ]
+      }
      },
      {
       "id": "exb1h2",
@@ -4159,7 +9083,78 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb1h2s1",
+         "text": "Seventy Medjay follow a track together with two Egyptian fighters.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h2s2",
+         "text": "The forts copy to each other what the patrols find in the desert.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb1e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h2s3",
+         "text": "The forts depended on men from the south to know what went on.",
+         "from": [
+          "exgb1h2s1"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb1h2s4",
+         "text": "Control reached as far as tracks and reports did.",
+         "from": [
+          "exgb1h2s2",
+          "exgb1h2s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb1h2o0",
+         "text": "The traders did come to the fort and left it again on the next day. At the river the line held.",
+         "against": "exgb1h2s4",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exodispatches",
+           "passageId": "exgdispatchestraders"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Letters about patrols are bound to stress patrols.",
+        "How many people passed without leaving a track cannot be known."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4182,6 +9177,9 @@
        "exb1h2": "compatible"
       },
       "why": "The exception belongs to the rule. Whoever quotes the first clause alone quotes half of the sentence.",
+      "restsOn": [
+       "exjnehesyword"
+      ],
       "origin": "demo"
      },
      {
@@ -4228,6 +9226,9 @@
        "exb1h2": "compatible"
       },
       "why": "This is the rule at work, down to the “good things”. They did not stay longer than a night.",
+      "restsOn": [
+       "exjonepapyrus"
+      ],
       "origin": "demo"
      },
      {
@@ -4254,6 +9255,9 @@
        "exb1h2": "favours"
       },
       "why": "Practice had moved the market to the border itself, or allowed both. Iqen lay north of Semna in the list of forts.",
+      "restsOn": [
+       "exjonepapyrus"
+      ],
       "origin": "demo"
      },
      {
@@ -4275,6 +9279,10 @@
        "exb1h2": "against"
       },
       "why": "They had neither goods nor a message, and the rule was applied to the letter. This happened at Elephantine and not at Semna: the line was kept all along the valley.",
+      "restsOn": [
+       "exjonepapyrus",
+       "exjnehesyword"
+      ],
       "origin": "demo"
      },
      {
@@ -4296,6 +9304,9 @@
        "exb1h2": "favours"
       },
       "why": "Medjay served the forts in numbers. Others were not let in. Origin alone did not decide.",
+      "restsOn": [
+       "exjonepapyrus"
+      ],
       "origin": "demo"
      },
      {
@@ -4317,6 +9328,9 @@
        "exb1h2": "favours"
       },
       "why": "What was watched was the whole stretch of desert and river between the posts.",
+      "restsOn": [
+       "exjonepapyrus"
+      ],
       "origin": "demo"
      }
     ],
@@ -4440,7 +9454,78 @@
       "heldBy": "The reading suggested by the usual translations",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb2h0s1",
+         "text": "Kings attach the word “wretched” to Kush.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "exfwretched"
+         ]
+        },
+        {
+         "id": "exgb2h0s2",
+         "text": "The Semna stela calls Nubians people not to be respected.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb2e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h0s3",
+         "text": "The kings’ words express what Egyptians thought.",
+         "from": [
+          "exgb2h0s1",
+          "exgb2h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [
+          "exjroyalvoice"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb2h0o0",
+         "text": "The same word is attached to Asiatics, Kadesh and Hatti.",
+         "against": "exgb2h0s1",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "exfwretched"
+         ]
+        },
+        {
+         "id": "exgb2h0o1",
+         "text": "An officer at Buhen boasts of his service to the ruler of Kush.",
+         "against": "exgb2h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exosepedher",
+           "passageId": "exgsepedherruler"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Nothing written by ordinary people about Nubians is used."
+       ]
+      }
      },
      {
       "id": "exb2h1",
@@ -4454,7 +9539,87 @@
         "passageId": "exgsemnacoward"
        }
       ],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb2h1s1",
+         "text": "The word stands with every enemy of the king, near and far.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb2e0",
+          "exb2e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h1s2",
+         "text": "It is missing with Punt, Byblos and Wawat.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h1s3",
+         "text": "The Semna stela uses the root for failure in war, also that of an Egyptian.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb2e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h1s4",
+         "text": "The word marks an opponent and not a people.",
+         "from": [
+          "exgb2h1s1",
+          "exgb2h1s2",
+          "exgb2h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb2h1o0",
+         "text": "That it is missing there may be chance. These places are named in few texts of war.",
+         "against": "exgb2h1s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "exfwretched"
+         ]
+        },
+        {
+         "id": "exgb2h1o1",
+         "text": "The epithet belongs to Kush more often than to others, and constant use may turn a formula into an opinion.",
+         "against": "exgb2h1s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "exfwretched"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It explains the epithet and leaves the full sentence about Nubians in the stela of year 16 unexplained."
+       ]
+      }
      },
      {
       "id": "exb2h2",
@@ -4467,7 +9632,80 @@
        "exc10",
        "exc11",
        "exc13"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb2h2s1",
+         "text": "Royal texts call Kush wretched.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "exfwretched"
+         ]
+        },
+        {
+         "id": "exgb2h2s2",
+         "text": "An Egyptian commander served the ruler of Kush and said so on his stela.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h2s3",
+         "text": "Pots and burials in Nubian towns mix both traditions.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb2e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb2h2s4",
+         "text": "What kings said and what people did were two things.",
+         "from": [
+          "exgb2h2s1",
+          "exgb2h2s2",
+          "exgb2h2s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb2h2o0",
+         "text": "Sepedher lived when Egypt had lost Nubia. His service shows necessity as well as respect.",
+         "against": "exgb2h2s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exosepedher",
+           "passageId": "exgsepedherruler"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Pots do not tell what their users thought of each other.",
+        "The sources for practice and for ideology come from different centuries."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4547,6 +9785,9 @@
        "exb2h2": "compatible"
       },
       "why": "Here contempt is spelled out, with another word. The king does generalise about a people.",
+      "restsOn": [
+       "exjroyalvoice"
+      ],
       "origin": "demo"
      },
      {
@@ -4715,7 +9956,102 @@
        "exc18",
        "exc19",
        "exc20"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb3h0s1",
+         "text": "Isotopes of two baboons point to the Horn of Africa.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h0s2",
+         "text": "The mitochondrial genome of a third narrows the area to Eritrea and eastern Sudan.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb3e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h0s3",
+         "text": "The animals came from Punt.",
+         "from": [
+          "exgb3h0s1",
+          "exgb3h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [
+          "exjcaughttraded"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h0s4",
+         "text": "Punt could be reached through Nubia as well as by sea.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "exb3e2"
+         ],
+         "restsOn": [
+          "exjonepunt"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h0s5",
+         "text": "Punt lay on the African side of the southern Red Sea.",
+         "from": [
+          "exgb3h0s3",
+          "exgb3h0s4"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb3h0o0",
+         "text": "Animals travel along trade routes. A baboon in Egypt shows where it was born.",
+         "against": "exgb3h0s3",
+         "refs": [
+          {
+           "publicationId": "expdominy",
+           "locator": "Abstract"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "exgb3h0o1",
+         "text": "The third animal is of the Late Period, long after the voyages.",
+         "against": "exgb3h0s2",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Three animals of different times carry the argument.",
+        "No inscription found in the area names Punt."
+       ]
+      }
      },
      {
       "id": "exb3h1",
@@ -4729,7 +10065,61 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb3h1s1",
+         "text": "The range of the isotopes includes Somalia.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h1s2",
+         "text": "Punt was thought of as far across the sea.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "exb3e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h1s3",
+         "text": "Punt may have lain on the coast of the Gulf of Aden.",
+         "from": [
+          "exgb3h1s1",
+          "exgb3h1s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb3h1o0",
+         "text": "The genetic study points farther north.",
+         "against": "exgb3h1s1",
+         "reply": "It concerns another animal of another time.",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Distance in a story is no measure."
+       ]
+      }
      },
      {
       "id": "exb3h2",
@@ -4743,7 +10133,75 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "exgb3h2s1",
+         "text": "Sety I places Punt in the east.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "exb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h2s2",
+         "text": "One of his lists puts it in a row of northern lands.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "exb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "exgb3h2s3",
+         "text": "The name may have covered both shores of the Red Sea.",
+         "from": [
+          "exgb3h2s1",
+          "exgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "exgb3h2o0",
+         "text": "East is where the Red Sea lies for an Egyptian. The word does not tell the shores apart.",
+         "against": "exgb3h2s1",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "exosetipunt",
+           "passageId": "exgsetipunteast"
+          }
+         ]
+        },
+        {
+         "id": "exgb3h2o1",
+         "text": "The row mixes distant names without order.",
+         "against": "exgb3h2s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "exfpunt"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "No material evidence is brought for Arabia here."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4763,6 +10221,10 @@
        "exb3h2": "against"
       },
       "why": "It places the animals in Africa. The region is wide, and the authors call the result provisional.",
+      "restsOn": [
+       "exjcaughttraded",
+       "exjonepunt"
+      ],
       "origin": "demo"
      },
      {
@@ -4781,6 +10243,10 @@
        "exb3h2": "compatible"
       },
       "why": "It narrows the place and concerns one animal of the Late Period.",
+      "restsOn": [
+       "exjcaughttraded",
+       "exjonepunt"
+      ],
       "origin": "demo"
      },
      {
@@ -4802,6 +10268,9 @@
        "exb3h2": "compatible"
       },
       "why": "It suits a land that could be reached both through Nubia and by sea. The likeness is of the dwarfs and not of the places.",
+      "restsOn": [
+       "exjonepunt"
+      ],
       "origin": "demo"
      },
      {
@@ -4823,6 +10292,9 @@
        "exb3h2": "compatible"
       },
       "why": "Every shore of the Red Sea lies east of the Nile.",
+      "restsOn": [
+       "exjonepunt"
+      ],
       "origin": "demo"
      },
      {
@@ -4841,6 +10313,9 @@
        "exb3h2": "favours"
       },
       "why": "If the row were ordered by place, Punt would not be African. But Arzawa lies in Anatolia, and the row mixes distant names. The labels “north” and “south” are those of modern editors.",
+      "restsOn": [
+       "exjonepunt"
+      ],
       "origin": "demo"
      },
      {
@@ -5043,6 +10518,29 @@
     "reading": "The words for trade and price stand in 18 texts, and the word for deliveries or tribute in 95. Foreigners as partners in trade appear, as far as the damaged lines show, only in the border texts from Nubia: the smaller Semna stela and four of the eight dispatches. The rest are bills, contracts, letters and tales about purchases among Egyptians. A corpus read for “trade” would therefore find hardly any trade with foreigners. It is recorded where an official had to report it.",
     "limits": "The meaning of jn.w is debated, from gift to tax, and the corpus gives one gloss for all uses. In two texts of the first search the word is uncertain or belongs to another verb. Exchange can also be described without either word.",
     "known": "That Egyptian kings present foreign goods as tribute is well established. The count of the two words was made for this project.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "trade, price (swn.t) or to trade (swn)",
+       "value": "130160 or 130110: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "deliveries, tribute (jn.w)",
+       "value": "27040: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Medjay",
+       "value": "854516 or 850954 or 78410: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "1101",
@@ -5245,6 +10743,34 @@
     "reading": "Six of the 43 texts with Kush call it wretched. Asiatics, Retjenu, Naharina and Kadesh are called so as well. Punt, Byblos and Wawat never are in this corpus. The word is most often attached to “the chief” or “the enemy” of Hatti, in the texts about the battle of Kadesh. It marks an opponent in war. Lands with which Egypt traded do not get it, and neither does Wawat, which Egypt held.",
     "limits": "The corpus has few royal inscriptions of the Eighteenth Dynasty, in which the word is frequent. The names are few, and a count of zero in ten texts for Byblos proves little. The table looks two words after the name.",
     "known": "That the word is a set epithet can be read off the texts and is not new. The contrast with Punt and Byblos was counted for this project. It was not found in the works read, which do not include a special study of the word.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [
+      {
+       "label": "wretched, weak (ẖz)",
+       "value": "400267: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Kush",
+       "value": "163680: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Punt",
+       "value": "59790: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Byblos",
+       "value": "163970: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "3039",
@@ -5339,6 +10865,25 @@
     "reading": "Thirty texts of the corpus name Punt. About twelve speak of its scent or its myrrh: in love songs, in prayers and in the embalming ritual. Only a few give any hint of the place. Sety I has it in the east. In a list of his it stands after Arzawa among names of the north. In the tale of the shipwrecked sailor its ruler is a snake on an island.",
     "limits": "The great reports of voyages to Punt, those of Hatshepsut at Deir el-Bahari and of the officials at the Red Sea, are not in the corpus. The counts are of texts that remember Punt, not of texts that went there.",
     "known": "The debate rests on the voyages, the pictures and the animals. A count of the literary uses was not found in the works read.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "Punt",
+       "value": "59790: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "God’s land (tꜣ-nṯr)",
+       "value": "169180: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "345",
@@ -5385,6 +10930,145 @@
      "exc19",
      "exc20"
     ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exfsemnaletters",
+    "projectId": "pexdemo",
+    "title": "Who may trade and who is sent away in the Semna letters",
+    "question": "Do the letters treat people called nḥs.j and people called mḏꜣ.y in different ways?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "People named",
+      "What they came for or did",
+      "What was done with them"
+     ],
+     "rows": [
+      {
+       "label": "1, first group",
+       "cells": [
+        "nḥs.j",
+        "to trade; their goods were traded",
+        "bread and beer; sailed south next morning"
+       ],
+       "oraec": "1280"
+      },
+      {
+       "label": "1, second group",
+       "cells": [
+        "nḥs.j, six",
+        "to trade; their goods were traded",
+        "sailed south the same day"
+       ],
+       "oraec": "1280"
+      },
+      {
+       "label": "2",
+       "cells": [
+        "none preserved",
+        "five fighters sent along a track",
+        "–"
+       ],
+       "oraec": "8277"
+      },
+      {
+       "label": "3",
+       "cells": [
+        "mḏꜣ.y: three men, three women, four children",
+        "found in the desert, from the well of Ibhyt",
+        "questioned; reported to the northern forts"
+       ],
+       "oraec": "1243"
+      },
+      {
+       "label": "4",
+       "cells": [
+        "none preserved",
+        "patrol along the edge of the desert",
+        "–"
+       ],
+       "oraec": "382"
+      },
+      {
+       "label": "5, Elephantine",
+       "cells": [
+        "mḏꜣ.y: two men, three women, two children",
+        "offered to serve the palace",
+        "sent back to the desert the same day"
+       ],
+       "oraec": "2243"
+      },
+      {
+       "label": "6",
+       "cells": [
+        "nḥs.j",
+        "arrived in the evening of day 7",
+        "returned in the morning of day 8"
+       ],
+       "oraec": "2548"
+      },
+      {
+       "label": "7",
+       "cells": [
+        "name lost",
+        "traded",
+        "bread and beer, sent back; mostly restored"
+       ],
+       "oraec": "2847"
+      },
+      {
+       "label": "8",
+       "cells": [
+        "name lost",
+        "traded",
+        "lost"
+       ],
+       "oraec": "9004"
+      }
+     ],
+     "method": "The eight letters of papyrus BM EA 10752, read sentence by sentence in the corpus. nḥs.j is usually translated “Nubian”; mḏꜣ.y names people of the eastern desert, “Medjay”."
+    },
+    "reading": "Where a name is preserved, those who come to trade are always nḥs.j, and those who are searched, questioned or sent back are always mḏꜣ.y. The same word mḏꜣ.y also covers the seventy men who follow tracks for the forts. The rule of the stela speaks of nḥs.j only. The two words may thus have marked two relations to the border: river people who trade by the clause, and desert people who are watched or hired.",
+    "limits": "The pattern rests on two letters with traders whose name is preserved, and one more that refers back to the first. In two others the name is lost. At the end of letter 5 a Medjay man asks a damaged question about bringing and trading, which may show that he too had goods. Difference of name and difference of region cannot be separated: the traders came by river to Semna, the family to Elephantine.",
+    "known": "The dispatches are the standard source for the control of the desert. A comparison of the two names across all eight letters was not found in the works read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Read all sentences of the eight letters.",
+      "Note for each group the name, the purpose, the treatment and the state of the text."
+     ],
+     "parameters": [],
+     "coverage": "Eight damaged letters from one papyrus, covering about eleven days: year 3, from the third month of peret, day 27, to the fourth month, day 8."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "expgardinerforts",
+      "locator": "pp. 184–190"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchestraders"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchesmedjay"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchespatrol"
+     },
+     {
+      "sourceId": "exosemna8",
+      "passageId": "exgsemna8rule"
+     }
+    ],
+    "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -6025,6 +11709,193 @@
     ],
     "reading": "The insult comes from those who march to Kush. The man who lives under its ruler uses a title.",
     "limits": "The four texts are spread over three centuries, and power changed hands meanwhile. No Kushite speaks for himself.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "exjnehesyword",
+    "projectId": "pexdemo",
+    "kind": "reading",
+    "title": "Nḥs.j means any Nubian",
+    "statement": "The word that the stela uses for those who may not pass covers every inhabitant of the south.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "exjnehesyworda0",
+      "text": "It names the people of the river valley. The Medjay of the desert are then not addressed by the rule.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Letters about Medjay cannot show whether the rule of the stela was obeyed.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosemna8",
+      "passageId": "exgsemna8rule"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "exfsemnaletters"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exjdispatchesking",
+    "projectId": "pexdemo",
+    "kind": "dating",
+    "title": "The dispatches follow the stela by one reign",
+    "statement": "The letters of year 3 were written under Amenemhat III, some fifteen years after the stela of year 8 of Senwosret III.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "exjdispatcheskinga0",
+      "text": "The king is not named in the parts read here. A long joint reign would change the distance between the two.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Rule and practice would belong to other years. The comparison would still hold if both fall in the late Twelfth Dynasty.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exodispatches"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exjonepapyrus",
+    "projectId": "pexdemo",
+    "kind": "source",
+    "title": "Practice at the border is known from one papyrus",
+    "statement": "All eight letters stand on papyrus BM EA 10752 and cover about eleven days.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "Five pieces of evidence on practice lose their independence: they are one witness.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchestraders"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchesmedjay"
+     },
+     {
+      "sourceId": "exodispatches",
+      "passageId": "exgdispatchespatrol"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "exfsemnaletters"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exjroyalvoice",
+    "projectId": "pexdemo",
+    "kind": "assumption",
+    "title": "Royal texts show what Egyptians thought",
+    "statement": "What the king has carved on a stela expresses a general opinion.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "exjroyalvoicea0",
+      "text": "It expresses what a king had to say on a border.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The stelae are evidence for royal display and not for attitudes.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exosemna",
+      "passageId": "exgsemnanubians"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exjcaughttraded",
+    "projectId": "pexdemo",
+    "kind": "assumption",
+    "title": "The animals came from where they were traded",
+    "statement": "The home of the baboons is the land of Punt.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "exjcaughttradeda0",
+      "text": "They were caught inland or on one coast and sold on another.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The measurements locate a hunting ground and not a harbour.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "expdominy",
+      "locator": "Abstract"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exjonepunt",
+    "projectId": "pexdemo",
+    "kind": "assumption",
+    "title": "Punt was one place",
+    "statement": "The name meant the same land from the Old Kingdom to the Late Period.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "exjonepunta0",
+      "text": "The name moved with the trade, or covered whatever lay beyond the Red Sea.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Evidence from different ages cannot be added up.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "exoharkhuf",
+      "passageId": "exgharkhufpunt"
+     },
+     {
+      "sourceId": "exosetipunt",
+      "passageId": "exgsetipunteast"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "exfpunt"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

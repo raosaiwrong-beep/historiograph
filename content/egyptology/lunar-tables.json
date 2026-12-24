@@ -1,0 +1,317 @@
+{
+ "lunarfit": {
+  "columns": [
+   "A and C, days off",
+   "B and D, days off",
+   "Exact",
+   "Within one day"
+  ],
+  "rows": [
+   {
+    "label": "Parker: 1878 and 1842",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, 0",
+     "5 of 9",
+     "8 of 9"
+    ]
+   },
+   {
+    "label": "Same first year, 22 years later: 1878 and 1856",
+    "cells": [
+     "0, 0",
+     "+1, +1, +1, 0, +1, 0, 0",
+     "5 of 9",
+     "9 of 9"
+    ]
+   },
+   {
+    "label": "Nineteen years: 1878 and 1859",
+    "cells": [
+     "0, 0",
+     "+3, +4, +3, +2, +3, +2, +3",
+     "2 of 9",
+     "2 of 9"
+    ]
+   },
+   {
+    "label": "Low, 36 years: 1842 and 1806",
+    "cells": [
+     "+1, +1",
+     "+1, +1, +1, 0, 0, 0, 0",
+     "4 of 9",
+     "9 of 9"
+    ]
+   }
+  ],
+  "method": "Days from each date to the nearest computed beginning of a lunar month. A is pBerlin 10090, B pBerlin 10062A, C pBerlin 10006, D the six dates of pBerlin 10056. A minus sign means that the computed month began earlier. Dates as read by Parker."
+ },
+ "lunarlength": {
+  "columns": [
+   "Best fit for an accession in 1882–1870",
+   "First king has",
+   "Best fit for an accession in 1850–1826",
+   "First king has"
+  ],
+  "rows": [
+   {
+    "label": "18 years",
+    "cells": [
+     "1874: 3 exact, 7 within a day",
+     "A, C",
+     "1835: 2 exact, 8 within a day",
+     "C"
+    ]
+   },
+   {
+    "label": "19 years",
+    "cells": [
+     "1875: 3 exact, 7 within a day",
+     "A, C",
+     "1836: 2 exact, 8 within a day",
+     "C"
+    ]
+   },
+   {
+    "label": "20 years",
+    "cells": [
+     "1876: 3 exact, 7 within a day",
+     "A, C",
+     "1837: 2 exact, 8 within a day",
+     "C"
+    ]
+   },
+   {
+    "label": "22 years",
+    "cells": [
+     "1878: 5 exact, 9 within a day",
+     "A, C",
+     "1828: 5 exact, 9 within a day",
+     "A, C"
+    ]
+   },
+   {
+    "label": "25 years",
+    "cells": [
+     "1881: 4 exact, 7 within a day",
+     "A, B, C",
+     "1842: 2 exact, 9 within a day",
+     "A, B, C"
+    ]
+   },
+   {
+    "label": "30 years",
+    "cells": [
+     "1872: 3 exact, 8 within a day",
+     "none",
+     "1847: 2 exact, 8 within a day",
+     "C"
+    ]
+   },
+   {
+    "label": "33 years",
+    "cells": [
+     "1875: 3 exact, 8 within a day",
+     "none",
+     "1839: 5 exact, 9 within a day",
+     "A, C"
+    ]
+   },
+   {
+    "label": "36 years",
+    "cells": [
+     "1878: 5 exact, 8 within a day",
+     "A, C",
+     "1842: 4 exact, 9 within a day",
+     "A, B, C"
+    ]
+   },
+   {
+    "label": "39 years",
+    "cells": [
+     "1881: 4 exact, 8 within a day",
+     "B",
+     "1831: 2 exact, 8 within a day",
+     "B, C"
+    ]
+   }
+  ],
+  "method": "Best of all ways to give papyri A, B and C to Senwosret III or to his successor, with D fixed to the successor. All nine dates come within a day in 18 of 16,848 combinations of accession (1900–1820), distance (15–40 years) and assignment. In 300 trials with each papyrus moved by a random number of days, at least one such fit turned up for an accession in 1882–1870 in 20 (7%), and a fit as good as Parker’s for his own two years in 0 (0.0%)."
+ },
+ "sothisplace": {
+  "columns": [
+   "Sun 8.6° below the horizon",
+   "Sun 9.4° below the horizon"
+  ],
+  "rows": [
+   {
+    "label": "Memphis",
+    "cells": [
+     "1874–1871",
+     "1878–1875"
+    ]
+   },
+   {
+    "label": "Lahun",
+    "cells": [
+     "1871–1868",
+     "1875–1872"
+    ]
+   },
+   {
+    "label": "Thebes",
+    "cells": [
+     "1856–1853",
+     "1860–1857"
+    ]
+   },
+   {
+    "label": "Elephantine",
+    "cells": [
+     "1849–1846",
+     "1853–1850"
+    ]
+   }
+  ],
+  "method": "First year of Senwosret III, if the rising of Sirius on IV prt 16 of his year 7 was seen at each place. Both depths of the Sun are assumptions. A clearer sky or a sharper eye needs less."
+ },
+ "wagday": {
+  "columns": [
+   "Year 18",
+   "Lunar day on II šmw 17",
+   "Lunar day 13 (Parker)",
+   "Lunar day 17 (reading in the corpus)"
+  ],
+  "rows": [
+   {
+    "label": "Year 1 = 1878",
+    "cells": [
+     "1861",
+     "14",
+     "1 day off",
+     "3 days off"
+    ]
+   },
+   {
+    "label": "Year 1 = 1861",
+    "cells": [
+     "1844",
+     "17",
+     "4 days off",
+     "fits"
+    ]
+   },
+   {
+    "label": "Year 1 = 1856",
+    "cells": [
+     "1839",
+     "11",
+     "2 days off",
+     "6 days off"
+    ]
+   },
+   {
+    "label": "Year 1 = 1850",
+    "cells": [
+     "1833",
+     "16",
+     "3 days off",
+     "1 day off"
+    ]
+   },
+   {
+    "label": "Year 1 = 1842",
+    "cells": [
+     "1825",
+     "13",
+     "fits",
+     "4 days off"
+    ]
+   },
+   {
+    "label": "Year 1 = 1839",
+    "cells": [
+     "1822",
+     "15",
+     "2 days off",
+     "2 days off"
+    ]
+   },
+   {
+    "label": "Year 1 = 1836",
+    "cells": [
+     "1819",
+     "17",
+     "4 days off",
+     "fits"
+    ]
+   }
+  ],
+  "method": "Lunar day on which the Wag feast of year 18 (pBerlin 10016) fell, for several first years of its king. Same calculation as for the other papyri."
+ },
+ "lunartests": {
+  "columns": [
+   "A and C from 1878, days off",
+   "B and D from 1842, days off"
+  ],
+  "rows": [
+   {
+    "label": "Rule of Schoch, Lahun",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, 0"
+    ]
+   },
+   {
+    "label": "Rule of Maunder",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, −1"
+    ]
+   },
+   {
+    "label": "Seen from Memphis",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, 0"
+    ]
+   },
+   {
+    "label": "Seen from Elephantine",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −1, −1, −1, 0"
+    ]
+   },
+   {
+    "label": "Crescent one degree easier to see",
+    "cells": [
+     "0, 0",
+     "0, 0, 0, −1, −1, −1, 0"
+    ]
+   },
+   {
+    "label": "Crescent one degree harder to see",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, −1"
+    ]
+   },
+   {
+    "label": "Delta T one hour shorter",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −1, −1, −1, 0"
+    ]
+   },
+   {
+    "label": "Delta T one hour longer",
+    "cells": [
+     "0, 0",
+     "−1, 0, 0, −2, −1, −1, −1"
+    ]
+   }
+  ],
+  "method": "The same dates under other assumptions about how thin a crescent can be seen, from where, and how fast the Earth turned."
+ }
+}

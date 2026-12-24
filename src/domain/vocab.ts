@@ -1,5 +1,5 @@
 import type {
-  Certainty, ClaimType, Confidence, CruxKind, Equivalence, EvidenceKind, Gap, GapKind, ModuleId, NameKind, Origin, PublicationType, Rating, RelationType, ShiftCause, SourceCategory, Standing, SourceEvent, TextVersionKind, VerificationStatus,
+  Certainty, ClaimType, Confidence, CorpusFinding, CruxKind, Equivalence, EvidenceKind, FoundationKind, Gap, GapKind, InferenceStrength, LanguageNote, ModuleId, NameKind, Origin, Proposal, PublicationType, Rating, RelationType, ShiftCause, SourceCategory, Standing, SourceEvent, TextVersionKind, VerificationStatus,
   ResearchQuestion,
 } from './types';
 
@@ -143,6 +143,17 @@ export const CRUX_KINDS: Term<CruxKind>[] = [
   { value: 'interpretation', label: 'Disputed interpretation', description: 'What the passage shows, or what kind of statement it is.' },
 ];
 
+export const LANGUAGE_TOPICS: Term<LanguageNote['topic']>[] = [
+  { value: 'grammar', label: 'Grammar', description: '' },
+  { value: 'lexicon', label: 'Word meaning', description: '' },
+  { value: 'script', label: 'Script', description: '' },
+];
+
+export const PROPOSAL_KINDS: Term<Proposal['kind']>[] = [
+  { value: 'date', label: 'Date', description: 'When it was made.' },
+  { value: 'attribution', label: 'Attribution', description: 'Who made or owned it, or where it comes from.' },
+];
+
 export const CERTAINTIES: Term<Certainty>[] = [
   { value: 'secure', label: 'Secure', description: '' },
   { value: 'probable', label: 'Probable', description: '' },
@@ -164,6 +175,31 @@ export const STANDINGS: Term<Standing>[] = [
   { value: 'inferred', label: 'Inferred', description: 'A conclusion from one observation or from analogy.' },
   { value: 'disputed', label: 'Disputed', description: 'Specialists disagree, and each side has evidence.' },
   { value: 'hypothetical', label: 'Hypothetical', description: 'Proposed as possible. Nothing yet supports it, or the support has fallen away.' },
+];
+
+/** For conclusions: how far the step carries, whatever the premises are worth. */
+export const STRENGTHS: Term<InferenceStrength>[] = [
+  { value: 'follows', label: 'Follows', description: 'If the steps before it are right, this is right.' },
+  { value: 'probable', label: 'Probable', description: 'The steps before it make this the best explanation.' },
+  { value: 'possible', label: 'Possible', description: 'The steps before it allow this, and allow other conclusions too.' },
+  { value: 'leap', label: 'Goes beyond', description: 'The steps before it do not carry this. Something is added.' },
+];
+
+export const FOUNDATION_KINDS: Term<FoundationKind>[] = [
+  { value: 'source', label: 'One source', description: 'A single document or monument.' },
+  { value: 'reading', label: 'A reading', description: 'How certain words are read, restored or translated.' },
+  { value: 'dating', label: 'A date', description: 'When something was made or happened.' },
+  { value: 'attribution', label: 'An attribution', description: 'Who wrote, owned or is meant by it.' },
+  { value: 'assumption', label: 'An assumption', description: 'Something believed about the past that no source states.' },
+  { value: 'computation', label: 'A calculation', description: 'A result that depends on values put in.' },
+  { value: 'edition', label: 'One edition', description: 'One modern publication on which everyone draws.' },
+];
+
+export const WEIGHTS: Term<NonNullable<CorpusFinding['weight']>>[] = [
+  { value: 'established', label: 'Established', description: 'A plain count, or in agreement with what specialists had shown by other means.' },
+  { value: 'supported', label: 'Supported', description: 'The counts bear it out within the limits stated.' },
+  { value: 'exploratory', label: 'Exploratory', description: 'Noticed here and not yet tested on other material.' },
+  { value: 'negative', label: 'Negative result', description: 'Looked for and not found, or found not to hold.' },
 ];
 
 export const QUESTION_STATES: Term<ResearchQuestion['status']>[] = [
@@ -197,7 +233,7 @@ export const MODULES: (Term<ModuleId> & { discipline: RegExp })[] = [
   { value: 'egyptology', label: 'Egyptology', description: 'Reigns and competing chronologies, sign list, hieroglyphs and transliteration, and import of texts from ORAEC.', discipline: /egyptolog/i },
 ];
 
-const find = <T extends string>(list: Term<T>[], v: T): string => list.find((t) => t.value === v)?.label ?? v;
+export const find = <T extends string>(list: Term<T>[], v: T): string => list.find((t) => t.value === v)?.label ?? v;
 export const statusLabel = (v: VerificationStatus): string => find(STATUSES, v);
 export const claimTypeLabel = (v: ClaimType): string => find(CLAIM_TYPES, v);
 export const confidenceLabel = (v: Confidence): string => find(CONFIDENCES, v);
@@ -211,5 +247,8 @@ export const cruxKindLabel = (v: CruxKind): string => find(CRUX_KINDS, v);
 export const standingLabel = (v: Standing): string => find(STANDINGS, v);
 export const ratingLabel = (v: Rating): string => find(RATINGS, v);
 export const causeLabel = (v: ShiftCause): string => find(SHIFT_CAUSES, v);
+export const strengthLabel = (v: InferenceStrength): string => find(STRENGTHS, v);
+export const foundationKindLabel = (v: FoundationKind): string => find(FOUNDATION_KINDS, v);
+export const weightLabel = (v: NonNullable<CorpusFinding['weight']>): string => find(WEIGHTS, v);
 export const gapStateLabel = (v: NonNullable<Gap['state']>): string => find(GAP_STATES, v);
 export const eventKindLabel = (v: SourceEvent['kind']): string => find(EVENT_KINDS, v);

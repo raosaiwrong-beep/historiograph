@@ -5,19 +5,21 @@ import { ratingOf, separates, tally } from '../../src/analysis/cases';
 import { buildDemo } from '../../src/demo/dataset';
 import { EGYPTOLOGY_PROJECTS, loadEgyptologyProject } from '../../src/demo/egyptology';
 import type { CaseEvidence, ProjectData, ResearchCase } from '../../src/domain/types';
-import { companions, countByPeriod, loadCorpus, readCorpus, searchLemmas, textsWith } from '../../src/egyptology/corpus';
+import { companions, countByPeriod, loadCorpus, readCorpus, runQuery, searchLemmas, textsWith } from '../../src/egyptology/corpus';
 import { casesCsv, connectionsCsv, DEFAULT_REPORT, findingsCsv, markdownReport } from '../../src/export/reports';
-import { ADDED_STORES, BASE_STORES, MemoryAdapter, openStorage, RESEARCH_STORES } from '../../src/storage/adapter';
+import { ADDED_STORES, BASE_STORES, FOUNDATION_STORES, MemoryAdapter, openStorage, RESEARCH_STORES } from '../../src/storage/adapter';
 import { formatNeeded, makeBackup, parseBackup } from '../../src/storage/backup';
 import { Store } from '../../src/storage/store';
+// @ts-expect-error a script without types
+import { encode } from '../../scripts/corpus-code.mjs';
 
 const all = await Promise.all(EGYPTOLOGY_PROJECTS.map(async (p) => ({ ...p, ...(await loadEgyptologyProject(p.key)) })));
 const corpus = await loadCorpus();
 const maths = all.find((p) => p.key === 'maths')!;
 
 describe('word index', () => {
-  // Four texts: 0 and 1 Old Kingdom, 2 and 3 New Kingdom. Text numbers are stored as steps in base 36.
-  const small = readCorpus(JSON.stringify({ source: 's', periods: ['OK', 'NK'], words: [1, 1], dates: ['d'], places: ['p'], types: ['t'], texts: [[5, 'A', 0, 0, 0, 0], [6, 'B', 0, 0, 0, 0], [7, 'C', 1, 0, 0, 0], [9, 'D', 1, 0, 0, 0]], lemmas: [['100', 'mꜣꜥ.t', 'Maat; Recht', 4, '0 1 2'], ['200', 'jt', 'Gerste', 2, '1 1'], ['300', 'mꜣꜥ', 'wahr', 1, '3']] }));
+  // Four texts: 0 and 1 Old Kingdom, 2 and 3 New Kingdom.
+  const small = readCorpus(JSON.stringify({ source: 's', periods: ['OK', 'NK'], words: [4, 3], dates: ['d'], places: ['p'], types: ['t'], texts: [[5, 'A', 0, 0, 0, 0], [6, 'B', 0, 0, 0, 0], [7, 'C', 1, 0, 0, 0], [9, 'D', 1, 0, 0, 0]], lemmas: [['100', 'mꜣꜥ.t', 'Maat; Recht'], ['200', 'jt', 'Gerste'], ['300', 'mꜣꜥ', 'wahr']], lines: [encode(0), `${encode(0)}!${encode(1)}`, encode(1), `${encode(0)}${encode(2)}`] }));
   it('unpacks the texts of a word', () => expect(small.lemmas.map((l) => l.texts)).toEqual([[0, 1, 3], [1, 2], [3]]));
   it('finds words by transliteration with or without the dot, by meaning and by number', () => {
     expect(searchLemmas(small, 'mꜣꜥt')[0]!.id).toBe('100');
@@ -76,7 +78,7 @@ describe.each(all)('research content: $title', ({ data }) => {
   });
   it('gives the counts that the word index gives, and examples that exist and contain a word of the search', () => {
     for (const f of data.findings) {
-      for (const q of f.queries) expect([f.title, q.label, q.counts]).toEqual([f.title, q.label, countByPeriod(corpus, textsWith(corpus, q.all))]);
+      for (const q of f.queries) expect([f.title, q.label, q.counts]).toEqual([f.title, q.label, runQuery(corpus, q.all, q.scope).counts]);
       for (const x of f.examples) expect([f.title, x.oraec, corpus.texts.some((t) => t.oraec === x.oraec)]).toEqual([f.title, x.oraec, true]);
       expect([f.title, f.limits.length > 40, /\{\w|undefined|NaN/.test(f.reading + f.limits)]).toEqual([f.title, true, false]);
     }
@@ -100,9 +102,10 @@ describe.each(all)('research content: $title', ({ data }) => {
 
 describe('research records in files, the database and exports', () => {
   it('writes the lowest version that can hold a project', () => {
-    const none = Object.fromEntries(RESEARCH_STORES.map((s) => [s, []])) as unknown as ProjectData;
-    const two = { ...maths.data, ...none };
-    expect([maths.data, two, buildDemo().data].map((d) => formatNeeded(d))).toEqual([3, 2, 1]);
+    const none = Object.fromEntries([...RESEARCH_STORES, ...FOUNDATION_STORES].map((s) => [s, []])) as unknown as ProjectData;
+    const two = { ...structuredClone(maths.data), ...none };
+    for (const x of two.ancientSources) { delete x.proposals; for (const g of x.passages) { delete g.words; delete g.language; for (const v of g.versions) delete v.style; } }
+    expect([maths.data, two, buildDemo().data].map((d) => formatNeeded(d))).toEqual([4, 2, 1]);
     const file = JSON.parse(JSON.stringify(makeBackup(two, maths.texts)));
     expect([file.version, RESEARCH_STORES.filter((s) => s in file.data)]).toEqual([2, []]);
     expect(parseBackup(JSON.stringify(file)).data.cases).toEqual([]);

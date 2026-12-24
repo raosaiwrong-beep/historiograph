@@ -1,16 +1,17 @@
 # Test report
 
-Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review and the [research content added afterwards](EGYPTOLOGY_EXPANSION.md), 24 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review, the [research content added afterwards](EGYPTOLOGY_EXPANSION.md) and the [arguments, foundations and corpus methods](EGYPTOLOGY_ARGUMENTS.md) of the round after that, 24 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Unit tests | `npm test` | 276 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 65 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
+| Unit tests | `npm test` | 355 passed, 0 failed |
+| Browser tests | `npm run test:e2e` | 73 passed, 0 failed in Chromium 159. The run in Firefox and WebKit is recorded once it has finished |
 | General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
 | Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word (406 checks) |
 | Word index and corpus tables | `CORPUS=<folder> node scripts/build-corpus-index.mjs --check` and `… node scripts/corpus-tables.mjs --check` | Built again from the 13,026 corpus files with the same result |
+| Moon and Sothis tables | `node scripts/lunar-dates.mjs --check` | Computed again with the same result |
 | Breasted's and Petrie's dates | `npm run verify:projects` | Every date matches the scanned books |
 | Type check | `npm run typecheck` | No errors |
 | Known vulnerabilities in shipped packages | `npm audit --omit=dev` | None reported |
@@ -49,6 +50,17 @@ The browser tests need Playwright installed globally with its browsers, and a bu
 - In the browser: weighing evidence without changing the recorded judgement, keeping a search as a finding, filtering connections, comparisons, export of the new tables, and the case table on a phone.
 - Project files: a project without the new records is written exactly as before.
 
+## What was added for arguments, foundations and corpus methods
+
+- The corpus index: codes of every length are read back; phrases, sentences, distances, periods, places and repeated sentences, on a small corpus made for the test and on the real one. Every count stored with the 35 findings is made again under its own conditions and compared.
+- Dependencies: foundations that rest on foundations, a circle of them, groups of evidence, and which steps fall when one is set aside.
+- Traces: the same tree in the view, in Markdown and in CSV. Every answer in the nine projects ends in something that can be looked up.
+- For all 58 answers: an argument with an objection and a weakness, no step that leads nowhere, no premise without its ground. For all 53 foundations: something rests on each, and those not attested name an alternative.
+- The analysis of each word agrees with the transliteration shown. Brackets that run over several words are followed.
+- A new moon of January 2026 and an equation of the Egyptian and Julian calendars known from Censorinus.
+- Format 4 is written only where it is needed. A database of version 3 opens with everything it held. Deleting a foundation, finding, source or publication leaves no link behind, and *Undo* restores everything.
+- In the browser: laying out and editing an argument, *Suppose this were wrong*, creating and deleting a foundation, tracing and saving a conclusion, searching a phrase and keeping it, reading word by word, adding a rival date, and the new views on a phone.
+
 ## Outside services
 
 | Service | Tested live | Tested with simulated answers |
@@ -71,6 +83,12 @@ The live test found that Crossref sometimes returns an error that a browser cann
 - PDFs in right-to-left or vertical scripts, and very large PDFs.
 
 ## Defects found in review and repaired
+
+In the round on arguments and corpus methods:
+- A finding named a first year that its own table did not show. The row was added.
+- Links stood inside the headings that open a section, and some of these headings were too low to touch.
+- One long text filled the list of places in a search. Every text now shows its first place before any shows its second.
+- Two pages gave the evidence for and against an answer in opposite orders.
 
 In the Egyptology module:
 - Links from project notes to claims were written in a form the program did not read.

@@ -51,6 +51,8 @@ Press Ctrl K (⌘ K on a Mac) to search.
 4. *Add event* for a find, a publication or a rereading. A relation between claims can then name the discovery that prompted it.
 5. When you record a claim, link the source and the names it is about. **Interpretations** then shows how the reading of that source developed.
 
+6. In a **case study**, choose *Write out the argument* under an answer. Link steps and evidence to **Foundations**, and use *Suppose this were wrong* to see what hangs on each. *Trace to its sources* lists everything an answer rests on.
+
 [The Egyptology module](docs/EGYPTOLOGY.md) describes these tools and their limits.
 
 ## Rules the program enforces
@@ -102,7 +104,7 @@ Nothing is sent anywhere unless you use one of these.
 - [Test report](docs/TEST_REPORT.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Sources of the demonstration](docs/DEMO_SOURCES.md)
-- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), the [certainty of their statements](docs/EGYPTOLOGY_CERTAINTY.md), the [research content added to them](docs/EGYPTOLOGY_EXPANSION.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
+- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), the [certainty of their statements](docs/EGYPTOLOGY_CERTAINTY.md), the [research content added to them](docs/EGYPTOLOGY_EXPANSION.md), their [arguments, foundations and later results](docs/EGYPTOLOGY_ARGUMENTS.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Licence

@@ -393,6 +393,35 @@ export interface TextVersion {
   locator?: string;
   /** Terms under which the text is reproduced. */
   licence?: string;
+  /** Close to the wording and order of the original, or rendered for its sense in the context. */
+  style?: 'literal' | 'contextual';
+  origin: Origin;
+}
+
+/** One word of the original as analysed in the corpus. */
+export interface SourceWord {
+  /** As written, with the brackets of the edition. */
+  w: string;
+  /** Dictionary form and its number in the Thesaurus Linguae Aegyptiae. */
+  form?: string;
+  lemma?: string;
+  /** Meaning, in the language of the corpus. */
+  gloss?: string;
+  /** Part of speech and, for verbs, the form. */
+  pos?: string;
+  verb?: string;
+  /** Whether the word is preserved, damaged, or supplied by an editor. */
+  state?: 'damaged' | 'restored' | 'added';
+}
+
+/** A remark on the language of a passage, tied to the words it concerns. */
+export interface LanguageNote {
+  id: ID;
+  topic: 'grammar' | 'lexicon' | 'script';
+  at: string;
+  text: string;
+  publicationId?: ID;
+  locator?: string;
   origin: Origin;
 }
 
@@ -442,6 +471,24 @@ export interface SourcePassage {
   versions: TextVersion[];
   commentary: Commentary[];
   cruxes: Crux[];
+  words?: SourceWord[];
+  language?: LanguageNote[];
+}
+
+/** One proposed date, or one proposed author, owner or origin. Several stand side by side. */
+export interface Proposal {
+  id: ID;
+  kind: 'date' | 'attribution';
+  text: string;
+  notBefore?: number | null;
+  notAfter?: number | null;
+  proposedBy?: string;
+  argument?: string;
+  certainty: Certainty;
+  /** Followed in the date or description of this record. */
+  followed?: boolean;
+  refs: Reference[];
+  origin: Origin;
 }
 
 /** Something that changed what could be known: a find, a publication, a rereading. */
@@ -481,6 +528,8 @@ export interface AncientSource {
   ids: { tm?: string; tla?: string; oraec?: string; topbib?: string; url?: string };
   events: SourceEvent[];
   passages: SourcePassage[];
+  /** Rival dates and attributions. The fields above hold the one that is followed. */
+  proposals?: Proposal[];
   /** Where the record itself was taken from. */
   provenance?: string;
   origin: Origin;
@@ -586,6 +635,38 @@ export interface CorpusQuery {
   /** Texts per period, in the order of the corpus index. */
   counts: number[];
   note?: string;
+  /** How the words must stand together and which texts were searched. Without it: all texts that contain them. */
+  scope?: QueryScope;
+  /** Places found per period, where the search looks inside the texts. */
+  hits?: number[];
+}
+
+/** The parameters of a search inside the texts, kept so that it can be repeated. */
+export interface QueryScope {
+  /** Anywhere in a text, in one sentence, or one after the other. */
+  mode: 'text' | 'sentence' | 'phrase';
+  /** Greatest distance in words from one word to the next in a phrase; 1 means side by side. */
+  within?: number;
+  /** Numbers of the periods searched; none means all. */
+  periods?: number[];
+  /** Words that the place or the kind of object must contain, in German as in the corpus. */
+  place?: string;
+  type?: string;
+  /** Count sentences of exactly the same words once. */
+  once?: boolean;
+}
+
+/** How a result was reached, in enough detail to repeat it. */
+export interface Procedure {
+  steps: string[];
+  /** Values that were set and could have been set otherwise. */
+  parameters: { label: string; value: string }[];
+  /** What was searched or computed, and what was not. */
+  coverage: string;
+  /** Command or file of the repository that repeats it. */
+  script?: string;
+  /** What happened when the parameters were changed. */
+  sensitivity?: string;
 }
 
 /** What a search of the Egyptian corpus showed, and how far that carries. */
@@ -601,6 +682,9 @@ export interface CorpusFinding {
   limits: string;
   /** What was known before. */
   known?: string;
+  /** "exploratory": noticed in the counts and not yet tested on anything else. */
+  weight?: 'established' | 'supported' | 'exploratory' | 'negative';
+  procedure?: Procedure;
   /** Corpus numbers of texts worth opening first. */
   examples: { oraec: string; note: string }[];
   sourceRefs: SourceRef[];
@@ -620,6 +704,65 @@ export interface Hypothesis {
   heldBy?: string;
   claimIds: ID[];
   refs: Reference[];
+  argument?: Argument;
+}
+
+/** How far a conclusion is carried by what it is drawn from. */
+export type InferenceStrength = 'follows' | 'probable' | 'possible' | 'leap';
+
+/** A premise if nothing leads to it, otherwise a conclusion from the steps named in `from`. */
+export interface ArgumentStep {
+  id: ID;
+  text: string;
+  /** Earlier steps of the same argument. */
+  from: ID[];
+  /** For a premise: how it is known. */
+  standing?: Standing;
+  /** For a conclusion: how firmly it follows. */
+  strength?: InferenceStrength;
+  /** Pieces of evidence of the case. */
+  evidenceIds: ID[];
+  restsOn: ID[];
+  sourceRefs: SourceRef[];
+  refs: Reference[];
+  findingIds?: ID[];
+  claimIds?: ID[];
+}
+
+/** The reasoning for one answer, so that it can be attacked at a definite point. */
+export interface Argument {
+  steps: ArgumentStep[];
+  objections: { id: ID; text: string; /** Step attacked. */ against?: ID; /** What can be said in return. */ reply?: string; refs: Reference[]; sourceRefs: SourceRef[]; findingIds?: ID[]; claimIds?: ID[] }[];
+  weaknesses: string[];
+}
+
+export type FoundationKind = 'source' | 'reading' | 'dating' | 'attribution' | 'assumption' | 'computation' | 'edition';
+
+/**
+ * Something that several arguments take for granted: a document, a disputed reading, a date,
+ * an assumption, one edition. Recording it once shows which arguments stand and fall together.
+ */
+export interface Foundation {
+  id: ID;
+  projectId: ID;
+  kind: FoundationKind;
+  title: string;
+  /** What exactly is taken for granted. */
+  statement: string;
+  standing: Standing;
+  /** What else could be the case. */
+  alternatives: { id: ID; text: string; refs: Reference[] }[];
+  /** What would change if it were wrong. */
+  ifWrong: string;
+  /** Foundations on which this one rests in turn. */
+  restsOn: ID[];
+  findingIds: ID[];
+  sourceRefs: SourceRef[];
+  claimIds: ID[];
+  refs: Reference[];
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
 }
 
 export interface CaseEvidence {
@@ -633,6 +776,8 @@ export interface CaseEvidence {
   /** By hypothesis. `ratings` belongs to whoever wrote the case, `own` to the reader. */
   ratings: Record<ID, Rating>;
   why?: string;
+  /** Foundations without which this piece would lose its force. */
+  restsOn?: ID[];
   own?: Record<ID, Rating>;
   origin: Origin;
 }
@@ -708,6 +853,7 @@ export interface ProjectData {
   findings: CorpusFinding[];
   connections: Connection[];
   tables: ComparisonTable[];
+  foundations: Foundation[];
 }
 
 export type Collection = Exclude<keyof ProjectData, 'project'>;
@@ -728,4 +874,5 @@ export interface CollectionRecord {
   findings: CorpusFinding;
   connections: Connection;
   tables: ComparisonTable;
+  foundations: Foundation;
 }

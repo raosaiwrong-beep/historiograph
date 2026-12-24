@@ -1,4 +1,4 @@
-import type { AncientSource, NameEntry, NameKind, SourceCategory, SourcePassage } from '../domain/types';
+import type { AncientSource, NameEntry, NameKind, SourceCategory, SourcePassage, SourceWord } from '../domain/types';
 import { matchesQuery, newId, now } from '../domain/util';
 import { RegistryError } from './registries';
 
@@ -11,7 +11,7 @@ import { RegistryError } from './registries';
 export const ORAEC_URL = (id: string): string => `https://raw.githubusercontent.com/oraec/corpus_raw_data/main/${id}.json`;
 const LICENCE = 'CC BY-SA 4.0';
 
-interface OraecToken { written_form?: string; hiero?: string; lineCount?: string; lemma_form?: string; lemmaID?: string; cotext_translation?: string; pos?: string; name?: string; epitheton?: string }
+interface OraecToken { written_form?: string; hiero?: string; lineCount?: string; lemma_form?: string; lemmaID?: string; cotext_translation?: string; pos?: string; name?: string; epitheton?: string; inflection?: string; voice?: string; morphology?: string; status?: string; numerus?: string; genus?: string }
 interface OraecText {
   title?: string; date?: { date: string }[]; origplace?: { origplace: string }[]; objecttype?: { objecttype: string }[]; location?: { location: string }[]; idno?: string[];
   bibliography?: string; credits?: { license?: string; author?: string; source?: string[] }; sentences?: { translation?: string; token?: OraecToken[] }[];
@@ -21,6 +21,28 @@ const clean = (s?: string): string => (s ?? '').replace(/\$([^$]+)\$/g, '$1').re
 
 /** The corpus marks a sign it could not encode with U+FFFD. Show it as the Egyptological sign for a lost or unread one. */
 const glyphs = (s?: string): string => (s ?? '').replace(/\uFFFD/g, '⯑');
+
+const POS: Record<string, string> = { substantive: 'noun', entity_name: 'name', epitheton_title: 'title or epithet' };
+const NAMED: Record<string, string> = { kings_name: 'king’s name', gods_name: 'god’s name', person_name: 'personal name', place_name: 'place name', org_name: 'name of an institution', artifact_name: 'name of an object', animal_name: 'name of an animal' };
+const INFLECTION: Record<string, string> = { suffixConjugation: 'suffix conjugation', 'suffixConjugation;special': 'suffix conjugation, special form', pseudoParticiple: 'old perfective (stative)', relativeform: 'relative form', participle: 'participle', infinitive: 'infinitive', imperative: 'imperative' };
+
+/**
+ * The analysis that the corpus gives for each word. Brackets of the edition decide what is
+ * preserved: a word wholly inside [ ] was supplied by an editor, one partly inside [ ] or in
+ * ⸢ ⸣ is damaged, one in ⟨ ⟩ was added because the scribe seems to have left it out.
+ */
+export function wordsOf(tokens: OraecToken[]): SourceWord[] {
+  let open = false;
+  return tokens.filter((k) => k.written_form).map((k) => {
+    const w = clean(k.written_form), was = open;
+    for (const c of w) { if (c === '[') open = true; else if (c === ']') open = false; }
+    const bare = w.replace(/\[[^\]]*\]?/g, '').replace(was ? /^[^\]]*\]/ : /$^/, '').replace(/[()?⸮.,=\s]/g, '');
+    const state = (w.includes('[') || was) && !bare ? 'restored' : /^[⟨〈].*[⟩〉]$/.test(w) ? 'added' : /[[\]⸢⸣]/.test(w) || was ? 'damaged' : undefined;
+    const verb = k.pos === 'verb' ? [INFLECTION[k.inflection ?? ''], k.voice === 'passive' && 'passive', k.morphology && k.morphology.replace('-morpheme', '-form'), k.inflection !== 'suffixConjugation' && k.genus, k.inflection !== 'suffixConjugation' && k.numerus !== 'singular' && k.numerus].filter(Boolean).join(', ') : '';
+    const pos = k.pos === 'undefined' || k.pos === 'unknown' ? undefined : NAMED[k.name ?? ''] ?? POS[k.pos ?? ''] ?? k.pos;
+    return { w, ...(k.lemma_form && { form: k.lemma_form }), ...(k.lemmaID && { lemma: k.lemmaID }), ...(k.cotext_translation && { gloss: clean(k.cotext_translation) }), ...(pos && { pos }), ...(verb && { verb }), ...(state && { state }) } as SourceWord;
+  });
+}
 
 const TYPES: [RegExp, SourceCategory][] = [
   [/papyrus|schriftrolle/i, 'papyrus'], [/ostrak/i, 'ostracon'], [/stele/i, 'stela'], [/grab|mastaba|sarg/i, 'tomb'], [/tempel|fels|obelisk|wand/i, 'temple'], [/statue|figur/i, 'statue'], [/tafel/i, 'tablet'],
@@ -89,7 +111,7 @@ export function readOraec(json: unknown, projectId: string): OraecRecord {
         ...(words ? [{ id: newId('v'), kind: 'transliteration' as const, language: 'Egyptian', text: clean(words), credit, licence: LICENCE, origin: 'researcher' as const }] : []),
         ...(s.translation ? [{ id: newId('v'), kind: 'translation' as const, language: 'German', text: clean(s.translation), credit, licence: LICENCE, origin: 'researcher' as const }] : []),
       ],
-      commentary: [], cruxes: [],
+      commentary: [], cruxes: [], words: wordsOf(tokens),
     };
   });
   const type = t.objecttype?.map((o) => o.objecttype).join(', ') ?? '';

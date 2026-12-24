@@ -13,6 +13,6 @@ export const relation = (id: string, from: string, to: string, type: Relation['t
 });
 export const project = (over: Partial<ProjectData> = {}): ProjectData => ({
   project: { id: 'p', title: 'Test project', question: 'Why?', questions: [], createdAt: T, updatedAt: T },
-  publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], cases: [], findings: [], connections: [], tables: [], ...over,
+  publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], cases: [], findings: [], connections: [], tables: [], foundations: [], ...over,
 } as ProjectData);
 export const text = (id: string, ...pages: string[]): SourceText => ({ id, projectId: 'p', pages: pages.map((t, i) => ({ label: String(i + 1), text: t })) });

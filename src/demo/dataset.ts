@@ -272,7 +272,7 @@ export function buildDemo(): { data: ProjectData; texts: SourceText[] } {
         ],
         createdAt: AT, updatedAt: AT,
       },
-      publications: demoPublications, sources, annotations: [], claims, relations, concepts, controversies, gaps, notes, ancientSources: [], names: [], cases: [], findings: [], connections: [], tables: [],
+      publications: demoPublications, sources, annotations: [], claims, relations, concepts, controversies, gaps, notes, ancientSources: [], names: [], cases: [], findings: [], connections: [], tables: [], foundations: [],
     },
     texts,
   });

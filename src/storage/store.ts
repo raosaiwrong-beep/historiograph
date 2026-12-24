@@ -2,7 +2,7 @@ import type {
   Claim, Collection, CollectionRecord, Concept, Connection, Controversy, Gap, ID, Project, ProjectData, Publication, Relation, SourceText, StoredFile,
 } from '../domain/types';
 import { newId, now } from '../domain/util';
-import { RECORD_STORES, RESEARCH_STORES, type StorageAdapter, type StoreName, type StoredRecord, type WriteBatch } from './adapter';
+import { FOUNDATION_STORES, RECORD_STORES, RESEARCH_STORES, type StorageAdapter, type StoreName, type StoredRecord, type WriteBatch } from './adapter';
 
 export interface AppState {
   ready: boolean;
@@ -18,7 +18,7 @@ export type Change =
 const LAST_PROJECT = 'last-project';
 
 const emptyData = (project: Project): ProjectData => ({
-  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], ancientSources: [], names: [], cases: [], findings: [], connections: [], tables: [],
+  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], ancientSources: [], names: [], cases: [], findings: [], connections: [], tables: [], foundations: [],
 });
 
 /**
@@ -165,7 +165,7 @@ export class Store {
       await this.db.write({ deletes });
     }
     const puts: WriteBatch['puts'] = [{ store: 'projects', value: data.project }];
-    for (const s of RECORD_STORES) for (const value of data[s] as StoredRecord[]) puts.push({ store: s, value });
+    for (const s of RECORD_STORES) for (const value of (data[s] ?? []) as StoredRecord[]) puts.push({ store: s, value });
     for (const value of texts) puts.push({ store: 'sourceTexts', value });
     for (const value of files) puts.push({ store: 'files', value });
     await this.db.write({ puts });
@@ -234,8 +234,8 @@ export class Store {
   }
 
   /**
-   * Clears every reference to deleted records inside cases, findings, connections
-   * and comparisons. A connection that loses one of its two ends is deleted.
+   * Clears every reference to deleted records inside cases, findings, connections,
+   * comparisons and foundations. A connection that loses one of its two ends is deleted.
    */
   private detachFromResearch(ids: ID[]): Change[] {
     const d = this.require(), gone = new Set(ids);
@@ -245,14 +245,14 @@ export class Store {
       return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, typeof x === 'string' && gone.has(x) ? undefined : scrub(x)]));
     };
     const affected = (r: unknown) => { const t = JSON.stringify(r); return ids.some((id) => t.includes(`"${id}"`)); };
-    return RESEARCH_STORES.flatMap((s) => (d[s] as StoredRecord[]).filter((r) => !gone.has(r.id) && affected(r)).map((r): Change => {
+    return [...RESEARCH_STORES, ...FOUNDATION_STORES].flatMap((s) => (d[s] as StoredRecord[]).filter((r) => !gone.has(r.id) && affected(r)).map((r): Change => {
       const ends = s === 'connections' ? [(r as Connection).from.id, (r as Connection).to.id] : [];
       return ends.some((e) => gone.has(e)) ? { op: 'delete', in: s, id: r.id } : { op: 'put', in: s, value: scrub(r) } as Change;
     }));
   }
 
-  /** Deletes a case, a finding, a connection or a comparison. */
-  removeResearch(store: (typeof RESEARCH_STORES)[number], id: ID): Promise<() => Promise<void>> {
+  /** Deletes a case, a finding, a connection, a comparison or a foundation. */
+  removeResearch(store: (typeof RESEARCH_STORES | typeof FOUNDATION_STORES)[number], id: ID): Promise<() => Promise<void>> {
     return this.commit([...this.detachFromResearch([id]), { op: 'delete', in: store, id }]);
   }
 

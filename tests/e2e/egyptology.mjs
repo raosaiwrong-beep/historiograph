@@ -50,9 +50,9 @@ test('a primary source shows signs, transliteration, translations, commentary an
 test('sources are filtered by kind and by the evidence they offer', async ({ page, url }) => {
   await openEgyptology(page, url, RELIGION);
   await visit(page, 'sources');
-  await page.getByText('12 sources').waitFor();
+  await page.getByText('17 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('papyrus');
-  await page.getByText('5 sources').waitFor();
+  await page.getByText('7 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('');
   await page.getByLabel('Evidence it offers').selectOption('archaeological');
   await page.getByRole('link', { name: /Cult objects/ }).waitFor();
@@ -176,14 +176,14 @@ test('an Egyptology project survives export and restore with its sources and nam
   await visit(page, 'export');
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /project file|Historiograph/i }).first().click()]);
   const body = await (await import('node:fs/promises')).readFile(await download.path(), 'utf8');
-  equal(JSON.parse(body).version, 3, 'format');
+  equal(JSON.parse(body).version, 4, 'format');
   await visit(page, 'projects');
   const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.getByRole('button', { name: 'Restore from a file' }).click()]);
   await chooser.setFiles({ name: 'copy.json', mimeType: 'application/json', buffer: Buffer.from(body) });
   await page.getByRole('heading', { level: 1, name: `${RELIGION} (copy)` }).waitFor();
   await page.waitForFunction(() => location.hash === '#overview');
   await visit(page, 'sources');
-  await page.getByText('12 sources').waitFor();
+  await page.getByText('17 sources').waitFor();
 });
 
 test('the general demonstration shows no Egyptology tools', async ({ page, url }) => {
@@ -279,4 +279,129 @@ test('comparisons and graded research openings are shown, and the case table is 
   await visit(page, 'export');
   const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download Case studies as CSV' }).click()]);
   ok(/\.csv$/.test(file.suggestedFilename()), file.suggestedFilename());
+});
+
+const MAAT = 'Maat: truth, justice and the balance';
+
+test('an argument is laid out in steps, and falls where its foundation is taken away', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'cases-mmb3');
+  await page.getByText('The argument in 4 steps').click();
+  const steps = page.locator('.hypotheses > li').first().locator('.argument-steps > li');
+  equal(await steps.count(), 4, 'steps');
+  await page.getByRole('heading', { name: 'Objections' }).first().waitFor();
+  equal(await page.getByText('No longer carried').count(), 0, 'nothing has fallen yet');
+  const totals = () => page.locator('.weigh tfoot td').allTextContents(), before = await totals();
+  await page.getByLabel('Suppose this were wrong').selectOption({ label: 'The lord in the formula is the god' });
+  await page.getByText('No longer carried').first().waitFor();
+  ok(await page.locator('.weigh tr.dropped').count() > 0, 'evidence set aside');
+  ok(String(await totals()) !== String(before), 'the count has changed');
+  await page.getByRole('button', { name: 'Count The lord in the formula is the god again' }).click();
+  equal(String(await totals()), String(before), 'nothing was changed in the project');
+});
+
+test('a reader writes out an argument, and unfinished steps are not kept', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'cases-mmb3');
+  await page.getByRole('button', { name: 'Edit argument for The lord of the town' }).click();
+  const dialog = page.locator('dialog'), n = await dialog.locator('.step-edit').count();
+  await dialog.getByRole('button', { name: 'Add a step' }).click();
+  await dialog.getByLabel(`Step ${n + 1}`, { exact: true }).fill('So the town had a lord of its own.');
+  await dialog.getByLabel('How firmly it follows').last().selectOption('leap');
+  await dialog.getByRole('button', { name: 'Add a step' }).click();
+  await dialog.getByRole('button', { name: 'Save' }).click(); await saved(page);
+  await page.reload();
+  await page.locator('.hypotheses > li').nth(2).locator('summary').click();
+  const steps = page.locator('.hypotheses > li').nth(2).locator('.argument-steps > li');
+  equal(await steps.count(), n + 1, 'the empty step is left out');
+  ok((await steps.last().textContent()).includes('So the town had a lord of its own.'), 'the new step');
+});
+
+test('a foundation shows what rests on it, and a new one is linked and deleted without a trace', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'foundations-mmjlordgod');
+  await page.getByRole('heading', { name: 'If it were wrong' }).waitFor();
+  ok(await page.getByRole('table').locator('tbody tr').count() > 2, 'effect on the answers');
+  await visit(page, 'foundations');
+  const before = await page.locator('.index li').count();
+  await page.getByRole('button', { name: 'New foundation' }).click();
+  await page.locator('dialog').getByRole('button', { name: 'Save' }).click();
+  await page.getByText('A foundation needs a name and a statement.').waitFor();
+  await page.getByLabel('Name').fill('The copies are faithful');
+  await page.getByLabel('What is taken for granted').fill('The published copies give the signs as they stand.');
+  await page.locator('dialog').getByRole('button', { name: 'Save' }).click(); await saved(page);
+  await page.getByRole('heading', { level: 1, name: 'The copies are faithful' }).waitFor();
+  await page.getByRole('button', { name: 'Delete foundation' }).click();
+  await page.locator('dialog').getByRole('button', { name: 'Delete foundation' }).click();
+  await page.waitForFunction(() => location.hash === '#foundations');
+  equal(await page.locator('.index li').count(), before);
+});
+
+test('a conclusion is traced to passages and searches, and saved as a file', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'cases-mmb3');
+  await page.getByRole('link', { name: 'Trace to its sources' }).first().click();
+  await page.getByRole('heading', { level: 1, name: 'Trace a conclusion' }).waitFor();
+  ok(/^Ends in \d+ passages/.test(await page.locator('.view p[role=status]').textContent()), 'where it ends');
+  await page.locator('.trace').getByRole('link', { name: /ORAEC 754/ }).first().waitFor();
+  const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download Markdown' }).click()]);
+  ok(/^trace-a-god.*\.md$/.test(file.suggestedFilename()), file.suggestedFilename());
+  await page.getByLabel('Answer to trace').selectOption('mmb3.mmb3h1');
+  await page.getByRole('heading', { level: 2, name: 'The king' }).waitFor();
+});
+
+test('words are searched as a phrase, shown in their sentences and with their neighbours', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'corpus-search');
+  const add = async (number) => { await page.getByRole('searchbox').first().fill(number); await page.locator('.picker button').filter({ hasText: `lemma ${number}` }).first().click(); };
+  await add('851809'); await add('66620');
+  const found = async () => parseInt((await page.locator('.view [role=status]').filter({ hasText: 'texts with' }).textContent()).replace(/,/g, ''), 10);
+  const anywhere = await found();
+  await page.locator('.limits summary').click();
+  await page.getByLabel('The words stand').selectOption('phrase');
+  await page.locator('.limits summary').getByText('side by side in this order').waitFor();
+  const phrase = await found();
+  ok(phrase > 0 && phrase < anywhere, `phrase ${phrase}, anywhere ${anywhere}`);
+  equal(await page.locator('.concordance li').first().locator('mark').count(), 2, 'both words are marked');
+  await page.getByRole('heading', { name: 'Neighbours' }).waitFor();
+  await page.getByLabel('Place contains').fill('Gisa');
+  await page.getByText(/among [\d,]+ texts searched/).waitFor();
+  await page.getByRole('button', { name: 'Keep as a finding' }).click();
+  await page.getByLabel('Finding', { exact: true }).fill('A phrase at Giza');
+  await page.getByLabel('What it shows').fill('Something.');
+  await page.getByLabel('How far it carries').fill('Giza only.');
+  await page.locator('dialog button[type=submit]').click(); await saved(page);
+  await page.getByRole('heading', { level: 1, name: 'A phrase at Giza' }).waitFor();
+  await page.getByText('place “Gisa”').first().waitFor();
+});
+
+test('a passage is read word by word, and rival dates of a source stand side by side', async ({ page, url }) => {
+  await openEgyptology(page, url, 'Which year was it? Competing chronologies of ancient Egypt');
+  await visit(page, 'sources-cnoberlin10016');
+  await page.getByText('Word by word').first().click();
+  const table = page.getByRole('region', { name: 'Analysis of each word' }).first();
+  ok(await table.locator('tbody tr').count() > 10, 'words');
+  await page.getByRole('button', { name: 'Add a proposal' }).click();
+  await page.locator('dialog input:not([type=checkbox]):not([type=radio])').first().fill('Under Senwosret III');
+  await page.locator('dialog button[type=submit]').click(); await saved(page);
+  await page.locator('.proposals').getByText('Under Senwosret III').waitFor();
+});
+
+test('on a phone arguments, traces and foundations stay within the screen', { phone: true }, async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  for (const view of ['cases-mmb3', 'trace-mmb3.mmb3h0', 'foundations', 'foundations-mmjlordgod', 'corpus-search']) {
+    await visit(page, view); await page.locator('.view h1').waitFor();
+    for (const s of await page.locator('.argument-open summary').all()) await s.click();
+    const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    ok(over <= 0, `${view} is ${over} px too wide`);
+  }
+});
+
+test('foundations and traced conclusions are exported', async ({ page, url }) => {
+  await openEgyptology(page, url, MAAT);
+  await visit(page, 'export');
+  for (const name of ['Traced conclusions', 'Foundations']) {
+    const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: `Download ${name} as CSV` }).click()]);
+    ok(/\.csv$/.test(file.suggestedFilename()), file.suggestedFilename());
+  }
 });

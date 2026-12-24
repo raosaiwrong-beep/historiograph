@@ -31,7 +31,7 @@ for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark
     ok(await page.evaluate(() => { const d = document.querySelector('dialog').getBoundingClientRect(); return d.left >= 0 && d.right <= innerWidth && d.bottom <= innerHeight + 1; }), 'dialog fits');
   });
 
-const ANCIENT = ['overview', 'sources', 'sources-exowenamun', 'names', 'names-exnkush', 'interpretations', 'interpretations-exowenamun', 'reigns', 'reigns-18', 'signs', 'claims-exc06', 'cases', 'cases-exb1', 'comparisons', 'connections', 'connections-exosepedher', 'corpus', 'corpus-exfwretched', 'corpus-search', 'gaps', 'projects'];
+const ANCIENT = ['overview', 'sources', 'sources-exowenamun', 'names', 'names-exnkush', 'interpretations', 'interpretations-exowenamun', 'reigns', 'reigns-18', 'signs', 'claims-exc06', 'cases', 'cases-exb1', 'foundations', 'trace', 'trace-exb1', 'comparisons', 'connections', 'connections-exosepedher', 'corpus', 'corpus-exfwretched', 'corpus-search', 'gaps', 'projects'];
 for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark: true }], ['phone, light', { phone: true }], ['phone, dark', { phone: true, dark: true }]])
   test(`accessibility and overflow in the Egyptology views [${label}]`, options, async ({ page, url }) => {
     await page.addInitScript(axe);
@@ -50,6 +50,19 @@ for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark
     await visit(page, 'sources-exowenamun');
     for (const name of ['Edit', 'Add passage', 'Add event', 'Record a disputed place in Column 2, lines 19–22', 'Edit passage Column 2, lines 19–22']) {
       await page.getByRole('button', { name, exact: true }).first().click();
+      await page.locator('dialog').waitFor();
+      await audit(page, `dialog: ${name}`);
+      await page.keyboard.press('Escape');
+      await page.locator('dialog').waitFor({ state: 'detached' });
+    }
+    await page.locator('.words summary').first().click();
+    await audit(page, 'words of a passage');
+    await visit(page, 'cases-exb1');
+    for (const x of await page.locator('.argument-open summary').all()) await x.click();
+    await audit(page, 'arguments laid open');
+    for (const [v, name] of [['cases-exb1', /^Edit argument for/], ['foundations', 'New foundation'], ['sources-exowenamun', 'Add a proposal']]) {
+      await visit(page, v);
+      await page.getByRole('button', { name }).first().click();
       await page.locator('dialog').waitFor();
       await audit(page, `dialog: ${name}`);
       await page.keyboard.press('Escape');

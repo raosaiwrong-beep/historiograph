@@ -9,7 +9,9 @@ export const BASE_STORES = [
 export const ADDED_STORES = ['ancientSources', 'names'] as const;
 /** Added in database version 3, in the same way. */
 export const RESEARCH_STORES = ['cases', 'findings', 'connections', 'tables'] as const;
-export const RECORD_STORES = [...BASE_STORES, ...ADDED_STORES, ...RESEARCH_STORES] as const;
+/** Added in database version 4: what several arguments rest on. */
+export const FOUNDATION_STORES = ['foundations'] as const;
+export const RECORD_STORES = [...BASE_STORES, ...ADDED_STORES, ...RESEARCH_STORES, ...FOUNDATION_STORES] as const;
 export const STORES = ['projects', ...RECORD_STORES, 'sourceTexts', 'files', 'settings'] as const;
 export type StoreName = (typeof STORES)[number];
 
@@ -30,7 +32,7 @@ export interface StorageAdapter {
 }
 
 const DB_NAME = 'historiograph';
-const DB_VERSION = 3;
+const DB_VERSION = 4;
 
 class IndexedDbAdapter implements StorageAdapter {
   readonly persistent = true;
@@ -74,10 +76,11 @@ export async function openStorage(name = DB_NAME): Promise<StorageAdapter> {
           const s = database.createObjectStore(store, { keyPath: 'id' });
           if (store !== 'projects' && store !== 'settings') s.createIndex('projectId', 'projectId');
         };
-        const later: readonly string[] = [...ADDED_STORES, ...RESEARCH_STORES];
+        const later: readonly string[] = [...ADDED_STORES, ...RESEARCH_STORES, ...FOUNDATION_STORES];
         if (oldVersion < 1) for (const store of STORES) if (!later.includes(store)) create(store);
         if (oldVersion < 2) for (const store of ADDED_STORES) create(store);
         if (oldVersion < 3) for (const store of RESEARCH_STORES) create(store);
+        if (oldVersion < 4) for (const store of FOUNDATION_STORES) create(store);
       },
       // Let a newer version of the application open in another tab.
       blocking: (_c, _b, event) => (event.target as IDBDatabase).close(),

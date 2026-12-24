@@ -1,0 +1,135 @@
+// Arguments, what they rest on, and the philological notes of the project on exchange.
+export default {
+  findings: {
+    semnaletters: {
+      title: 'Who may trade and who is sent away in the Semna letters', weight: 'exploratory', table: {
+        columns: ['People named', 'What they came for or did', 'What was done with them'],
+        rows: [
+          { label: '1, first group', cells: ['nḥs.j', 'to trade; their goods were traded', 'bread and beer; sailed south next morning'], oraec: '1280' },
+          { label: '1, second group', cells: ['nḥs.j, six', 'to trade; their goods were traded', 'sailed south the same day'], oraec: '1280' },
+          { label: '2', cells: ['none preserved', 'five fighters sent along a track', '–'], oraec: '8277' },
+          { label: '3', cells: ['mḏꜣ.y: three men, three women, four children', 'found in the desert, from the well of Ibhyt', 'questioned; reported to the northern forts'], oraec: '1243' },
+          { label: '4', cells: ['none preserved', 'patrol along the edge of the desert', '–'], oraec: '382' },
+          { label: '5, Elephantine', cells: ['mḏꜣ.y: two men, three women, two children', 'offered to serve the palace', 'sent back to the desert the same day'], oraec: '2243' },
+          { label: '6', cells: ['nḥs.j', 'arrived in the evening of day 7', 'returned in the morning of day 8'], oraec: '2548' },
+          { label: '7', cells: ['name lost', 'traded', 'bread and beer, sent back; mostly restored'], oraec: '2847' },
+          { label: '8', cells: ['name lost', 'traded', 'lost'], oraec: '9004' },
+        ],
+        method: 'The eight letters of papyrus BM EA 10752, read sentence by sentence in the corpus. nḥs.j is usually translated “Nubian”; mḏꜣ.y names people of the eastern desert, “Medjay”.',
+      },
+      question: 'Do the letters treat people called nḥs.j and people called mḏꜣ.y in different ways?',
+      how: { steps: ['Read all sentences of the eight letters.', 'Note for each group the name, the purpose, the treatment and the state of the text.'], covers: 'Eight damaged letters from one papyrus, covering about eleven days: year 3, from the third month of peret, day 27, to the fourth month, day 8.' },
+      reading: 'Where a name is preserved, those who come to trade are always nḥs.j, and those who are searched, questioned or sent back are always mḏꜣ.y. The same word mḏꜣ.y also covers the seventy men who follow tracks for the forts. The rule of the stela speaks of nḥs.j only. The two words may thus have marked two relations to the border: river people who trade by the clause, and desert people who are watched or hired.',
+      limits: 'The pattern rests on two letters with traders whose name is preserved, and one more that refers back to the first. In two others the name is lost. At the end of letter 5 a Medjay man asks a damaged question about bringing and trading, which may show that he too had goods. Difference of name and difference of region cannot be separated: the traders came by river to Semna, the family to Elephantine.',
+      known: 'The dispatches are the standard source for the control of the desert. A comparison of the two names across all eight letters was not found in the works read.',
+      refs: [['gardinerforts', 'pp. 184–190']], on: ['dispatches/traders', 'dispatches/medjay', 'dispatches/patrol', 'semna8/rule'],
+    },
+  },
+  foundations: {
+    nehesyword: { kind: 'reading', title: 'Nḥs.j means any Nubian', says: 'The word that the stela uses for those who may not pass covers every inhabitant of the south.', standing: 'disputed', on: ['semna8/rule'], find: ['semnaletters'], else: ['It names the people of the river valley. The Medjay of the desert are then not addressed by the rule.'], wrong: 'Letters about Medjay cannot show whether the rule of the stela was obeyed.' },
+    dispatchesking: { kind: 'dating', title: 'The dispatches follow the stela by one reign', says: 'The letters of year 3 were written under Amenemhat III, some fifteen years after the stela of year 8 of Senwosret III.', standing: 'inferred', on: ['dispatches'], else: ['The king is not named in the parts read here. A long joint reign would change the distance between the two.'], wrong: 'Rule and practice would belong to other years. The comparison would still hold if both fall in the late Twelfth Dynasty.' },
+    onepapyrus: { kind: 'source', title: 'Practice at the border is known from one papyrus', says: 'All eight letters stand on papyrus BM EA 10752 and cover about eleven days.', standing: 'attested', on: ['dispatches/traders', 'dispatches/medjay', 'dispatches/patrol'], find: ['semnaletters'], wrong: 'Five pieces of evidence on practice lose their independence: they are one witness.' },
+    royalvoice: { kind: 'assumption', title: 'Royal texts show what Egyptians thought', says: 'What the king has carved on a stela expresses a general opinion.', standing: 'disputed', on: ['semna/nubians'], else: ['It expresses what a king had to say on a border.'], wrong: 'The stelae are evidence for royal display and not for attitudes.' },
+    caughttraded: { kind: 'assumption', title: 'The animals came from where they were traded', says: 'The home of the baboons is the land of Punt.', standing: 'hypothetical', refs: [['dominy', 'Abstract']], else: ['They were caught inland or on one coast and sold on another.'], wrong: 'The measurements locate a hunting ground and not a harbour.' },
+    onepunt: { kind: 'assumption', title: 'Punt was one place', says: 'The name meant the same land from the Old Kingdom to the Late Period.', standing: 'hypothetical', find: ['punt'], on: ['harkhuf/punt', 'setipunt/east'], else: ['The name moved with the trade, or covered whatever lay beyond the Red Sea.'], wrong: 'Evidence from different ages cannot be added up.' },
+  },
+  rests: {
+    1: { 1: ['nehesyword'], 3: ['onepapyrus'], 4: ['onepapyrus'], 5: ['onepapyrus', 'nehesyword'], 6: ['onepapyrus'], 7: ['onepapyrus'] },
+    2: { 4: ['royalvoice'] },
+    3: { 1: ['caughttraded', 'onepunt'], 2: ['caughttraded', 'onepunt'], 3: ['onepunt'], 4: ['onepunt'], 5: ['onepunt'] },
+  },
+  arguments: {
+    1: [
+      { steps: [
+        ['The stela forbids every Nubian to pass northward by land or by boat.', 'attested', [], { ev: [1], rests: ['nehesyword'] }],
+        ['Medjay without goods were sent back the same day.', 'attested', [], { ev: [5] }],
+        ['The rule was meant and applied as a closure.', 'possible', [1, 2]],
+      ],
+        against: [[1, 'The sentence goes on with an exception for traders and envoys.', undefined, { on: ['semna8/rule'] }], [2, 'They were sent back at Elephantine, far north of the line. If the border had been closed at Semna, they came round it.', undefined, { on: ['dispatches/medjay'] }]],
+        weak: ['The premise quotes half of a sentence.', 'If the stela speaks of river people only, the second step does not concern it.'] },
+      { steps: [
+        ['The stela excepts those who come to trade or on a mission, and promises them good treatment.', 'attested', [], { ev: [1, 2] }],
+        ['Letters report traders who arrive, trade, receive bread and beer and leave.', 'attested', [], { ev: [3] }],
+        ['The letters follow the clause of the stela step by step.', 'probable', [1, 2], { rests: ['dispatchesking'] }],
+        ['The border let in goods and messages and kept out settlers.', 'probable', [3]],
+      ],
+        against: [[2, 'The stela names Iqen as the place of trade. The letters show it at Semna.', 'Both posts belong to the same line of forts.', { refs: [['gardinerforts', 'pp. 186–190']] }], [3, 'Eleven days in one year do not show what was usual.']],
+        weak: ['All reports of practice come from one papyrus.', 'The letters report what the forts wished to be seen doing.'] },
+      { steps: [
+        ['Seventy Medjay follow a track together with two Egyptian fighters.', 'attested', [], { ev: [6] }],
+        ['The forts copy to each other what the patrols find in the desert.', 'attested', [], { ev: [7] }],
+        ['The forts depended on men from the south to know what went on.', 'probable', [1]],
+        ['Control reached as far as tracks and reports did.', 'probable', [2, 3]],
+      ],
+        against: [[4, 'The traders did come to the fort and left it again on the next day. At the river the line held.', undefined, { on: ['dispatches/traders'] }]],
+        weak: ['Letters about patrols are bound to stress patrols.', 'How many people passed without leaving a track cannot be known.'] },
+    ],
+    2: [
+      { steps: [
+        ['Kings attach the word “wretched” to Kush.', 'attested', [], { find: ['wretched'] }],
+        ['The Semna stela calls Nubians people not to be respected.', 'attested', [], { ev: [4] }],
+        ['The kings’ words express what Egyptians thought.', 'leap', [1, 2], { rests: ['royalvoice'] }],
+      ],
+        against: [[1, 'The same word is attached to Asiatics, Kadesh and Hatti.', undefined, { find: ['wretched'] }], [3, 'An officer at Buhen boasts of his service to the ruler of Kush.', undefined, { on: ['sepedher/ruler'] }]],
+        weak: ['Nothing written by ordinary people about Nubians is used.'] },
+      { steps: [
+        ['The word stands with every enemy of the king, near and far.', 'supported', [], { ev: [1, 6] }],
+        ['It is missing with Punt, Byblos and Wawat.', 'supported', [], { ev: [2] }],
+        ['The Semna stela uses the root for failure in war, also that of an Egyptian.', 'attested', [], { ev: [3] }],
+        ['The word marks an opponent and not a people.', 'probable', [1, 2, 3]],
+      ],
+        against: [[2, 'That it is missing there may be chance. These places are named in few texts of war.', undefined, { find: ['wretched'] }], [4, 'The epithet belongs to Kush more often than to others, and constant use may turn a formula into an opinion.', undefined, { find: ['wretched'] }]],
+        weak: ['It explains the epithet and leaves the full sentence about Nubians in the stela of year 16 unexplained.'] },
+      { steps: [
+        ['Royal texts call Kush wretched.', 'attested', [], { find: ['wretched'] }],
+        ['An Egyptian commander served the ruler of Kush and said so on his stela.', 'attested', [], { ev: [5] }],
+        ['Pots and burials in Nubian towns mix both traditions.', 'supported', [], { ev: [7] }],
+        ['What kings said and what people did were two things.', 'probable', [1, 2, 3]],
+      ],
+        against: [[2, 'Sepedher lived when Egypt had lost Nubia. His service shows necessity as well as respect.', undefined, { on: ['sepedher/ruler'] }]],
+        weak: ['Pots do not tell what their users thought of each other.', 'The sources for practice and for ideology come from different centuries.'] },
+    ],
+    3: [
+      { steps: [
+        ['Isotopes of two baboons point to the Horn of Africa.', 'supported', [], { ev: [1] }],
+        ['The mitochondrial genome of a third narrows the area to Eritrea and eastern Sudan.', 'supported', [], { ev: [2] }],
+        ['The animals came from Punt.', 'possible', [1, 2], { rests: ['caughttraded'] }],
+        ['Punt could be reached through Nubia as well as by sea.', 'inferred', [], { ev: [3], rests: ['onepunt'] }],
+        ['Punt lay on the African side of the southern Red Sea.', 'probable', [3, 4]],
+      ],
+        against: [[3, 'Animals travel along trade routes. A baboon in Egypt shows where it was born.', undefined, { refs: [['dominy', 'Abstract']] }], [2, 'The third animal is of the Late Period, long after the voyages.']],
+        weak: ['Three animals of different times carry the argument.', 'No inscription found in the area names Punt.'] },
+      { steps: [
+        ['The range of the isotopes includes Somalia.', 'supported', [], { ev: [1] }],
+        ['Punt was thought of as far across the sea.', 'inferred', [], { ev: [6] }],
+        ['Punt may have lain on the coast of the Gulf of Aden.', 'possible', [1, 2]],
+      ],
+        against: [[1, 'The genetic study points farther north.', 'It concerns another animal of another time.', { claims: [] }]],
+        weak: ['Distance in a story is no measure.'] },
+      { steps: [
+        ['Sety I places Punt in the east.', 'attested', [], { ev: [4] }],
+        ['One of his lists puts it in a row of northern lands.', 'supported', [], { ev: [5] }],
+        ['The name may have covered both shores of the Red Sea.', 'possible', [1, 2]],
+      ],
+        against: [[1, 'East is where the Red Sea lies for an Egyptian. The word does not tell the shores apart.', undefined, { on: ['setipunt/east'] }], [2, 'The row mixes distant names without order.', undefined, { find: ['punt'] }]],
+        weak: ['No material evidence is brought for Arabia here.'] },
+    ],
+  },
+  literal: { 'semna8/rule': '(The) southern border made in year 8 under (the) person of (the) King of Upper and Lower Egypt Khakaure, given life for ever (and) eternity, for not letting pass it any Nubian northward by going overland (or) in (a) kai-boat, (or) any herd of (the) Nubians, except (a) Nubian who will come to do trade in Iqen, or on (a) mission; one does every good (thing) with them, but not letting pass (a) kai-boat of (the) Nubians northward by Heh, eternally.' },
+  language: {
+    'semna8/rule': [
+      ['grammar', 'r tm rḏi̯', '“For not letting”: the infinitive negated by the verb tm after the preposition r states the purpose of the border.'],
+      ['grammar', 'wpw-ḥr', 'The exception hangs on the ban within one sentence. To quote the ban without it changes what the stela says.'],
+      ['lexicon', 'nḥs(,j)', 'A name for people of the south, translated “Nubian”. The letters from the forts use another name, mḏꜣ.y, for people of the desert. Whether the stela means both is open.'],
+    ],
+    'dispatches/medjay': [['lexicon', 'bꜣk', 'To work or to serve. The visitors offer service and do not ask for food. The hunger comes up only when they are questioned about the desert.']],
+    'semna/coward': [['lexicon', 'ẖs,t', 'A noun from the same root as the word that the epithet “wretched” is made of. Here it is defined: retreat.'], ['lexicon', 'ḥm', 'The corpus gives “Feigling”, coward, and in the running translation a coarser word. The English “coward” may soften the insult.']],
+  },
+  proposals: {
+    wenamun: [
+      { text: 'Written close to the events, in the Twenty-First Dynasty', years: [-1076, -944], why: 'The story is set in the last years of the Ramessides and knows the persons of that time.', certainty: 'uncertain', refs: [['sass', 'pp. 247–255']] },
+      { text: 'Written in the tenth century or later', years: [-960, -900], by: 'Sass (2002)', why: 'The Levant of the story fits the time around 925 better.', certainty: 'uncertain', refs: [['sass', 'pp. 247–255']] },
+    ],
+  },
+  weights: { trade: 'supported', wretched: 'supported', punt: 'supported' },
+};

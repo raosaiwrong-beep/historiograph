@@ -188,6 +188,29 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "cnpparkercal",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Parker",
+      "given": "Richard A."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Calendars of Ancient Egypt",
+    "year": 1950,
+    "edition": "Studies in Ancient Oriental Civilization 26",
+    "publisher": "University of Chicago Press",
+    "place": "Chicago",
+    "language": "English",
+    "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-26-calendars-ancient-egypt",
+    "notes": "Consulted for the source review of December 2026: §§ 179–187 and 317–340, pp. 35–37 and 63–69. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "cnpparker",
     "projectId": "pcndemo",
     "authors": [
@@ -2543,9 +2566,9 @@
     "key": "demo-cn-3",
     "kind": "custom",
     "title": "How Egyptians equated two counts of years",
-    "reasoning": "Ameny writes “corresponding to” when he equates the king’s year with his own. If other texts do the same, the missing word on the double-dated stelae gains weight.",
-    "limitations": "One example is not a rule. Governors’ own years are rare, and royal stelae may follow another form.",
-    "nextStep": "Search the corpus for texts with two year dates and note the word between them.",
+    "reasoning": "Ameny writes “corresponding to” when he equates the king’s year with his own. The search of the corpus made for this project found no second example.",
+    "limitations": "The corpus lacks most quarry marks and control notes, where double counts are likely. The absence of an example is not proof that the form was rare.",
+    "nextStep": "Look through the quarry inscriptions of Hatnub and the Wadi Hammamat, which are dated by governors as well.",
     "claimIds": [
      "cnc03"
     ],
@@ -2556,7 +2579,7 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
-    "state": "promising",
+    "state": "partly-studied",
     "known": "The inscription of Ameny is well known. The comparison with the wording of the stelae was not found in the works read; Delia or Obsomer may have made it.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2672,12 +2695,188 @@
         "origin": "demo"
        },
        {
+        "id": "cnvillahunrisinglit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(The) mayor (and) overseer of the temple, Nebkaure, says to (the) chief lector priest Pepihetepu, saying: Know-you, as to that happens (the) going-forth of Sothis in month 4 of peret, day 16.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "cnvillahunrisingen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "The mayor and overseer of the temple, Nebkaure, says to the chief lector priest Pepihetepu: You should know that the rising of Sothis will take place in the 4th month of Peret, on day 16.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥꜣ,t(j)-ꜥ",
+        "form": "ḥꜣ.tj-ꜥ",
+        "lemma": "100520",
+        "gloss": "Bürgermeister",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "(j)m(,j)-rʾ-⸢ḥw,t-nṯr⸣",
+        "form": "jm.j-rʾ-ḥw.t-nṯr",
+        "lemma": "550001",
+        "gloss": "Vorsteher des Tempels",
+        "pos": "title or epithet",
+        "state": "damaged"
+       },
+       {
+        "w": "Nb-kꜣ,w-[Rꜥw]",
+        "gloss": "PN/m",
+        "state": "damaged"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖr(,j)-ḥꜣb,t-ḥr(,j)-tp",
+        "form": "ẖr.j-ḥꜣb.t-ḥr.j-tp",
+        "lemma": "850117",
+        "gloss": "oberster Vorlesepriester",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Ppy-Ḥtp(,w)",
+        "gloss": "Pepi-hetepu"
+       },
+       {
+        "w": "⟨r⟩-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "mit den Worten",
+        "pos": "particle"
+       },
+       {
+        "w": "rḫ",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "wissen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-n,tt",
+        "form": "r-n.tjt",
+        "lemma": "550016",
+        "gloss": "bezüglich",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60280",
+        "gloss": "Auszug (eines Gottes)",
+        "pos": "noun"
+       },
+       {
+        "w": "Spd,t",
+        "form": "Spd.t",
+        "lemma": "133310",
+        "gloss": "Sirius",
+        "pos": "name of an object"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "Pr.t",
+        "lemma": "60290",
+        "gloss": "Peret (26. Tag des Mondmonats)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "16",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       }
+      ],
+      "language": [
+       {
+        "id": "cniillahunrising0",
+        "topic": "grammar",
+        "at": "rḫ=k",
+        "text": "A suffix conjugation with the force of a wish or an instruction: “may you know”, in letters “you should know”. The clause of content is introduced by r-ntt.",
+        "origin": "demo"
+       },
+       {
+        "id": "cniillahunrising1",
+        "topic": "grammar",
+        "at": "ḫpr pr,t Spd,t",
+        "text": "The clause does not mark its time by itself. The corpus takes it as future, because the letter prepares the offerings for the day. If it were read as past, the day would be an observation.",
+        "publicationId": "cnpparker",
+        "locator": "pp. 178–179",
+        "origin": "demo"
+       },
+       {
+        "id": "cniillahunrising2",
+        "topic": "lexicon",
+        "at": "pr,t Spd,t",
+        "text": "The first noun is written like the name of the season. Here it is the “coming forth” of the star, and in “month 4 of peret” the season.",
         "origin": "demo"
        }
       ],
@@ -2776,7 +2975,62 @@
     ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
-    "updatedAt": "2026-12-22T09:00:00.000Z"
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "proposals": [
+     {
+      "id": "cniillahunp0",
+      "kind": "date",
+      "text": "1872 BCE",
+      "notBefore": -1872,
+      "notAfter": -1872,
+      "proposedBy": "Parker (1950, 1976)",
+      "argument": "Lunar dates and a feast fit this year, if the star was watched in the north.",
+      "certainty": "uncertain",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 184"
+       }
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cniillahunp1",
+      "kind": "date",
+      "text": "About 1830 BCE",
+      "notBefore": -1836,
+      "notAfter": -1826,
+      "proposedBy": "Krauss (1985), as reported by Erdil and colleagues",
+      "argument": "He assumes that the star was watched at Elephantine.",
+      "certainty": "uncertain",
+      "followed": true,
+      "refs": [
+       {
+        "publicationId": "cnperdil",
+        "locator": "Introduction"
+       }
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cniillahunp2",
+      "kind": "attribution",
+      "text": "Year 7 of Senwosret III",
+      "notBefore": null,
+      "notAfter": null,
+      "proposedBy": "Borchardt, Möller and Scharff, as reported by Parker",
+      "argument": "The hand is that of papyri from years 5 to 9, and the archive begins with this king.",
+      "certainty": "probable",
+      "followed": true,
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "pp. 178–179"
+       }
+      ],
+      "origin": "demo"
+     }
+    ]
    },
    {
     "id": "cnoebers",
@@ -2838,6 +3092,120 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "9",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "850795",
+        "gloss": "unter (der Majestät)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nsw-by,t",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḏsr-kꜣ.Rꜥ",
+        "form": "Ḏsr-kꜣ-Rꜥw",
+        "lemma": "400791",
+        "gloss": "[Thronname Amenophis' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "wp-rnp,t",
+        "form": "Wp-rnp.t",
+        "lemma": "45600",
+        "gloss": "Neujahrstag (Monatsname)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "šm,w",
+        "form": "šm.w",
+        "lemma": "154850",
+        "gloss": "Schemu-Jahreszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "9",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t-Spd,t",
+        "form": "pr.t-spd.t",
+        "lemma": "60840",
+        "gloss": "Siriusaufgang",
+        "pos": "noun"
        }
       ],
       "commentary": [
@@ -3190,6 +3558,232 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "(ꜥnḫ)",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "400034",
+        "gloss": "Horus (Horusname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Ḥkn-m-mꜣꜥ,t",
+        "form": "Ḥkn-m-Mꜣꜥ.t",
+        "lemma": "400425",
+        "gloss": "[Horus- und Nebti-Name Amenemhets II.",
+        "pos": "king’s name"
+       },
+       {
+        "w": "nb,tj",
+        "form": "nb.tj",
+        "lemma": "400065",
+        "gloss": "die beiden Herrinnen (Nebtiname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Ḥkn-m-mꜣꜥ,t",
+        "form": "Ḥkn-m-Mꜣꜥ.t",
+        "lemma": "400425",
+        "gloss": "[Horus- und Nebti-Name Amenemhets II.",
+        "pos": "king’s name"
+       },
+       {
+        "w": "Ḥr,w-[nbw]",
+        "form": "Ḥr.w-nbw",
+        "lemma": "400069",
+        "gloss": "Goldhorus (Goldname der Königstitulatur)",
+        "pos": "title or epithet",
+        "state": "damaged"
+       },
+       {
+        "w": "Mꜣꜥ-ḫrw-m-⸮nbw?-[tꜣ,wj]",
+        "form": "Mꜣꜥ-ḫrw-m-nb-Tꜣ.wj",
+        "lemma": "859703",
+        "gloss": "[Goldname Amenemhets II.]",
+        "pos": "king’s name",
+        "state": "damaged"
+       },
+       {
+        "w": "[nswt-bi,tj]",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[Nbw-kꜣ.pl-Rꜥ]",
+        "form": "Nbw-kꜣ.w-Rꜥw",
+        "lemma": "400160",
+        "gloss": "[Thronname Amenemhets II.]",
+        "pos": "king’s name",
+        "state": "restored"
+       },
+       {
+        "w": "[zꜣ-Rꜥ]",
+        "form": "zꜣ-Rꜥw",
+        "lemma": "126020",
+        "gloss": "Sohn des Re (Eigenname der Königstitulatur)",
+        "pos": "title or epithet",
+        "state": "restored"
+       },
+       {
+        "w": "[Jmn]-m-ḥꜣ,t",
+        "form": "Jmn-m-ḥꜣ.t",
+        "lemma": "400161",
+        "gloss": "Amenemhet",
+        "pos": "king’s name",
+        "state": "damaged"
+       },
+       {
+        "w": "di̯(.w)",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38540",
+        "gloss": "Leben",
+        "pos": "noun"
+       },
+       {
+        "w": "[ḏ,t]",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb",
+        "state": "restored"
+       },
+       {
+        "w": "[rnp,t]-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "(ꜥnḫ)",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "400034",
+        "gloss": "Horus (Horusname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥnḫ-ms,wt",
+        "form": "Ꜥnḫ-msw.t",
+        "lemma": "400035",
+        "gloss": "[Horus-, Nebti- und Goldname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "nb,tj",
+        "form": "nb.tj",
+        "lemma": "400065",
+        "gloss": "die beiden Herrinnen (Nebtiname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥnḫ-ms,wt",
+        "form": "Ꜥnḫ-msw.t",
+        "lemma": "400035",
+        "gloss": "[Horus-, Nebti- und Goldname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "nswt-bj,tj",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḫpr-kꜣ-Rꜥ",
+        "form": "Ḫpr-kꜣ-Rꜥw",
+        "lemma": "400021",
+        "gloss": "[Thronname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "zꜣ-Rꜥ",
+        "form": "zꜣ-Rꜥw",
+        "lemma": "126020",
+        "gloss": "Sohn des Re (Eigenname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Z-n(,j)-wsr.t",
+        "form": "Z-n-wsr.t",
+        "lemma": "400051",
+        "gloss": "Sesostris",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥnḫ(.w)",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "44",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       }
+      ],
+      "language": [
+       {
+        "id": "cnileidenv4dates0",
+        "topic": "script",
+        "at": "zp 2",
+        "text": "The number belongs to a year whose word is partly restored. That a date stood here is certain from the number and the matching side.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "cnmleidenv4dates0",
@@ -3283,6 +3877,254 @@
         "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec695)",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       },
+       {
+        "id": "cnvamenycorrespondinglit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "[…] year 43 under (the) person of Horus Ankhmesut … Senwosret, living forever to eternity, in-front-of year 25 in (the) Oryx nome as hereditary noble (and) mayor, gracious of arm, Ameny, true of voice.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "43",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "850795",
+        "gloss": "unter (der Majestät)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "107500",
+        "gloss": "Horus",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥnḫ-ms,t.pl",
+        "form": "Ꜥnḫ-msw.t",
+        "lemma": "400035",
+        "gloss": "[Horus-, Nebti- und Goldname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "nswt-bj,tj",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von OÄg. u. UÄg. (Thronname der Königstitulatur)",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḫpr-kꜣ-Rꜥ",
+        "form": "Ḫpr-kꜣ-Rꜥw",
+        "lemma": "400021",
+        "gloss": "[Thronname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "nb,tj",
+        "form": "nb.tj",
+        "lemma": "400065",
+        "gloss": "die beiden Herrinnen (Nebtiname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥnḫ-ms,t.pl",
+        "form": "Ꜥnḫ-msw.t",
+        "lemma": "400035",
+        "gloss": "[Horus-, Nebti- und Goldname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "Ḥr,w-nbw",
+        "form": "Ḥr.w-nbw",
+        "lemma": "400069",
+        "gloss": "Goldhorus (Goldname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥnḫ-ms,t.pl",
+        "form": "Ꜥnḫ-msw.t",
+        "lemma": "400035",
+        "gloss": "[Horus-, Nebti- und Goldname Sesostris' I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "zꜣ-Rꜥ",
+        "form": "zꜣ-Rꜥw",
+        "lemma": "126020",
+        "gloss": "Sohn des Re (Eigenname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "S-n(,j)-Wsr,t",
+        "form": "Z-n-wsr.t",
+        "lemma": "400051",
+        "gloss": "Sesostris",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nwḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫft",
+        "form": "ḫft",
+        "lemma": "116761",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "25",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Mꜣ-ḥḏ",
+        "form": "Mꜣ-ḥḏ",
+        "lemma": "800037",
+        "gloss": "Weiße Antilope (16. o.äg. Gau)",
+        "pos": "place name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "(j)r(,j)-pꜥ(,t)",
+        "form": "jr.j-pꜥ.t",
+        "lemma": "94060",
+        "gloss": "Iri-pat (Rangtitel)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḥꜣ(,tj)-ꜥ",
+        "form": "ḥꜣ.tj-ꜥ",
+        "lemma": "100520",
+        "gloss": "Hatia (Rangtitel)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "jꜣm-ꜥ",
+        "form": "jꜣm-ꜥ",
+        "lemma": "800072",
+        "gloss": "der angenehm an Arm ist",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Jmn",
+        "gloss": "PN/m"
+       },
+       {
+        "w": "mꜣꜥ-ḫrw",
+        "form": "mꜣꜥ-ḫrw",
+        "lemma": "66750",
+        "gloss": "Gerechtfertigter (der selige Tote)",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "cniamenycorresponding0",
+        "topic": "lexicon",
+        "at": "ḫft",
+        "text": "As a preposition “in front of”, then “according to, corresponding to”. With two dates it sets one count against the other. This is the only place in the corpus where it does so with two years of reign.",
+        "origin": "demo"
        }
       ],
       "commentary": [
@@ -3360,6 +4202,93 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "16",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/RegJ]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣš",
+        "form": "tꜣš",
+        "lemma": "169650",
+        "gloss": "Grenze",
+        "pos": "noun"
+       },
+       {
+        "w": "rs(,j)",
+        "form": "rs.j",
+        "lemma": "96010",
+        "gloss": "südlich",
+        "pos": "adjective"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "an (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "Ḥḥ",
+        "form": "Ḥḥ",
+        "lemma": "860893",
+        "gloss": "Heh",
+        "pos": "place name"
+       }
+      ],
       "commentary": [
        {
         "id": "cnmsemnayear0",
@@ -3372,6 +4301,261 @@
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Marc Brose). The project on exchange has the text about the Nubians.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnoberlin10016",
+    "projectId": "pcndemo",
+    "title": "Letter about the Wag feast",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBerlin 10016",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter of the temple at Lahun",
+    "findspot": "Lahun",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "12",
+    "dateLabel": "Year 18 of a king of the late Twelfth Dynasty",
+    "dateNotBefore": -1850,
+    "dateNotAfter": -1780,
+    "description": "A feast that follows the moon is given a day of the civil calendar. The feast moved with the moon, so this is a lunar date as well.",
+    "ids": {
+     "oraec": "oraec1289",
+     "tla": "NVQ2Y4K3KVDMNBE7Y3I2IERBDI"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "cngberlin10016wag",
+      "label": "The day of the feast",
+      "versions": [
+       {
+        "id": "cnvberlin10016wagli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "sw[ḏꜣ-jb] [p]⸢w⸣ n nb ꜥnḫ-wḏꜣ-s(nb) r-n,tt Wꜣgj r ḫpr m rnp,t-zp 18 ꜣbd 2 šm,w sw 17 [sn,w] [n] ⸢Smd,t⸣",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1289)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvberlin10016wagla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Eine Mitteilung an den Herrn, l.h.g., ist dies darüber, daß das Wag-Fest im Regierungsjahr 18, Monat 2 der Schemu-Zeit, am Tag 17, also am zweiten (Tag) nach dem Halbmonatsfest stattfinden wird.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1289)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvberlin10016wagen",
+        "kind": "translation",
+        "language": "English",
+        "text": "A communication to the lord, life, prosperity, health: the Wag feast will take place in year 18, second month of shemu, day 17, [the second day after] the half-month.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "sw[ḏꜣ-jb]",
+        "form": "swḏꜣ-jb",
+        "lemma": "550025",
+        "gloss": "Mitteilung (in Briefformeln)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[p]⸢w⸣",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Seminomen (Subjekt i. NS)]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-s(nb)",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "lebend, heil, gesund (Abk. l.h.g.)",
+        "pos": "adjective"
+       },
+       {
+        "w": "r-n,tt",
+        "form": "r-n.tjt",
+        "lemma": "550016",
+        "gloss": "wie folgt",
+        "pos": "particle"
+       },
+       {
+        "w": "Wꜣgj",
+        "form": "Wꜣg",
+        "lemma": "43510",
+        "gloss": "Wag-Fest (Totenfest)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[zur Bildung des Futurs]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "18",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "šm,w",
+        "form": "šm.w",
+        "lemma": "154850",
+        "gloss": "Schemu-Jahreszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "17",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "[sn,w]",
+        "form": "sn.w",
+        "lemma": "136210",
+        "gloss": "zwei",
+        "pos": "numeral",
+        "state": "restored"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Präposition]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "⸢Smd,t⸣",
+        "form": "Smd.t",
+        "lemma": "450536",
+        "gloss": "Semdet (Halbmonatsfest am 15. Tag des Monats)",
+        "pos": "name of an object",
+        "state": "damaged"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "cnmberlin10016wag0",
+        "text": "The words that tie the feast to the half-month, the fifteenth day of the lunar month, are restored in part: “second” and the preposition are lost, and the name of the half-month is damaged.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "cnmberlin10016wag1",
+        "text": "The letter names no king.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "cnxberlin10016wag0",
+        "kind": "interpretation",
+        "at": "Wꜣgj … Smd.t",
+        "question": "On which day of the lunar month did the movable Wag feast fall?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The two answers are four days apart and cannot both suit the same first year of the king.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxberlin10016wag0o0",
+          "text": "On day 13, two days before the full moon",
+          "proposedBy": "Parker (1950)",
+          "argument": "In the civil calendar the Wag feast comes two days before a feast of the full moon. He carries the distance over to the lunar calendar and does not mention the words about the half-month.",
+          "publicationId": "cnpparkercal",
+          "locator": "§§ 182–185, pp. 35–37"
+         },
+         {
+          "id": "cnxberlin10016wag0o1",
+          "text": "On day 17, the second day after the half-month",
+          "proposedBy": "The edition followed by the corpus",
+          "argument": "The letter itself is taken to say so, with a restoration."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus. The corpus follows Luft’s edition of 2006 and older ones; none of them was accessible.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -3669,7 +4853,88 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb1h0s1",
+         "text": "Three stelae of three successive reigns each give two kings with a year.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb1h0s2",
+         "text": "A date at the head of a private stela normally marks one moment, that of the monument.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "cnb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb1h0s3",
+         "text": "The two years on such a stela therefore mark one moment.",
+         "from": [
+          "cngb1h0s1",
+          "cngb1h0s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [
+          "cnjsameyear"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb1h0s4",
+         "text": "Two kings counted years at the same time, so each son was made king beside his father.",
+         "from": [
+          "cngb1h0s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb1h0o0",
+         "text": "A stela with two dates is itself an exception, so that the rule for one date need not hold for it.",
+         "against": "cngb1h0s2",
+         "reply": "The exception occurs three times and in one period, which speaks for one meaning.",
+         "refs": [],
+         "sourceRefs": []
+        },
+        {
+         "id": "cngb1h0o1",
+         "text": "Ameny shows that an equation could be written out, and the stelae do not do so.",
+         "against": "cngb1h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "cnoameny",
+           "passageId": "cngamenycorresponding"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "No text of the period describes a joint reign.",
+        "The three stelae come from private people. No official document has two dates."
+       ]
+      }
      },
      {
       "id": "cnb1h1",
@@ -3683,7 +4948,109 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb1h1s1",
+         "text": "When a text equates two counts of years, it can say so with “corresponding to”.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "cnfequation"
+         ]
+        },
+        {
+         "id": "cngb1h1s2",
+         "text": "The three stelae put the years side by side without any word.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "cnoleidenv4",
+           "passageId": "cngleidenv4dates"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "cngb1h1s3",
+         "text": "All three belong to private people with a career.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb1h1s4",
+         "text": "The years may mark two moments in the career of the owner.",
+         "from": [
+          "cngb1h1s1",
+          "cngb1h1s2",
+          "cngb1h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb1h1s5",
+         "text": "The stelae do not prove a joint reign.",
+         "from": [
+          "cngb1h1s4"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb1h1o0",
+         "text": "No other stela is known here that dates a career by its first and last year in this way.",
+         "against": "cngb1h1s4",
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "p. 58"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "cngb1h1o1",
+         "text": "The word appears once in the corpus for this purpose. One text does not show what others had to write.",
+         "against": "cngb1h1s1",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "cnfequation"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The scholars who hold this view are known here only through reports.",
+        "It removes a proof and does not show that the kings reigned one after the other."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3709,6 +5076,9 @@
        "cnb1h1": "compatible"
       },
       "why": "Each pair leaves a possible reign on both sides. Three cases in three successive reigns look like a custom.",
+      "restsOn": [
+       "cnjsameyear"
+      ],
       "origin": "demo"
      },
      {
@@ -3862,6 +5232,9 @@
        "cnb1h1": "compatible"
       },
       "why": "If the kings are Senwosret II and III, as Borchardt and Murnane have it, there was hardly any overlap here. If they are Senwosret III and Amenemhat III, the papyrus belongs to the second case. It names neither.",
+      "restsOn": [
+       "cnjpapyrus55"
+      ],
       "origin": "demo"
      }
     ],
@@ -4004,7 +5377,117 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb2h0s1",
+         "text": "No monument with a certain date goes beyond year 19.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "cnb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h0s2",
+         "text": "Stelae from Abydos join year 19 with year 1 of the son.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h0s3",
+         "text": "A papyrus runs from a year 19 to a year 1.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e2"
+         ],
+         "restsOn": [
+          "cnjpapyrus55"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h0s4",
+         "text": "The higher years on the stones carry no name.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e3",
+          "cnb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h0s5",
+         "text": "The count of Senwosret III ended with year 19.",
+         "from": [
+          "cngb2h0s1",
+          "cngb2h0s2",
+          "cngb2h0s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h0s6",
+         "text": "He died in that year.",
+         "from": [
+          "cngb2h0s4",
+          "cngb2h0s5"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb2h0o0",
+         "text": "The end of a count is not a death. If documents were dated by the son, the father’s years stop without his dying.",
+         "against": "cngb2h0s6",
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "pp. 60–61, 77"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "cngb2h0o1",
+         "text": "That dates are lacking is weak evidence. The corpus stops at year 16, and three years of the reign are missing there although nobody doubts them.",
+         "against": "cngb2h0s1",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "cnfyears"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Steps 1 and 3 count twice if the papyrus is among the “certain dates”.",
+        "The jubilee and the notes have to be explained away one by one."
+       ]
+      }
      },
      {
       "id": "cnb2h1",
@@ -4022,7 +5505,134 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb2h1s1",
+         "text": "Notes of years 30 and 39 were found at buildings of Senwosret III.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e3",
+          "cnb2e4"
+         ],
+         "restsOn": [
+          "cnjnotes3039"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h1s2",
+         "text": "The year on a builder’s note is normally that of the king who builds.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "pp. 72–77"
+          }
+         ]
+        },
+        {
+         "id": "cngb2h1s3",
+         "text": "He counted at least 39 years.",
+         "from": [
+          "cngb2h1s1",
+          "cngb2h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h1s4",
+         "text": "The dated monuments pass from his year 19 to the first year of his son.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "cnb2e0",
+          "cnb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h1s5",
+         "text": "The son’s count began in year 20 of the father.",
+         "from": [
+          "cngb2h1s3",
+          "cngb2h1s4"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h1s6",
+         "text": "Reliefs at Abydos carry the names of both kings in one style.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h1s7",
+         "text": "Both kings reigned together for about twenty years.",
+         "from": [
+          "cngb2h1s5",
+          "cngb2h1s6"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb2h1o0",
+         "text": "Work at a royal tomb went on after the king’s death, and then the year may be that of a successor.",
+         "against": "cngb2h1s2",
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "pp. 77–78"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "cngb2h1o1",
+         "text": "With nineteen years between the two first years the moon dates fit badly, whichever king the papyri are given to.",
+         "against": "cngb2h1s5",
+         "reply": "The fit depends on papyri that name no king.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "cnfmoon"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "No document dated by the son calls the father living.",
+        "The two notes are one kind of evidence. If one of them is given to the son, the other loses most of its force."
+       ]
+      }
      },
      {
       "id": "cnb2h2",
@@ -4036,7 +5646,109 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb2h2s1",
+         "text": "Papyri from the archive at Lahun give days of the lunar month together with civil dates.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb2e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h2s2",
+         "text": "A new calculation finds thirty years between the first years of the two kings the best fit.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [
+          "cnjhaneyonly"
+         ],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "pp. 79–83"
+          }
+         ]
+        },
+        {
+         "id": "cngb2h2s3",
+         "text": "The son’s count began thirty years after the father’s.",
+         "from": [
+          "cngb2h2s1",
+          "cngb2h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h2s4",
+         "text": "The king list gives thirty years or more to a king of this time.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [
+          "cnb2e7"
+         ],
+         "restsOn": [
+          "cnjturinline"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb2h2s5",
+         "text": "Senwosret III reigned alone for about thirty years.",
+         "from": [
+          "cngb2h2s3",
+          "cngb2h2s4"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb2h2o0",
+         "text": "With Parker’s four papyri alone, several distances fit equally well, thirty years among them and not first.",
+         "against": "cngb2h2s2",
+         "reply": "Gautschy uses about forty dates. These four are a small part.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "cnfmoon"
+         ]
+        },
+        {
+         "id": "cngb2h2o1",
+         "text": "Ten years without one dated text have to be explained.",
+         "against": "cngb2h2s5",
+         "refs": [
+          {
+           "publicationId": "cnphaney",
+           "locator": "p. 81"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The calculation needs to know which papyrus belongs to which king. That is part of what it is meant to show.",
+        "The study itself was not accessible."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -4116,6 +5828,10 @@
        "cnb2h2": "compatible"
       },
       "why": "It names neither king. Borchardt thought of Senwosret II and III, and Gautschy returns to this. Luft and Simpson take Senwosret III and Amenemhat III. It supports the first two answers only if they are right.",
+      "restsOn": [
+       "cnjpapyrus55",
+       "cnjhaneyonly"
+      ],
       "origin": "demo"
      },
      {
@@ -4141,6 +5857,10 @@
        "cnb2h2": "favours"
       },
       "why": "The burials there lack the mutilated hieroglyphs of the late reign of Amenemhat III, which speaks for the father. But no king is named, and Tallet points out that work went on there for a long time.",
+      "restsOn": [
+       "cnjnotes3039",
+       "cnjhaneyonly"
+      ],
       "origin": "demo"
      },
      {
@@ -4162,6 +5882,10 @@
        "cnb2h2": "favours"
       },
       "why": "The pottery with it is of the late years of Senwosret III or the early years of his son. Obsomer doubts the layer and the stone, and asks whether the pottery can tell the two reigns apart.",
+      "restsOn": [
+       "cnjnotes3039",
+       "cnjhaneyonly"
+      ],
       "origin": "demo"
      },
      {
@@ -4204,6 +5928,9 @@
        "cnb2h2": "favours"
       },
       "why": "This is the main ground for the third answer. The computation depends on which papyri belong to which king, and that is part of the question.",
+      "restsOn": [
+       "cnjhaneyonly"
+      ],
       "origin": "demo"
      },
      {
@@ -4229,6 +5956,9 @@
        "cnb2h2": "favours"
       },
       "why": "The line is damaged. It is usually given to Senwosret III. Krauss and Franke give the high number to Amenemhat II and nineteen years to Senwosret III.",
+      "restsOn": [
+       "cnjturinline"
+      ],
       "origin": "demo"
      },
      {
@@ -4250,6 +5980,36 @@
        "cnb2h2": "favours"
       },
       "why": "Obsomer objects that other kings held it earlier. Without a date the feast does not give a length.",
+      "restsOn": [
+       "cnjhaneyonly"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnb2e9",
+      "text": "Computed again from Parker’s four papyri, the moon dates fit no distance of 18 to 20 years between the two first years, and several longer ones.",
+      "kind": "scientific",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§§ 317–335, pp. 63–67"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "cnfmoon"
+      ],
+      "ratings": {
+       "cnb2h0": "against",
+       "cnb2h1": "against",
+       "cnb2h2": "compatible"
+      },
+      "why": "It confirms the difficulty for the first two answers. Thirty years is one of several distances that fit, and the result turns on a papyrus of year 32 whose king is not named.",
+      "restsOn": [
+       "cnjpapyrusc",
+       "cnjparker1872"
+      ],
       "origin": "demo"
      }
     ],
@@ -4363,7 +6123,7 @@
       "claimIds": []
      }
     ],
-    "assessment": "The matter is open. The short reign has the dated monuments on its side, and the joint reign the building sites. No single document decides: the papyrus, the notes and the king list all lack the name. What tips the scale for Haney is the order in which the two kings’ tombs were planned and changed, which needs both of them at work together. The moon dates speak against nineteen years and leave ten years without documents. A user should therefore keep three layouts and say which one a date depends on.",
+    "assessment": "The matter is open. The short reign has the dated monuments on its side, and the joint reign the building sites. No single document decides: the papyrus, the notes and the king list all lack the name. What tips the scale for Haney is the order in which the two kings’ tombs were planned and changed, which needs both of them at work together. The moon dates speak against nineteen years between the two counts. Computed again for this project, they do not point to thirty in particular: 22, 33 and 36 years fit as well or better. The answers also share their footing. The papyrus of years 19 and 1, the notes and the line of the king list each count for one side only after a king has been chosen for them. A user should therefore keep three layouts and say which one a date depends on.",
     "unresolved": [
      "To whom the years 30 and 39 on the stones belong.",
      "Which kings pBerlin 10055 means.",
@@ -4542,6 +6302,22 @@
     "reading": "For Senwosret III the corpus ends with year 16, for Amenemhat III with year 38. The gap between the two is what the dispute is about: his son and successor is well dated to the end of his reign, and he himself is not. For Senwosret I the last date is year 43, one or two years short of the length usually given.",
     "limits": "A highest date is a minimum. The corpus lacks most quarry marks and control notes, and these carry the disputed years 30 and 39. Ramesses II ends at year 34 in this count: the one text with his year 56 is dated in the corpus to two reigns and was left out.",
     "known": "Lists of highest dates are a standard tool. This one shows how far a corpus of texts alone would mislead.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [
+      {
+       "label": "year of reign (rnp.t-zp)",
+       "value": "850581 or 850582: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "1091",
@@ -4571,6 +6347,504 @@
       "sourceId": "cnosemna",
       "passageId": "cngsemnayear"
      },
+     {
+      "sourceId": "cnoameny",
+      "passageId": "cngamenycorresponding"
+     },
+     {
+      "sourceId": "cnoleidenv4",
+      "passageId": "cngleidenv4dates"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfmoon",
+    "projectId": "pcndemo",
+    "title": "The moon dates of the Lahun papyri, computed again",
+    "question": "Can the lunar dates that Parker used decide how long Senwosret III reigned before the count of his son began?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Best fit for an accession in 1882–1870",
+      "First king has",
+      "Best fit for an accession in 1850–1826",
+      "First king has"
+     ],
+     "rows": [
+      {
+       "label": "18 years",
+       "cells": [
+        "1874: 3 exact, 7 within a day",
+        "A, C",
+        "1835: 2 exact, 8 within a day",
+        "C"
+       ]
+      },
+      {
+       "label": "19 years",
+       "cells": [
+        "1875: 3 exact, 7 within a day",
+        "A, C",
+        "1836: 2 exact, 8 within a day",
+        "C"
+       ]
+      },
+      {
+       "label": "20 years",
+       "cells": [
+        "1876: 3 exact, 7 within a day",
+        "A, C",
+        "1837: 2 exact, 8 within a day",
+        "C"
+       ]
+      },
+      {
+       "label": "22 years",
+       "cells": [
+        "1878: 5 exact, 9 within a day",
+        "A, C",
+        "1828: 5 exact, 9 within a day",
+        "A, C"
+       ]
+      },
+      {
+       "label": "25 years",
+       "cells": [
+        "1881: 4 exact, 7 within a day",
+        "A, B, C",
+        "1842: 2 exact, 9 within a day",
+        "A, B, C"
+       ]
+      },
+      {
+       "label": "30 years",
+       "cells": [
+        "1872: 3 exact, 8 within a day",
+        "none",
+        "1847: 2 exact, 8 within a day",
+        "C"
+       ]
+      },
+      {
+       "label": "33 years",
+       "cells": [
+        "1875: 3 exact, 8 within a day",
+        "none",
+        "1839: 5 exact, 9 within a day",
+        "A, C"
+       ]
+      },
+      {
+       "label": "36 years",
+       "cells": [
+        "1878: 5 exact, 8 within a day",
+        "A, C",
+        "1842: 4 exact, 9 within a day",
+        "A, B, C"
+       ]
+      },
+      {
+       "label": "39 years",
+       "cells": [
+        "1881: 4 exact, 8 within a day",
+        "B",
+        "1831: 2 exact, 8 within a day",
+        "B, C"
+       ]
+      }
+     ],
+     "method": "Best of all ways to give papyri A, B and C to Senwosret III or to his successor, with D fixed to the successor. All nine dates come within a day in 18 of 16,848 combinations of accession (1900–1820), distance (15–40 years) and assignment. In 300 trials with each papyrus moved by a random number of days, at least one such fit turned up for an accession in 1882–1870 in 20 (7%), and a fit as good as Parker’s for his own two years in 0 (0.0%)."
+    },
+    "reading": "Parker’s years come out as he said: 1878 fits papyri A and C exactly, and 1842 fits B and D nearly. All nine dates cannot belong to one king. A distance of 18 to 20 years fits badly with any assignment. The best fit near the high Sothic date has 22 years, a length that nobody quoted here proposes. The random trials warn against it: dates without meaning reach the same quality in about one trial of fourteen. The moon therefore speaks against 19 or 20 years between the two first years and does not choose between 22, 30, 33 and 36.",
+    "limits": "The result hangs on papyrus C, which has a year 32. Whoever gives it to Senwosret III has already assumed that he counted 32 years. The papyri name no king. Positions of the moon are good to a few hundredths of a degree, and the visibility of a thin crescent is not known that well.",
+    "known": "Parker (1950, 1976), Luft, Krauss, Huber and Gautschy have made such calculations with more dates. Haney reports their results. The count of chance fits was not found in the works read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Take the nine lunar dates of four papyri from Parker (1950), §§ 317–335.",
+      "Compute the first morning without the old crescent for every month in question.",
+      "For each first year from 1900 to 1820 BCE, each distance of 15 to 40 years to the next king, and each way of giving papyri A, B and C to one of the two kings, count the dates that come out exactly or within one day.",
+      "Repeat the search 300 times with each papyrus moved by a random number of days, to see how often meaningless dates fit as well."
+     ],
+     "parameters": [
+      {
+       "label": "Papyri",
+       "value": "A: pBerlin 10090, year 3. B: pBerlin 10062A, year 29. C: pBerlin 10006, year 32. D: pBerlin 10056, years 30–31, six dates"
+      },
+      {
+       "label": "Place",
+       "value": "Lahun, 29.2° north"
+      },
+      {
+       "label": "Crescent",
+       "value": "Rule of Schoch for the least height"
+      },
+      {
+       "label": "Fixed",
+       "value": "D belongs to Amenemhat III"
+      }
+     ],
+     "coverage": "Four papyri as Parker read them. Later studies use about forty lunar dates, which were not accessible.",
+     "script": "node scripts/lunar-dates.mjs",
+     "sensitivity": "Another visibility rule, Memphis or Elephantine as the place, a crescent one degree easier or harder to see, and an hour more or less for the rotation of the Earth change single dates by one day and leave the comparison as it is."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "cnpparkercal",
+      "locator": "§§ 317–335, pp. 63–67"
+     },
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 180–184"
+     },
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 79–85"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfsothisplace",
+    "projectId": "pcndemo",
+    "title": "One letter, four places of observation",
+    "question": "How far does the date of the Sothic letter depend on where the star was watched?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Sun 8.6° below the horizon",
+      "Sun 9.4° below the horizon"
+     ],
+     "rows": [
+      {
+       "label": "Memphis",
+       "cells": [
+        "1874–1871",
+        "1878–1875"
+       ]
+      },
+      {
+       "label": "Lahun",
+       "cells": [
+        "1871–1868",
+        "1875–1872"
+       ]
+      },
+      {
+       "label": "Thebes",
+       "cells": [
+        "1856–1853",
+        "1860–1857"
+       ]
+      },
+      {
+       "label": "Elephantine",
+       "cells": [
+        "1849–1846",
+        "1853–1850"
+       ]
+      }
+     ],
+     "method": "First year of Senwosret III, if the rising of Sirius on IV prt 16 of his year 7 was seen at each place. Both depths of the Sun are assumptions. A clearer sky or a sharper eye needs less."
+    },
+    "reading": "From Memphis to Elephantine the same line of the same letter moves the first year of the king by about twenty-five years. The high and the low chronology of the Middle Kingdom differ by about that much. They read the letter alike and disagree about where the observer stood.",
+    "limits": "The letter announces the rising and does not report it, so that the day may have been reckoned and not seen. That the year is a year 7 of Senwosret III is inferred.",
+    "known": "That the place matters is common knowledge in the literature on Sothic dates. The figures were computed for this project.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Take the rising of Sirius on day 16 of the fourth month of peret in a year 7.",
+      "Compute for each year how deep the Sun stood below the horizon when the star rose.",
+      "List the years in which that day was the first with enough darkness."
+     ],
+     "parameters": [
+      {
+       "label": "Places",
+       "value": "Memphis 29.9°, Lahun 29.2°, Thebes 25.7°, Elephantine 24.1° north"
+      },
+      {
+       "label": "Depth of the Sun",
+       "value": "8.6° and 9.4°"
+      }
+     ],
+     "coverage": "One letter, pBerlin 10012.",
+     "script": "node scripts/lunar-dates.mjs"
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 177–184"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoillahun",
+      "passageId": "cngillahunrising"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfwag",
+    "projectId": "pcndemo",
+    "title": "The Wag feast of year 18 is read in two ways, and they disagree",
+    "question": "Does the lunar date in the letter about the Wag feast support the usual first year of Amenemhat III?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Year 18",
+      "Lunar day on II šmw 17",
+      "Lunar day 13 (Parker)",
+      "Lunar day 17 (reading in the corpus)"
+     ],
+     "rows": [
+      {
+       "label": "Year 1 = 1878",
+       "cells": [
+        "1861",
+        "14",
+        "1 day off",
+        "3 days off"
+       ]
+      },
+      {
+       "label": "Year 1 = 1861",
+       "cells": [
+        "1844",
+        "17",
+        "4 days off",
+        "fits"
+       ]
+      },
+      {
+       "label": "Year 1 = 1856",
+       "cells": [
+        "1839",
+        "11",
+        "2 days off",
+        "6 days off"
+       ]
+      },
+      {
+       "label": "Year 1 = 1850",
+       "cells": [
+        "1833",
+        "16",
+        "3 days off",
+        "1 day off"
+       ]
+      },
+      {
+       "label": "Year 1 = 1842",
+       "cells": [
+        "1825",
+        "13",
+        "fits",
+        "4 days off"
+       ]
+      },
+      {
+       "label": "Year 1 = 1839",
+       "cells": [
+        "1822",
+        "15",
+        "2 days off",
+        "2 days off"
+       ]
+      },
+      {
+       "label": "Year 1 = 1836",
+       "cells": [
+        "1819",
+        "17",
+        "4 days off",
+        "fits"
+       ]
+      }
+     ],
+     "method": "Lunar day on which the Wag feast of year 18 (pBerlin 10016) fell, for several first years of its king. Same calculation as for the other papyri."
+    },
+    "reading": "With Parker’s day 13 the letter fits his first year for Amenemhat III, 1842, exactly. The text as it stands in the corpus says something else: the feast is the second day after the half-month, and that is day 17. Then a first year in 1842 is four days off, and first years in 1861 and 1836 fit. One of the props of the high chronology thus depends on a rule taken over from the civil calendar, against words in the letter that are partly restored.",
+    "limits": "The decisive words are damaged. “Second day after” may be counted so that day 16 is meant; then a first year in 1850 fits, and 1842 is three days off. Luft’s edition and his discussion of the feast were not accessible, and he or Krauss may have treated the conflict.",
+    "known": "Parker does not mention the damaged words where he dates the letter. A treatment of the conflict was not found in the works read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Take the day of the feast from the letter: day 17 of the second month of shemu in year 18.",
+      "Compute the day of the lunar month on that date for several first years of the king.",
+      "Compare it with Parker’s day 13 and with the reading in the corpus, day 17."
+     ],
+     "parameters": [
+      {
+       "label": "Letter",
+       "value": "pBerlin 10016"
+      },
+      {
+       "label": "First years tried",
+       "value": "1878, 1861, 1856, 1850, 1842, 1839, 1836 BCE"
+      }
+     ],
+     "coverage": "One letter.",
+     "script": "node scripts/lunar-dates.mjs"
+    },
+    "examples": [
+     {
+      "oraec": "1289",
+      "note": "The letter, with the restoration in the first sentence."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "cnpparkercal",
+      "locator": "§§ 182–185 and 336, pp. 35–37 and 67–68"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoberlin10016",
+      "passageId": "cngberlin10016wag"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfequation",
+    "projectId": "pcndemo",
+    "title": "Two counts of years equated by a word",
+    "question": "Do other Egyptian texts say in words that a year of one count is a year of another?",
+    "queries": [
+     {
+      "id": "cnfequationq0",
+      "label": "“corresponding to” + year of reign",
+      "all": [
+       [
+        "116761"
+       ],
+       [
+        "850581",
+        "850582"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0
+      ],
+      "scope": {
+       "mode": "phrase",
+       "within": 2
+      },
+      "hits": [
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "id": "cnfequationq1",
+      "label": "two years of reign close together",
+      "all": [
+       [
+        "850581",
+        "850582"
+       ],
+       [
+        "850581",
+        "850582"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scope": {
+       "mode": "phrase",
+       "within": 25
+      },
+      "hits": [
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "reading": "The first search finds 2 texts. Only one of them equates two counts: the biography of Ameny. The other, an inscription of Ramesses II, says that something happened “at the time of year 1”. The second search finds 1, again Ameny. The corpus thus offers no second example of the formula. The silence of the double-dated stelae weighs less than it seems, because no custom of writing the equation out can be shown.",
+    "limits": "Other words could express the equation, and sentences are those of the corpus. Double dates that stand in separate sentences are not found by the second search.",
+    "known": "Ameny’s dating is well known. A search of the corpus for parallels was not found in the works read.",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "Search for the word ḫft before a year of reign, side by side or one word apart.",
+      "Search for two years of reign in one sentence.",
+      "Read each place in the corpus."
+     ],
+     "parameters": [
+      {
+       "label": "Distance",
+       "value": "ḫft up to two words before the year; two years up to 25 words apart"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the searches in the Egyptian corpus section"
+    },
+    "examples": [
+     {
+      "oraec": "35",
+      "note": "Ramesses II: “at the time of year 1”, no equation."
+     },
+     {
+      "oraec": "695",
+      "note": "Ameny: year 43 of the king corresponds to year 25 in the nome."
+     },
+     {
+      "oraec": "349",
+      "note": "Leiden V 4: two years without a linking word."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "cnpneale",
+      "locator": "pp. 57–58"
+     }
+    ],
+    "sourceRefs": [
      {
       "sourceId": "cnoameny",
       "passageId": "cngamenycorresponding"
@@ -5003,6 +7277,375 @@
     ],
     "reading": "The first two layouts give the same date for the son’s first year. The choice between them changes the life of one king and hardly the chronology. Only the third moves everything that comes after, by eleven years.",
     "limits": "Year 7 = 1872 BCE makes year 1 = 1878, year 20 = 1859 and year 31 = 1848. The dates are arithmetic from Parker’s figure and share its assumptions. A low chronology moves all of them together.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "cnjsameyear",
+    "projectId": "pcndemo",
+    "kind": "reading",
+    "title": "The two years of a double date are one year",
+    "statement": "Where a stela names two kings, each with a year, both years mean the time when the stela was made.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "cnjsameyeara0",
+      "text": "They mark two moments in the life of the owner.",
+      "refs": [
+       {
+        "publicationId": "cnpneale",
+        "locator": "p. 58"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "Ten, two and three years have to be added to the first half of the dynasty, and the custom of a joint reign loses its only dated proof.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpneale",
+      "locator": "pp. 57–58"
+     },
+     {
+      "publicationId": "cnpmurnane",
+      "locator": "pp. 1–7"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoleidenv4",
+      "passageId": "cngleidenv4dates"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjyearseven",
+    "projectId": "pcndemo",
+    "kind": "attribution",
+    "title": "The Sothic letter belongs to Senwosret III",
+    "statement": "The letter that announces the rising of Sothis was written in year 7 of Senwosret III.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "cnjyearsevena0",
+      "text": "Another king whose papers lay in the same archive.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The letter would date another reign, and every absolute date derived from it for this dynasty would move.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 178–179"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoillahun",
+      "passageId": "cngillahunrising"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjobserver",
+    "projectId": "pcndemo",
+    "kind": "assumption",
+    "title": "The star was watched in the north",
+    "statement": "The rising announced at Lahun is that seen at Memphis or Lahun itself.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "cnjobservera0",
+      "text": "It was watched at Elephantine. The date is then about 1830.",
+      "refs": [
+       {
+        "publicationId": "cnperdil",
+        "locator": "Introduction"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "Year 7 falls about twenty-five years later.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 177–184"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "cnfsothisplace"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjparker1872",
+    "projectId": "pcndemo",
+    "kind": "dating",
+    "title": "Year 7 is 1872 BCE",
+    "statement": "The rising of Sothis fell on the day named in the letter in 1872 BCE.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjparker1872a0",
+      "text": "About 1830 BCE.",
+      "refs": [
+       {
+        "publicationId": "cnperdil",
+        "locator": "Introduction"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "All absolute dates in the three layouts move together. The lengths of the reigns stay as they are.",
+    "restsOn": [
+     "cnjyearseven",
+     "cnjobserver",
+     "cnjwagday"
+    ],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "p. 184"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "cnfsothisplace",
+     "cnfmoon"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjwagday",
+    "projectId": "pcndemo",
+    "kind": "reading",
+    "title": "The Wag feast fell on day 13 of the lunar month",
+    "statement": "The movable Wag feast was kept on the thirteenth day of the month, two days before the full moon.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjwagdaya0",
+      "text": "On day 17, the second day after the half-month, as the letter reads in the corpus.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The letter of year 18 no longer fits 1842 as the first year of Amenemhat III.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparkercal",
+      "locator": "§§ 182–185, pp. 35–37"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoberlin10016",
+      "passageId": "cngberlin10016wag"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "cnfwag"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjpapyrusc",
+    "projectId": "pcndemo",
+    "kind": "attribution",
+    "title": "The papyrus of year 32 belongs to Senwosret III",
+    "statement": "pBerlin 10006, with a lunar date in year 32, was written under Senwosret III.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjpapyrusca0",
+      "text": "It belongs to Amenemhat III.",
+      "refs": []
+     },
+     {
+      "id": "cnjpapyrusca1",
+      "text": "Its king is not known.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The moon dates lose their hold on his first year, and one of the arguments for a long reign goes with them.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparkercal",
+      "locator": "§§ 317–335, pp. 63–67"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "cnfmoon"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjpapyrus55",
+    "projectId": "pcndemo",
+    "kind": "attribution",
+    "title": "The papyrus of years 19 and 1 belongs to Senwosret III and Amenemhat III",
+    "statement": "pBerlin 10055 passes from year 19 of Senwosret III to year 1 of his son.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjpapyrus55a0",
+      "text": "Senwosret II and Senwosret III.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 66, 81–82"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The end of the count at year 19 rests on the stelae from Abydos alone.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 66, 81–82"
+     },
+     {
+      "publicationId": "cnpmurnane",
+      "locator": "p. 9, note 37"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjnotes3039",
+    "projectId": "pcndemo",
+    "kind": "attribution",
+    "title": "The builders’ notes of years 30 and 39 count the years of Senwosret III",
+    "statement": "The notes on stones at Dahshur and Abydos give years of the king whose buildings they come from.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjnotes3039a0",
+      "text": "They count the years of Amenemhat III, who finished or repaired the buildings.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 77–78"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "No document has a year of Senwosret III above 19.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 72–78"
+     },
+     {
+      "publicationId": "cnpneale",
+      "locator": "pp. 58–59"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjturinline",
+    "projectId": "pcndemo",
+    "kind": "reading",
+    "title": "The thirty years of the king list are those of Senwosret III",
+    "statement": "The damaged line of the Turin king list with thirty years or more belongs to Senwosret III.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "cnjturinlinea0",
+      "text": "It belongs to Amenemhat II.",
+      "refs": [
+       {
+        "publicationId": "cnphaney",
+        "locator": "pp. 77–78, 82"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The list no longer supports a long reign.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpmurnane",
+      "locator": "p. 12"
+     },
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 77–78, 82"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoturin"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjhaneyonly",
+    "projectId": "pcndemo",
+    "kind": "edition",
+    "title": "The debate is known here through one thesis",
+    "statement": "What Wegner, Obsomer, Tallet and Gautschy argue is taken from Haney (2018).",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "Haney argues for a joint reign. An argument she passed over is missing here as well.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnphaney",
+      "locator": "pp. 70–83, 132–134"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

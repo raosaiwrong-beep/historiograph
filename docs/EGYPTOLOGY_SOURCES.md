@@ -4,14 +4,14 @@ Written by `scripts/build-projects.mjs`. Do not edit by hand.
 
 | Project | Claims | Publications | of them read in abstract only | Relations | of them documented | Primary sources | Names |
 |---|---|---|---|---|---|---|---|
-| Which year was it? Competing chronologies of ancient Egypt | 18 | 23 | 11 | 21 | 1 | 11 | 10 |
-| The workmen of Deir el-Medina | 16 | 17 | 9 | 18 | 1 | 11 | 14 |
+| Which year was it? Competing chronologies of ancient Egypt | 18 | 24 | 11 | 21 | 1 | 12 | 10 |
+| The workmen of Deir el-Medina | 16 | 17 | 9 | 18 | 1 | 12 | 14 |
 | Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 20 | 24 | 12 | 17 | 1 | 15 | 13 |
 | What did the Greeks learn in Egypt? | 22 | 22 | 5 | 20 | 4 | 14 | 7 |
 | Who made Egyptology? Rival schools, methods and aims | 16 | 19 | 7 | 15 | 1 | 6 | 13 |
-| Maat: truth, justice and the balance | 18 | 13 | 3 | 17 | 2 | 8 | 5 |
+| Maat: truth, justice and the balance | 18 | 13 | 3 | 17 | 2 | 11 | 5 |
 | Was Egyptian mathematics only practical? | 25 | 15 | 4 | 19 | 4 | 7 | 7 |
-| One god or many? Gods whose roles changed | 20 | 22 | 8 | 16 | 1 | 12 | 8 |
+| One god or many? Gods whose roles changed | 20 | 22 | 8 | 16 | 1 | 17 | 8 |
 | How did hieroglyphic writing begin? | 19 | 19 | 7 | 16 | 1 | 8 | 6 |
 
 ## Books quoted from the text
@@ -152,10 +152,11 @@ These were consulted in December 2026 to check particular points. They are cited
 | 1929 | Gunn, Peet | [Four Geometrical Problems from the Moscow Mathematical Papyrus](https://doi.org/10.2307/3854111), The Journal of Egyptian Archaeology 15 | pp. 167–177 |
 | 1930 | Breasted | [The Edwin Smith Surgical Papyrus I](https://isac.uchicago.edu/research/publications/oip/edwin-smith-surgical-papyrus-volume-1-hieroglyphic-transliteration) | the introduction, pp. 1–77 |
 | 1934 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings IV: Lower and Middle Egypt](https://www.griffith.ox.ac.uk/topbib/pdf/pm4.pdf) | pp. 228–230 |
+| 1950 | Parker | [The Calendars of Ancient Egypt](https://isac.uchicago.edu/research/publications/saoc/saoc-26-calendars-ancient-egypt) | §§ 179–187 and 317–340, pp. 35–37 and 63–69 |
 | 1951 | de Buck | [The Egyptian Coffin Texts IV: Texts of Spells 268–354](https://isac-assets.s3.amazonaws.com/isac-publications/oip67.pdf) | pp. ix–xiv, the lists of copies and of corresponding spells; the hieroglyphic text of spell 335 (pp. 184 ff.) was located and not read |
 | 1952 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings VII: Nubia, the Deserts, and Outside Egypt](https://www.griffith.ox.ac.uk/topbib/pdf/pm7.pdf) | pp. 143 and 151 |
 | 1966 | Théodoridès | Le « testament » de Naunakhte, Revue internationale des droits de l’Antiquité 13 | pp. 38–43 and the conclusion |
-| 1967 | Wente | [Late Ramesside Letters](https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters) | pp. 1–18 and letters 21, 28 and 37, pp. 53–54, 59–62 and 71–74 |
+| 1967 | Wente | [Late Ramesside Letters](https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters) | pp. 1–18 and letters 21, 28 and 37 with the notes, pp. 53–54, 59–62 and 71–74 |
 | 1972 | Porter, Moss | [Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings II: Theban Temples](https://www.griffith.ox.ac.uk/topbib/pdf/pm2.pdf) | pp. 11–13 |
 | 1976 | Parker | [The Sothic Dating of the Twelfth and Eighteenth Dynasties](https://isac-assets.s3.amazonaws.com/isac-publications/saoc39.pdf), Studies in Honor of George R. Hughes | pp. 177–186 |
 | 1977 | Murnane | [Ancient Egyptian Coregencies](https://isac.uchicago.edu/research/publications/saoc/saoc-40-ancient-egyptian-coregencies) | pp. 1–13, 199–200 and 224–229 |
@@ -188,6 +189,7 @@ Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English
 | Stela of Wepwawet-aa | [oraec349](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec349.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec349) |
 | Biography of Amenemhat, called Ameny, at Beni Hasan | [oraec695](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec695.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec695) |
 | Boundary stela of Senwosret III at Semna, year 16 | [oraec1091](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1091.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091) |
+| Letter about the Wag feast | [oraec1289](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1289.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1289) |
 | Letter of the scribe Neferhotep to the vizier To | [oraec852](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec852.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec852) |
 | Letter of the vizier Khay to the foreman Nebnefer | [oraec2815](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2815.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2815) |
 | Letter of Butehamon and the crew to General Piankh | [oraec424](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec424.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec424) |
@@ -215,6 +217,9 @@ Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English
 | The words of Khakheperreseneb | [oraec267](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec267.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267) |
 | Stela of the vizier Mentuhotep | [oraec82](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec82.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec82) |
 | Record of a lawsuit of the reign of Akhenaten | [oraec242](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec242.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec242) |
+| Architrave of Hesi | [oraec754](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec754.json) | Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec754) |
+| Architrave from the tomb of Qar | [oraec1810](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1810.json) | Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1810) |
+| Stela of Antef, son of Senet | [oraec2853](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2853.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2853) |
 | Papyrus Anastasi I, the satirical letter of Hori | [oraec9](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec9.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec9) |
 | Letters II and III of Heqanakht | [oraec150](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec150.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec150) |
 | Letter of Henuttawi about short grain | [oraec261](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec261.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec261) |
@@ -228,6 +233,11 @@ Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English
 | Letter of Ipy to Amenhotep IV | [oraec647](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec647.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec647) |
 | Restoration stela of Tutankhamun | [oraec70](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec70.json) | Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec70) |
 | Block with a hymn to Osiris, reign of Akhenaten | [oraec1677](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1677.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1677) |
+| Shorter hymn to the Aten, copy on a west wall | [oraec3565](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec3565.json) | Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3565) |
+| Door jamb with praise of the king | [oraec936](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec936.json) | Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec936) |
+| Stela of Ikhernofret | [oraec193](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec193.json) | Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec193) |
+| The Quarrel of Apophis and Seqenenre | [oraec354](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec354.json) | Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec354) |
+| Prayer to Re-Harakhty in Papyrus Anastasi II | [oraec1558](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1558.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1558) |
 | Papyrus Anastasi V, prayer of a pupil to Thoth | [oraec2099](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2099.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2099) |
 | Rock inscription of the reign of Djoser in Sinai | [oraec1424](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1424.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1424) |
 | Biographical inscription of Debehen | [oraec174](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec174.json) | Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec174) |

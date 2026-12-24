@@ -2477,6 +2477,351 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "67770",
+        "gloss": "komm!",
+        "pos": "verb"
+       },
+       {
+        "w": "((n))",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=((j))",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Ḏḥw,tj",
+        "form": "Ḏḥw.tj",
+        "lemma": "185290",
+        "gloss": "Thot",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣbw",
+        "form": "hbj",
+        "lemma": "98120",
+        "gloss": "Ibis",
+        "pos": "noun"
+       },
+       {
+        "w": "šps,j",
+        "form": "šps.j",
+        "lemma": "400546",
+        "gloss": "herrlich",
+        "pos": "adjective"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜣbw",
+        "form": "ꜣbi̯",
+        "lemma": "73",
+        "gloss": "wünschen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "Ḫmnw",
+        "form": "Ḫmn.w",
+        "lemma": "117260",
+        "gloss": "Stadt der Acht (Hermopolis magna)",
+        "pos": "place name"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zẖꜣ,w-šꜥ,t",
+        "form": "zẖꜣ.w-šꜥ.t",
+        "lemma": "853911",
+        "gloss": "Sekretär",
+        "pos": "noun"
+       },
+       {
+        "w": "(n)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "psḏ,t",
+        "form": "Psḏ.t",
+        "lemma": "62500",
+        "gloss": "Götterneunheit",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥꜣ",
+        "form": "ꜥꜣ",
+        "lemma": "34760",
+        "gloss": "der Große",
+        "pos": "noun"
+       },
+       {
+        "w": "jm,j",
+        "form": "jm.j",
+        "lemma": "25130",
+        "gloss": "befindlich in (lokal)",
+        "pos": "adjective"
+       },
+       {
+        "w": "Wnw",
+        "form": "Wnw",
+        "lemma": "46390",
+        "gloss": "Hermopolis magna",
+        "pos": "place name"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "67770",
+        "gloss": "komm!",
+        "pos": "verb"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.y",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sḫr.w.pl",
+        "form": "sḫr",
+        "lemma": "142800",
+        "gloss": "Vorkehrungen",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sšꜣw",
+        "form": "šsꜣ",
+        "lemma": "157030",
+        "gloss": "erfahren sein",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jꜣw,ṱ",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nfr",
+        "form": "nfr",
+        "lemma": "550034",
+        "gloss": "gut",
+        "pos": "adjective"
+       },
+       {
+        "w": "jꜣw,ṱ",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Komparativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jꜣw,t",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "gmi̯.y",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "(für gut/geeignet) befinden",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form"
+       },
+       {
+        "w": "=tw",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sšsꜣw",
+        "form": "šsꜣ",
+        "lemma": "157030",
+        "gloss": "erfahren sein",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851173",
+        "gloss": "[Suffix Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "fungieren als",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "sr",
+        "form": "sr",
+        "lemma": "138920",
+        "gloss": "hoher Beamter",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "wrmanastasioffice0",
@@ -2565,12 +2910,188 @@
         "origin": "demo"
        },
        {
+        "id": "wrvsinai2alllit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Horus Netjeri-khet, given power, stability, life, joy of heart, for ever. Overseer of the expedition, administrator of the desert, Ankhen. Mission of the king … all health. He gives to him from this mountain.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "wrvsinai2allen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "Horus Netjerikhet, to whom are given power, life, endurance and joy for ever. Overseer of the expedition, administrator of the desert, Ankhen. Royal command …(?)… all health. He gives to him from this mountain.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥrw",
+        "form": "Ḥr.w",
+        "lemma": "400034",
+        "gloss": "[Königstitel]",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Nṯrj-ẖ,t",
+        "form": "Nṯr.j-ẖ.t",
+        "lemma": "400266",
+        "gloss": "KN/Djoser",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ḏ",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "[wꜣs]",
+        "form": "wꜣs",
+        "lemma": "43300",
+        "gloss": "Wohlergehen",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "⸢ḏd⸣",
+        "form": "ḏd",
+        "lemma": "400140",
+        "gloss": "Dauer",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38540",
+        "gloss": "Leben",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢ꜣw,t-jb⸣",
+        "form": "ꜣw.t-jb",
+        "lemma": "42",
+        "gloss": "Fröhlichkeit",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig",
+        "pos": "adverb"
+       },
+       {
+        "w": "jmj-rʾ-mšꜥ",
+        "form": "jm.j-rʾ-mšꜥ",
+        "lemma": "400043",
+        "gloss": "[Titel]",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥḏ-mr-ḫꜣs,t",
+        "form": "ꜥḏ-mr-ḫꜣs.t",
+        "lemma": "400269",
+        "gloss": "[Titel]",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥnḫ-n",
+        "gloss": "[Bestandteil eines PN]"
+       },
+       {
+        "w": "wp,t",
+        "form": "wpw.t",
+        "lemma": "45750",
+        "gloss": "Auftrag",
+        "pos": "noun"
+       },
+       {
+        "w": "nsw,t",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König von OÄ",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥꜣt",
+        "gloss": "[nicht zuweisbar]"
+       },
+       {
+        "w": "ẖr-tp",
+        "gloss": "[nicht zuweisbar]"
+       },
+       {
+        "w": "_",
+        "gloss": "[unleserlich]"
+       },
+       {
+        "w": "⸢snb⸣",
+        "form": "snb",
+        "lemma": "136950",
+        "gloss": "Gesundheit",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḏ=f",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb"
+       },
+       {
+        "w": "n=f",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏw",
+        "form": "ḏw",
+        "lemma": "182830",
+        "gloss": "Berg",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "[Pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "wrisinai2all0",
+        "topic": "grammar",
+        "at": "ḏ=f n=f",
+        "text": "The only finite verb of the inscription, a suffix conjugation with subject and dative. Neither pronoun is explained by the text. The picture shows who gives.",
         "origin": "demo"
        }
       ],
@@ -2655,6 +3176,530 @@
         "text": "He says about this tomb: It was the king of Upper and Lower Egypt Menkaure, given life for ever, when it happened that [he was going] upon the road beside the upper one(?), to see the work at “Divine is Menkaure”, that the king’s master builder and the two greatest of the directors of craftsmen … stood upon it to see the work that was done … Fifty men were set to do the work on it every day, together with the way of the embalming place. His Majesty commanded that they should not be taken at any hour for anything beyond doing the work on it, until he was satisfied.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bezüglich",
+        "pos": "preposition"
+       },
+       {
+        "w": "jz",
+        "form": "jz",
+        "lemma": "31010",
+        "gloss": "Grab",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Hervorhebungspartikel in der jn-Konstruktion]",
+        "pos": "particle"
+       },
+       {
+        "w": "nswt-bj,t",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von Ober- und Unterägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "Mn-kꜣ,w-Rꜥw",
+        "form": "Mn-kꜣ.w-Rꜥw",
+        "lemma": "450221",
+        "gloss": "Mykerinos",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38540",
+        "gloss": "Leben",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "sk",
+        "form": "jsk",
+        "lemma": "851438",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "[sḏꜣ.t]",
+        "form": "sḏꜣ",
+        "lemma": "150210",
+        "gloss": "gehen",
+        "pos": "verb",
+        "verb": "infinitive, t-form",
+        "state": "restored"
+       },
+       {
+        "w": "⸢ḥr⸣",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition",
+        "state": "damaged"
+       },
+       {
+        "w": "wꜣ,t",
+        "form": "wꜣ.t",
+        "lemma": "42490",
+        "gloss": "Weg",
+        "pos": "noun"
+       },
+       {
+        "w": "r-gs",
+        "form": "r-gs",
+        "lemma": "851526",
+        "gloss": "neben",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥr,j",
+        "form": "ḥr.j",
+        "lemma": "108330",
+        "gloss": "der Obere (Totentempel mit Pyramide)",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mꜣꜣ",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "kꜣ,t",
+        "form": "kꜣ.t",
+        "lemma": "163010",
+        "gloss": "Arbeit",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "betreffs",
+        "pos": "preposition"
+       },
+       {
+        "w": "Nṯr,j-Mn-kꜣ,w-Rꜥw",
+        "form": "Nṯr.j-Mn-kꜣ.w-Rꜥw",
+        "lemma": "852566",
+        "gloss": "Göttlich ist Mykerinos (Pyramidenkomplex des Mykerinos)",
+        "pos": "name of an institution"
+       },
+       {
+        "w": "⸢jw⸣",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "[jri̯]",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "mḏḥ,w-qd,w-nswt",
+        "form": "mḏḥ.w-qd.w-nswt",
+        "lemma": "855706",
+        "gloss": "Baumeister des Königs",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "wr-ḫrp-ḥmw,t.⸢du⸣",
+        "form": "wr-ḫrp-ḥmw.t",
+        "lemma": "47660",
+        "gloss": "Größter der Leiter der Handwerker (Hohepriester von Memphis)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[⸮_?].pl",
+        "form": "_",
+        "lemma": "850831",
+        "gloss": "[Wort]",
+        "state": "damaged"
+       },
+       {
+        "w": "ꜥḥꜥ",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "stehen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mꜣꜣ",
+        "form": "mꜣꜣ",
+        "lemma": "66270",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "kꜣ,t",
+        "form": "kꜣ.t",
+        "lemma": "163010",
+        "gloss": "Arbeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jrr![.t]",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "tun",
+        "pos": "verb",
+        "verb": "participle, passive, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "[sk]",
+        "form": "jsk",
+        "lemma": "851438",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle",
+        "state": "restored"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "zurücklassen",
+        "pos": "verb"
+       },
+       {
+        "w": "rmṯ",
+        "form": "rmṯ",
+        "lemma": "94530",
+        "gloss": "Mensch",
+        "pos": "noun"
+       },
+       {
+        "w": "50",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb"
+       },
+       {
+        "w": "kꜣ,t",
+        "form": "kꜣ.t",
+        "lemma": "163010",
+        "gloss": "Arbeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "an",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rꜥw-nb",
+        "form": "rꜥw-nb",
+        "lemma": "93320",
+        "gloss": "täglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "šmm,t",
+        "form": "šmm.t",
+        "lemma": "154930",
+        "gloss": "Verbindungsweg",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "h,w",
+        "form": "hʾ",
+        "lemma": "97220",
+        "gloss": "Hof",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu; von her; [Dativ: Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wꜥb,t",
+        "form": "wꜥb.t",
+        "lemma": "44540",
+        "gloss": "reine Stätte (Balsamierungsstätte, Werkstatt)",
+        "pos": "noun"
+       },
+       {
+        "w": "wḏ",
+        "form": "wḏ",
+        "lemma": "51970",
+        "gloss": "befehlen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "t⸢m⸣",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "=⸢sn⸣",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢jṯi̯⸣",
+        "form": "jṯi̯",
+        "lemma": "33560",
+        "gloss": "nehmen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "wnw,t",
+        "form": "wnw.t",
+        "lemma": "46430",
+        "gloss": "Dienstleistung",
+        "pos": "noun"
+       },
+       {
+        "w": "nb(.t)",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥꜣ,w",
+        "form": "ḥꜣ.w",
+        "lemma": "800061",
+        "gloss": "außer",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "kꜣ,t",
+        "form": "kꜣ.t",
+        "lemma": "163010",
+        "gloss": "Arbeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "an",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥtp",
+        "form": "ḥtp.w",
+        "lemma": "111260",
+        "gloss": "Zufriedenheit",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "wridebehenvisit0",
+        "topic": "grammar",
+        "at": "sk ḫpr",
+        "text": "sk opens a clause of circumstance, “when it happened”. With such particles a story can have a background. The Sinai inscription has none.",
         "origin": "demo"
        }
       ],
@@ -2911,7 +3956,91 @@
       "sourceRefs": [],
       "claimIds": [
        "wrc13"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb1h0s1",
+         "text": "Some labels carry numerals.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "wrb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h0s2",
+         "text": "Others name the origin of goods.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [
+          "wrb1e3"
+         ],
+         "restsOn": [
+          "wrjplacenames"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h0s3",
+         "text": "Someone counted goods and noted where they came from.",
+         "from": [
+          "wrgb1h0s1",
+          "wrgb1h0s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h0s4",
+         "text": "Writing was invented for that purpose.",
+         "from": [
+          "wrgb1h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb1h0o0",
+         "text": "Numerals are a system of their own and do not need writing.",
+         "against": "wrgb1h0s4",
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "pp. 143–144"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "wrgb1h0o1",
+         "text": "Every reading but “Elephantine” is a guess.",
+         "against": "wrgb1h0s2",
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "pp. 139–141"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The use of the oldest surviving examples is not the reason for an invention."
+       ]
+      }
      },
      {
       "id": "wrb1h1",
@@ -2925,7 +4054,90 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb1h1s1",
+         "text": "The labels were cut from plates after they had been inscribed.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h1s2",
+         "text": "The signs were filled with paste and carefully drawn.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h1s3",
+         "text": "They were made in series for this tomb.",
+         "from": [
+          "wrgb1h1s1",
+          "wrgb1h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h1s4",
+         "text": "Marking goods had become part of a ceremony.",
+         "from": [
+          "wrgb1h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h1s5",
+         "text": "Writing served display and not accounts.",
+         "from": [
+          "wrgb1h1s4"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb1h1o0",
+         "text": "A ceremony that copies the marking of goods needs a practice of marking goods.",
+         "against": "wrgb1h1s5",
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "pp. 143–144"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Both observations on the making come from one study.",
+        "A tomb shows the use of writing in a tomb."
+       ]
+      }
      },
      {
       "id": "wrb1h2",
@@ -2936,7 +4148,60 @@
       "sourceRefs": [],
       "claimIds": [
        "wrc12"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb1h2s1",
+         "text": "The labels count goods.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "wrb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h2s2",
+         "text": "They were made with care for a royal burial.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb1h2s3",
+         "text": "At the royal court accounts and display were one thing.",
+         "from": [
+          "wrgb1h2s1",
+          "wrgb1h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb1h2o0",
+         "text": "This describes the finds and does not explain the invention.",
+         "against": "wrgb1h2s3",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Without finds from settlements it cannot be tested."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -2959,6 +4224,9 @@
        "wrb1h2": "favours"
       },
       "why": "Stauder grants that they reflect real record-keeping. He adds that numerals form a system of their own and do not show that language was written for accounts.",
+      "restsOn": [
+       "wrjujsingle"
+      ],
       "origin": "demo"
      },
      {
@@ -2980,6 +4248,10 @@
        "wrb1h2": "compatible"
       },
       "why": "They were made in one place, in series, and not at the place where the goods came from.",
+      "restsOn": [
+       "wrjstauderreads",
+       "wrjujsingle"
+      ],
       "origin": "demo"
      },
      {
@@ -3001,6 +4273,10 @@
        "wrb1h2": "compatible"
       },
       "why": "The effort adds nothing to the legibility.",
+      "restsOn": [
+       "wrjstauderreads",
+       "wrjujsingle"
+      ],
       "origin": "demo"
      },
      {
@@ -3026,6 +4302,10 @@
        "wrb1h2": "favours"
       },
       "why": "Origins of goods would suit accounts. Stauder stresses that every reading is hypothetical and that only “Elephantine” is supported by later spellings.",
+      "restsOn": [
+       "wrjplacenames",
+       "wrjujsingle"
+      ],
       "origin": "demo"
      },
      {
@@ -3160,7 +4440,68 @@
       "heldBy": "A technical explanation",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb2h0s1",
+         "text": "Early signs often stand for names and whole notions.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "pp. 139–145"
+          }
+         ]
+        },
+        {
+         "id": "wrgb2h0s2",
+         "text": "Verbs and endings were hardly written.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb2h0s3",
+         "text": "The script could not yet write sentences.",
+         "from": [
+          "wrgb2h0s1",
+          "wrgb2h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb2h0o0",
+         "text": "Signs for nearly all consonants existed in the First Dynasty.",
+         "against": "wrgb2h0s3",
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "p. 145"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "What was not written is taken for what could not be written."
+       ]
+      }
      },
      {
       "id": "wrb2h1",
@@ -3178,7 +4519,87 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb2h1s1",
+         "text": "The means were there centuries before the texts.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb2h1s2",
+         "text": "The first long texts stand in new places and concern new occasions.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb2e1",
+          "wrb2e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb2h1s3",
+         "text": "Even later most inscriptions have no verb, and the share grows only in some parts of the tomb.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "wrftombverbs"
+         ]
+        },
+        {
+         "id": "wrgb2h1s4",
+         "text": "Texts came with a use for them.",
+         "from": [
+          "wrgb2h1s1",
+          "wrgb2h1s2",
+          "wrgb2h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb2h1o0",
+         "text": "The growth at the entrance is clear at Saqqara and weak at Giza.",
+         "against": "wrgb2h1s3",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "wrftombverbs"
+         ]
+        },
+        {
+         "id": "wrgb2h1o1",
+         "text": "Why the new occasions arose then is not explained.",
+         "against": "wrgb2h1s4",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "All of it is stone from tombs. Offices may have had other needs."
+       ]
+      }
      },
      {
       "id": "wrb2h2",
@@ -3187,7 +4608,69 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb2h2s1",
+         "text": "A sign in the shape of a papyrus roll is known from the end of the First Dynasty.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "p. 145"
+          }
+         ]
+        },
+        {
+         "id": "wrgb2h2s2",
+         "text": "Papyri with texts have been lost.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [
+          "wrjlostpapyri"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb2h2s3",
+         "text": "Narrative texts existed before they appear on stone.",
+         "from": [
+          "wrgb2h2s1",
+          "wrgb2h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb2h2o0",
+         "text": "The first long texts on stone look like experiments and not like copies.",
+         "against": "wrgb2h2s3",
+         "reply": "That is an impression from very few texts.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "wrodebehen",
+           "passageId": "wrgdebehenvisit"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The absence of finds allows this answer and gives no support to it."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3295,6 +4778,9 @@
        "wrb2h1": "favours"
       },
       "why": "When the script could write everything, most inscriptions still did not.",
+      "restsOn": [
+       "wrjstonesample"
+      ],
       "origin": "demo"
      },
      {
@@ -3311,6 +4797,10 @@
        "wrb2h2": "compatible"
       },
       "why": "The absence of papyri is due to survival. It leaves the third answer open.",
+      "restsOn": [
+       "wrjlostpapyri",
+       "wrjstonesample"
+      ],
       "origin": "demo"
      }
     ],
@@ -3439,6 +4929,17 @@
     "reading": "The number of texts rises steeply from the Fourth to the Sixth Dynasty. Their build hardly changes. Fewer than three texts in ten contain any verb, and the share of verbs among all words goes from 4.6 to 6.3 per cent. Long sentences exist from the Fourth Dynasty on, but most of them are lists: the longest Fourth Dynasty text is an offering list. The great biographies stand out against a mass of names, titles and formulas.",
     "limits": "The editors’ division into sentences was used. Papyri are few, because few survive. The figures describe what was cut in stone, which need not be what could be written.",
     "known": "That continuous texts begin in the Old Kingdom is stated by Stauder. The proportions were counted for this project.",
+    "weight": "established",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "7797",
@@ -3504,6 +5005,21 @@
     "reading": "The word is found in 438 texts, 144 of them from the Old Kingdom. The scribes of these inscriptions are officials who had a tomb. Their title names a rank and an office.",
     "limits": "Only the simple word was counted. The compound titles, of which the corpus has more than eighty, are separate entries. Second Dynasty and earlier material is not in the corpus.",
     "known": "The title is well studied.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "scribe (zẖꜣ.w)",
+       "value": "550055 or 855553: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "82",
@@ -3516,6 +5032,169 @@
     ],
     "refs": [],
     "sourceRefs": [],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrftombverbs",
+    "projectId": "pwrdemo",
+    "title": "Where in the tomb the sentences grow",
+    "question": "In which part of a tomb do texts with verbs become more common between the Fifth and the Sixth Dynasty?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Fifth Dynasty, texts",
+      "With a finite verb",
+      "With “I” or “my”",
+      "Sixth Dynasty, texts",
+      "With a finite verb",
+      "With “I” or “my”"
+     ],
+     "rows": [
+      {
+       "label": "False doors",
+       "cells": [
+        "322",
+        "10.9%",
+        "0.3%",
+        "812",
+        "14.2%",
+        "0.7%"
+       ]
+      },
+      {
+       "label": "Architraves, lintels, drums",
+       "cells": [
+        "98",
+        "21.4%",
+        "1.0%",
+        "157",
+        "28.7%",
+        "7.6%"
+       ]
+      },
+      {
+       "label": "Door jambs and entrances",
+       "cells": [
+        "194",
+        "8.2%",
+        "3.6%",
+        "301",
+        "24.3%",
+        "8.3%"
+       ]
+      },
+      {
+       "label": "Pillars",
+       "cells": [
+        "34",
+        "2.9%",
+        "0.0%",
+        "109",
+        "8.3%",
+        "2.8%"
+       ]
+      },
+      {
+       "label": "Walls",
+       "cells": [
+        "577",
+        "9.2%",
+        "6.4%",
+        "518",
+        "11.0%",
+        "7.3%"
+       ]
+      },
+      {
+       "label": "Coffins and burial chambers",
+       "cells": [
+        "4",
+        "25.0%",
+        "0.0%",
+        "41",
+        "29.3%",
+        "4.9%"
+       ]
+      },
+      {
+       "label": "Statues",
+       "cells": [
+        "52",
+        "0.0%",
+        "0.0%",
+        "28",
+        "0.0%",
+        "0.0%"
+       ]
+      },
+      {
+       "label": "Door jambs and entrances, Saqqara",
+       "cells": [
+        "39",
+        "15.4%",
+        "2.6%",
+        "200",
+        "30.5%",
+        "10.5%"
+       ]
+      },
+      {
+       "label": "Door jambs and entrances, Giza",
+       "cells": [
+        "144",
+        "6.9%",
+        "4.2%",
+        "71",
+        "9.9%",
+        "4.2%"
+       ]
+      },
+      {
+       "label": "Architraves, Giza",
+       "cells": [
+        "81",
+        "22.2%",
+        "1.2%",
+        "106",
+        "29.2%",
+        "3.8%"
+       ]
+      }
+     ],
+     "method": "Private texts without the Pyramid Texts, if the corpus dates them to one of the two dynasties and names the part of the tomb in the title or the kind of object. A finite verb is a form that the corpus marks as suffix conjugation. This includes the verbs of the offering formula."
+    },
+    "reading": "In the corpus as a whole the share of texts with a verb hardly changes. By place it does. At the entrance it grows from 8 to 24 per cent and on architraves from 21 to 29 per cent, while on walls and statues little moves. The person who speaks also moves to the front of the tomb: “I” or “my” becomes more common on architraves and door jambs, where a passer-by could read it. The growth of connected language is thus a matter of place and occasion, and not of a script that slowly learned to write sentences.",
+    "limits": "The increase at the entrance comes from Saqqara (15 to 30 per cent) and is small at Giza (7 to 10 per cent), so part of it may be a difference between cemeteries and not between dynasties. Only 39 texts stand behind the first Saqqara figure. The verbs of the offering formula are included. A suffix conjugation is what the encoders marked as one.",
+    "known": "That biographies stand on façades and entrances is well known. A count by place was not found in the works read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Take the private texts dated to one of the two dynasties, without the Pyramid Texts.",
+      "Sort them by the part of the tomb named in the title or kind of object.",
+      "Count the texts with at least one suffix conjugation, and those with “I” or “my”.",
+      "Repeat the count for one cemetery at a time."
+     ],
+     "parameters": [],
+     "coverage": "About 3,300 texts for which both the dynasty and the place are stated. Texts from walls without a closer description are the largest group.",
+     "script": "scripts/corpus-tables.mjs, section “Verbs in Old Kingdom tombs, by place”",
+     "sensitivity": "Leave out the offering formula, which has verbs of its own and is most frequent on architraves and false doors."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "p. 145"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrodebehen",
+      "passageId": "wrgdebehenvisit"
+     }
+    ],
     "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -3867,6 +5546,153 @@
     ],
     "reading": "The two scripts began with different subjects and grew in different directions. Both took centuries to reach connected speech. That is an argument against explaining the delay by a defect of one script.",
     "limits": "The Mesopotamian column rests on two Egyptological and general chapters of 2010. No specialist work on proto-cuneiform was read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "wrjujsingle",
+    "projectId": "pwrdemo",
+    "kind": "source",
+    "title": "One tomb supplies the earliest writing",
+    "statement": "The argument about the beginning rests on the finds from tomb U-j.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "wrjujsinglea0",
+      "text": "Other finds of the same age exist and point elsewhere.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "A tomb would no longer decide what writing was for.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "pp. 139–144"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrotombuj"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjstauderreads",
+    "projectId": "pwrdemo",
+    "kind": "source",
+    "title": "Stauder’s observations on the labels",
+    "statement": "The cutting, the paste and the order of work on the labels are known here from one study.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "If the labels were not made in series, the case against working records loses its best evidence.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "pp. 143–144"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjplacenames",
+    "projectId": "pwrdemo",
+    "kind": "reading",
+    "title": "The signs name places",
+    "statement": "Some groups of signs on the labels are names of places from which goods came.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "wrjplacenamesa0",
+      "text": "They name rulers, beings or institutions.",
+      "refs": []
+     },
+     {
+      "id": "wrjplacenamesa1",
+      "text": "Only “Elephantine” can be supported.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The labels would not record the origin of goods.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "pp. 139–141"
+     },
+     {
+      "publicationId": "wrpmacarthur",
+      "locator": "p. 121"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrotombuj"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjlostpapyri",
+    "projectId": "pwrdemo",
+    "kind": "assumption",
+    "title": "Papyri of the first dynasties are lost",
+    "statement": "Texts on papyrus existed and have not survived.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "wrjlostpapyria0",
+      "text": "Papyrus was used for short records only.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The first texts on stone would be the first texts.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "wrfprose"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjstonesample",
+    "projectId": "pwrdemo",
+    "kind": "edition",
+    "title": "Stone stands for writing",
+    "statement": "What the corpus has from the Old Kingdom was almost all cut in stone, in tombs.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "The figures would describe the use of writing and not its use on monuments.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "wrfprose",
+     "wrftombverbs"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

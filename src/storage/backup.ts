@@ -1,18 +1,24 @@
 import type { ID, ProjectData, SourceText } from '../domain/types';
-import { ADDED_STORES, RECORD_STORES, RESEARCH_STORES } from './adapter';
+import { ADDED_STORES, FOUNDATION_STORES, RECORD_STORES, RESEARCH_STORES } from './adapter';
 import { newId } from '../domain/util';
 
 export const FORMAT = 'historiograph-project';
 /** Newest format this version reads. */
-export const FORMAT_VERSION = 3;
+export const FORMAT_VERSION = 4;
 
 /**
  * Version 2 adds original sources, names, chronologies and the fields that point
  * at them. Version 3 adds research cases, corpus findings, graded connections and
- * comparisons. A project is written in the lowest version that can hold it, so
+ * comparisons. Version 4 adds foundations, reconstructed arguments, rival dates, analysed
+ * words and searches inside the texts. A project is written in the lowest version that can hold it, so
  * that earlier releases can still open whatever they understand.
  */
-export function formatNeeded(data: ProjectData): 1 | 2 | 3 {
+export function formatNeeded(data: ProjectData): 1 | 2 | 3 | 4 {
+  const detailed = data.foundations?.length > 0
+    || data.cases?.some((c) => c.hypotheses.some((h) => h.argument) || c.evidence.some((e) => e.restsOn?.length))
+    || data.findings?.some((f) => f.procedure || f.weight || f.queries.some((q) => q.scope))
+    || data.ancientSources?.some((s) => s.proposals?.length || s.passages.some((p) => p.words?.length || p.language?.length || p.versions.some((v) => v.style)));
+  if (detailed) return 4;
   if (RESEARCH_STORES.some((s) => data[s]?.length > 0)) return 3;
   const extended = ADDED_STORES.some((s) => data[s].length > 0) || !!data.project.chronologies?.length || !!data.project.modules?.length;
   return extended ? 2 : 1;
@@ -38,6 +44,7 @@ export const makeBackup = (data: ProjectData, sourceTexts: SourceText[], at = ne
 /** Files of an earlier version must look exactly as the release that introduced it wrote them. */
 function withoutEmptyAdditions(data: ProjectData): ProjectData {
   const version = formatNeeded(data), copy: Partial<ProjectData> = { ...data };
+  if (version < 4) for (const s of FOUNDATION_STORES) delete copy[s];
   if (version < 3) for (const s of RESEARCH_STORES) delete copy[s];
   if (version < 2) for (const s of ADDED_STORES) delete copy[s];
   return copy as ProjectData;

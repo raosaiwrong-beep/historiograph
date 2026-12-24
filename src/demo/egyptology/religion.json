@@ -2090,7 +2090,7 @@
     "title": "Dates of the texts with other gods under Akhenaten",
     "reasoning": "Thirteen texts of the reign in the corpus name Amun, Osiris, Ptah or the plural “gods”. If even one with Osiris is later than the move to Amarna, Breasted’s picture falls.",
     "limitations": "The corpus gives no year for most of them. Their publications were not examined, and specialists may have dated them long ago.",
-    "nextStep": "Look up the publications of ORAEC 1677, 3497 and 1934 and note the form of the king’s name.",
+    "nextStep": "Look up the publications of ORAEC 1677, 3497 and 1934. The texts themselves name no king; what is needed is the style of the monuments or their findspots.",
     "claimIds": [
      "rlc04",
      "rlc13"
@@ -2102,7 +2102,7 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
-    "state": "promising",
+    "state": "partly-studied",
     "known": "Private cults at Amarna have been studied from objects. The corpus texts have not been treated together in any work read here.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2137,7 +2137,7 @@
     "title": "Phrases about one god before Akhenaten",
     "reasoning": "They are regularly rediscovered.",
     "limitations": "The passages have been known since the nineteenth century.",
-    "nextStep": "Study the denial “there is no other” instead: where it occurs, and of whom.",
+    "nextStep": "Check the finding on “no other except him” against the hymns to Amun of the early Eighteenth Dynasty, first of all Papyrus Boulaq 17.",
     "claimIds": [
      "rlc02"
     ],
@@ -2279,6 +2279,204 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich, [pron. abs. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Jtm,w",
+        "form": "Jtm.w",
+        "lemma": "33040",
+        "gloss": "GN/Atum",
+        "pos": "god’s name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als",
+        "pos": "preposition"
+       },
+       {
+        "w": "wnn",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "[aux.]",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥi̯.k(w)",
+        "form": "wꜥi̯",
+        "lemma": "44350",
+        "gloss": "allein sein",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "Nw,w",
+        "form": "nw.w",
+        "lemma": "500005",
+        "gloss": "Urgewässer",
+        "pos": "noun"
+       },
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich, [pron. abs. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Rꜥ,w",
+        "form": "Rꜥw",
+        "lemma": "400015",
+        "gloss": "GN/Re",
+        "pos": "god’s name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[modal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫꜥ,w",
+        "form": "ḫꜥ.w",
+        "lemma": "114840",
+        "gloss": "Aufgang (der Gestirne); Erscheinen (der Götter)",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "sein [Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, am [temporal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "šꜣꜥ",
+        "form": "šꜣꜥ",
+        "lemma": "851685",
+        "gloss": "anfangen, beginnen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥqꜣ,t",
+        "form": "ḥqꜣ.t",
+        "lemma": "110400",
+        "gloss": "Herrschaft",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.tn",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ptr",
+        "form": "ptr",
+        "lemma": "62920",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rf",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Betonungspartikel, nachgestellt]",
+        "pos": "particle"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "er, [pron. enkl. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Rꜥ,w",
+        "form": "Rꜥw",
+        "lemma": "400015",
+        "gloss": "GN/Re",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[im Nominalsatz]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, am [temporal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "šꜣꜥ",
+        "form": "šꜣꜥ",
+        "lemma": "851685",
+        "gloss": "anfangen, beginnen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥqꜣ,t",
+        "form": "ḥqꜣ.t",
+        "lemma": "110400",
+        "gloss": "Herrschaft",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.tn",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmbd17atum0",
@@ -2327,6 +2525,232 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich, [pron. abs. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sf",
+        "form": "sf",
+        "lemma": "133440",
+        "gloss": "gestriger Tag, gestern",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[aux.]",
+        "pos": "particle"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rḫ.kw",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "kennen",
+        "pos": "verb"
+       },
+       {
+        "w": "dwꜣ,w",
+        "form": "dwꜣ.w",
+        "lemma": "600406",
+        "gloss": "das Morgen",
+        "pos": "noun"
+       },
+       {
+        "w": "ptr",
+        "form": "ptr",
+        "lemma": "62920",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rf",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Betonungspartikel, nachgestellt]",
+        "pos": "particle"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "er, [pron. enkl. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft [Hervorhebungspartikel]",
+        "pos": "preposition"
+       },
+       {
+        "w": "sf",
+        "form": "sf",
+        "lemma": "133440",
+        "gloss": "gestriger Tag, gestern",
+        "pos": "noun"
+       },
+       {
+        "w": "Wsjr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "GN/Osiris",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[im Nominalsatz]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft [Hervorhebungspartikel]",
+        "pos": "preposition"
+       },
+       {
+        "w": "dwꜣ",
+        "form": "dwꜣ.w",
+        "lemma": "600406",
+        "gloss": "morgiger Tag, das Morgen",
+        "pos": "noun"
+       },
+       {
+        "w": "Rꜥ,w",
+        "form": "Rꜥw",
+        "lemma": "400015",
+        "gloss": "GN/Re",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[im Nominalsatz]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "pf",
+        "form": "pf",
+        "lemma": "59880",
+        "gloss": "jener, [pron. dem. masc.sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥtm",
+        "form": "ḥtm",
+        "lemma": "111600",
+        "gloss": "vernichten",
+        "pos": "verb"
+       },
+       {
+        "w": "ḫft(,j.pl)",
+        "form": "ḫft.j",
+        "lemma": "116800",
+        "gloss": "Feind",
+        "pos": "noun"
+       },
+       {
+        "w": "n.w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nb-r-ḏr",
+        "form": "nb-r-ḏr",
+        "lemma": "82220",
+        "gloss": "Allherr",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, am [temporal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "sowie (Konjunktion)",
+        "pos": "preposition"
+       },
+       {
+        "w": "sḥqꜣ",
+        "form": "sḥqꜣ",
+        "lemma": "141090",
+        "gloss": "zum Herrscher einsetzen",
+        "pos": "verb"
+       },
+       {
+        "w": "=tw",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "man [pron. suff. 3. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zꜣ",
+        "form": "zꜣ",
+        "lemma": "125510",
+        "gloss": "Sohn",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "sein [Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "107500",
+        "gloss": "GN/Horus",
+        "pos": "god’s name"
        }
       ],
       "commentary": [
@@ -2431,6 +2855,120 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ptr",
+        "form": "ptr",
+        "lemma": "62920",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rf",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Betonungspartikel, nachgestellt]",
+        "pos": "particle"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "er, [pron. enkl. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Jtm,w",
+        "form": "Jtm.w",
+        "lemma": "33040",
+        "gloss": "GN/Atum",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[im Nominalsatz]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm,j-jtn≡f",
+        "form": "jm.j-jtn=f",
+        "lemma": "25310",
+        "gloss": "\"Der in seiner Sonnenscheibe ist\" (v. Sonnengott)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ky-ḏd",
+        "form": "ky-ḏd",
+        "lemma": "500002",
+        "gloss": "Variante",
+        "pos": "noun"
+       },
+       {
+        "w": "Rꜥ,w",
+        "form": "Rꜥw",
+        "lemma": "400015",
+        "gloss": "GN/Re",
+        "pos": "god’s name"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[im Nominalsatz]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wbn",
+        "form": "wbn",
+        "lemma": "854500",
+        "gloss": "aufgehen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣḫ,t",
+        "form": "ꜣḫ.t",
+        "lemma": "227",
+        "gloss": "Horizont",
+        "pos": "noun"
+       },
+       {
+        "w": "jꜣb,t(j).t",
+        "form": "jꜣb.tj",
+        "lemma": "20570",
+        "gloss": "östlich",
+        "pos": "adjective"
+       },
+       {
+        "w": "n.t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "p,t",
+        "form": "p.t",
+        "lemma": "58710",
+        "gloss": "Himmel",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmyuyaatumdisk0",
@@ -2516,6 +3054,209 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "dwꜣ",
+        "form": "dwꜣ",
+        "lemma": "854584",
+        "gloss": "preisen; anbeten",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "Rꜥw-Ḥr,w-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t",
+        "form": "Rꜥw-Ḥr.w-ꜣḫ.tj-ḥꜥ-m-ꜣḫ.t",
+        "lemma": "859387",
+        "gloss": "Re-Harachte, der im Horizont jubelt (Aton)",
+        "pos": "god’s name"
+       },
+       {
+        "w": "M-rn≡f-m-šw-n,tj-m-Jtn",
+        "form": "M-rn=f-m-Šw-n.tj-m-Jtn",
+        "lemma": "856317",
+        "gloss": "In seinem Namen Sonnenlicht, das in der Sonnenscheibe ist (Aton)",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38540",
+        "gloss": "Leben",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86580",
+        "gloss": "ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "nzw-bjt",
+        "form": "nswt-bj.tj",
+        "lemma": "88060",
+        "gloss": "König von Ober- und Unterägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw",
+        "form": "Nfr-ḫpr.w-Rꜥw-wꜥ-n-Rꜥw",
+        "lemma": "856314",
+        "gloss": "[Thronname Amenophis' IV.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "zꜣ-Rꜥw",
+        "form": "zꜣ-Rꜥw",
+        "lemma": "126020",
+        "gloss": "Sohn des Re (Eigenname der Königstitulatur)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Ꜣḫ-n-Jtn",
+        "form": "Ꜣḫ-n-Jtn",
+        "lemma": "856863",
+        "gloss": "Echnaton",
+        "pos": "king’s name"
+       },
+       {
+        "w": "ꜥꜣ-m-ꜥḥꜥ(,w)≡f",
+        "form": "ꜥꜣ-m-ꜥḥꜥ.w=f",
+        "lemma": "852060",
+        "gloss": "der groß in seiner Zeit ist",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḥm,t-nzw-wr.t",
+        "form": "ḥm.t-nswt-wr.t",
+        "lemma": "854246",
+        "gloss": "große königliche Gemahlin",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Nfr-nfr.pl-Jtn-Nfr.t-jy.tj",
+        "form": "Nfr-nfr.w-Jtn-Nfr.t-jy.tj",
+        "lemma": "859293",
+        "gloss": "Nefer-neferu-Aton-Nofretete",
+        "pos": "personal name"
+       },
+       {
+        "w": "ꜥnḫ.t",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "old perfective (stative), feminine"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181401",
+        "gloss": "ewig, ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86580",
+        "gloss": "ewiglich",
+        "pos": "adverb"
+       },
+       {
+        "w": "jꜣ,w",
+        "form": "jꜣ.w",
+        "lemma": "20360",
+        "gloss": "Lobpreis",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wbn",
+        "form": "wbn",
+        "lemma": "854500",
+        "gloss": "aufgehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣḫ,t",
+        "form": "ꜣḫ.t",
+        "lemma": "227",
+        "gloss": "Horizont",
+        "pos": "noun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Jtn",
+        "form": "Jtn",
+        "lemma": "850317",
+        "gloss": "Aton",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "masculine"
+       },
+       {
+        "w": "nb-nḥḥ",
+        "form": "nb-nḥḥ",
+        "lemma": "400869",
+        "gloss": "Herr der Ewigkeit",
+        "pos": "title or epithet"
        }
       ],
       "commentary": [
@@ -2638,6 +3379,202 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jstw",
+        "form": "jsṯ",
+        "lemma": "851440",
+        "gloss": "[Partikel (satzeinleitend, zur Betonung, Interrog.)]",
+        "pos": "particle"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb"
+       },
+       {
+        "w": "=⟨t⟩w",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jꜣw,t",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Ws-jr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "Osiris",
+        "pos": "god’s name"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "Stẖ",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "zꜣ",
+        "form": "zꜣ",
+        "lemma": "125510",
+        "gloss": "Sohn",
+        "pos": "noun"
+       },
+       {
+        "w": "=[f]",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "107500",
+        "gloss": "Horus",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥḥ[ꜥ]",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "stehen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "damaged"
+       },
+       {
+        "w": "jstw",
+        "form": "jsṯ",
+        "lemma": "851440",
+        "gloss": "[nichtenkl. Einleitungspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Wunsch",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Pꜣ-Rꜥ⟨-Ḥr,w-ꜣḫ,tj.du⟩",
+        "form": "Rꜥw-Ḥr.w-ꜣḫ.tj",
+        "lemma": "70002",
+        "gloss": "Re-Harachte",
+        "pos": "god’s name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jꜣw,t",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "Stẖ",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥꜣ-pḥ,tj{.ṱ}",
+        "form": "ꜥꜣ-pḥ.tj",
+        "lemma": "550354",
+        "gloss": "der groß an Kraft ist",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "zꜣ-Nw,t",
+        "form": "zꜣ-Nw.t",
+        "lemma": "853115",
+        "gloss": "Sohn der Nut",
+        "pos": "title or epithet"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmcontendingsoffice0",
@@ -2745,12 +3682,347 @@
         "origin": "demo"
        },
        {
+        "id": "rlvgreathymnsolelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "The god only, not (is) another except him. You created the earth to your heart when you were alone, (with) people, cattle, all small beasts; what is upon the earth and goes on feet; what is on high and flies with their wings; the foreign lands of Syria and Kush, and the land of Egypt.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "rlvgreathymnsoleen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "O sole god, there is no other beside you. You created the earth after your wish, when you were alone, with people, all cattle and small beasts, all that is on earth and goes on its feet, and what rises up and flies with its wings. The foreign lands Syria and Kush: they belong to Egypt.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ,tj",
+        "form": "wꜥ.tj",
+        "lemma": "44230",
+        "gloss": "einzig",
+        "pos": "adjective"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "der Andere",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr-ḫw",
+        "form": "ḥr-ḫw",
+        "lemma": "600315",
+        "gloss": "außer",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "qmꜣ",
+        "form": "qmꜣ",
+        "lemma": "854564",
+        "gloss": "schaffen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Erde",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Nutzen]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Wunsch",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥi̯.ṯ",
+        "form": "wꜥi̯",
+        "lemma": "44350",
+        "gloss": "allein sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "r(m)ṯ.pl",
+        "form": "rmṯ",
+        "lemma": "94530",
+        "gloss": "Mensch",
+        "pos": "noun"
+       },
+       {
+        "w": "mnmn,(t)",
+        "form": "mnmn.t",
+        "lemma": "70730",
+        "gloss": "Vieh",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥw,t",
+        "form": "ꜥw.t",
+        "lemma": "35870",
+        "gloss": "Kleinvieh",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "400647",
+        "gloss": "Der welcher ist",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Erde",
+        "pos": "noun"
+       },
+       {
+        "w": "šmi̯.w",
+        "form": "šmi̯",
+        "lemma": "154340",
+        "gloss": "gehen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[instrumental]",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd.wj",
+        "form": "rd",
+        "lemma": "96600",
+        "gloss": "Fuß",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "400647",
+        "gloss": "Der welcher ist",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥḫi̯",
+        "form": "ꜥḫi̯",
+        "lemma": "40570",
+        "gloss": "sich erheben",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣy",
+        "form": "pꜣi̯",
+        "lemma": "58780",
+        "gloss": "fliegen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[instrumental]",
+        "pos": "preposition"
+       },
+       {
+        "w": "dnḥ.pl",
+        "form": "ḏnḥ",
+        "lemma": "184370",
+        "gloss": "Flügel",
+        "pos": "noun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣs,t.pl",
+        "form": "ḫꜣs.t",
+        "lemma": "114300",
+        "gloss": "Fremdland",
+        "pos": "noun"
+       },
+       {
+        "w": "Ḫr",
+        "form": "ḫr",
+        "lemma": "119580",
+        "gloss": "Syrien",
+        "pos": "place name"
+       },
+       {
+        "w": "Kš",
+        "form": "Kꜣš",
+        "lemma": "163680",
+        "gloss": "Kusch (Nubien)",
+        "pos": "place name"
+       },
+       {
+        "w": "s⟨n⟩",
+        "form": "sn",
+        "lemma": "136190",
+        "gloss": "sie [Enkl. Pron. pl.3.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.) gehörig (poss.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "Km,t",
+        "form": "Km.t",
+        "lemma": "164430",
+        "gloss": "Das Schwarze Land (Ägypten)",
+        "pos": "place name"
+       }
+      ],
+      "language": [
+       {
+        "id": "rligreathymnsole0",
+        "topic": "grammar",
+        "at": "nn ky ḥr-ḫw=f",
+        "text": "nn before a noun denies that it exists: “there is no other”. What the other would be is not said. The grammar allows “no other god” and “no other such”.",
+        "origin": "demo"
+       },
+       {
+        "id": "rligreathymnsole1",
+        "topic": "lexicon",
+        "at": "ḥr-ḫw=f",
+        "text": "ḥr-ḫw means “except, beside”. It is the word with which Khnumhotep and Ikhernofret were said to have no peer.",
+        "origin": "demo"
+       },
+       {
+        "id": "rligreathymnsole2",
+        "topic": "grammar",
+        "at": "pꜣ nṯr wꜥ,tj",
+        "text": "The article pꜣ belongs to the spoken language of the time. The older phrase is nṯr wꜥ without it.",
         "origin": "demo"
        }
       ],
@@ -2857,6 +4129,88 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "kꜣ",
+        "form": "kꜣ",
+        "lemma": "162870",
+        "gloss": "Ka",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nmt.pl",
+        "form": "nmt",
+        "lemma": "84500",
+        "gloss": "das Schreiten",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Nmt,jw",
+        "form": "Nmt.j",
+        "lemma": "850356",
+        "gloss": "Nemti",
+        "pos": "god’s name"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "44150",
+        "gloss": "einzig",
+        "pos": "adjective"
+       },
+       {
+        "w": "bnr",
+        "form": "bnj",
+        "lemma": "400993",
+        "gloss": "süß",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥꜥꜥ,wt.pl",
+        "form": "ḥꜥꜥ.wt",
+        "lemma": "102120",
+        "gloss": "Jubel",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "rliwepwawetsole0",
+        "topic": "lexicon",
+        "at": "nṯr wꜥ",
+        "text": "wꜥ means “one” and also “unique”. The same word stands in the title “sole friend” of the king, which many men held at once.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmwepwawetsole0",
@@ -2934,6 +4288,92 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du [pron. suff. 2. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jꜣ,w",
+        "form": "jꜣ.w",
+        "lemma": "20360",
+        "gloss": "Lobpreis",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr, Besitzer von etw.",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ,w",
+        "form": "wꜥ",
+        "lemma": "44150",
+        "gloss": "einziger",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben, lebendig sein",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels, durch [instr.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes, Wahrheit",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmnebsenisole0",
@@ -3007,6 +4447,297 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "swḏꜣ-jb",
+        "form": "swḏꜣ-jb",
+        "lemma": "550025",
+        "gloss": "Mitteilung (in Briefformeln)",
+        "pos": "noun"
+       },
+       {
+        "w": "[pw]",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen i. NS)]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Richtung]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[nb]",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[ꜥnḫ-wḏꜣ-s(nb)]",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "l.h.g. (Abk.)",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[r]",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[rḏi̯.t]",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "infinitive, t-form",
+        "state": "restored"
+       },
+       {
+        "w": "[rḫ]",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "wissen",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "restored"
+       },
+       {
+        "w": "[=tw]",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[r-n,t(t)]",
+        "form": "r-n.tjt",
+        "lemma": "550016",
+        "gloss": "wie folgt",
+        "pos": "particle",
+        "state": "restored"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rʾ-pr",
+        "form": "rʾ-pr",
+        "lemma": "92870",
+        "gloss": "Tempel",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jt(j)",
+        "form": "jtj",
+        "lemma": "32820",
+        "gloss": "Vater",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Ptḥ",
+        "form": "Ptḥ",
+        "lemma": "62980",
+        "gloss": "Ptah",
+        "pos": "god’s name"
+       },
+       {
+        "w": "rs,j-jnb≡f",
+        "form": "rs.j-jnb=f",
+        "lemma": "96100",
+        "gloss": "der südlich von seiner Mauer (meist Ptah von Memphis)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "nb-ꜥnḫ-tꜣ,wj",
+        "form": "nb-ꜥnḫ-Tꜣ.wj",
+        "lemma": "400617",
+        "gloss": "Herr von Anch-tawi (meist Ptah-Sokar-Osiris)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ꜥḏ.w",
+        "form": "ꜥḏ",
+        "lemma": "41890",
+        "gloss": "wohlbehalten sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "w[ḏꜣ.w]",
+        "form": "wḏꜣ",
+        "lemma": "52090",
+        "gloss": "unversehrt sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "damaged"
+       },
+       {
+        "w": "nꜣ-n",
+        "form": "nꜣ-n",
+        "lemma": "852471",
+        "gloss": "diese [Dem.Pron. pl.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wdn.w",
+        "form": "wdn",
+        "lemma": "51700",
+        "gloss": "Opfer",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr.y,t",
+        "form": "nṯr.t",
+        "lemma": "90280",
+        "gloss": "Göttin",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.w",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[ḥr]",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[Präposition]",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "Mn-nfr",
+        "form": "Mn-nfr",
+        "lemma": "70010",
+        "gloss": "Memphis",
+        "pos": "place name"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "mḥ.w",
+        "form": "mḥ",
+        "lemma": "854514",
+        "gloss": "voll sein",
+        "pos": "verb"
+       },
+       {
+        "w": "zp-2",
+        "form": "zp-2",
+        "lemma": "70011",
+        "gloss": "zweimal (Betonung beim Adjektiv)",
+        "pos": "noun"
+       },
+       {
+        "w": "rnp,t-zp",
+        "form": "rnp.t-zp",
+        "lemma": "850581",
+        "gloss": "Regierungsjahr",
+        "pos": "noun"
+       },
+       {
+        "w": "5",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "Peret-Jahreszeit (Winter)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "19",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
        }
       ],
       "commentary": [
@@ -3083,6 +4814,613 @@
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "⸢jst⸣",
+        "form": "jsṯ",
+        "lemma": "851440",
+        "gloss": "[Partikel (satzeinleitend, zur Betonung, Interrog.)]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢r⸣",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Partikel (nachgestellt zur Betonung)]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "=⸢f⸣",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "ḫꜥi̯.n",
+        "form": "ḫꜥi̯",
+        "lemma": "114740",
+        "gloss": "erscheinen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[modal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nzw",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢jw⸣",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "rʾ.pl-pr",
+        "form": "rʾ-pr",
+        "lemma": "92870",
+        "gloss": "Tempel",
+        "pos": "noun"
+       },
+       {
+        "w": "n.w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr,yt.pl",
+        "form": "nṯr.t",
+        "lemma": "90280",
+        "gloss": "Göttin",
+        "pos": "noun"
+       },
+       {
+        "w": "šꜣꜥ-m",
+        "form": "šꜣꜥ-m",
+        "lemma": "550077",
+        "gloss": "von ... an (lok.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸢Ꜣbw⸣",
+        "form": "Ꜣbw",
+        "lemma": "81",
+        "gloss": "Elephantine",
+        "pos": "place name",
+        "state": "damaged"
+       },
+       {
+        "w": "[nfr,yt-r]",
+        "form": "nfr.yt-r",
+        "lemma": "550078",
+        "gloss": "bis zu (lok.)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "⸢ẖꜣ,t⸣",
+        "form": "ẖꜣ.t",
+        "lemma": "122270",
+        "gloss": "Sumpfgewässer; Lagune (des Deltas)",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢jdḥw⸣",
+        "form": "jdḥ.w",
+        "lemma": "34240",
+        "gloss": "Sumpfgebiet des Deltas",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "wꜣi̯",
+        "form": "wꜣi̯",
+        "lemma": "42550",
+        "gloss": "sich anschicken (zu tun) (aux./modal)",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[idiomatisch]",
+        "pos": "preposition"
+       },
+       {
+        "w": "stp",
+        "form": "stp",
+        "lemma": "853590",
+        "gloss": "ruiniert sein",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "⸢ḫm.w⸣",
+        "form": "ḫm",
+        "lemma": "116930",
+        "gloss": "Kultstätte; Heiligtum",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜣi̯.w",
+        "form": "wꜣi̯",
+        "lemma": "42550",
+        "gloss": "sich anschicken (zu tun) (aux./modal)",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[idiomatisch]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mrḥ",
+        "form": "mrḥ",
+        "lemma": "72810",
+        "gloss": "verderben; vergehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "werden",
+        "pos": "verb",
+        "verb": "participle, masculine, plural"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[modal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jꜣꜣ",
+        "form": "jꜣ.t",
+        "lemma": "20120",
+        "gloss": "Hügel",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢rd⸣",
+        "form": "rd",
+        "lemma": "96610",
+        "gloss": "wachsen",
+        "pos": "verb",
+        "verb": "participle, masculine, plural",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢m⸣",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[instrumental]",
+        "pos": "preposition",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢kṯ⸣",
+        "form": "kṯ",
+        "lemma": "165920",
+        "gloss": "[eine Pflanze (Färberdistel)]",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "jwnn.pl",
+        "form": "jwnn",
+        "lemma": "22910",
+        "gloss": "Sanktuar (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "werden; entstehen; geschehen; existieren",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥw,t.pl",
+        "form": "ḥw.t",
+        "lemma": "99790",
+        "gloss": "Tempel",
+        "pos": "noun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[modal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wꜣ,t-rd",
+        "form": "wꜣ.t-rd",
+        "lemma": "42520",
+        "gloss": "betretener Weg",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢wnn⸣",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "existieren; sein",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.); Ägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "zni̯",
+        "form": "zni̯",
+        "lemma": "854546",
+        "gloss": "eine Krankheit durchmachen (wörtl. durchlaufen)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "mn,t",
+        "form": "mn.t",
+        "lemma": "69770",
+        "gloss": "Krankheit; Leiden",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "mkḥꜣ",
+        "form": "mkḥꜣ",
+        "lemma": "77110",
+        "gloss": "vernachlässigen, sich nicht kümmern um",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.); Ägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸢hꜣb⸣",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "=[tw]",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "⸢mšꜥ⸣",
+        "form": "mšꜥ",
+        "lemma": "76300",
+        "gloss": "Heer",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏh",
+        "form": "Ḏhj",
+        "lemma": "854864",
+        "gloss": "Djahi (Gegend in Palästina)",
+        "pos": "place name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Zweck]",
+        "pos": "preposition"
+       },
+       {
+        "w": "swsḫ",
+        "form": "swsḫ",
+        "lemma": "130740",
+        "gloss": "weit machen; ausdehnen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "tꜣš.pl",
+        "form": "tꜣš",
+        "lemma": "169650",
+        "gloss": "Grenze; Gebiet",
+        "pos": "noun"
+       },
+       {
+        "w": "Km,t",
+        "form": "Km.t",
+        "lemma": "164430",
+        "gloss": "Das Schwarze Land (Ägypten)",
+        "pos": "place name"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr.n",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "rwḏ,t",
+        "form": "rwḏ.t",
+        "lemma": "93870",
+        "gloss": "Erfolg (o. Ä.)",
+        "pos": "noun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder; alle; irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "snmḥ",
+        "form": "snmḥ",
+        "lemma": "137530",
+        "gloss": "beten, flehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=tw",
+        "form": "=tw",
+        "lemma": "170100",
+        "gloss": "[Suffix Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Zweck]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣbi̯",
+        "form": "ꜣbi̯",
+        "lemma": "73",
+        "gloss": "wünschen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "(j)ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "etwas",
+        "pos": "noun"
+       },
+       {
+        "w": "m-ꜥ",
+        "form": "m-ꜥ",
+        "lemma": "851449",
+        "gloss": "durch (jmdn)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nn",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "jy.n",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=⸢f⸣",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "[rsj]",
+        "form": "rsj",
+        "lemma": "96030",
+        "gloss": "sehr; durchaus",
+        "pos": "adverb",
+        "state": "restored"
        }
       ],
       "commentary": [
@@ -3166,6 +5504,167 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "Wsjr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "Osiris",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ḫnt,j-jmn,tt",
+        "form": "ḫnt.j-jmn.tjw",
+        "lemma": "119180",
+        "gloss": "Chontamenti (\"der an der Spitze des Westens ist\")",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "nb-nḥḥ",
+        "form": "nb-nḥḥ",
+        "lemma": "400869",
+        "gloss": "Herr der Ewigkeit",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḥqꜣ-ḏ,t",
+        "form": "ḥqꜣ-ḏ.t",
+        "lemma": "851552",
+        "gloss": "Herrscher der Ewigkeit",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "jnḏ",
+        "form": "nḏ",
+        "lemma": "854522",
+        "gloss": "begrüßen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107510",
+        "gloss": "Gesicht",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[Wsjr]",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "Osiris",
+        "pos": "god’s name",
+        "state": "restored"
+       },
+       {
+        "w": "[mꜣꜥ-ḫrw]",
+        "form": "mꜣꜥ-ḫrw",
+        "lemma": "853757",
+        "gloss": "der Triumphierende",
+        "pos": "title or epithet",
+        "state": "restored"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "[ḏꜣ]ḏꜣ,t",
+        "form": "Ḏꜣḏꜣ.t",
+        "lemma": "854673",
+        "gloss": "Das Götterkollegium",
+        "pos": "god’s name",
+        "state": "damaged"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜥi̯.tj",
+        "form": "ḫꜥi̯",
+        "lemma": "114740",
+        "gloss": "erscheinen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "Rꜥw",
+        "form": "Rꜥw",
+        "lemma": "400015",
+        "gloss": "Re",
+        "pos": "god’s name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣḫ,t.y",
+        "form": "ꜣḫ.t",
+        "lemma": "227",
+        "gloss": "Horizont",
+        "pos": "noun"
+       },
+       {
+        "w": "jtn",
+        "form": "jtn",
+        "lemma": "33080",
+        "gloss": "Sonnenscheibe",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jtn",
+        "form": "jtn",
+        "lemma": "33080",
+        "gloss": "Sonnenscheibe",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "rlmosirisblockdisk0",
@@ -3199,6 +5698,1001 @@
         ]
        }
       ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloshorthymn",
+    "projectId": "prldemo",
+    "title": "Shorter hymn to the Aten, copy on a west wall",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian with Late Egyptian forms",
+    "script": "Hieroglyphic",
+    "genre": "Hymn",
+    "findspot": "Tell el-Amarna",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten",
+    "dateNotBefore": -1349,
+    "dateNotAfter": -1334,
+    "description": "A hymn that several officials had written in their tombs.",
+    "ids": {
+     "oraec": "oraec3565",
+     "tla": "KNM7IL672ZGUVP3G5GYTHZ2RPM"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgshorthymnnoother",
+      "label": "Line 3",
+      "signs": "𓅮 𓇋𓏏𓈖𓇳 𓋹𓈖𓐍 𓂜𓈖 𓎡𓇋𓇋 [⯑] 𓆑 𓋴𓋴𓃀𓁹𓁹𓅱𓏭𓐛𓄜𓏏𓅱𓏏𓇶𓏥𓆑 [⯑]",
+      "versions": [
+       {
+        "id": "rlvshorthymnnootherli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pꜣ Jtn ꜥnḫ nn ky wpw-⸢ḥr⸣=⸢f⸣ ssnb-jr,tdu-m-stw,tpl≡f pꜣ-[jri̯]-wnn,t-nb,t",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3565)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvshorthymnnootherla",
+        "kind": "translation",
+        "language": "German",
+        "text": "[O lebender Aton, es gibt keinen Anderen] außer ihm, der die Augen [mit] seinen Strahlen gesund hält und der alles, was existiert, erschafft.",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3565)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvshorthymnnootherlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "The Aten living, not (is) another except him, who makes healthy eyes with his rays, who makes that which is, all.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvshorthymnnootheren",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "The living Aten, there is no other except him, who keeps the eyes healthy with his rays and who makes all that is.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Jtn",
+        "form": "Jtn",
+        "lemma": "850317",
+        "gloss": "Aton",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "masculine"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "der Andere",
+        "pos": "noun"
+       },
+       {
+        "w": "wpw-⸢ḥr⸣",
+        "form": "wpw-ḥr",
+        "lemma": "851443",
+        "gloss": "außer",
+        "pos": "preposition",
+        "state": "damaged"
+       },
+       {
+        "w": "=⸢f⸣",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "ssnb-jr,tdu-m-stw,tpl≡f",
+        "form": "ssnb-jr.tj-m-stw.t=f",
+        "lemma": "859693",
+        "gloss": "der die Augen mit seinen Strahlen gesund hält",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "pꜣ-[jri̯]-wnn,t-nb,t",
+        "form": "pꜣ-jr-wnn.t-nb.t",
+        "lemma": "859692",
+        "gloss": "der alles, was existiert, erschafft",
+        "pos": "title or epithet",
+        "state": "damaged"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmshorthymnnoother0",
+        "text": "A second copy in another tomb (ORAEC 440) has the same words, mostly restored after this one. The two are one witness.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus, which follows Davies, El Amarna I (1903), and Sandman (1938). Only Davies’s volume VI was read for this project.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlokingunique",
+    "projectId": "prldemo",
+    "title": "Door jamb with praise of the king",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian with Late Egyptian forms",
+    "script": "Hieroglyphic",
+    "genre": "Biographical text",
+    "findspot": "Tell el-Amarna",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten",
+    "dateNotBefore": -1349,
+    "dateNotAfter": -1334,
+    "description": "The words said of the Aten are here said of the king.",
+    "ids": {
+     "oraec": "oraec936",
+     "tla": "MMSVPCUNRBA7XKDAKCF2EYA36M"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgkinguniquenogreat",
+      "label": "Line 5",
+      "signs": "𓇼𓀢 𓇓𓏏𓈖 𓌡𓂝𓏤 𓇋𓏏𓈖𓇳 𓂜𓈖 𓎡𓇋𓇋 𓉻𓂝𓏛 𓄋𓊪𓏴𓀁𓁷𓂋𓏤 𓆑",
+      "versions": [
+       {
+        "id": "rlvkinguniquenogreatli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "dwꜣ.pl nzw wꜥ mj Jtn nn ky ꜥꜣ wp-ḥr=f",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec936)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvkinguniquenogreatla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Preist den König, den Einzigen des Aton, es gibt keinen anderen Großen außer ihm.",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec936)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvkinguniquenogreaten",
+        "kind": "translation",
+        "language": "English",
+        "text": "Praise the king, unique like the Aten: there is no other great one except him.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "dwꜣ.pl",
+        "form": "dwꜣ",
+        "lemma": "854584",
+        "gloss": "preisen; anbeten",
+        "pos": "verb",
+        "verb": "imperative, plural"
+       },
+       {
+        "w": "nzw",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "400101",
+        "gloss": "Einziger",
+        "pos": "noun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jtn",
+        "form": "Jtn",
+        "lemma": "850317",
+        "gloss": "Aton",
+        "pos": "god’s name"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜥꜣ",
+        "form": "ꜥꜣ",
+        "lemma": "34760",
+        "gloss": "der Große",
+        "pos": "noun"
+       },
+       {
+        "w": "wp-ḥr",
+        "form": "wpw-ḥr",
+        "lemma": "851443",
+        "gloss": "außer",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "commentary": [],
+      "cruxes": [
+       {
+        "id": "rlxkinguniquenogreat0",
+        "kind": "translation",
+        "at": "nzw wꜥ mj Jtn",
+        "question": "Is the king unique like the Aten, or is he the Aten’s only one?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxkinguniquenogreat0o0",
+          "text": "Unique like the Aten",
+          "proposedBy": "Reading preferred here",
+          "argument": "The corpus transcribes mj, “like”."
+         },
+         {
+          "id": "rlxkinguniquenogreat0o1",
+          "text": "The only one of the Aten",
+          "proposedBy": "The translation of the corpus, from the German"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration from the corpus, which follows Davies, El Amarna VI, p. 33 and pl. 32.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloikhernofret",
+    "projectId": "prldemo",
+    "title": "Stela of Ikhernofret",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Berlin 1204",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Biographical stela",
+    "findspot": "Abydos",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "12",
+    "reign": "Senwosret III",
+    "dateLabel": "Reign of Senwosret III",
+    "dateNotBefore": -1870,
+    "dateNotAfter": -1831,
+    "description": "A royal letter tells the official that nobody but he can do the task.",
+    "ids": {
+     "oraec": "oraec193",
+     "tla": "QDMTBLQIZZBMJGFKLESAITOSEI"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgikhernofretexceptyou",
+      "label": "From the royal letter",
+      "signs": "𓇋𓅱 𓇋𓋴 [⯑] 𓍿𓅱 𓍛 𓀭 𓂋 𓁹𓏏 𓇑𓇑 𓋷𓈖𓀁 𓍛 𓀭 𓃹𓈖𓏏 𓂜𓈖 𓁹𓏏 𓆑 𓋴𓏏 𓎟 𓁷𓐍𓐍𓐍 𓎡",
+      "versions": [
+       {
+        "id": "rlvikhernofretexceptyouli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw js [hꜣ]b ṯw ḥm=j r jri̯.t nn sjꜣ.n ḥm=j wn.t nn jr.t(j)=f(j) st nb ḥr-ḫ,pl=k",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec193)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvikhernofretexceptyoula",
+        "kind": "translation",
+        "language": "German",
+        "text": "My Majesty sent you in order to do this, because My Majesty knew that there was no one who would do it all except you.",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec193)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvikhernofretexceptyouen",
+        "kind": "translation",
+        "language": "English",
+        "text": "For my majesty knew that there was no one who would do it all except you.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "js",
+        "form": "js",
+        "lemma": "31130",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "[hꜣ]b",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "suffix conjugation",
+        "state": "damaged"
+       },
+       {
+        "w": "ṯw",
+        "form": "ṯw",
+        "lemma": "174900",
+        "gloss": "dich [Enkl. Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851523",
+        "gloss": "[Dem.Pron.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sjꜣ.n",
+        "form": "sjꜣ",
+        "lemma": "127840",
+        "gloss": "erkennen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "ḥm",
+        "form": "ḥm",
+        "lemma": "104690",
+        "gloss": "Majestät",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wn.t",
+        "form": "wn.t",
+        "lemma": "851621",
+        "gloss": "dass",
+        "pos": "particle"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "jr.t(j)",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb"
+       },
+       {
+        "w": "=f(j)",
+        "form": "=fj",
+        "lemma": "851172",
+        "gloss": "[Suffix Pron. sg.3.m. (Verbaladj.)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "st",
+        "form": "st",
+        "lemma": "147350",
+        "gloss": "es [Enkl. Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥr-ḫ,pl",
+        "form": "ḥr-ḫw",
+        "lemma": "600315",
+        "gloss": "außer",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloapophis",
+    "projectId": "prldemo",
+    "title": "The Quarrel of Apophis and Seqenenre",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pSallier I",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Tale",
+    "holding": "British Museum, London",
+    "dynasty": "19",
+    "reign": "Merenptah",
+    "dateLabel": "Late Nineteenth Dynasty",
+    "dateNotBefore": -1213,
+    "dateNotAfter": -1194,
+    "description": "A tale about a foreign king who served one god only.",
+    "ids": {
+     "oraec": "oraec354",
+     "tla": "6AJKKZU4XNHPPHYHC3WDPXRP4Q"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgapophisonlyseth",
+      "label": "From columns 1–3",
+      "signs": "𓇋𓅱 𓆑 𓏏𓍃𓅓⯑ 𓅡𓎡𓅱𓏛𓂡𓀀𓏥 𓈖 𓊹𓏤𓅆 𓎟 𓈖𓏏𓏭 𓅓 𓅯𓄿 𓇾𓏤𓈇 𓂋𓇥𓂋 𓆑 𓇓𓅱𓏏𓐍𓃫𓅆",
+      "versions": [
+       {
+        "id": "rlvapophisonlysethli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw=f (ḥr) tm bꜣk n nṯr nb n,tj m pꜣ tꜣ r-ḏr=f ⟨wpw⟩ Swtḫ",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec354)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvapophisonlysethla",
+        "kind": "translation",
+        "language": "German",
+        "text": "und er diente keinem Gott aus dem gesamten Land außer Seth,",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec354)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvapophisonlysethen",
+        "kind": "translation",
+        "language": "English",
+        "text": "And he served no god in the entire land ⟨except⟩ Seth.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[in nicht-initialem Hauptsatz]",
+        "pos": "particle"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "(ḥr)",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "bꜣk",
+        "form": "bꜣk",
+        "lemma": "53800",
+        "gloss": "(Dienst) leisten",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Ägypten",
+        "pos": "noun"
+       },
+       {
+        "w": "r-ḏr",
+        "form": "r-ḏr",
+        "lemma": "92500",
+        "gloss": "ganz; gesamt",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨wpw⟩",
+        "form": "wpw",
+        "lemma": "45680",
+        "gloss": "außer",
+        "pos": "preposition",
+        "state": "added"
+       },
+       {
+        "w": "Swtḫ",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmapophisonlyseth0",
+        "text": "The word “except” is not in the manuscript. The editors supply it, and the sentence needs it.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmapophisonlyseth1",
+        "text": "The tale is told more than three centuries after the king and about a century after Akhenaten. It shows how exclusive worship was seen then, and not what Apophis did.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloanastasi2",
+    "projectId": "prldemo",
+    "title": "Prayer to Re-Harakhty in Papyrus Anastasi II",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10243",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Prayer",
+    "holding": "British Museum, London",
+    "dynasty": "19",
+    "reign": "Merenptah",
+    "dateLabel": "Reign of Merenptah",
+    "dateNotBefore": -1213,
+    "dateNotAfter": -1194,
+    "description": "After Amarna a sun god is still the only one, now of his kind.",
+    "ids": {
+     "oraec": "oraec1558",
+     "tla": "Q2D5QGAURRGJ5NQ3FBPYANUG3M"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlganastasi2nolike",
+      "label": "Column 10, line 5",
+      "versions": [
+       {
+        "id": "rlvanastasi2nolikeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pꜣ wꜥ wꜥ(.w) Pꜣ-⟨Rꜥ-⟩Ḥr,w-ꜣḫ,t.du nn ky dj mj-qd=f={k} ⟨mki̯⟩ ḥḥ.pl šdi̯=f ḥfn,w pꜣ nḫ,w n(,j) pꜣ ꜥš n=f pꜣ nb n(,j) Jwnw",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1558)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvanastasi2nolikela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Oh einzig Einzigartiger, ⟨Pre⟩-Harachte, es gibt hier keinen Weiteren seiner Art: ein Behüter von Millionen - er hat Hunderttausende gerettet -, oh Beschützer dessen, der zu ihm ruft, oh Herr von Heliopolis:",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1558)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvanastasi2nolikeen",
+        "kind": "translation",
+        "language": "English",
+        "text": "O only one who is alone, Re-Harakhty! There is no other here like him, who protects millions and saves hundreds of thousands, protector of him who calls to him, lord of Heliopolis.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "400101",
+        "gloss": "Einziger",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ(.w)",
+        "form": "wꜥi̯",
+        "lemma": "44350",
+        "gloss": "einzig sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "Pꜣ-⟨Rꜥ-⟩Ḥr,w-ꜣḫ,t.du",
+        "form": "Rꜥw-Ḥr.w-ꜣḫ.tj",
+        "lemma": "70002",
+        "gloss": "Re-Harachte",
+        "pos": "god’s name"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "der Andere",
+        "pos": "noun"
+       },
+       {
+        "w": "dj",
+        "form": "dy",
+        "lemma": "177830",
+        "gloss": "hier",
+        "pos": "adverb"
+       },
+       {
+        "w": "mj-qd",
+        "form": "mj-qd",
+        "lemma": "851525",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "={k}",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨mki̯⟩",
+        "form": "mki̯",
+        "lemma": "77020",
+        "gloss": "schützen",
+        "pos": "verb",
+        "verb": "participle, masculine",
+        "state": "added"
+       },
+       {
+        "w": "ḥḥ.pl",
+        "form": "ḥḥ",
+        "lemma": "109250",
+        "gloss": "Million",
+        "pos": "noun"
+       },
+       {
+        "w": "šdi̯",
+        "form": "šdi̯",
+        "lemma": "854561",
+        "gloss": "retten",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥfn,w",
+        "form": "ḥfn",
+        "lemma": "104440",
+        "gloss": "Hunderttausende",
+        "pos": "noun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nḫ,w",
+        "form": "nḫ.w",
+        "lemma": "86990",
+        "gloss": "Schützer, Beschützer",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥš",
+        "form": "ꜥš",
+        "lemma": "40890",
+        "gloss": "rufen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Jwnw",
+        "form": "Jwn.w",
+        "lemma": "22850",
+        "gloss": "Heliopolis",
+        "pos": "place name"
+       }
+      ],
+      "language": [
+       {
+        "id": "rlianastasi2nolike0",
+        "topic": "lexicon",
+        "at": "mj-qd=f",
+        "text": "“Of his kind”. The addition that the Aten hymns leave out.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
      }
     ],
     "provenance": "Transliteration and German translation from the corpus.",
@@ -3679,7 +7173,67 @@
       "sourceRefs": [],
       "claimIds": [
        "rlc02"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb1h0s1",
+         "text": "“Sole god” is said of Wepwawet and Osiris before Akhenaten.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e0",
+          "rlb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h0s2",
+         "text": "The phrase means that there is one divine power.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "rlfsolegod"
+         ]
+        },
+        {
+         "id": "rlgb1h0s3",
+         "text": "One god stood behind the many from early times.",
+         "from": [
+          "rlgb1h0s1",
+          "rlgb1h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb1h0o0",
+         "text": "The same line calls Osiris “lord of the gods”.",
+         "against": "rlgb1h0s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rlonebseni",
+           "passageId": "rlgnebsenisole"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The second premise is the conclusion in other words."
+       ]
+      }
      },
      {
       "id": "rlb1h1",
@@ -3690,7 +7244,95 @@
       "sourceRefs": [],
       "claimIds": [
        "rlc04"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb1h1s1",
+         "text": "Older texts call a god “one” and name others beside him.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e0",
+          "rlb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h1s2",
+         "text": "The Aten hymns say that there is no other.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "rlfnoother"
+         ]
+        },
+        {
+         "id": "rlgb1h1s3",
+         "text": "The words deny that other gods exist.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [],
+         "restsOn": [
+          "rljexclusive",
+          "rljonehymn"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h1s4",
+         "text": "The denial of other gods is new with Akhenaten.",
+         "from": [
+          "rlgb1h1s1",
+          "rlgb1h1s2",
+          "rlgb1h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb1h1o0",
+         "text": "Officials and kings were praised in the same way as having no other beside them.",
+         "against": "rlgb1h1s3",
+         "reply": "Never with the bare words “there is no other”.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "rlfnoother"
+         ]
+        },
+        {
+         "id": "rlgb1h1o1",
+         "text": "After Akhenaten the full phrase is used of Amun, who is then identified with Re and Atum.",
+         "against": "rlgb1h1s4",
+         "refs": [
+          {
+           "publicationId": "rlpdevelopment",
+           "locator": "p. 350"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It rests on two hymns, and one of them survives once.",
+        "The early hymns to Amun, where a precursor would be expected, are thin in the corpus."
+       ]
+      }
      },
      {
       "id": "rlb1h2",
@@ -3699,7 +7341,77 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb1h2s1",
+         "text": "The phrases about one god existed before.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e0",
+          "rlb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h2s2",
+         "text": "In year 5 the king still received reports on the offerings of all gods.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h2s3",
+         "text": "Later the name of Amun was attacked.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb1h2s4",
+         "text": "What changed was policy.",
+         "from": [
+          "rlgb1h2s1",
+          "rlgb1h2s2",
+          "rlgb1h2s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb1h2o0",
+         "text": "The hymns use words that were not used of a god before. Words changed as well.",
+         "against": "rlgb1h2s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "rlfnoother"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "When the attack on the names began is not fixed by the texts used here."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3771,6 +7483,10 @@
        "rlb1h2": "compatible"
       },
       "why": "If the words deny that others exist, this is a new statement. Davies’s translation leaves it open.",
+      "restsOn": [
+       "rljexclusive",
+       "rljonehymn"
+      ],
       "origin": "demo"
      },
      {
@@ -3793,6 +7509,9 @@
        "rlb1h2": "compatible"
       },
       "why": "After Amarna the full phrase is used of Amun among other gods. The denial alone does not make monotheism.",
+      "restsOn": [
+       "rljexclusive"
+      ],
       "origin": "demo"
      },
      {
@@ -3880,7 +7599,7 @@
       ]
      }
     ],
-    "assessment": "The phrase was old, and the denial is new in the texts examined here. But the same denial could later be addressed to Amun beside other gods. What sets the reign apart is that words were followed by action against other cults. Whoever defines monotheism by phrases will find it before and after Akhenaten; whoever defines it by exclusion in practice will find it, if at all, in his later years.",
+    "assessment": "The phrase “sole god” was old, and the bare words “there is no other except him” are found in this corpus only under Akhenaten. Whether they deny other gods or praise the Aten above them is open, since officials and kings were praised in similar words before. But the same denial could later be addressed to Amun beside other gods. What sets the reign apart is that words were followed by action against other cults. Whoever defines monotheism by phrases will find it before and after Akhenaten; whoever defines it by exclusion in practice will find it, if at all, in his later years.",
     "unresolved": [
      "Whether “there is no other” was used before Akhenaten. The search looked for one wording only.",
      "Whether the phrase means “no other god” or “none like you”."
@@ -3934,7 +7653,87 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb2h0s1",
+         "text": "The texts from Amarna do not name Osiris, Amun or Ptah.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h0s2",
+         "text": "Tutankhamun describes temples in ruin from Elephantine to the Delta.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb2e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h0s3",
+         "text": "The silence and the ruin go back to a general ban.",
+         "from": [
+          "rlgb2h0s1",
+          "rlgb2h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h0s4",
+         "text": "The other gods were suppressed everywhere.",
+         "from": [
+          "rlgb2h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb2h0o0",
+         "text": "The decree praises the king who repaired the damage.",
+         "against": "rlgb2h0s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rlorestoration",
+           "passageId": "rlgrestorationruin"
+          }
+         ]
+        },
+        {
+         "id": "rlgb2h0o1",
+         "text": "Texts of the reign from other places name Osiris.",
+         "against": "rlgb2h0s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "rlfothergods"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Both premises are partial: one speaks for the reform and the other against it."
+       ]
+      }
      },
      {
       "id": "rlb2h1",
@@ -3943,7 +7742,74 @@
       "heldBy": "Suggested by the corpus",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb2h1s1",
+         "text": "At Amarna the silence is complete.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h1s2",
+         "text": "Elsewhere texts of the reign address Osiris and Amun.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h1s3",
+         "text": "Those with Amun and a royal name have the name Amenhotep.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "rlfamunname"
+         ]
+        },
+        {
+         "id": "rlgb2h1s4",
+         "text": "Other gods continued outside the new city, at least in the first years.",
+         "from": [
+          "rlgb2h1s1",
+          "rlgb2h1s2",
+          "rlgb2h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb2h1o0",
+         "text": "For the time after the change of name there is no dated text either way.",
+         "against": "rlgb2h1s4",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The words “at least” carry the whole question. The later years remain dark."
+       ]
+      }
      },
      {
       "id": "rlb2h2",
@@ -3954,7 +7820,79 @@
       "sourceRefs": [],
       "claimIds": [
        "rlc13"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb2h2s1",
+         "text": "Objects of other cults were found in houses at Amarna.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h2s2",
+         "text": "The houses were lived in during the reform.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rloamarnafinds"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h2s3",
+         "text": "Private worship went on in the king’s own city.",
+         "from": [
+          "rlgb2h2s1",
+          "rlgb2h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb2h2s4",
+         "text": "It went on everywhere.",
+         "from": [
+          "rlgb2h2s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb2h2o0",
+         "text": "Some houses were still used after the king’s death.",
+         "against": "rlgb2h2s2",
+         "reply": "This was not examined for the single finds.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rloamarnafinds"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Finds show that an object was kept, and not always that it was worshipped."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3974,6 +7912,9 @@
        "rlb2h2": "against"
       },
       "why": "The silence is complete in inscriptions made for the court. It says nothing about people who wrote nothing.",
+      "restsOn": [
+       "rljbreastedosiris"
+      ],
       "origin": "demo"
      },
      {
@@ -3997,6 +7938,9 @@
        "rlb2h2": "favours"
       },
       "why": "They contradict the claim that nobody spoke his name, unless all three belong to the first years.",
+      "restsOn": [
+       "rljundated"
+      ],
       "origin": "demo"
      },
      {
@@ -4209,6 +8153,17 @@
     "reading": "At Amarna no text of the corpus names Amun, Ptah or Osiris, and none uses the plural “gods”. Elsewhere, in texts of the same king, Amun-Re is named in five, Osiris in three, and the plural in five. The silence belongs to the new city and its tombs.",
     "limits": "The corpus assigns texts to the king and rarely to a year. Most texts with other gods probably belong to his first years; the letter of Ipy is dated to year 5. The Amarna texts are mainly tomb inscriptions with royal formulas. Small finds with other gods from the city are not in the corpus.",
     "known": "That private cults went on at Amarna is shown by the finds. The table compares inscriptions only.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "647",
@@ -4297,6 +8252,25 @@
     "reading": "The phrase was searched for in every text with the word for “god”. Before Akhenaten it is said of Wepwawet, of Osiris and, with a slightly different word order, of Atum. Under Akhenaten it is said of the Aten. In the Ptolemaic period it returns in a book of the dead. In none of the older cases does the text deny other gods.",
     "limits": "Only the two words standing side by side were found. Other expressions, such as “unique one” or “who made himself into millions”, need a search of their own.",
     "known": "The older use of the phrase has long been noted in the debate on Egyptian monotheism. It is the ground on which Budge argued.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "the word “god” (nṯr)",
+       "value": "90260: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "Aten",
+       "value": "850317: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "1027",
@@ -4337,6 +8311,269 @@
     "claimIds": [
      "rlc02"
     ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlfnoother",
+    "projectId": "prldemo",
+    "title": "“No other except him” is a phrase of Amarna",
+    "question": "Is the denial of another god in the Aten hymns older than Akhenaten?",
+    "queries": [
+     {
+      "id": "rlfnootherq0",
+      "label": "“no other except” in one sentence",
+      "all": [
+       [
+        "851961"
+       ],
+       [
+        "163760",
+        "400645"
+       ],
+       [
+        "600315",
+        "851443"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       7,
+       0,
+       0,
+       0
+      ],
+      "note": "",
+      "scope": {
+       "mode": "sentence"
+      },
+      "hits": [
+       0,
+       0,
+       0,
+       0,
+       7,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Time",
+      "Words",
+      "Said of",
+      "What is denied"
+     ],
+     "rows": [
+      {
+       "label": "Sinuhe",
+       "cells": [
+        "Twelfth Dynasty",
+        "nn sn,nw=f nn ky ḫpr ẖr-ḥꜣ,t=f",
+        "the king, called a god",
+        "an equal and a predecessor"
+       ],
+       "oraec": "17"
+      },
+      {
+       "label": "Khnumhotep II",
+       "cells": [
+        "Twelfth Dynasty",
+        "nn-wn ḥr-ḫ,pl=f",
+        "an official",
+        "a peer"
+       ],
+       "oraec": "72"
+      },
+      {
+       "label": "Ikhernofret",
+       "cells": [
+        "Senwosret III",
+        "nn jr.t(j)=f(j) st nb ḥr-ḫ,pl=k",
+        "an official",
+        "anyone who could do the task"
+       ],
+       "oraec": "193"
+      },
+      {
+       "label": "Hetepi",
+       "cells": [
+        "Intef II",
+        "nn … wp(w)-r Ḥtp,j",
+        "an official",
+        "anyone who carries out the command"
+       ],
+       "oraec": "917"
+      },
+      {
+       "label": "Great Hymn",
+       "cells": [
+        "Akhenaten",
+        "pꜣ nṯr wꜥ,tj nn ky ḥr-ḫw=f",
+        "the Aten",
+        "another, without addition"
+       ],
+       "oraec": "175"
+      },
+      {
+       "label": "Shorter hymn, two copies",
+       "cells": [
+        "Akhenaten",
+        "pꜣ Jtn ꜥnḫ nn ky wpw-ḥr=f",
+        "the Aten",
+        "another, without addition"
+       ],
+       "oraec": "3565"
+      },
+      {
+       "label": "Door jamb at Amarna",
+       "cells": [
+        "Akhenaten",
+        "nn ky ꜥꜣ wp-ḥr=f",
+        "the king",
+        "another great one"
+       ],
+       "oraec": "936"
+      },
+      {
+       "label": "Prayer on a door jamb at Amarna",
+       "cells": [
+        "Akhenaten",
+        "[nn wn] ky rḫ tw wpw-ḥr zꜣ=k",
+        "the king",
+        "another who knows the god"
+       ],
+       "oraec": "1339"
+      },
+      {
+       "label": "Apophis and Seqenenre",
+       "cells": [
+        "Late Nineteenth Dynasty",
+        "bꜣk n nṯr nb … ⟨wpw⟩ Swtḫ",
+        "Seth",
+        "service to another god"
+       ],
+       "oraec": "354"
+      },
+      {
+       "label": "Prayer in pAnastasi II",
+       "cells": [
+        "Merenptah",
+        "nn ky dj mj-qd=f",
+        "Re-Harakhty",
+        "another like him"
+       ],
+       "oraec": "1558"
+      }
+     ],
+     "method": "Two searches in the running text of the corpus: the word “other” (ky) after a negation and before “except” (ḥr-ḫw, wpw-ḥr) within six words, which gives five texts, all of the reign of Akhenaten; and every negated sentence with “except” (59 hits), from which the cases said of a person or god were chosen by reading. The passage in Apophis is an emendation."
+    },
+    "reading": "In this corpus the exact phrase is found only in texts of Akhenaten’s reign, and there of the god and of the king. The Great Hymn has a second case close to it: “there is no other who knows you except your son”. The parts of the phrase are older. Kings and officials of the Middle Kingdom are said to have no equal, no predecessor, or nobody beside them who could do a task. That is praise, and nobody takes it for a denial that other officials exist. If the hymn uses this language of praise, “there is no other” may mean that none compares with the Aten. What is new is that nothing is added: not “like him”, not “who can do it”.",
+    "limits": "Five texts, two of them copies of one hymn. The kinds of text differ: hymns, biographies and royal letters. Missing hymns to Amun could change the picture at once.",
+    "known": "The phrase and its later use of Amun are discussed in the literature on Amarna religion, most of which was not accessible. That it comes from the praise of officials and kings is a hypothesis of this project.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Search a negation, “other” and “except” in one sentence.",
+      "Read every hit and note of whom it is said.",
+      "Search the older words for “without equal”.",
+      "Compare what exactly is denied."
+     ],
+     "parameters": [],
+     "coverage": "The corpus has few hymns to Amun of the early Eighteenth Dynasty. The great hymn on Papyrus Boulaq 17 was not checked.",
+     "script": "scripts/corpus-tables.mjs, section “No other except”",
+     "sensitivity": "Leave out “other” and search the negation with “except” alone: the cases of the Middle Kingdom appear."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "rlpdavies6",
+      "locator": "p. 30"
+     },
+     {
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 350"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlogreathymn",
+      "passageId": "rlggreathymnsole"
+     },
+     {
+      "sourceId": "rloshorthymn",
+      "passageId": "rlgshorthymnnoother"
+     },
+     {
+      "sourceId": "rlokingunique",
+      "passageId": "rlgkinguniquenogreat"
+     },
+     {
+      "sourceId": "rloikhernofret",
+      "passageId": "rlgikhernofretexceptyou"
+     },
+     {
+      "sourceId": "rloanastasi2",
+      "passageId": "rlganastasi2nolike"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlfamunname",
+    "projectId": "prldemo",
+    "title": "Other gods stand with the name Amenhotep",
+    "question": "Do texts with other gods use the king’s first name or his later one?",
+    "queries": [],
+    "reading": "All texts of the reign that name Amun and also the king call him Amenhotep (ORAEC 119, 120, 539, 647, 6294, and 216 with Amun in names and an oath). None calls him Akhenaten. The change of name is thus the best dividing line that the texts themselves offer. The texts with Osiris name no king at all, so this test cannot date them.",
+    "limits": "The number is small. Names of Amun were hacked out later in the reign, so what stands today may have been restored. Texts without a royal name are the larger part.",
+    "known": "That the king changed his name around year 5 or 6 is common knowledge. The count was made here.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Take the 398 texts dated to the king.",
+      "Mark those that write Amenhotep or Akhenaten.",
+      "Mark those that name Amun, Osiris, Ptah or another old god.",
+      "Read the fifteen texts of the second group."
+     ],
+     "parameters": [],
+     "coverage": "398 texts: 123 with the name Akhenaten, 21 with Amenhotep, one with both and 253 with no name."
+    },
+    "examples": [
+     {
+      "oraec": "647",
+      "note": "Ipy, year 5, to Amenhotep."
+     },
+     {
+      "oraec": "539",
+      "note": "Gebel es-Silsila, Amun-Re and Re-Horakhty."
+     },
+     {
+      "oraec": "1677",
+      "note": "Osiris, without a royal name."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rloipy",
+      "passageId": "rlgipyofferings"
+     },
+     {
+      "sourceId": "rloosirisblock",
+      "passageId": "rlgosirisblockdisk"
+     }
+    ],
+    "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -4744,6 +8981,147 @@
     ],
     "reading": "The words travel from god to god. What differs is the company in which they stand. This is why single phrases have supported opposite conclusions since Budge and Breasted.",
     "limits": "Four examples from one wording. The prayer to Amun was read in Breasted’s translation only.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "rljexclusive",
+    "projectId": "prldemo",
+    "kind": "reading",
+    "title": "“There is no other” denies other gods",
+    "statement": "nn ky means that no other god exists.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "rljexclusivea0",
+      "text": "It is praise: no other compares with him.",
+      "refs": []
+     },
+     {
+      "id": "rljexclusivea1",
+      "text": "“To whom none other is rival.”",
+      "refs": [
+       {
+        "publicationId": "rlpdavies6",
+        "locator": "p. 30"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The hymns contain no statement about other gods, and only acts show what the king wanted.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "rlpdavies6",
+      "locator": "p. 30"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlogreathymn",
+      "passageId": "rlggreathymnsole"
+     },
+     {
+      "sourceId": "rloshorthymn",
+      "passageId": "rlgshorthymnnoother"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "rlfnoother"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rljonehymn",
+    "projectId": "prldemo",
+    "kind": "source",
+    "title": "The denial comes from two hymns of one court",
+    "statement": "The Great Hymn is known from one tomb, and the shorter hymn from several copies of one text.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "rljonehymna0",
+      "text": "The two hymns have different authors who agree.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "With independent authors the denial would be a wider belief and not the wording of one court.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlogreathymn"
+     },
+     {
+      "sourceId": "rloshorthymn",
+      "passageId": "rlgshorthymnnoother"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "rlfnoother"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rljundated",
+    "projectId": "prldemo",
+    "kind": "dating",
+    "title": "The Osiris texts have no year",
+    "statement": "The texts with Osiris are dated to the reign and could come from its first years.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "rljundateda0",
+      "text": "They were made late in the reign.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "If one is late, other gods were addressed in public outside Amarna to the end.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rloosirisblock",
+      "passageId": "rlgosirisblockdisk"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "rlfothergods",
+     "rlfamunname"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rljbreastedosiris",
+    "projectId": "prldemo",
+    "kind": "source",
+    "title": "Breasted’s view of Osiris",
+    "statement": "The statement that nobody dared to speak of Osiris goes back to Breasted’s reading of the Amarna tombs.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "It would need a witness outside Amarna, and none is named.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 340"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

@@ -2,10 +2,12 @@ import type { AncientSource, Claim, ComparisonTable, Controversy, Origin, Projec
 import { claimCitation, claimHolder, fullReference } from '../domain/citation';
 import { formatPeriod, formatYear, publicationYearLabel } from '../domain/dates';
 import { byId } from '../domain/util';
-import { causeLabel, gapStateLabel, ratingLabel, standingLabel, categoryLabel, cruxKindLabel, eventKindLabel, evidenceKindLabel, nameKindLabel, STATUSES, claimTypeLabel, versionKindLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
+import { find, foundationKindLabel, LANGUAGE_TOPICS, PROPOSAL_KINDS, strengthLabel, weightLabel, causeLabel, gapStateLabel, ratingLabel, standingLabel, categoryLabel, cruxKindLabel, eventKindLabel, evidenceKindLabel, nameKindLabel, STATUSES, claimTypeLabel, versionKindLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
 import { positionViews } from '../analysis/controversies';
 import { toCsv } from './csv';
 import { ratingOf, tally } from '../analysis/cases';
+import { usesOf } from '../analysis/dependencies';
+import { scopeText, TRACE_HEAD, traceRows } from '../analysis/trace';
 
 const yearOf = (d: ProjectData) => { const p = byId(d.publications); return (c: Claim) => p.get(c.publicationId)?.year ?? 9999; };
 export const chronological = (d: ProjectData, claims = d.claims): Claim[] => { const y = yearOf(d); return [...claims].sort((a, b) => y(a) - y(b)); };
@@ -55,13 +57,16 @@ function sourceMarkdown(s: AncientSource, d: ProjectData): string[] {
   for (const p of s.passages.slice(0, 40)) {
     out.push(`**${p.label}**`, '');
     if (p.signs) out.push(p.signs, '');
-    for (const v of p.versions) out.push(`- ${versionKindLabel(v.kind)}${v.language && v.kind !== 'transliteration' ? ` (${v.language})` : ''}: ${oneLine(v.text)} — ${v.credit}${at(v.publicationId, v.locator)}${v.licence ? `, ${v.licence}` : ''}`);
+    for (const v of p.versions) out.push(`- ${v.style === 'literal' ? 'Literal translation' : v.style === 'contextual' ? 'Contextual translation' : versionKindLabel(v.kind)}${v.language && v.kind !== 'transliteration' ? ` (${v.language})` : ''}: ${oneLine(v.text)} — ${v.credit}${at(v.publicationId, v.locator)}${v.licence ? `, ${v.licence}` : ''}`);
+    for (const n of p.language ?? []) out.push(`- ${find(LANGUAGE_TOPICS, n.topic)}, *${n.at}*: ${oneLine(n.text)}${at(n.publicationId, n.locator)}`);
     for (const c of p.commentary) out.push(`- ${evidenceKindLabel(c.kind)}: ${oneLine(c.text)}${at(c.publicationId, c.locator)}${machineNote(c.origin)}`);
     for (const c of p.cruxes) out.push(`- ${cruxKindLabel(c.kind)} (${c.settled ? 'settled' : 'open'}, ${c.certainty}): ${c.at}. ${c.question} ${c.options.map((o) => `*${o.text}*${o.proposedBy ? `, ${o.proposedBy}` : ''}${at(o.publicationId, o.locator)}`).join('; ')}.`);
     out.push('');
   }
   if (s.passages.length > 40) out.push(`*${s.passages.length - 40} more passages are left out here. The CSV export of primary sources has all of them.*`, '');
   if (s.events.length) out.push(...[...s.events].sort((a, b) => a.year - b.year).map((e) => `- ${formatYear(e.year)}, ${eventKindLabel(e.kind).toLowerCase()}: ${e.label}${at(e.publicationId, e.locator)}`), '');
+  for (const x of s.proposals ?? []) out.push(`- Proposed ${find(PROPOSAL_KINDS, x.kind).toLowerCase()}${x.followed ? ' (followed here)' : ''}: ${x.text}${x.proposedBy ? `, ${x.proposedBy}` : ''}${x.argument ? `. ${x.argument}` : ''} (${x.certainty})${inBrackets(groundsText(d, x))}`);
+  if (s.proposals?.length) out.push('');
   if (s.provenance) out.push(`*${s.provenance}*`, '');
   return out;
 }
@@ -138,24 +143,51 @@ export const connectionsCsv = (d: ProjectData): string => toCsv(
   d.connections.map((c) => [endText(d, c.from.kind, c.from.id), c.from.kind, c.label, endText(d, c.to.kind, c.to.id), c.to.kind, standingLabel(c.standing), c.argument, c.against, c.periodLabel, groundsText(d, c), ORIGIN_LABEL[c.origin]]),
 );
 
-/** One row for each piece of evidence and each answer. */
+const foundationTitles = (d: ProjectData, ids?: string[]): string => (ids ?? []).map((i) => d.foundations.find((f) => f.id === i)?.title).filter(Boolean).join('; ');
+
+/** One row for each piece of evidence and each answer. Later columns are added at the end, so that older scripts keep working. */
 export const casesCsv = (d: ProjectData): string => toCsv(
-  ['case', 'question', 'evidence', 'evidence_kind', 'answer', 'recorded_judgement', 'your_judgement', 'reasoning', 'references'],
-  d.cases.flatMap((c) => c.evidence.flatMap((e) => c.hypotheses.map((h) => [c.title, c.question, e.text, evidenceKindLabel(e.kind), h.label, ratingLabel(ratingOf(e, h.id, false)), e.own?.[h.id] && ratingLabel(e.own[h.id]!), e.why, groundsText(d, e)]))),
+  ['case', 'question', 'evidence', 'evidence_kind', 'answer', 'recorded_judgement', 'your_judgement', 'reasoning', 'references', ...(d.foundations.length ? ['rests_on'] : [])],
+  d.cases.flatMap((c) => c.evidence.flatMap((e) => c.hypotheses.map((h) => [c.title, c.question, e.text, evidenceKindLabel(e.kind), h.label, ratingLabel(ratingOf(e, h.id, false)), e.own?.[h.id] && ratingLabel(e.own[h.id]!), e.why, groundsText(d, e), ...(d.foundations.length ? [foundationTitles(d, e.restsOn)] : [])]))),
 );
 
 /** `periods` are the headings of the corpus index, in its order. */
 export const findingsCsv = (d: ProjectData, periods: string[]): string => toCsv(
-  ['finding', 'search', 'lemma_numbers', ...periods, 'reading', 'limits', 'references'],
-  d.findings.flatMap((f) => f.queries.map((q) => [f.title, q.label, q.all.map((g) => g.join(' or ')).join(' and '), ...periods.map((_, i) => q.counts[i] ?? 0), f.reading, f.limits, groundsText(d, f)])),
+  ['finding', 'search', 'lemma_numbers', ...periods, 'reading', 'limits', 'references', 'weight', 'conditions', 'places_found', 'procedure'],
+  d.findings.flatMap((f) => f.queries.map((q) => [f.title, q.label, q.all.map((g) => g.join(' or ')).join(' and '), ...periods.map((_, i) => q.counts[i] ?? 0), f.reading, f.limits, groundsText(d, f), f.weight && weightLabel(f.weight), scopeText(q.scope), q.hits?.reduce((a, b) => a + b, 0), f.procedure && [...f.procedure.steps, f.procedure.script].filter(Boolean).join(' | ')])),
 );
+
+/** What the arguments take for granted, with everything that rests on it. */
+export const foundationsCsv = (d: ProjectData): string => toCsv(
+  ['foundation', 'kind', 'statement', 'standing', 'alternatives', 'if_wrong', 'rests_on', 'evidence_resting_on_it', 'steps_resting_on_it', 'references', 'origin'],
+  d.foundations.map((f) => { const uses = usesOf(d, f.id), say = (u: (typeof uses)[number], text: string) => `${u.case.title}: ${text}${u.indirect ? ' (indirectly)' : ''}`; return [f.title, foundationKindLabel(f.kind), f.statement, standingLabel(f.standing), f.alternatives.map((a) => a.text).join(' | '), f.ifWrong, foundationTitles(d, f.restsOn), uses.flatMap((u) => (u.evidence ? [say(u, u.evidence.text)] : [])).join(' | '), uses.flatMap((u) => (u.step ? [say(u, u.step.text)] : [])).join(' | '), groundsText(d, f), ORIGIN_LABEL[f.origin]]; }),
+);
+
+/** Every answer of every case followed down to passages, pages and searches. */
+export const tracesCsv = (d: ProjectData): string => toCsv(TRACE_HEAD, d.cases.flatMap((c) => c.hypotheses.flatMap((h) => traceRows(d, c, h))));
+
+function argumentMarkdown(c: ResearchCase, d: ProjectData): string[] {
+  const letter = (i: number) => String.fromCharCode(65 + i), out: string[] = [];
+  c.hypotheses.forEach((h, i) => {
+    const a = h.argument;
+    if (!a?.steps.length) return;
+    const no = new Map(a.steps.map((s, k) => [s.id, k + 1]));
+    out.push(`**The argument for ${letter(i)}. ${h.label}**`, '');
+    for (const s of a.steps) {
+      const from = s.from.map((x) => no.get(x)).filter(Boolean).join(', '), ev = s.evidenceIds.map((x) => c.evidence.find((e) => e.id === x)?.text).filter(Boolean).map((t) => `“${t}”`).join('; ');
+      out.push(`${no.get(s.id)}. ${s.text} *${s.strength ? `${strengthLabel(s.strength)}${from ? `, from ${from}` : ''}` : s.standing ? standingLabel(s.standing) : 'Not graded'}.*${ev ? ` Evidence: ${ev}.` : ''}${s.restsOn.length ? ` Rests on: ${foundationTitles(d, s.restsOn)}.` : ''}${inBrackets(groundsText(d, s))}`);
+    }
+    out.push('', ...a.objections.map((o) => `- Objection${o.against ? ` to step ${no.get(o.against)}` : ''}: ${o.text}${o.reply ? ` *Reply:* ${o.reply}` : ''}${inBrackets(groundsText(d, o))}`), ...a.weaknesses.map((w) => `- Unresolved: ${w}`), '');
+  });
+  return out;
+}
 
 function caseMarkdown(c: ResearchCase, d: ProjectData): string[] {
   const letter = (i: number) => String.fromCharCode(65 + i), out = [`### ${c.title}`, '', `*${c.question}*`, '', c.background, '', '**Rival answers**', ''];
   c.hypotheses.forEach((h, i) => out.push(`- **${letter(i)}. ${h.label}.** ${h.summary}${h.heldBy ? ` ${h.heldBy}` : ''}${inBrackets(groundsText(d, h))}`));
   out.push('', `| Evidence | ${c.hypotheses.map((_, i) => letter(i)).join(' | ')} |`, `|---|${c.hypotheses.map(() => '---').join('|')}|`);
-  for (const e of c.evidence) out.push(`| ${cellMd(e.text)}${e.why ? ` ${cellMd(e.why)}` : ''} [${evidenceKindLabel(e.kind).toLowerCase()}]${cellMd(inBrackets(groundsText(d, e)))} | ${c.hypotheses.map((h) => { const mine = e.own?.[h.id]; return `${ratingLabel(ratingOf(e, h.id, false))}${mine ? ` (you: ${ratingLabel(mine).toLowerCase()})` : ''}`; }).join(' | ')} |`);
-  out.push(`| **Against / in favour** | ${c.hypotheses.map((h) => { const t = tally(c, h.id, false); return `${t.against} / ${t.favours}`; }).join(' | ')} |`, '');
+  for (const e of c.evidence) out.push(`| ${cellMd(e.text)}${e.why ? ` ${cellMd(e.why)}` : ''} [${evidenceKindLabel(e.kind).toLowerCase()}]${cellMd(inBrackets(groundsText(d, e)))}${e.restsOn?.length ? ` *Rests on: ${cellMd(foundationTitles(d, e.restsOn))}.*` : ''} | ${c.hypotheses.map((h) => { const mine = e.own?.[h.id]; return `${ratingLabel(ratingOf(e, h.id, false))}${mine ? ` (you: ${ratingLabel(mine).toLowerCase()})` : ''}`; }).join(' | ')} |`);
+  out.push(`| **Against / in favour** | ${c.hypotheses.map((h) => { const t = tally(c, h.id, false); return `${t.against} / ${t.favours}`; }).join(' | ')} |`, '', ...argumentMarkdown(c, d));
   if (c.history.length) out.push('**How the answer has changed**', '', ...[...c.history].sort((a, b) => a.year - b.year).map((s) => `- ${s.yearLabel ?? formatYear(s.year)}, ${causeLabel(s.cause).toLowerCase()}: **${s.view}** ${s.why}${inBrackets(groundsText(d, s))}`), '');
   if (c.assessment) out.push('**Where the question stands**', '', c.assessment, '');
   for (const [title, list] of [['Unresolved', c.unresolved], ['What would decide it', c.decisive], ['Could not be consulted', c.inaccessible], ['Steps', c.steps.map((s) => `${s.done ? '(done) ' : ''}${s.text}`)]] as const) if (list.length) out.push(`**${title}**`, '', ...list.map((x) => `- ${x}`), '');
@@ -183,6 +215,7 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
   if (d.project.isDemo && !d.project.description) out.push('> This is the Historiograph demonstration project. Quotations come from public-domain texts; restatements, relations and assessments are illustrative editorial work.', '');
   if (o.questions && d.project.questions.length) out.push('## Research questions', '', ...d.project.questions.map((q) => `- **${q.status === 'open' ? 'Open' : q.status === 'partial' ? 'Partly answered' : 'Resolved'}.** ${q.text}${q.note ? ` ${q.note}` : ''}`), '');
   if (o.cases && d.cases.length) out.push('## Case studies', '', ...d.cases.flatMap((c) => caseMarkdown(c, d)));
+  if (o.cases && d.foundations.length) out.push('## What the arguments rest on', '', ...d.foundations.map((f) => { const uses = usesOf(d, f.id), n = uses.filter((u) => u.evidence).length, m = uses.length - n; return `- **${f.title}** (${foundationKindLabel(f.kind).toLowerCase()}, ${standingLabel(f.standing).toLowerCase()}). ${f.statement}${f.alternatives.length ? ` *Otherwise:* ${f.alternatives.map((a) => a.text).join(' ')}` : ''} *If wrong:* ${f.ifWrong} ${n} pieces of evidence and ${m} steps rest on it.${inBrackets(groundsText(d, f))}`; }), '');
   if (o.claims) {
     out.push('## Claims in chronological order', '');
     for (const c of chosen) {
@@ -225,9 +258,9 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
   if (o.findings && d.findings.length) {
     out.push('## Findings in the Egyptian corpus', '', 'Counts are numbers of texts in the ORAEC edition of the corpus of the Thesaurus Linguae Aegyptiae (CC BY-SA 4.0).', '');
     for (const f of d.findings) {
-      out.push(`### ${f.title}`, '', `*${f.question}*`, '', ...f.queries.map((q) => `- ${q.label}: ${q.counts.reduce((a, b) => a + b, 0)} texts (lemma ${q.all.map((g) => g.join(' or ')).join(' with ')})`), '');
+      out.push(`### ${f.title}`, '', ...(f.weight ? [`${weightLabel(f.weight)}.`, ''] : []), `*${f.question}*`, '', ...f.queries.map((q) => `- ${q.label}: ${q.counts.reduce((a, b) => a + b, 0)} texts (lemma ${q.all.map((g) => g.join(' or ')).join(' with ')}${q.scope ? `; ${scopeText(q.scope)}` : ''})`), '');
       if (f.table) out.push(`| | ${f.table.columns.map(cellMd).join(' | ')} |`, `|---|${f.table.columns.map(() => '---').join('|')}|`, ...f.table.rows.map((r) => `| ${cellMd(r.label)} | ${r.cells.map(cellMd).join(' | ')} |`), '', `*${f.table.method}*`, '');
-      out.push(f.reading, '', `*Limits.* ${f.limits}`, '', ...(f.known ? [`*Known before.* ${f.known}`, ''] : []), ...(groundsText(d, f) ? [`Grounds: ${groundsText(d, f)}`, ''] : []));
+      out.push(f.reading, '', ...(f.procedure ? [`*Procedure.* ${f.procedure.steps.map((x, i) => `(${i + 1}) ${x}`).join(' ')} Covers: ${f.procedure.coverage}${f.procedure.script ? ` Repeat with ${f.procedure.script}.` : ''}`, ''] : []), `*Limits.* ${f.limits}`, '', ...(f.known ? [`*Known before.* ${f.known}`, ''] : []), ...(groundsText(d, f) ? [`Grounds: ${groundsText(d, f)}`, ''] : []));
     }
   }
   if (o.gaps) {

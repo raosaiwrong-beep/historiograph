@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import type { AncientSource, Commentary, Crux, CruxOption, SourceEvent, SourcePassage, TextVersion } from '../../domain/types';
-import { CERTAINTIES, CRUX_KINDS, EVENT_KINDS, EVIDENCE_KINDS, SOURCE_CATEGORIES, VERSION_KINDS } from '../../domain/vocab';
+import type { AncientSource, Commentary, Crux, CruxOption, LanguageNote, Proposal, SourceEvent, SourcePassage, TextVersion } from '../../domain/types';
+import { CERTAINTIES, CRUX_KINDS, EVENT_KINDS, EVIDENCE_KINDS, LANGUAGE_TOPICS, PROPOSAL_KINDS, SOURCE_CATEGORIES, VERSION_KINDS } from '../../domain/vocab';
 import { formatYear, parseYear } from '../../domain/dates';
 import { newId, now } from '../../domain/util';
 import { fromAscii } from '../../egyptology/transliteration';
@@ -88,7 +88,7 @@ export function PassageEditor({ passage, onClose, onSave, onDelete }: { passage?
     if (!f.label.trim()) { setError('Say which passage this is, such as a line or column number.'); return; }
     const versions = f.versions.filter((v) => v.text.trim());
     if (versions.some((v) => !v.credit.trim())) { setError('Say who made each version of the text.'); return; }
-    onSave({ ...f, label: f.label.trim(), signs: f.signs?.trim() || undefined, encoding: f.encoding?.trim() || undefined, versions, commentary: f.commentary.filter((c) => c.text.trim()) });
+    onSave({ ...f, label: f.label.trim(), signs: f.signs?.trim() || undefined, encoding: f.encoding?.trim() || undefined, versions, commentary: f.commentary.filter((c) => c.text.trim()), language: f.language?.some((c) => c.text.trim()) ? f.language.filter((c) => c.text.trim()) : undefined });
   };
   return <Dialog wide title={passage ? 'Edit passage' : 'Add a passage'} onClose={onClose} onSubmit={save} footer={<Foot onClose={onClose} onDelete={onDelete} />}>
     <div className="form">
@@ -102,6 +102,7 @@ export function PassageEditor({ passage, onClose, onSave, onDelete }: { passage?
           <input aria-label={`${n}: language`} placeholder="Language" value={v.language ?? ''} onChange={(e) => version(v.id, { language: opt(e.target.value) })} />
           <input aria-label={`${n}: made by`} placeholder="Made by" value={v.credit} onChange={(e) => version(v.id, { credit: e.target.value })} />
           <textarea aria-label={`${n}: text`} className={v.kind === 'transliteration' ? 'translit' : 'source-type'} rows={3} value={v.text} onChange={(e) => version(v.id, { text: e.target.value })} />
+          {v.kind === 'translation' && <select aria-label={`${n}: how close to the original`} value={v.style ?? ''} onChange={(e) => version(v.id, { style: (e.target.value || undefined) as TextVersion['style'] })}><option value="">Not stated how close</option><option value="literal">Literal</option><option value="contextual">In context</option></select>}
           <PublicationSelect aria-label={`${n}: publication`} value={v.publicationId} onChange={(publicationId) => version(v.id, { publicationId })} />
           <input aria-label={`${n}: page or locator`} placeholder="Page or locator" value={v.locator ?? ''} onChange={(e) => version(v.id, { locator: opt(e.target.value) })} />
           <p className="actions actions-start">{v.kind === 'transliteration' && <Button small onClick={() => version(v.id, { text: fromAscii(v.text) })}>Turn mAat into mꜣꜥt</Button>}<Button kind="quiet" aria-label={`Remove ${n.toLowerCase()}`} onClick={() => set({ versions: f.versions.filter((x) => x.id !== v.id) })}>Remove</Button></p>
@@ -115,6 +116,15 @@ export function PassageEditor({ passage, onClose, onSave, onDelete }: { passage?
           <PublicationSelect aria-label={`Comment ${i + 1}: publication`} value={c.publicationId} onChange={(publicationId) => comment(c.id, { publicationId })} />
           <Button kind="quiet" aria-label={`Remove comment ${i + 1}`} onClick={() => set({ commentary: f.commentary.filter((x) => x.id !== c.id) })}>Remove</Button></div>)}
         <Button small onClick={() => set({ commentary: [...f.commentary, { id: newId('y'), kind: 'interpretation', text: '', origin: 'researcher' }] })}>Add a comment</Button>
+      </fieldset>
+      <fieldset className="field-wide"><legend>Notes on the language</legend>
+        {(f.language ?? []).map((c, i) => { const change = (p: Partial<LanguageNote>) => set({ language: f.language!.map((x) => (x.id === c.id ? { ...x, ...p, origin: 'researcher' } : x)) }); return <div className="evidence-edit" key={c.id}>
+          <Select aria-label={`Note ${i + 1}: subject`} value={c.topic} onChange={(topic) => change({ topic })} options={LANGUAGE_TOPICS} />
+          <input aria-label={`Note ${i + 1}: words concerned`} placeholder="Words concerned" className="translit" value={c.at} onChange={(e) => change({ at: e.target.value })} />
+          <textarea rows={2} aria-label={`Note ${i + 1}: text`} value={c.text} onChange={(e) => change({ text: e.target.value })} />
+          <PublicationSelect aria-label={`Note ${i + 1}: publication`} value={c.publicationId} onChange={(publicationId) => change({ publicationId })} />
+          <Button kind="quiet" aria-label={`Remove note ${i + 1}`} onClick={() => set({ language: f.language!.filter((x) => x.id !== c.id) })}>Remove</Button></div>; })}
+        <Button small onClick={() => set({ language: [...(f.language ?? []), { id: newId('y'), topic: 'grammar', at: '', text: '', origin: 'researcher' }] })}>Add a note</Button>
       </fieldset>
     </div>
   </Dialog>;
@@ -150,5 +160,27 @@ export function CruxEditor({ crux, onClose, onSave, onDelete }: { crux?: Crux; o
       <Field label="Your assessment" wide>{(p) => <textarea {...p} rows={2} value={f.note ?? ''} onChange={(e) => set({ note: e.target.value })} />}</Field>
     </div>
     {error && <p className="notice notice-error" role="alert">{error}</p>}
+  </Dialog>;
+}
+
+/** A rival date or attribution. The one marked as followed is the one the record itself gives. */
+export function ProposalEditor({ proposal, onClose, onSave, onDelete }: { proposal?: Proposal; onClose: () => void; onSave: (p: Proposal) => void; onDelete?: () => void }) {
+  const [f, setF] = useState<Proposal>(proposal ?? { id: newId('q'), kind: 'date', text: '', certainty: 'uncertain', refs: [], origin: 'researcher' });
+  const [error, setError] = useState('');
+  const set = (p: Partial<Proposal>) => setF((x) => ({ ...x, ...p })), first = f.refs[0];
+  const ref = (p: Partial<Proposal['refs'][number]>) => { const r = { ...first, ...p }; set({ refs: r.publicationId || r.locator || r.note ? [r, ...f.refs.slice(1)] : f.refs.slice(1) }); };
+  const save = () => { if (!f.text.trim()) { setError('Say what is proposed.'); return; } onSave({ ...f, text: f.text.trim(), proposedBy: opt(f.proposedBy ?? ''), argument: opt(f.argument ?? ''), origin: 'researcher' }); };
+  return <Dialog title={proposal ? 'Edit proposal' : 'Add a date or attribution'} onClose={onClose} onSubmit={save} footer={<Foot onClose={onClose} onDelete={onDelete} />}>
+    <div className="form">
+      <Field label="Concerns">{(p) => <Select {...p} value={f.kind} onChange={(kind) => set({ kind })} options={PROPOSAL_KINDS} />}</Field>
+      <Field label="Certainty">{(p) => <Select {...p} value={f.certainty} onChange={(certainty) => set({ certainty })} options={CERTAINTIES} />}</Field>
+      <Field label="Proposal" wide error={error}>{(p) => <input {...p} value={f.text} onChange={(e) => set({ text: e.target.value })} />}</Field>
+      {f.kind === 'date' && <><Field label="Not before" hint="A year, such as 1300 BCE.">{(p) => <input {...p} defaultValue={year(f.notBefore)} onChange={(e) => set({ notBefore: parseYear(e.target.value) })} />}</Field><Field label="Not after">{(p) => <input {...p} defaultValue={year(f.notAfter)} onChange={(e) => set({ notAfter: parseYear(e.target.value) })} />}</Field></>}
+      <Field label="Proposed by">{(p) => <input {...p} value={f.proposedBy ?? ''} onChange={(e) => set({ proposedBy: e.target.value })} />}</Field>
+      <Field label="Argument" wide>{(p) => <textarea {...p} rows={3} value={f.argument ?? ''} onChange={(e) => set({ argument: e.target.value })} />}</Field>
+      <Field label="Stated in">{(p) => <PublicationSelect {...p} value={first?.publicationId} onChange={(publicationId) => ref({ publicationId })} />}</Field>
+      <Field label="Page or locator">{(p) => <input {...p} value={first?.locator ?? ''} onChange={(e) => ref({ locator: opt(e.target.value) })} />}</Field>
+      <label className="check field-wide"><input type="checkbox" checked={!!f.followed} onChange={(e) => set({ followed: e.target.checked || undefined })} /> This is the one the record follows</label>
+    </div>
   </Dialog>;
 }

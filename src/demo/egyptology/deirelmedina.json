@@ -175,7 +175,7 @@
     "place": "Chicago",
     "language": "English",
     "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters",
-    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
+    "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37 with the notes, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -1920,6 +1920,579 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "swḏꜣ-jb",
+        "form": "swḏꜣ-jb",
+        "lemma": "550025",
+        "gloss": "Mitteilung (in Briefformeln)",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣy",
+        "form": "pꜣy=",
+        "lemma": "550021",
+        "gloss": "[Poss.artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun"
+       },
+       {
+        "w": "r-n,tj",
+        "form": "r-n.tj",
+        "lemma": "850953",
+        "gloss": "wie folgt",
+        "pos": "particle"
+       },
+       {
+        "w": "tw={t}n",
+        "form": "tw=n",
+        "lemma": "851207",
+        "gloss": "wir [Präs.I-Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "gbi̯",
+        "form": "gbi̯",
+        "lemma": "166950",
+        "gloss": "schwach sein",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r-jqr",
+        "form": "r-jqr",
+        "lemma": "600488",
+        "gloss": "sehr",
+        "pos": "adverb"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "zurücklassen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "ꜣḫ,t.pl",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.) gehörig (poss.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pr-ḥḏ",
+        "form": "pr-ḥḏ",
+        "lemma": "60780",
+        "gloss": "Schatzhaus",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šnw,t",
+        "form": "šnw.t",
+        "lemma": "155970",
+        "gloss": "Scheune",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wḏꜣ",
+        "form": "wḏꜣ",
+        "lemma": "52110",
+        "gloss": "Vorratshaus",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥb",
+        "form": "wꜥb",
+        "lemma": "44430",
+        "gloss": "leer sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "nḥm",
+        "form": "nḥm",
+        "lemma": "86430",
+        "gloss": "fortnehmen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "von her",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "Behälter",
+        "pos": "noun"
+       },
+       {
+        "w": "1",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "1/2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "m-rʾ-ꜥ",
+        "form": "m-rʾ-ꜥ",
+        "lemma": "64970",
+        "gloss": "ebenfalls",
+        "pos": "adverb"
+       },
+       {
+        "w": "⟨r⟩",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition",
+        "state": "added"
+       },
+       {
+        "w": "ḏi̯.tw",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (Eigenschaft, Material)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖꜣr",
+        "form": "ẖꜣr",
+        "lemma": "122580",
+        "gloss": "[ein Maß für Korn (Sack)]",
+        "pos": "noun"
+       },
+       {
+        "w": "1",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "1/2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (Eigenschaft, Material)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jp,t",
+        "form": "jp.t",
+        "lemma": "24120",
+        "gloss": "Oipe (Hohlmaß)",
+        "pos": "noun"
+       },
+       {
+        "w": "jwt,w",
+        "form": "jtn",
+        "lemma": "33120",
+        "gloss": "Staub",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "p[ꜣy]",
+        "form": "pꜣy=",
+        "lemma": "550021",
+        "gloss": "[Poss.artikel sg.m.]",
+        "pos": "pronoun",
+        "state": "damaged"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "tun",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥ",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Portion",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "sꜥnḫ",
+        "form": "sꜥnḫ",
+        "lemma": "128950",
+        "gloss": "Einkommen",
+        "pos": "noun"
+       },
+       {
+        "w": "yꜣ",
+        "form": "jꜣ",
+        "lemma": "20060",
+        "gloss": "wahrlich!",
+        "pos": "interjection"
+       },
+       {
+        "w": "tw=n",
+        "form": "tw=n",
+        "lemma": "851207",
+        "gloss": "wir [Präs.I-Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mwt",
+        "form": "mwt",
+        "lemma": "69300",
+        "gloss": "sterben",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "m-rʾ-ꜥ",
+        "form": "m-rʾ-ꜥ",
+        "lemma": "64970",
+        "gloss": "ebenfalls",
+        "pos": "adverb"
+       },
+       {
+        "w": "bn",
+        "form": "bn",
+        "lemma": "55500",
+        "gloss": "[Negation Präs. I.]",
+        "pos": "particle"
+       },
+       {
+        "w": "tw=n",
+        "form": "tw=n",
+        "lemma": "851207",
+        "gloss": "wir [Präs.I-Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥnḫ",
+        "form": "ꜥnḫ",
+        "lemma": "38530",
+        "gloss": "leben",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "jwnꜣ",
+        "form": "jn",
+        "lemma": "26700",
+        "gloss": "[Negationsverstärkung nach bn]",
+        "pos": "particle"
+       },
+       {
+        "w": "bn",
+        "form": "bn",
+        "lemma": "55500",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "tw=tw",
+        "form": "tw=tw",
+        "lemma": "851206",
+        "gloss": "man [Präs.I-Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[Bildungselement des Präsens I]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣḫ,t.pl",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "zp-2",
+        "form": "zp-2",
+        "lemma": "70011",
+        "gloss": "sehr, wirklich (Betonung beim Adjektiv/Adverb)",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmilettertosupplies0",
+        "topic": "lexicon",
+        "at": "ẖꜣr 1 1/2 m jp,t",
+        "text": "The khar is a sack of four oipe in this period. “By the oipe” names the measure used. The corpus and other readers differ on whether the sack itself was meant to be smaller.",
+        "origin": "demo"
+       },
+       {
+        "id": "dmilettertosupplies1",
+        "topic": "grammar",
+        "at": "tw=n mwt m-rʾ-ꜥ",
+        "text": "Present with the stative or the infinitive: “we are already dead” or “we are already dying”. The writing does not decide between a state and a process.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "dmmlettertosupplies0",
@@ -2087,6 +2660,335 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "sowie (Konjunktion)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ntk",
+        "form": "jntk",
+        "lemma": "90120",
+        "gloss": "du [Selbst.Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "šni̯.t",
+        "form": "šni̯",
+        "lemma": "854559",
+        "gloss": "untersuchen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥtr",
+        "form": "ḥtr",
+        "lemma": "111840",
+        "gloss": "Einkommen",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "die [Artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jz,t",
+        "form": "jz.t",
+        "lemma": "31080",
+        "gloss": "Truppe",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "von ... her (Herkunft)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pr-ḥḏ",
+        "form": "pr-ḥḏ",
+        "lemma": "60780",
+        "gloss": "Schatzhaus",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pr-ꜥꜣ",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Pharao (\"großes Haus\")",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-[s(nb)]",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "l.h.g. (Abk.)",
+        "pos": "adjective",
+        "state": "damaged"
+       },
+       {
+        "w": "m-dj",
+        "form": "m-ḏy.t",
+        "lemma": "600092",
+        "gloss": "verhindere!",
+        "pos": "verb"
+       },
+       {
+        "w": "ꜣsq",
+        "form": "jsq",
+        "lemma": "31730",
+        "gloss": "zögern",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "(j)ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "m-j:m",
+        "form": "m-m",
+        "lemma": "64371",
+        "gloss": "unter (einer Anzahl von)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣ-wn",
+        "form": "pꜣ-wn",
+        "lemma": "58870",
+        "gloss": "[Satzkonjugation (vor selbst. Sätzen)]",
+        "pos": "particle"
+       },
+       {
+        "w": "hꜣb",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rwḏ(,w)",
+        "form": "rwḏ.w",
+        "lemma": "93850",
+        "gloss": "Beauftragter",
+        "pos": "noun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pr-ḥḏ",
+        "form": "pr-ḥḏ",
+        "lemma": "60780",
+        "gloss": "Schatzhaus",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "[pr-ꜥꜣ]",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Pharao (\"großes Haus\")",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[ꜥnḫ-wḏꜣ-s(nb)]",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "l.h.g. (Abk.)",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119620",
+        "gloss": "Königsnekropole",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "wegen",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣy",
+        "form": "pꜣy=",
+        "lemma": "550021",
+        "gloss": "[Poss.artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=⟨t⟩n",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥ[t]r",
+        "form": "ḥtr",
+        "lemma": "111840",
+        "gloss": "Einkommen",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "m-ḏd",
+        "form": "m-ḏd",
+        "lemma": "550005",
+        "gloss": "folgendermaßen (Einführung der direkten Rede)",
+        "pos": "particle"
+       },
+       {
+        "w": "jmi̯",
+        "form": "jmi̯",
+        "lemma": "851706",
+        "gloss": "veranlasse (dass)!",
+        "pos": "verb"
+       },
+       {
+        "w": "jni̯⟨t⟩.tw",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "suffix conjugation, special form, passive, tw-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "={f}"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "dmmletterkhaydues0",
@@ -2242,7 +3144,27 @@
     "provenance": "Described from Erman, Life in Ancient Egypt, Chapter VI. It is very probably the ostracon BM EA 5634: Eyre (1980, p. 21) describes a large ostracon in the British Museum of the same kind, with the absences of year 40 of Ramesses II and the reasons in red. The museum’s own record is reported to count forty workmen, not forty-three; the difference has not been explained.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
-    "updatedAt": "2026-12-22T09:00:00.000Z"
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "proposals": [
+     {
+      "id": "dmiabsencesp0",
+      "kind": "date",
+      "text": "Year 40 of Ramesses II",
+      "notBefore": -1240,
+      "notAfter": -1239,
+      "proposedBy": "Eyre, for the ostracon in the British Museum",
+      "argument": "It holds if the register that Erman describes is this ostracon. The numbers of the men differ, forty-three against forty.",
+      "certainty": "probable",
+      "followed": true,
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 21"
+       }
+      ],
+      "origin": "demo"
+     }
+    ]
    },
    {
     "id": "dmoneferabustela",
@@ -2468,12 +3390,356 @@
         "origin": "demo"
        },
        {
+        "id": "dmvbutehamontomblit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "And see, you sent, saying: Open one place in the places (of) the before-ones and you-shall-guard its seal until I have come, so said he, our lord. We are doing (the) commissions that we did. (We) cause you to find it lying prepared, the (one) that we know.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "dmvbutehamontomben",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "Now see, you have written, saying: “Open a place among the places of the ancestors and guard its seal until I come back,” so he said, our lord. We are carrying out the commissions. We will let you find it in place and prepared, that which we know.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "aber",
+        "pos": "particle"
+       },
+       {
+        "w": "ptr",
+        "form": "ptr",
+        "lemma": "62910",
+        "gloss": "siehe!",
+        "pos": "interjection"
+       },
+       {
+        "w": "hꜣb",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "mit den Worten",
+        "pos": "particle"
+       },
+       {
+        "w": "wn",
+        "form": "wn",
+        "lemma": "46060",
+        "gloss": "(sich) öffnen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "600043",
+        "gloss": "ein [unbestimmter Artikel sg.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "s,t",
+        "form": "s.t",
+        "lemma": "854540",
+        "gloss": "Grabstelle",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von (partitiv)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "s,t.pl",
+        "form": "s.t",
+        "lemma": "854540",
+        "gloss": "Grabstelle",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥꜣ,wtj",
+        "form": "ḥꜣ.wtjw",
+        "lemma": "101200",
+        "gloss": "Vorfahren",
+        "pos": "noun"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=tn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zꜣu̯",
+        "form": "zꜣu̯",
+        "lemma": "126290",
+        "gloss": "schützen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "tꜣy",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=st",
+        "form": "=st",
+        "lemma": "851657",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫt",
+        "form": "ḫtm",
+        "lemma": "121690",
+        "gloss": "Siegel",
+        "pos": "noun"
+       },
+       {
+        "w": "j:jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, t-form"
+       },
+       {
+        "w": "⟨=j⟩",
+        "state": "added"
+       },
+       {
+        "w": "j⸢y⸣",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "j.n",
+        "form": "j",
+        "lemma": "500024",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pꜣy",
+        "form": "pꜣy=",
+        "lemma": "550021",
+        "gloss": "[Poss.artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr",
+        "pos": "noun"
+       },
+       {
+        "w": "tw=n",
+        "form": "tw=n",
+        "lemma": "851207",
+        "gloss": "wir [Präs.I-Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "sḥn.pl",
+        "form": "sḥn",
+        "lemma": "140790",
+        "gloss": "Auftrag",
+        "pos": "noun"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, prefixed"
+       },
+       {
+        "w": "=n",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "gmi̯",
+        "form": "gmi̯",
+        "lemma": "167210",
+        "gloss": "finden",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sw",
+        "form": "st",
+        "lemma": "147350",
+        "gloss": "es [Enkl. Pron. sg.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "legen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "grg.tw",
+        "form": "grg",
+        "lemma": "854571",
+        "gloss": "bereit sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), feminine"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n,tj",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (invariabel)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tw=n",
+        "form": "tw=n",
+        "lemma": "851207",
+        "gloss": "wir [Präs.I-Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⸢rḫ⸣",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "kennen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "sw",
+        "form": "st",
+        "lemma": "147350",
+        "gloss": "es [Enkl. Pron. sg.3.c.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmibutehamontomb0",
+        "topic": "grammar",
+        "at": "mtw=tn zꜣu̯",
+        "text": "The conjunctive carries on the imperative “open” and has its force: “and you shall guard”.",
+        "origin": "demo"
+       },
+       {
+        "id": "dmibutehamontomb1",
+        "topic": "grammar",
+        "at": "j:jri̯.t ⟨=j⟩ j⸢y⸣",
+        "text": "The form “until I have come”. The person is supplied by the editor. Without the supplement the subject has to be taken from the context.",
+        "origin": "demo"
+       },
+       {
+        "id": "dmibutehamontomb2",
+        "topic": "lexicon",
+        "at": "ḥꜣ,wtj",
+        "text": "From ḥꜣ.t, “front”: those who are before, in rank or in time. The first gives “the foremost tombs”, the second “the tombs of the ancestors”.",
+        "publicationId": "dmpwente",
+        "locator": "p. 61",
         "origin": "demo"
        }
       ],
@@ -2605,6 +3871,521 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "⟨j:⟩jri̯.tw",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, t-form"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥm",
+        "form": "ꜥm",
+        "lemma": "37500",
+        "gloss": "erfahren",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "⟨r⟩-ḏd",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "dass",
+        "pos": "particle"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Wahrheit",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "=tn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "ihn [Enkl. Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨m⟩",
+        "state": "added"
+       },
+       {
+        "w": "mstj",
+        "form": "mstj",
+        "lemma": "76010",
+        "gloss": "[ein Korb]",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫꜣꜥ",
+        "form": "ḫꜣꜥ",
+        "lemma": "113560",
+        "gloss": "werfen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "⟨=w⟩",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun",
+        "state": "added"
+       },
+       {
+        "w": "⟨m⟩",
+        "state": "added"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mw",
+        "form": "mw",
+        "lemma": "69000",
+        "gloss": "Wasser",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "im",
+        "pos": "preposition"
+       },
+       {
+        "w": "grḥ",
+        "form": "grḥ",
+        "lemma": "167920",
+        "gloss": "Nacht",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "m-dj",
+        "form": "m-ḏy.t",
+        "lemma": "600092",
+        "gloss": "verhindere!",
+        "pos": "verb"
+       },
+       {
+        "w": "ꜥm",
+        "form": "ꜥm",
+        "lemma": "37500",
+        "gloss": "erfahren",
+        "pos": "verb"
+       },
+       {
+        "w": "r(m)ṯ",
+        "form": "rmṯ",
+        "lemma": "94530",
+        "gloss": "Mensch",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.) gehörig (poss.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.)",
+        "pos": "noun"
+       },
+       {
+        "w": "kt",
+        "form": "ky",
+        "lemma": "163760",
+        "gloss": "anderer",
+        "pos": "adjective"
+       },
+       {
+        "w": "md(w),t",
+        "form": "mdw.t",
+        "lemma": "78030",
+        "gloss": "Angelegenheit",
+        "pos": "noun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft (vorangestellt zur Betonung eines Satzgliedes)",
+        "pos": "preposition"
+       },
+       {
+        "w": "pr-ꜥꜣ",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Pharao (\"großes Haus\")",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-s(nb)",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "l.h.g. (Abk.)",
+        "pos": "adjective"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, prefixed"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pḥ",
+        "form": "pḥ",
+        "lemma": "61370",
+        "gloss": "erreichen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.)",
+        "pos": "noun"
+       },
+       {
+        "w": "mj-jḫ",
+        "gloss": "wie?"
+       },
+       {
+        "w": "zp-2",
+        "form": "zp-2",
+        "lemma": "70011",
+        "gloss": "sehr, wirklich (Betonung beim Adjektiv/Adverb)",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫr-jr",
+        "form": "ḫr-jr",
+        "lemma": "600066",
+        "gloss": "und dann",
+        "pos": "particle"
+       },
+       {
+        "w": "pr-ꜥꜣ",
+        "form": "pr-ꜥꜣ",
+        "lemma": "60430",
+        "gloss": "Pharao (\"großes Haus\")",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥnḫ-wḏꜣ-s(nb)",
+        "form": "ꜥnḫ-wḏꜣ-snb",
+        "lemma": "400004",
+        "gloss": "l.h.g. (Abk.)",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥr,j",
+        "form": "ḥr.j",
+        "lemma": "108310",
+        "gloss": "Vorgesetzter",
+        "pos": "noun"
+       },
+       {
+        "w": "njm",
+        "form": "njm",
+        "lemma": "83990",
+        "gloss": "wer?",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m-rʾ-ꜥ",
+        "form": "m-rʾ-ꜥ",
+        "lemma": "64970",
+        "gloss": "auch",
+        "pos": "adverb"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "also",
+        "pos": "particle"
+       },
+       {
+        "w": "m-dj",
+        "form": "m-dj",
+        "lemma": "600056",
+        "gloss": "bei",
+        "pos": "preposition"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "gehörig zu (Gebrauch außerhalb des Genitivs, possessiv)",
+        "pos": "adjective"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "j:jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[aux. (als Konjugationsträger mit folg. Infinitiv)]",
+        "pos": "verb",
+        "verb": "suffix conjugation, prefixed"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "wsḫ,t",
+        "form": "wsḫ.t",
+        "lemma": "49860",
+        "gloss": "Transportschiff",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "bw-pw",
+        "form": "bw-pw",
+        "lemma": "600038",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "bringen lassen (=schicken)",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "jni̯.tw",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "44150",
+        "gloss": "eins (Zahl)",
+        "pos": "adjective"
+       },
+       {
+        "w": "dbn",
+        "form": "dbn",
+        "lemma": "178610",
+        "gloss": "Deben (Gewichtsmaß, meist 91 g)",
+        "pos": "noun"
+       },
+       {
+        "w": "nbw",
+        "form": "nbw",
+        "lemma": "81680",
+        "gloss": "Gold",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜥ",
+        "form": "wꜥ",
+        "lemma": "44150",
+        "gloss": "eins (Zahl)",
+        "pos": "adjective"
+       },
+       {
+        "w": "dbn",
+        "form": "dbn",
+        "lemma": "178610",
+        "gloss": "Deben (Gewichtsmaß, meist 91 g)",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥḏ",
+        "form": "ḥḏ",
+        "lemma": "112330",
+        "gloss": "Silber",
+        "pos": "noun"
+       },
+       {
+        "w": "m-mj,tt",
+        "form": "m-mj.tjt",
+        "lemma": "64830",
+        "gloss": "ebenso",
+        "pos": "adverb"
+       }
+      ],
       "commentary": [],
       "cruxes": [
        {
@@ -2700,6 +4481,446 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "wr-ḫnr,t-n-⸢Jmn⸣-[Rꜥw-nswt]-⸢nṯr⸣,pl",
+        "form": "wr.t-ḫnr-Jmn-Rꜥw-nswt-nṯr.w",
+        "lemma": "854379",
+        "gloss": "die Große des Harims des Amun-Re, des Königs der Götter",
+        "pos": "title or epithet",
+        "state": "damaged"
+       },
+       {
+        "w": "Ḥrr,t",
+        "form": "Ḥrr.t",
+        "lemma": "705157",
+        "gloss": "Hereret",
+        "pos": "personal name"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥr,j-pḏ,t",
+        "form": "ḥr.j-pḏ.t",
+        "lemma": "108660",
+        "gloss": "Truppenoberst",
+        "pos": "noun"
+       },
+       {
+        "w": "Pꜣ-sg",
+        "form": "Pꜣ-sg",
+        "lemma": "712838",
+        "gloss": "Pa-seg ?",
+        "pos": "personal name"
+       },
+       {
+        "w": "[ḥnꜥ]-ḏd",
+        "form": "ḥnꜥ-ḏd",
+        "lemma": "852474",
+        "gloss": "ferner (in Briefformeln)",
+        "pos": "particle",
+        "state": "damaged"
+       },
+       {
+        "w": "jḫ",
+        "form": "jḫ",
+        "lemma": "30740",
+        "gloss": "[Fragewort]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r(m)ṯ.pl",
+        "form": "rmṯ",
+        "lemma": "94530",
+        "gloss": "Mensch",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pꜣ",
+        "form": "pꜣ",
+        "lemma": "851446",
+        "gloss": "der [Artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119620",
+        "gloss": "Königsnekropole",
+        "pos": "noun"
+       },
+       {
+        "w": "[ꜥꜣ]",
+        "form": "ꜥꜣ",
+        "lemma": "450158",
+        "gloss": "groß",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "⸢šps,j⸣",
+        "form": "šps.j",
+        "lemma": "400546",
+        "gloss": "erhaben",
+        "pos": "adjective",
+        "state": "damaged"
+       },
+       {
+        "w": "j:hꜣb",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "relative form, geminated, masculine"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "[ḥr]",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "in Hinsicht auf (Bezug)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[=w]",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[r-ḏd]",
+        "form": "r-ḏd",
+        "lemma": "859134",
+        "gloss": "mit den Worten",
+        "pos": "particle",
+        "state": "restored"
+       },
+       {
+        "w": "jmi̯",
+        "form": "jmi̯",
+        "lemma": "851706",
+        "gloss": "gib!",
+        "pos": "verb"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dy.pl",
+        "form": "ḏ.y",
+        "lemma": "177820",
+        "gloss": "Provision",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119600",
+        "gloss": "aber",
+        "pos": "particle"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥn",
+        "form": "ꜥn",
+        "lemma": "38050",
+        "gloss": "wiederum",
+        "pos": "adverb"
+       },
+       {
+        "w": "[wnn]",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "[aux.]",
+        "pos": "verb",
+        "state": "restored"
+       },
+       {
+        "w": "[tꜣy]",
+        "form": "tꜣy=",
+        "lemma": "550046",
+        "gloss": "[Poss.artikel sg.f.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[=j]",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[šꜥ,t]",
+        "form": "šꜥ.t",
+        "lemma": "152350",
+        "gloss": "Brief",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "spr",
+        "form": "spr",
+        "lemma": "132830",
+        "gloss": "gelangen nach",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[in Richtung auf (e. Ort, e. Sache, e. Person)]",
+        "pos": "preposition"
+       },
+       {
+        "w": "[=k]",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Futur III]",
+        "pos": "particle"
+       },
+       {
+        "w": "[=k]",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "⸢p⸣tr",
+        "form": "ptr",
+        "lemma": "62900",
+        "gloss": "sehen",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "nꜣ",
+        "form": "nꜣ",
+        "lemma": "851623",
+        "gloss": "die [Artikel pl.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jt",
+        "form": "jt",
+        "lemma": "32830",
+        "gloss": "Korn (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "[j:hꜣb]",
+        "form": "hꜣb",
+        "lemma": "97580",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "relative form, geminated, masculine",
+        "state": "restored"
+       },
+       {
+        "w": "[=j]",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "[n]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[=k]",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "in Hinsicht auf (Bezug)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mtw",
+        "form": "mtw=",
+        "lemma": "600030",
+        "gloss": "[Einleitung des Konjunktivs]",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "geben",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dy.pl",
+        "form": "ḏ.y",
+        "lemma": "177820",
+        "gloss": "Provision",
+        "pos": "noun"
+       },
+       {
+        "w": "j:m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "bestehend aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "=w",
+        "form": "=w",
+        "lemma": "42370",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "dmmhereretorder0",
@@ -2712,6 +4933,35 @@
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Ingelore Hafemann).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmogeneva",
+    "projectId": "pdmdemo",
+    "title": "Letter of the chantress Henuttawy about missing grain",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pGeneva D 191",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Thebes",
+    "holding": "Musée d’art et d’histoire, Geneva",
+    "dynasty": "20",
+    "reign": "End of the Twentieth Dynasty",
+    "dateLabel": "End of the Twentieth Dynasty",
+    "dateNotBefore": -1090,
+    "dateNotAfter": -1070,
+    "description": "A cargo of grain is measured again on arrival, and part of it is missing. The project on mathematics has the calculation.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Read in Wente (1967), letter 37, and in the corpus.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -3139,7 +5389,108 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb1h0s1",
+         "text": "The general orders an old tomb to be opened.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h0s2",
+         "text": "He asks the same scribe why no gold and silver come.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h0s3",
+         "text": "The metal was to come from the tomb.",
+         "from": [
+          "dmgb1h0s1",
+          "dmgb1h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [
+          "dmjmetaldemand",
+          "dmjonegeneral"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h0s4",
+         "text": "Several royal tombs were stripped of metal in a systematic way.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb1e6"
+         ],
+         "restsOn": [
+          "dmjreevesonly"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h0s5",
+         "text": "An official clearing went on, and the general used what it brought.",
+         "from": [
+          "dmgb1h0s3",
+          "dmgb1h0s4"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb1h0o0",
+         "text": "No letter names the tomb as the source of the metal.",
+         "against": "dmgb1h0s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmopiankh",
+           "passageId": "dmgpiankhpharaoh"
+          }
+         ]
+        },
+        {
+         "id": "dmgb1h0o1",
+         "text": "The stripping has no date and may be older or younger than the letters.",
+         "against": "dmgb1h0s4",
+         "refs": [
+          {
+           "publicationId": "dmpreeves",
+           "locator": "pp. 299–301"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The link in step 3 is the whole argument, and no text states it.",
+        "What Piankh’s campaign cost and who paid for it is not known from these letters."
+       ]
+      }
      },
      {
       "id": "dmb1h1",
@@ -3153,7 +5504,83 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb1h1s1",
+         "text": "The order speaks of one place.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmobutehamon",
+           "passageId": "dmgbutehamontomb"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h1s2",
+         "text": "Its seal is to be guarded until the general returns.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h1s3",
+         "text": "What lies in it is meant to stay there until he comes.",
+         "from": [
+          "dmgb1h1s1",
+          "dmgb1h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h1s4",
+         "text": "The letter proves the opening of one tomb and leaves the purpose open.",
+         "from": [
+          "dmgb1h1s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb1h1o0",
+         "text": "It leaves aside the dockets and the stripped tombs, which show that more was going on.",
+         "against": "dmgb1h1s4",
+         "reply": "They show it without naming the general.",
+         "refs": [
+          {
+           "publicationId": "dmpreeves",
+           "locator": "pp. 299–301"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It says what the letter proves. It does not explain why a general should want a tomb opened."
+       ]
+      }
      },
      {
       "id": "dmb1h2",
@@ -3162,7 +5589,88 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb1h2s1",
+         "text": "Officials had restored and moved royal burials some years before the letter.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb1e8"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb1h2s2",
+         "text": "The crew was the body that did such work.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmobutehamon"
+          }
+         ],
+         "refs": [
+          {
+           "publicationId": "dmpwente",
+           "locator": "p. 61"
+          }
+         ]
+        },
+        {
+         "id": "dmgb1h2s3",
+         "text": "The order may be one more task of this kind.",
+         "from": [
+          "dmgb1h2s1",
+          "dmgb1h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb1h2o0",
+         "text": "The crew has to ask for a man who knows the place. For a burial in its care this would be odd.",
+         "against": "dmgb1h2s3",
+         "refs": [
+          {
+           "publicationId": "dmpwente",
+           "locator": "p. 61"
+          }
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "dmobutehamon"
+          }
+         ]
+        },
+        {
+         "id": "dmgb1h2o1",
+         "text": "A docket that speaks of restoration may hide a seizure.",
+         "against": "dmgb1h2s1",
+         "refs": [
+          {
+           "publicationId": "dmpreeves",
+           "locator": "pp. 300–301"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The secret drowning ordered in another letter does not look like ordinary business. Whether it has to do with the tomb is not known."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3190,6 +5698,9 @@
        "dmb1h2": "favours"
       },
       "why": "It proves that an old tomb was to be opened on orders. It gives no reason.",
+      "restsOn": [
+       "dmjancestorsplace"
+      ],
       "origin": "demo"
      },
      {
@@ -3211,6 +5722,9 @@
        "dmb1h2": "compatible"
       },
       "why": "He expected precious metal from the scribe of the necropolis. The letter does not say where it should come from.",
+      "restsOn": [
+       "dmjonegeneral"
+      ],
       "origin": "demo"
      },
      {
@@ -3319,6 +5833,9 @@
        "dmb1h2": "compatible"
       },
       "why": "Reeves calls the removal systematic and counts it among the traces of an official clearing. The tombs do not say in which year it was done, nor for whom.",
+      "restsOn": [
+       "dmjreevesonly"
+      ],
       "origin": "demo"
      },
      {
@@ -3339,6 +5856,9 @@
        "dmb1h2": "favours"
       },
       "why": "Reeves asks whether it weighed the metal taken from the burial. A weight can have come there in other ways.",
+      "restsOn": [
+       "dmjreevesonly"
+      ],
       "origin": "demo"
      },
      {
@@ -3360,6 +5880,9 @@
        "dmb1h2": "favours"
       },
       "why": "Officials were moving royal burials before Piankh wrote. The dockets speak of care only. Reeves takes the letter as proof that they do not tell everything.",
+      "restsOn": [
+       "dmjreevesonly"
+      ],
       "origin": "demo"
      },
      {
@@ -3480,7 +6003,82 @@
       "sourceRefs": [],
       "claimIds": [
        "dmc02"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb2h0s1",
+         "text": "The men say that they are hungry and that they are dying.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb2e0",
+          "dmb2e2"
+         ],
+         "restsOn": [
+          "dmjwantwords"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h0s2",
+         "text": "The state store is described as empty.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmoletterto",
+           "passageId": "dmglettertosupplies"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h0s3",
+         "text": "The crew went without enough food.",
+         "from": [
+          "dmgb2h0s1",
+          "dmgb2h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb2h0o0",
+         "text": "The missing amount in the letter is the monthly barley of one man. The larger share of the ration, the emmer, is not said to be missing.",
+         "against": "dmgb2h0s1",
+         "refs": [
+          {
+           "publicationId": "dmpeyre",
+           "locator": "p. 203"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "dmgb2h0o1",
+         "text": "Many families had other income, from craft and perhaps from land.",
+         "against": "dmgb2h0s3",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "dmc06",
+          "dmc07"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Where the amounts are given, they are small beside the words."
+       ]
+      }
      },
      {
       "id": "dmb2h1",
@@ -3492,7 +6090,93 @@
       "claimIds": [
        "dmc01",
        "dmc03"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb2h1s1",
+         "text": "On the day of the walk-out the men count the days of the month.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb2e2"
+         ],
+         "restsOn": [
+          "dmjeyreread"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h1s2",
+         "text": "In the letter they count sacks.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h1s3",
+         "text": "Hunger is rare in letters and frequent where good rule is praised.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb2e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h1s4",
+         "text": "To speak of hunger was to remind officials of their duty.",
+         "from": [
+          "dmgb2h1s1",
+          "dmgb2h1s2",
+          "dmgb2h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h1s5",
+         "text": "The words belong to a claim about delay.",
+         "from": [
+          "dmgb2h1s4"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb2h1o0",
+         "text": "A conventional word can be true. That a phrase was usual does not show that nobody was hungry.",
+         "against": "dmgb2h1s5",
+         "refs": [
+          {
+           "publicationId": "dmpeyre",
+           "locator": "pp. 229–231"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Step 1 fails if the eighteen days are days of hunger.",
+        "The corpus holds few letters from the village."
+       ]
+      }
      },
      {
       "id": "dmb2h2",
@@ -3506,7 +6190,79 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb2h2s1",
+         "text": "Under Ramesses III hunger is named beside counted arrears.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb2e0",
+          "dmb2e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h2s2",
+         "text": "In the robbery trials witnesses speak of starving without asking for pay.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb2e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h2s3",
+         "text": "The same word stands in two kinds of speech.",
+         "from": [
+          "dmgb2h2s1",
+          "dmgb2h2s2"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb2h2s4",
+         "text": "It was a formula in the first setting and a fact in the second.",
+         "from": [
+          "dmgb2h2s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb2h2o0",
+         "text": "A witness accused of robbery has a reason to plead need.",
+         "against": "dmgb2h2s2",
+         "refs": [
+          {
+           "publicationId": "dmpeyre",
+           "locator": "pp. 229–231"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Two groups of texts, some eighty years apart, stand for a whole development.",
+        "Even in the second group grain could be found by asking, as Hereret’s letter shows."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3534,6 +6290,9 @@
        "dmb2h2": "compatible"
       },
       "why": "One and a half khar is the monthly barley of one man. The emmer, the larger part of the ration, is not mentioned as missing.",
+      "restsOn": [
+       "dmjwantwords"
+      ],
       "origin": "demo"
      },
      {
@@ -3580,6 +6339,9 @@
        "dmb2h2": "compatible"
       },
       "why": "They count the days of delay. Hunger is the ground of a claim.",
+      "restsOn": [
+       "dmjeyreread"
+      ],
       "origin": "demo"
      },
      {
@@ -3640,6 +6402,9 @@
        "dmb2h2": "compatible"
       },
       "why": "Everyone knew that the good ruler lets nobody go hungry. To say “we are hungry” reminded officials of that.",
+      "restsOn": [
+       "dmjwantwords"
+      ],
       "origin": "demo"
      }
     ],
@@ -3791,6 +6556,29 @@
     "reading": "The words are found most often in hymns, teachings and the Book of the Dead, where the good king or the good man lets nobody go hungry. Only four letters of the New Kingdom use them. In one, a maid is dying of hunger in the reign of Ramesses II. In two, Dhutmose asks that grain be brought or soldiers be fed so that people do not go hungry. In the fourth a singer writes that she is “hungry to see you”.",
     "limits": "Neferhotep’s letter to the vizier To does not use the word at all: he says “we are dying”. A search for hunger therefore misses it. The protest journal and the records of the tomb robberies are not in the corpus.",
     "known": "Eyre collects the words for hunger from the records of the crew and argues that ḥqr often means starvation.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "to be hungry; hunger (ḥqr)",
+       "value": "110540 or 110560: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "famine, want (jsp)",
+       "value": "31480: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "to let go hungry (sḥqr)",
+       "value": "141100: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "796",
@@ -3842,6 +6630,16 @@
     "reading": "The corpus has 414 letters, 239 of them from the New Kingdom. At least ten letters of all periods name a woman as sender, and more are addressed to one. Three of the senders, Henuttawi, Hereret and Shedemdua, deal with goods and rations for the necropolis.",
     "limits": "Whether a woman wrote with her own hand or dictated cannot be seen in a transcription. The letters were counted by their titles in the corpus.",
     "known": "Letters by women of this group have been studied, for example in the discussion of literacy. That literature was not read.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "261",
@@ -3881,6 +6679,108 @@
      {
       "sourceId": "dmohereret",
       "passageId": "dmghereretorder"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmfarrears",
+    "projectId": "pdmdemo",
+    "title": "Amounts announced and amounts received",
+    "question": "How large was the gap between grain announced and grain delivered in the late letters?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Announced or owed",
+      "Received",
+      "Share received",
+      "What the text says of the gap"
+     ],
+     "rows": [
+      {
+       "label": "pGeneva D 191, first cargo",
+       "cells": [
+        "162½ khar",
+        "146¾ khar",
+        "90%",
+        "Measured again on arrival, and short"
+       ],
+       "oraec": "261"
+      },
+      {
+       "label": "pGeneva D 191, second cargo",
+       "cells": [
+        "80 khar",
+        "72½ khar",
+        "91%",
+        "The same complaint"
+       ],
+       "oraec": "261"
+      },
+      {
+       "label": "pValençay I",
+       "cells": [
+        "100 khar",
+        "40 khar",
+        "40%",
+        "The field is not of the kind that was taxed"
+       ],
+       "oraec": "706"
+      },
+      {
+       "label": "oOIC 16991",
+       "cells": [
+        "1½ khar of grain",
+        "1½ khar of dust",
+        "none",
+        "Given back worthless"
+       ],
+       "oraec": "852"
+      },
+      {
+       "label": "Tale of Woe",
+       "cells": [
+        "1 khar",
+        "taken as 1½ khar",
+        "–",
+        "A false measure turns against the payer"
+       ],
+       "oraec": "74"
+      }
+     ],
+     "method": "Texts of the corpus that give two amounts for one delivery of grain or one demand. The shares were calculated here. The last text is a literary letter."
+    },
+    "reading": "Five texts are too few for an average. They show different troubles under one complaint: a loss of a tenth in transport or by a smaller measure, a demand that did not fit the field, grain replaced by dust, and a false measure. A letter that speaks of missing grain does not by itself show want. One has to ask which of these it means.",
+    "limits": "The amounts come from complaints. Deliveries without trouble left no such letter.",
+    "known": "The texts are well known one by one. Eyre and others study arrears from the ostraca of the village, which the corpus lacks.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Search the corpus for the measures khar and oipe in letters and administrative texts of the later New Kingdom.",
+      "Keep the texts that give two amounts for the same grain.",
+      "Read each in the edition or in the corpus and set the amounts side by side."
+     ],
+     "parameters": [],
+     "coverage": "Five texts. Wente’s translation was used for the letter in Geneva. The Turin Taxation Papyrus and most ostraca of the village are not in the corpus."
+    },
+    "examples": [],
+    "refs": [
+     {
+      "publicationId": "dmpwente",
+      "locator": "letter 37, pp. 71–74"
+     },
+     {
+      "publicationId": "dmpeyre",
+      "locator": "pp. 203, 209"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoletterto",
+      "passageId": "dmglettertosupplies"
      }
     ],
     "claimIds": [],
@@ -4249,6 +7149,206 @@
     ],
     "reading": "The strongest words are used by those with the least power to command. Hereret, who can give an order, needs no word for hunger.",
     "limits": "Three texts. The protest journal is known here through Eyre.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "dmjmetaldemand",
+    "projectId": "pdmdemo",
+    "kind": "reading",
+    "title": "The metal and the tomb belong together",
+    "statement": "The gold and silver that Piankh misses in one letter are what he expects from the tomb in the other.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "dmjmetaldemanda0",
+      "text": "The two letters treat separate affairs. The general had other sources of metal in Nubia and Thebes.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The motive for the opening is unknown.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmopiankh",
+      "passageId": "dmgpiankhpharaoh"
+     },
+     {
+      "sourceId": "dmobutehamon",
+      "passageId": "dmgbutehamontomb"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjonegeneral",
+    "projectId": "pdmdemo",
+    "kind": "dating",
+    "title": "The letters belong to one campaign",
+    "statement": "The order for the tomb and the demand for metal were written within a short time, in and about year 10 of the “Renaissance”.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "dmjonegenerala0",
+      "text": "They come from different years of the general’s stay in the south.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "One letter can no longer explain the other.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpwente",
+      "locator": "pp. 1–18"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmobutehamon"
+     },
+     {
+      "sourceId": "dmopiankh"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjancestorsplace",
+    "projectId": "pdmdemo",
+    "kind": "reading",
+    "title": "The “ancestors” are those whose tombs the crew kept",
+    "statement": "The words s.t n nꜣ s.t.w ḥꜣ.wtj mean a tomb among those of earlier kings.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "dmjancestorsplacea0",
+      "text": "A tomb among the foremost, or one of private people of old.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The letter says nothing about royal tombs.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpwente",
+      "locator": "p. 61"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmobutehamon",
+      "passageId": "dmgbutehamontomb"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjreevesonly",
+    "projectId": "pdmdemo",
+    "kind": "edition",
+    "title": "The state of the royal tombs is known here through one thesis",
+    "statement": "What the tombs show is taken from the conclusions of Reeves (1984) and their notes.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "Three pieces of evidence in the case on the tombs lose their support together.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpreeves",
+      "locator": "pp. 297–302"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjwantwords",
+    "projectId": "pdmdemo",
+    "kind": "reading",
+    "title": "Words of hunger in a petition are a report",
+    "statement": "When the men say that they hunger or die, they describe their state.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "dmjwantwordsa0",
+      "text": "They use the accepted language of a claim.",
+      "refs": [
+       {
+        "publicationId": "dmpeyre",
+        "locator": "p. 209"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The letters give the length of a delay and not the depth of a need.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "pp. 209, 246"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoletterto",
+      "passageId": "dmglettertosupplies"
+     },
+     {
+      "sourceId": "dmostrike"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "dmfhunger"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjeyreread",
+    "projectId": "pdmdemo",
+    "kind": "edition",
+    "title": "The protest journal is read through Eyre",
+    "statement": "The journal of the protests is quoted from translations. Its reading of the “18 days” follows Eyre.",
+    "standing": "attested",
+    "alternatives": [],
+    "ifWrong": "The men had starved for eighteen days, as older translations say, and the count of days no longer speaks for a claim.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "pp. 244–246"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmostrike",
+      "passageId": "dmgstrikewalls"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

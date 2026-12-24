@@ -9,7 +9,8 @@ src/ui          views, components, router, React state
    │
 src/storage     Store (in-memory project, undo, integrity) ── StorageAdapter ── IndexedDB or memory
 src/importers   BibTeX, RIS, text, Markdown, PDF, DOI registries, ORAEC
-src/analysis    quotation matching, candidates, similarity, genealogy, controversies, gaps, time scale, interpretations
+src/analysis    quotation matching, candidates, similarity, genealogy, controversies, gaps, time scale, interpretations,
+                dependencies, traces
 src/export      Markdown, HTML, CSV, BibTeX, RIS, JSON, GraphML, SVG, PNG
 src/ai          optional providers and tasks
 src/egyptology  transliteration, sign list, chronologies
@@ -31,12 +32,13 @@ Only `src/ui` knows about React. Everything below it can be tested in Node or re
 | `Relation` | A typed link from one claim to another, `documented` or `inferred`, with a rationale. |
 | `Concept` | Attestations by tradition, language and period, and reasoned comparisons between them. |
 | `Controversy` | Central question, positions, disagreements of method, unresolved issues, note on consensus. |
-| `AncientSource` | An original source: category, kinds of evidence, date, dynasty, numbers in databases, `events` (found, published, reread, dated) and `passages`. A passage has signs, `versions`, `commentary` and `cruxes` (disputed places with their proposals). |
+| `AncientSource` | An original source: category, kinds of evidence, date, dynasty, numbers in databases, `events` (found, published, reread, dated) and `passages`. A passage has signs, `versions`, `commentary`, `cruxes` (disputed places with their proposals), `words` (the analysis of each word) and `language` notes. A source can have rival `proposals` for its date or attribution. |
 | `NameEntry` | A person, ruler, deity, place, title or institution, with spellings, `roles` by period and `links` to other names. |
-| `ResearchCase` | A question with rival answers (`hypotheses`), `evidence` rated for each answer (`ratings`, and the reader's `own`), a history of the answer, open points and steps. |
+| `ResearchCase` | A question with rival answers (`hypotheses`), `evidence` rated for each answer (`ratings`, and the reader's `own`), a history of the answer, open points and steps. A hypothesis can have an `argument`: steps drawn from each other, objections and weaknesses. |
+| `Foundation` | What several arguments take for granted, with alternatives and what would follow if it were wrong. Evidence, steps and other foundations point to it through `restsOn`. |
 | `Connection` | A tie between two records or names, with a `standing` from attested to hypothetical, reasons, and what speaks against it. |
 | `ComparisonTable` | Units, headings and cells, each with its standing and references. |
-| `CorpusFinding` | Searches in the word index with their counts, a reading and its limits. |
+| `CorpusFinding` | Searches in the word index with their conditions (`scope`) and counts, a reading and its limits, a `weight`, and the `procedure` that repeats it. |
 | `Gap`, `Note`, `Annotation` | Pursued or dismissed prompts, notebook entries, comments on passages. |
 
 - **Origin.** Statements carry an `origin`: `researcher`, `ai`, `heuristic`, `demo` and so on. The interface labels anything made by a machine.
@@ -66,7 +68,7 @@ A project lists its specialised tools in `modules`. Primary sources, names and i
 
 `StorageAdapter` is a small interface. The app ships with IndexedDB and an in-memory fallback, used with a warning when the browser refuses storage. A synchronizing or institutional back end would implement the same interface.
 
-Project files are JSON with a format name and version (`src/storage/backup.ts`). Format 2 adds primary sources, names, chronologies and modules; format 3 adds case studies, connections, comparisons and corpus findings. A project is written in the oldest format that can hold it. The browser database is at version 3; each step only added empty collections. Newer versions, foreign files and damaged sections are refused with a reason.
+Project files are JSON with a format name and version (`src/storage/backup.ts`). Format 2 adds primary sources, names, chronologies and modules; format 3 adds case studies, connections, comparisons and corpus findings; format 4 adds foundations, arguments, proposals, analysed words and conditions of searches. A project is written in the oldest format that can hold it. The browser database is at version 4; each step only added empty collections. Newer versions, foreign files and damaged sections are refused with a reason.
 
 ## Analysis
 
@@ -78,6 +80,9 @@ All analysis is deterministic and local.
 - **Controversies**: supporting relations join claims, opposing relations separate them. The result is a draft that states how each group was formed.
 - **Interpretations**: collects the claims about one subject, orders their publications, and places the recorded discoveries between them. It shows only recorded relations.
 - **Versions compared**: longest common subsequence of words, offered for versions in one language.
+- **Dependencies** (`dependencies.ts`): follows `restsOn` through all foundations, joins the pieces of evidence that share a foundation or a passage, and works out which steps fall when a foundation is set aside. A step stands as long as one of its pieces of evidence does.
+- **Traces** (`trace.ts`): the tree from an answer to passages, pages and searches, and the branches that end in nothing.
+- **Corpus** (`src/egyptology/corpus.ts`): phrases, sentences, neighbours and distributions over an index that holds the order of the words. `scripts/corpus-code.mjs` describes the encoding.
 - **Gaps**: eight rules, each producing reasoning, limitations and a next step, with a stable key so that dismissals last.
 
 ## Extending it

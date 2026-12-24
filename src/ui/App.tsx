@@ -18,6 +18,8 @@ import { Sources } from './views/Sources';
 import { Names } from './views/Names';
 import { Connections } from './views/Connections';
 import { Cases } from './views/Cases';
+import { Foundations } from './views/Foundations';
+import { Trace } from './views/Trace';
 import { Comparisons } from './views/Comparisons';
 import { Corpus } from './views/Corpus';
 import { Reigns } from './views/Reigns';
@@ -27,13 +29,13 @@ import { Export } from './views/Export';
 import { Preferences } from './views/Preferences';
 import { Projects, Welcome } from './views/Projects';
 
-const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', interpretations: 'Interpretations', sources: 'Primary sources', names: 'Names', connections: 'Connections', cases: 'Case studies', comparisons: 'Comparisons', corpus: 'Egyptian corpus', reigns: 'Chronology', signs: 'Signs and transliteration', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
+const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', interpretations: 'Interpretations', sources: 'Primary sources', names: 'Names', connections: 'Connections', cases: 'Case studies', foundations: 'Foundations', trace: 'Trace a conclusion', comparisons: 'Comparisons', corpus: 'Egyptian corpus', reigns: 'Chronology', signs: 'Signs and transliteration', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
 /** Names, cases and the Egyptological tools appear only in projects that use them. */
 function groupsFor(data: ProjectData): { label: string; views: View[] }[] {
   const egypt = !!data.project.modules?.includes('egyptology');
   return [
     { label: 'Sources', views: ['library', 'claims', 'verification', 'sources', ...(egypt || data.names.length ? ['names' as const] : []), ...(egypt || data.connections.length ? ['connections' as const] : [])] },
-    { label: 'Analysis', views: ['genealogy', 'timeline', 'interpretations', 'controversies', 'concepts', ...(data.tables.length ? ['comparisons' as const] : []), ...(egypt || data.cases.length ? ['cases' as const] : []), 'gaps'] },
+    { label: 'Analysis', views: ['genealogy', 'timeline', 'interpretations', 'controversies', 'concepts', ...(data.tables.length ? ['comparisons' as const] : []), ...(egypt || data.cases.length ? ['cases' as const, 'foundations' as const] : []), 'gaps'] },
     ...(egypt ? [{ label: 'Egyptology', views: ['corpus' as const, 'reigns' as const, 'signs' as const] }] : []),
     { label: 'Writing', views: ['notebook', 'export'] },
   ];
@@ -92,6 +94,8 @@ function render(view: View, id?: string): ReactNode {
     case 'names': return <Names id={id} />;
     case 'connections': return <Connections id={id} />;
     case 'cases': return <Cases id={id} />;
+    case 'foundations': return <Foundations id={id} />;
+    case 'trace': return <Trace id={id} />;
     case 'comparisons': return <Comparisons id={id} />;
     case 'corpus': return <Corpus id={id} />;
     case 'reigns': return <Reigns id={id} />;
@@ -107,7 +111,7 @@ function Nav({ view, onSearch, hasProject }: { view: View; onSearch: () => void;
   const { data } = useApp();
   const narrow = useNarrow();
   const [more, setMore] = useState(false);
-  const link = (v: View, close?: () => void) => <li key={v}><a href={href(v)} aria-current={view === v ? 'page' : undefined} onClick={close}>{TITLE[v]}</a></li>;
+  const link = (v: View, close?: () => void) => <li key={v}><a href={href(v)} aria-current={view === v || (view === 'trace' && v === 'cases') ? 'page' : undefined} onClick={close}>{TITLE[v]}</a></li>;
   const groups = (close?: () => void) => <>
     {hasProject && <ul>{link('overview', close)}</ul>}
     {data && groupsFor(data).map((g) => <div key={g.label} className="nav-group"><p>{g.label}</p><ul>{g.views.map((v) => link(v, close))}</ul></div>)}

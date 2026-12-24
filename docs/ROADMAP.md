@@ -3,8 +3,9 @@
 This is a proposed order, not a set of commitments. User research with working scholars should come first and may change it.
 
 ## Egyptology
-- Literature for the [eleven openings marked promising](EGYPTOLOGY_EXPANSION.md#research-openings), to see which of them have been treated.
-- Search for phrases and neighbouring words in the corpus, which needs the full texts and not only the word index.
+- Literature for the seven openings still marked promising and for the [exploratory results](EGYPTOLOGY_ARGUMENTS.md#not-read), to see which of them have been treated.
+- Search by spelling and by grammatical form in the corpus. The index holds dictionary forms only.
+- A test of the argument model by people who did not build it: can they reconstruct a printed argument, and do two of them agree?
 - Review of the nine projects by Egyptologists, beginning with the [points left for a specialist](EGYPTOLOGICAL_REVIEW.md#what-a-specialist-should-still-check).
 - Full texts of recent works, where a researcher has lawful access, in place of abstracts.
 - Trismegistos and the Topographical Bibliography, after reading their terms and asking their editors.

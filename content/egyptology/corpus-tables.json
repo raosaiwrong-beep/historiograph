@@ -99,14 +99,411 @@
    {
     "label": "The same, second payment",
     "cells": [
-     "10",
-     "10",
+     "120 + 10",
      "130",
-     "Agrees: 120 + 10"
+     "130",
+     "Agrees with the first total"
+    ]
+   },
+   {
+    "label": "pAnastasi VI, linen taken away",
+    "cells": [
+     "87 + 64 + 27",
+     "178",
+     "178",
+     "Agrees"
+    ]
+   },
+   {
+    "label": "pAnastasi IV, people of a vineyard",
+    "cells": [
+     "7 + 4 + 4 + 6",
+     "21",
+     "21",
+     "Agrees, although a word is lost between the entries"
+    ]
+   },
+   {
+    "label": "pAnastasi IV, dogs and wolfhounds(?)",
+    "cells": [
+     "200 + 300",
+     "500",
+     "500",
+     "Agrees; a literary complaint"
+    ]
+   },
+   {
+    "label": "pBologna 1086, men on a field",
+    "cells": [
+     "3 + 1",
+     "4",
+     "4",
+     "Agrees"
+    ]
+   },
+   {
+    "label": "The same, their grain",
+    "cells": [
+     "200 + 200 + 100",
+     "500",
+     "500",
+     "Agrees if a man owes 200 and a boy 100: two men and a boy give 500, three men and a boy 700 as written before"
+    ]
+   },
+   {
+    "label": "pBologna 1094, plants",
+    "cells": [
+     "50 + 40",
+     "90",
+     "90",
+     "Agrees"
+    ]
+   },
+   {
+    "label": "pSallier IV verso, grain of a second threshing floor",
+    "cells": [
+     "155 + 177",
+     "332",
+     "332",
+     "Agrees"
+    ]
+   },
+   {
+    "label": "Offering list of Akhenaten, loaves",
+    "cells": [
+     "240 + 87 + 12 + 12 + 12 + 14 + 4",
+     "381",
+     "379",
+     "Two less than the entries"
+    ]
+   },
+   {
+    "label": "The same, jars of beer",
+    "cells": [
+     "12 + 23",
+     "35",
+     "34",
+     "One less than the entries"
+    ]
+   },
+   {
+    "label": "Stela of Akhenaten at Buhen, captives",
+    "cells": [
+     "145 + 225",
+     "370",
+     "361",
+     "Nine less than the entries; the passage has gaps"
     ]
    }
   ],
-  "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316), added up anew. Halves written with the word gs are not marked as numbers there and are named in the last column."
+  "method": "Figures as transcribed in the corpus (ORAEC 150, 916, 9, 216, 1316, 190, 612, 278, 207, 12830, 2265, 350, 570), added up anew. The word “total” (dmḏ) stands before a number in 64 places of the corpus. Listed are those where the entries could be read completely, and one with gaps. Accounts whose entries are lost were left out. Halves written with the word gs are not marked as numbers there and are named in the last column."
+ },
+ "maatfor": {
+  "columns": [
+   "Old Kingdom and First Intermediate Period",
+   "Middle Kingdom",
+   "New Kingdom and later",
+   "Texts (ORAEC)"
+  ],
+  "rows": [
+   {
+    "label": "for her lord (n nb=s)",
+    "cells": [
+     "7",
+     "0",
+     "0",
+     "754, 1031, 1810, 3162, 7204, 10741, 10862"
+    ]
+   },
+   {
+    "label": "which the god loves",
+    "cells": [
+     "4",
+     "0",
+     "0",
+     "659, 5391, 7048, 11968"
+    ]
+   },
+   {
+    "label": "for him who loves it",
+    "cells": [
+     "2",
+     "0",
+     "0",
+     "808, 10700"
+    ]
+   },
+   {
+    "label": "for the lord of maat (n nb mꜣꜥ.t)",
+    "cells": [
+     "0",
+     "2",
+     "0",
+     "19, 104"
+    ]
+   },
+   {
+    "label": "for the king",
+    "cells": [
+     "0",
+     "2",
+     "0",
+     "36, 128"
+    ]
+   },
+   {
+    "label": "which the king loved",
+    "cells": [
+     "0",
+     "1",
+     "0",
+     "2853"
+    ]
+   },
+   {
+    "label": "for Re or “the god”",
+    "cells": [
+     "0",
+     "1",
+     "1",
+     "315, 642"
+    ]
+   }
+  ],
+  "method": "Texts in which “do” (jri̯) stands one or two words before the noun mꜣꜥ.t (lemma 66620) and the next words name a receiver. Phrases with other words between, and those with the verb “say”, are not counted."
+ },
+ "tombverbs": {
+  "columns": [
+   "Fifth Dynasty, texts",
+   "With a finite verb",
+   "With “I” or “my”",
+   "Sixth Dynasty, texts",
+   "With a finite verb",
+   "With “I” or “my”"
+  ],
+  "rows": [
+   {
+    "label": "False doors",
+    "cells": [
+     "322",
+     "10.9%",
+     "0.3%",
+     "812",
+     "14.2%",
+     "0.7%"
+    ]
+   },
+   {
+    "label": "Architraves, lintels, drums",
+    "cells": [
+     "98",
+     "21.4%",
+     "1.0%",
+     "157",
+     "28.7%",
+     "7.6%"
+    ]
+   },
+   {
+    "label": "Door jambs and entrances",
+    "cells": [
+     "194",
+     "8.2%",
+     "3.6%",
+     "301",
+     "24.3%",
+     "8.3%"
+    ]
+   },
+   {
+    "label": "Pillars",
+    "cells": [
+     "34",
+     "2.9%",
+     "0.0%",
+     "109",
+     "8.3%",
+     "2.8%"
+    ]
+   },
+   {
+    "label": "Walls",
+    "cells": [
+     "577",
+     "9.2%",
+     "6.4%",
+     "518",
+     "11.0%",
+     "7.3%"
+    ]
+   },
+   {
+    "label": "Coffins and burial chambers",
+    "cells": [
+     "4",
+     "25.0%",
+     "0.0%",
+     "41",
+     "29.3%",
+     "4.9%"
+    ]
+   },
+   {
+    "label": "Statues",
+    "cells": [
+     "52",
+     "0.0%",
+     "0.0%",
+     "28",
+     "0.0%",
+     "0.0%"
+    ]
+   },
+   {
+    "label": "Door jambs and entrances, Saqqara",
+    "cells": [
+     "39",
+     "15.4%",
+     "2.6%",
+     "200",
+     "30.5%",
+     "10.5%"
+    ]
+   },
+   {
+    "label": "Door jambs and entrances, Giza",
+    "cells": [
+     "144",
+     "6.9%",
+     "4.2%",
+     "71",
+     "9.9%",
+     "4.2%"
+    ]
+   },
+   {
+    "label": "Architraves, Giza",
+    "cells": [
+     "81",
+     "22.2%",
+     "1.2%",
+     "106",
+     "29.2%",
+     "3.8%"
+    ]
+   }
+  ],
+  "method": "Private texts without the Pyramid Texts, if the corpus dates them to one of the two dynasties and names the part of the tomb in the title or the kind of object. A finite verb is a form that the corpus marks as suffix conjugation. This includes the verbs of the offering formula."
+ },
+ "dependence": {
+  "columns": [
+   "Texts",
+   "With one year of publication",
+   "Share",
+   "Name cited most, share of texts"
+  ],
+  "rows": [
+   {
+    "label": "Giza",
+    "cells": [
+     "3,369",
+     "1,624",
+     "48.2%",
+     "Hassan, 38.5%"
+    ]
+   },
+   {
+    "label": "Saqqara",
+    "cells": [
+     "2,004",
+     "169",
+     "8.4%",
+     "Sethe, 51.1%"
+    ]
+   },
+   {
+    "label": "Akhmim",
+    "cells": [
+     "1,078",
+     "3",
+     "0.3%",
+     "Kanawati, 99.9%"
+    ]
+   },
+   {
+    "label": "Abusir",
+    "cells": [
+     "659",
+     "657",
+     "99.7%",
+     "Posener-Kriéger, 99.7%"
+    ]
+   },
+   {
+    "label": "Qubbet el-Hawa",
+    "cells": [
+     "483",
+     "5",
+     "1.0%",
+     "Edel, 98.8%"
+    ]
+   },
+   {
+    "label": "Deir el-Gebrawi",
+    "cells": [
+     "299",
+     "299",
+     "100.0%",
+     "Kanawati, 70.2%"
+    ]
+   },
+   {
+    "label": "Tell el-Amarna",
+    "cells": [
+     "267",
+     "38",
+     "14.2%",
+     "Davies, 79.8%"
+    ]
+   },
+   {
+    "label": "Meir",
+    "cells": [
+     "223",
+     "220",
+     "98.7%",
+     "Kanawati, 96.0%"
+    ]
+   },
+   {
+    "label": "Deir el-Medina",
+    "cells": [
+     "192",
+     "38",
+     "19.8%",
+     "Posener, 47.4%"
+    ]
+   },
+   {
+    "label": "Lahun",
+    "cells": [
+     "117",
+     "63",
+     "53.8%",
+     "Collier, 73.5%"
+    ]
+   },
+   {
+    "label": "Whole corpus",
+    "cells": [
+     "13,026",
+     "4,844",
+     "37.2%",
+     "–"
+    ]
+   }
+  ],
+  "method": "A bibliography that names one single year usually names one single edition. Two years need not mean two independent editions, because plates and text of one work can have different years: at Akhmim nearly all texts rest on Kanawati alone, whose volumes appeared over several years. The last column was looked up for thirteen names of editors only."
  },
  "maat": {
   "columns": [

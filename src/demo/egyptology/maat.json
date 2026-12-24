@@ -1911,9 +1911,9 @@
     "key": "demo-mm-2",
     "kind": "custom",
     "title": "Verbs of Maat within one genre",
-    "reasoning": "The counts show which verbs go with Maat in each period, but the periods differ in genre. A count within tomb biographies alone would separate the two.",
+    "reasoning": "The counts show which verbs go with Maat in each period, but the periods differ in genre. A first step within one genre has been taken: in the biographies the receiver of maat is a god in the Old Kingdom and also the king in the Middle Kingdom.",
     "limitations": "The corpus marks genres only in its titles. The texts would have to be sorted by hand, and the Eighteenth Dynasty biographies in it are few.",
-    "nextStep": "Take the Old Kingdom biographies with “I did maat” and compare them with the biographies of the early Eighteenth Dynasty.",
+    "nextStep": "Go on with the biographies of the early Eighteenth Dynasty, and look for copies of the formula outside the corpus that name the god or the king.",
     "claimIds": [
      "mmc06",
      "mmc08"
@@ -1924,7 +1924,7 @@
     "publicationIds": [],
     "status": "pursuing",
     "origin": "demo",
-    "state": "promising",
+    "state": "partly-studied",
     "known": "Teeter has dated the ritual use. Biographical phrases have been collected in reference works that were not available.",
     "createdAt": "2026-12-22T09:00:00.000Z"
    },
@@ -2050,6 +2050,252 @@
         "locator": "p. 232",
         "licence": "Public domain",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn",
+        "pos": "preposition"
+       },
+       {
+        "w": "wnn",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "sein",
+        "pos": "verb",
+        "verb": "suffix conjugation, geminated"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als",
+        "pos": "preposition"
+       },
+       {
+        "w": "sšm,y",
+        "form": "sšm.w",
+        "lemma": "145140",
+        "gloss": "Führer, Leiter",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Inf./gramm.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wḏ",
+        "form": "wḏ",
+        "lemma": "51970",
+        "gloss": "befehlen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "sḫr",
+        "form": "sḫr",
+        "lemma": "142800",
+        "gloss": "Gedanke, Plan, Rat",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥšꜣ,t",
+        "form": "ꜥšꜣ.wt",
+        "lemma": "41050",
+        "gloss": "Menge, Masse",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥḥ",
+        "form": "ḥjḥj",
+        "lemma": "101930",
+        "gloss": "suchen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sp",
+        "form": "zp",
+        "lemma": "854543",
+        "gloss": "Angelegenheit, Fall von",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "mnḫ",
+        "form": "mnḫ",
+        "lemma": "400110",
+        "gloss": "vorzüglich",
+        "pos": "adjective"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "bis dass",
+        "pos": "preposition"
+       },
+       {
+        "w": "wn.t",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "sein",
+        "pos": "verb",
+        "verb": "suffix conjugation, t-form"
+       },
+       {
+        "w": "sḫr",
+        "form": "sḫr",
+        "lemma": "142800",
+        "gloss": "Gedanke, Plan, Rat",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "dein (pron. suff. 2. masc. sg.)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21990",
+        "gloss": "Böses",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "ihn",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wr",
+        "form": "wr",
+        "lemma": "47271",
+        "gloss": "groß",
+        "pos": "adjective"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "dauern",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "spd,t",
+        "form": "spd.t",
+        "lemma": "851287",
+        "gloss": "Wirksamkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ẖnn.t(w)",
+        "form": "ẖnn",
+        "lemma": "123700",
+        "gloss": "stören",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "sie",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏr",
+        "form": "ḏr",
+        "lemma": "850803",
+        "gloss": "seit, von...her, bei",
+        "pos": "preposition"
+       },
+       {
+        "w": "rk",
+        "form": "rk",
+        "lemma": "96390",
+        "gloss": "die Zeit (jemandes)",
+        "pos": "noun"
+       },
+       {
+        "w": "Wsjr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "Osiris",
+        "pos": "god’s name"
        }
       ],
       "commentary": [
@@ -2224,6 +2470,132 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "mri̯",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "wünschen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "dauern",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "ṯꜣw",
+        "form": "ṯꜣw",
+        "lemma": "174480",
+        "gloss": "Atem",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Seminomen (Subjekt i. NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "fnd",
+        "form": "fnḏ",
+        "lemma": "63920",
+        "gloss": "Nase",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "Rechtes tun",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Partikel zur Einleitung der Frage]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "mḫꜣ,t",
+        "form": "mḫꜣ.t",
+        "lemma": "74300",
+        "gloss": "Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "rḏi̯.t",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "parteiisch sein",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "gs",
+        "form": "gs",
+        "lemma": "854572",
+        "gloss": "Seite",
+        "pos": "noun"
+       }
+      ],
       "commentary": [
        {
         "id": "mmmpeasantbalance0",
@@ -2280,6 +2652,50 @@
         "locator": "p. 221",
         "licence": "Public domain",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ntk",
+        "form": "jntk",
+        "lemma": "90120",
+        "gloss": "du [Selbst. Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tp-ḥsb",
+        "form": "tp-ḥsb",
+        "lemma": "171270",
+        "gloss": "Richtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "tḫ",
+        "form": "tḫ",
+        "lemma": "173100",
+        "gloss": "Lot der Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Seminomen (Subjekt i. NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ns",
+        "form": "ns",
+        "lemma": "87800",
+        "gloss": "Zunge",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "dein [Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
        }
       ],
       "commentary": [
@@ -2369,6 +2785,108 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "swt",
+        "form": "swt",
+        "lemma": "130840",
+        "gloss": "[enkl. Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu, bis (temp.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥḥ",
+        "form": "nḥḥ",
+        "lemma": "86570",
+        "gloss": "Ewigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "Rechtes tun",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏr-n,tt",
+        "form": "ḏr-n.tjt",
+        "lemma": "184810",
+        "gloss": "denn",
+        "pos": "particle"
+       },
+       {
+        "w": "wr",
+        "form": "wr",
+        "lemma": "47271",
+        "gloss": "groß",
+        "pos": "adjective"
+       },
+       {
+        "w": "s(j)",
+        "form": "sj",
+        "lemma": "127770",
+        "gloss": "sie [Enkl. Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ꜥꜣ",
+        "form": "ꜥꜣ",
+        "lemma": "450158",
+        "gloss": "groß",
+        "pos": "adjective"
+       },
+       {
+        "w": "s(j)",
+        "form": "sj",
+        "lemma": "127770",
+        "gloss": "sie [Enkl. Pron. sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "dauern",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "s(j)",
+        "form": "sj",
+        "lemma": "127770",
+        "gloss": "sie [Enkl. Pron. sg.3.f.]",
+        "pos": "pronoun"
+       }
+      ],
       "commentary": [
        {
         "id": "mmmpeasanteternity0",
@@ -2449,6 +2967,162 @@
         "locator": "p. 300",
         "licence": "Public domain",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫbi̯",
+        "form": "ḫbi̯",
+        "lemma": "115570",
+        "gloss": "vermindern",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dbḥ",
+        "form": "dbḥ",
+        "lemma": "178770",
+        "gloss": "Maß, Meßgefäß",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫbi̯",
+        "form": "ḫbi̯",
+        "lemma": "115570",
+        "gloss": "vermindern",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sṯꜣ,t",
+        "form": "sṯꜣ.t",
+        "lemma": "148840",
+        "gloss": "[Flächenmaß], Arure",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "wꜣḥ",
+        "form": "wꜣḥ",
+        "lemma": "43010",
+        "gloss": "legen",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf, über, vor, hinter [lok.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mw,t.pl",
+        "form": "mw.t",
+        "lemma": "69060",
+        "gloss": "Gewicht der Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "n.t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jwsw",
+        "form": "jws.w",
+        "lemma": "23100",
+        "gloss": "Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "nmḥ",
+        "form": "nmḥ",
+        "lemma": "84350",
+        "gloss": "wegnehmen",
+        "pos": "verb"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "partitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tḫ",
+        "form": "tḫ",
+        "lemma": "173100",
+        "gloss": "Lot der Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mḫꜣ,t",
+        "form": "mḫꜣ.t",
+        "lemma": "74300",
+        "gloss": "Waage",
+        "pos": "noun"
        }
       ],
       "commentary": [
@@ -2561,6 +3235,147 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "pri̯",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herausgehen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "nʾ,t",
+        "form": "nʾ.t",
+        "lemma": "80890",
+        "gloss": "Stadt",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣi̯.n",
+        "form": "hꜣi̯",
+        "lemma": "97350",
+        "gloss": "herabsteigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "aus",
+        "pos": "preposition"
+       },
+       {
+        "w": "spꜣ,t",
+        "form": "spꜣ.t",
+        "lemma": "854544",
+        "gloss": "Gau",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏd.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Wahrheit",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       },
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "jm",
+        "form": "jm",
+        "lemma": "24640",
+        "gloss": "dort",
+        "pos": "adverb"
+       }
+      ],
+      "language": [
+       {
+        "id": "mmigizabioformula0",
+        "topic": "grammar",
+        "at": "jm",
+        "text": "“There” points back to town and district. Later copies put a receiver in its place: “for its lord”.",
+        "origin": "demo"
+       }
+      ],
       "commentary": [
        {
         "id": "mmmgizabioformula0",
@@ -2632,12 +3447,77 @@
         "origin": "demo"
        },
        {
+        "id": "mmvkhakheperoutsidelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "One puts maat to the outside, wrong (is) in the inside of the council hall.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
         "id": "mmvkhakheperoutsideen",
         "kind": "translation",
+        "style": "contextual",
         "language": "English",
         "text": "Maat is put outside; wrong is within the council hall.",
         "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
         "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "rḏi̯.tw",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "setzen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨r-⟩rw,tj",
+        "form": "r-rw.t",
+        "lemma": "92110",
+        "gloss": "hinaus",
+        "pos": "adverb"
+       },
+       {
+        "w": "jsf,t",
+        "form": "jzf.t",
+        "lemma": "31500",
+        "gloss": "Unrecht",
+        "pos": "noun"
+       },
+       {
+        "w": "m-ẖn(w)",
+        "form": "m-ẖnw",
+        "lemma": "65370",
+        "gloss": "im Inneren",
+        "pos": "preposition"
+       },
+       {
+        "w": "zḥ",
+        "form": "zḥ",
+        "lemma": "140250",
+        "gloss": "Ratshalle",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mmikhakheperoutside0",
+        "topic": "lexicon",
+        "at": "jsf,t",
+        "text": "The opposite of maat in moral and cosmic sense. For a false statement Egyptian has grg, and for a wrong party in court ꜥḏꜣ.",
         "origin": "demo"
        }
       ],
@@ -2706,6 +3586,137 @@
         "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec82)",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "(j)r(,j)-pꜥ(,t)",
+        "form": "jr.j-pꜥ.t",
+        "lemma": "94060",
+        "gloss": "Iri-pat (Rangtitel)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ṯꜣ,tj",
+        "form": "ṯꜣ.tj",
+        "lemma": "174090",
+        "gloss": "Wesir (höchster Beamter)",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "zꜣb",
+        "form": "zꜣb",
+        "lemma": "126620",
+        "gloss": "Richter",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "tꜣ,tj",
+        "form": "tꜣ.tj",
+        "lemma": "856671",
+        "gloss": "[Titel]",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "r(ʾ)-Nḫn",
+        "form": "rʾ-Nḫn",
+        "lemma": "859313",
+        "gloss": "Mund von Nechen",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḥm-nṯr-Mꜣꜥ,t",
+        "form": "ḥm-nṯr-Mꜣꜥ.t",
+        "lemma": "850020",
+        "gloss": "Priester der Maat",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "ḏḏ",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "setzen",
+        "pos": "verb",
+        "verb": "participle, prefixed, masculine"
+       },
+       {
+        "w": "hp.pl",
+        "form": "hp",
+        "lemma": "98260",
+        "gloss": "Gesetz; Vorschrift",
+        "pos": "noun"
+       },
+       {
+        "w": "sḫnti̯",
+        "form": "sḫnti̯",
+        "lemma": "142720",
+        "gloss": "befördern",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "jꜣw,t.pl",
+        "form": "jꜣw.t",
+        "lemma": "20430",
+        "gloss": "Amt",
+        "pos": "noun"
+       },
+       {
+        "w": "smn",
+        "form": "smn",
+        "lemma": "851677",
+        "gloss": "bleiben lassen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "jz⟨,t⟩.pl",
+        "form": "jz.t",
+        "lemma": "31060",
+        "gloss": "Grenzstein",
+        "pos": "noun"
+       },
+       {
+        "w": "tꜣš",
+        "form": "tꜣš",
+        "lemma": "169650",
+        "gloss": "Grenze",
+        "pos": "noun"
+       },
+       {
+        "w": "z",
+        "form": "z",
+        "lemma": "125010",
+        "gloss": "Mann",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫnt",
+        "form": "ḫnt",
+        "lemma": "850802",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ,du",
+        "form": "Tꜣ.wj",
+        "lemma": "168970",
+        "gloss": "die Beiden Länder (Ägypten)",
+        "pos": "place name"
        }
       ],
       "commentary": [],
@@ -2777,6 +3788,62 @@
         "origin": "demo"
        }
       ],
+      "words": [
+       {
+        "w": "ḏd[.t.n]",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "relative form, feminine",
+        "state": "damaged"
+       },
+       {
+        "w": "[qnb,t]",
+        "form": "qnb.t",
+        "lemma": "161350",
+        "gloss": "Gerichtskollegium",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "sḏm.ypl",
+        "form": "sḏm.yw",
+        "lemma": "150700",
+        "gloss": "Richter (jurist.)",
+        "pos": "noun"
+       },
+       {
+        "w": "mꜣꜥ",
+        "form": "mꜣꜥ",
+        "lemma": "854512",
+        "gloss": "richtig sein",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Mss-jꜣ",
+        "form": "Mss-jꜣ",
+        "lemma": "702450",
+        "gloss": "Meses-ja",
+        "pos": "personal name"
+       },
+       {
+        "w": "ꜥḏꜣ",
+        "form": "ꜥḏꜣ",
+        "lemma": "42110",
+        "gloss": "Unrecht haben",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "Ḥꜣ,t",
+        "form": "Ḥꜣ.t",
+        "lemma": "704481",
+        "gloss": "Hat",
+        "pos": "personal name"
+       }
+      ],
       "commentary": [
        {
         "id": "mmmgurobcourtverdict0",
@@ -2789,6 +3856,650 @@
      }
     ],
     "provenance": "Transliteration and German translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmohesi",
+    "projectId": "pmmdemo",
+    "title": "Architrave of Hesi",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Tomb biography",
+    "findspot": "Teti cemetery, Saqqara",
+    "dynasty": "6",
+    "reign": "Teti",
+    "dateLabel": "Reign of Teti",
+    "dateNotBefore": -2345,
+    "dateNotAfter": -2323,
+    "description": "An official says for whom he did what was right.",
+    "ids": {
+     "oraec": "oraec754",
+     "tla": "MB2ROVUIMZB5ZKPJMY6HN7O36I"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmghesilord",
+      "label": "Line 4",
+      "versions": [
+       {
+        "id": "mmvhesilordli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pri̯.n=(j) m nʾ,t=(j) hꜣi̯.n=(j) m spꜣ,t=(j) jri̯.n=(j) mꜣꜥ,t n nb=s ⟨⟨s⟩⟩ḥtp.n=(j) sw m mrr!.t=f",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec754)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvhesilordla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Daß ich aus meiner Stadt kam und ich aus meinem Gau hinabstieg war, (nachdem) ich das Rechte für ihren Herrn tat und ich ihn mit dem erfreut hatte, was er wünschte.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec754)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvhesilordlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "I came forth from my town, I descended from my district, I did maat for lord of-her, I contented him with that which he loves.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvhesilorden",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "I came forth from my town, I went down from my district, after I had done maat for its lord and had contented him with what he loves.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pri̯.n",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herauskommen, herausgehen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nʾ,t",
+        "form": "nʾ.t",
+        "lemma": "80890",
+        "gloss": "Dorf, Stadt",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣi̯.n",
+        "form": "hꜣi̯",
+        "lemma": "97350",
+        "gloss": "herabsteigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "spꜣ,t",
+        "form": "spꜣ.t",
+        "lemma": "854544",
+        "gloss": "Gau, Bezirk, Gebiet",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu, für, an [Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr, Besitzer von etw.",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "sie [pron. suff. 3. fem. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "⟨⟨s⟩⟩ḥtp.n",
+        "form": "sḥtp",
+        "lemma": "141120",
+        "gloss": "zufriedenstellen, erfreuen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "129490",
+        "gloss": "ihn",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mit, zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "mrr!.t",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "wünschen",
+        "pos": "verb",
+        "verb": "relative form, prefixed, feminine"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mmihesilord0",
+        "topic": "grammar",
+        "at": "pri̯.n=(j)",
+        "text": "The first person is not written. It is supplied by the editors in the whole formula.",
+        "origin": "demo"
+       },
+       {
+        "id": "mmihesilord1",
+        "topic": "grammar",
+        "at": "mrr!.t=f",
+        "text": "A relative form with doubled r: what he loves as a rule, not on one occasion.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmhesilord0",
+        "text": "The same sentence stands on two door jambs of the reign of Teti at Saqqara (ORAEC 3162 and 10862).",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mmxhesilord0",
+        "kind": "translation",
+        "at": "nb=s",
+        "question": "Whose lord is meant?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "=s is feminine. Town, district and maat are all feminine words.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mmxhesilord0o0",
+          "text": "The lord of maat, a god",
+          "proposedBy": "Reading preferred here",
+          "argument": "Maat is the nearest feminine word, and the Eloquent Peasant has “do maat for the lord of maat”."
+         },
+         {
+          "id": "mmxhesilord0o1",
+          "text": "The lord of the town",
+          "proposedBy": "The corpus, in a note on a parallel (ORAEC 1031)",
+          "argument": "The sentence begins with the town."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus, which follows Kanawati and Abder-Raziq (1999). Their edition was not read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmoqar",
+    "projectId": "pmmdemo",
+    "title": "Architrave from the tomb of Qar",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Old Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Tomb biography",
+    "findspot": "Giza, G 7101",
+    "dynasty": "6",
+    "dateLabel": "Sixth Dynasty",
+    "dateNotBefore": -2321,
+    "dateNotAfter": -2181,
+    "description": "The same formula as in the tomb of Hesi, with the word “god” where Hesi has “him”.",
+    "ids": {
+     "oraec": "oraec1810",
+     "tla": "GR7HFIBWBJBLNPMOLXARHZC35Q"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgqargod",
+      "label": "Inscription A, line 1",
+      "versions": [
+       {
+        "id": "mmvqargodli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd=(j) pri̯.n=(j) m nʾ,t=(j) hꜣi̯.n=(j) m spꜣ,t=(j) jri̯.n=(j) mꜣꜥ,t n nb=s sḥtp.n=(j) nṯr m mrr!.t=f",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1810)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvqargodla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich erkläre: Nachdem ich das Rechte für ihren Herrn tat (und) ich den Gott mit dem erfreut hatte, was er wünschte, kam ich aus meiner Stadt (und) stieg ich aus meinem Gau hinab.",
+        "credit": "Stefan Grunert, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1810)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvqargoden",
+        "kind": "translation",
+        "language": "English",
+        "text": "I say: I came forth from my town, I went down from my district, after I had done maat for its lord and had contented the god with what he loves.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "mitteilen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pri̯.n",
+        "form": "pri̯",
+        "lemma": "60920",
+        "gloss": "herauskommen, herausgehen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nʾ,t",
+        "form": "nʾ.t",
+        "lemma": "80890",
+        "gloss": "Dorf, Stadt",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "mein [Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "hꜣi̯.n",
+        "form": "hꜣi̯",
+        "lemma": "97350",
+        "gloss": "herabsteigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "spꜣ,t",
+        "form": "spꜣ.t",
+        "lemma": "854544",
+        "gloss": "Gau",
+        "pos": "noun"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "mein [Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes, Wahrheit",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu, für, an [Richtung]; [Dat.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr, Besitzer von etw.",
+        "pos": "noun"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "ihr [Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sḥtp.n",
+        "form": "sḥtp",
+        "lemma": "141120",
+        "gloss": "zufriedenstellen, erfreuen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=(j)",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "mrr!.t",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "lieben; wünschen",
+        "pos": "verb",
+        "verb": "relative form, prefixed, feminine"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er",
+        "pos": "pronoun"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and German translation from the corpus, which follows Simpson (1976). His edition was not read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmoantef562",
+    "projectId": "pmmdemo",
+    "title": "Stela of Antef, son of Senet",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "BM EA 562",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Stela",
+    "findspot": "Abydos",
+    "holding": "British Museum, London",
+    "dynasty": "12",
+    "reign": "Senwosret I",
+    "dateLabel": "Reign of Senwosret I",
+    "dateNotBefore": -1956,
+    "dateNotAfter": -1911,
+    "description": "An official who did what the king loved.",
+    "ids": {
+     "oraec": "oraec2853",
+     "tla": "TWJLZ7UEV5BX3FGMNX7VBQFNH4"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgantef562king",
+      "label": "Line x+12",
+      "signs": "𓁹𓈖 𓀀 𓌳𓐙𓏏⯑ 𓌸𓂋𓏏𓈗 𓇓𓏏𓈖",
+      "versions": [
+       {
+        "id": "mmvantef562kingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jri̯.n=j mꜣꜥ,t mri̯.t.n nswt",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2853)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvantef562kingla",
+        "kind": "translation",
+        "language": "German",
+        "text": "I did justice, which the king loved.",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2853)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvantef562kingen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I did justice, which the king loved.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "mri̯.t.n",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "lieben",
+        "pos": "verb",
+        "verb": "relative form, feminine"
+       },
+       {
+        "w": "nswt",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mmiantef562king0",
+        "topic": "grammar",
+        "at": "mri̯.t.n nswt",
+        "text": "A relative form of the past, “which the king loved”. The Old Kingdom formula has the form for a lasting habit, “which the god loves”.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and English translation from the corpus.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -3025,7 +4736,92 @@
       "sourceRefs": [],
       "claimIds": [
        "mmc06"
-      ]
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb1h0s1",
+         "text": "The oldest private texts speak of right conduct only.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb1e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "mmfmaatfor"
+         ]
+        },
+        {
+         "id": "mmgb1h0s2",
+         "text": "Disorder and the offering of Maat to gods come later.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb1e2",
+          "mmb1e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h0s3",
+         "text": "A difference between periods is a difference in thought.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [],
+         "restsOn": [
+          "mmjsamegenre"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h0s4",
+         "text": "The idea grew from conduct to world order.",
+         "from": [
+          "mmgb1h0s1",
+          "mmgb1h0s2",
+          "mmgb1h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb1h0o0",
+         "text": "The Pyramid Texts set Maat against wrong in the same centuries.",
+         "against": "mmgb1h0s1",
+         "refs": [
+          {
+           "publicationId": "mmpdevelopment",
+           "locator": "p. 174, note 3"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "mmgb1h0o1",
+         "text": "The word for wrong comes with literature and funerary books, which hardly survive from the Old Kingdom.",
+         "against": "mmgb1h0s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mmfverbs"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It compares private texts of one period with royal and literary texts of another."
+       ]
+      }
      },
      {
       "id": "mmb1h1",
@@ -3034,7 +4830,79 @@
       "heldBy": "Supported by Unas, Spell 249",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb1h1s1",
+         "text": "Unas puts Maat in the place of wrong.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mmb1e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h1s2",
+         "text": "In the Pyramid Texts gods live on maat.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "mmfverbs"
+         ]
+        },
+        {
+         "id": "mmgb1h1s3",
+         "text": "Order of the world was part of the idea in the late Fifth Dynasty.",
+         "from": [
+          "mmgb1h1s1",
+          "mmgb1h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h1s4",
+         "text": "Later texts only say more about it.",
+         "from": [
+          "mmgb1h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb1h1o0",
+         "text": "The presentation of Maat by the king is new in the New Kingdom.",
+         "against": "mmgb1h1s4",
+         "refs": [
+          {
+           "publicationId": "mmpteeter",
+           "locator": "p. 7"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Unas is not the start. Older texts with more than titles are few.",
+        "Both premises come from one body of royal texts."
+       ]
+      }
      },
      {
       "id": "mmb1h2",
@@ -3043,7 +4911,78 @@
       "heldBy": "The reading that the counts suggest",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb1h2s1",
+         "text": "Each kind of text has its own use of the word.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb1e0",
+          "mmb1e4",
+          "mmb1e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h2s2",
+         "text": "The kinds of text that survive change from period to period.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "mmfverbs"
+         ]
+        },
+        {
+         "id": "mmgb1h2s3",
+         "text": "The counts would change even if the idea stayed the same.",
+         "from": [
+          "mmgb1h2s1",
+          "mmgb1h2s2"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb1h2s4",
+         "text": "The counts show texts and not a history of thought.",
+         "from": [
+          "mmgb1h2s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb1h2o0",
+         "text": "Within one kind of text there is a change after all: the receiver of maat in biographies is a god in the Old Kingdom and also the king in the Middle Kingdom.",
+         "against": "mmgb1h2s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mmfmaatfor"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It explains why the counts prove nothing and does not show that nothing changed."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3068,6 +5007,9 @@
        "mmb1h2": "favours"
       },
       "why": "Conduct comes first in the tombs. The genre is about conduct.",
+      "restsOn": [
+       "mmjsamegenre"
+      ],
       "origin": "demo"
      },
      {
@@ -3108,6 +5050,10 @@
        "mmb1h2": "favours"
       },
       "why": "The pair becomes common with literature and the Book of the Dead. The Old Kingdom part of the corpus is the largest, but its texts are short and formulaic.",
+      "restsOn": [
+       "mmjsamegenre",
+       "mmjjsfrare"
+      ],
       "origin": "demo"
      },
      {
@@ -3131,6 +5077,9 @@
        "mmb1h2": "compatible"
       },
       "why": "This is a real novelty in ritual. Teeter dates the scene to Thutmose III, after year 24.",
+      "restsOn": [
+       "mmjsamegenre"
+      ],
       "origin": "demo"
      },
      {
@@ -3277,7 +5226,69 @@
       "heldBy": "The literal meaning",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb2h0s1",
+         "text": "The title contains the word for a servant of a god.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmomentuhotepst",
+           "passageId": "mmgmentuhotepstvizier"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h0s2",
+         "text": "A temple and a wab priest of Maat are known in the New Kingdom.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mmb2e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h0s3",
+         "text": "The older priests served a cult.",
+         "from": [
+          "mmgb2h0s1",
+          "mmgb2h0s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb2h0o0",
+         "text": "No temple of Maat is known before the New Kingdom.",
+         "against": "mmgb2h0s3",
+         "reply": "A cult inside another temple cannot be excluded.",
+         "refs": [
+          {
+           "publicationId": "mmpteeter",
+           "locator": "p. 2"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The second premise is a thousand years younger, and the title is a different one."
+       ]
+      }
      },
      {
       "id": "mmb2h1",
@@ -3291,7 +5302,78 @@
        }
       ],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb2h1s1",
+         "text": "The title stands with administrative and legal titles.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h1s2",
+         "text": "Titles that stand together belong together.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [
+          "mmjtitleset"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h1s3",
+         "text": "The men belonged to the legal administration.",
+         "from": [
+          "mmgb2h1s1",
+          "mmgb2h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h1s4",
+         "text": "The title named the work of a judge.",
+         "from": [
+          "mmgb2h1s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [
+          "mmb2e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb2h1o0",
+         "text": "Only six of 62 texts add a title that names judgment.",
+         "against": "mmgb2h1s4",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mmfpriests"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Texts were counted, so a man with a large tomb counts several times.",
+        "The title of the other five sixths is explained by a minority."
+       ]
+      }
      },
      {
       "id": "mmb2h2",
@@ -3300,7 +5382,63 @@
       "heldBy": "Considered here",
       "refs": [],
       "sourceRefs": [],
-      "claimIds": []
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb2h2s1",
+         "text": "The title comes in a fixed group.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb2e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h2s2",
+         "text": "In the Middle Kingdom it always follows “speaker of Nekhen”, for men with different tasks.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mmb2e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb2h2s3",
+         "text": "It came with a rank.",
+         "from": [
+          "mmgb2h2s1",
+          "mmgb2h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb2h2o0",
+         "text": "Five texts are the whole Middle Kingdom evidence.",
+         "against": "mmgb2h2s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mmfpriests"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "A rank for whom? The group itself is one of officials with legal tasks, so this answer and the second overlap."
+       ]
+      }
      }
     ],
     "evidence": [
@@ -3320,6 +5458,9 @@
        "mmb2h2": "favours"
       },
       "why": "The title comes in a fixed group with administrative and legal titles. That suits a career of judges, and also a parcel of ranks.",
+      "restsOn": [
+       "mmjtitleset"
+      ],
       "origin": "demo"
      },
      {
@@ -3337,6 +5478,9 @@
        "mmb2h2": "compatible"
       },
       "why": "These titles name courts directly. They are a minority.",
+      "restsOn": [
+       "mmjtitleset"
+      ],
       "origin": "demo"
      },
      {
@@ -3360,6 +5504,9 @@
        "mmb2h2": "favours"
       },
       "why": "Mentuhotep “gives the laws”. The others are sent to collect taxes or to look after a temple.",
+      "restsOn": [
+       "mmjtitleset"
+      ],
       "origin": "demo"
      },
      {
@@ -3510,6 +5657,452 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmb3",
+    "projectId": "pmmdemo",
+    "title": "For whom did an official do maat?",
+    "question": "Old Kingdom tombs say: “I did maat for its lord.” Is the lord a god, the king, or the master of a town?",
+    "background": "If the officials of the Old Kingdom did right for the king, maat is loyalty. If they did it for a god, there was a measure beside the king. The word “lord” allows both. The variants of the sentence help to decide.",
+    "hypotheses": [
+     {
+      "id": "mmb3h0",
+      "label": "A god",
+      "summary": "The lord is the god who is contented by right action.",
+      "heldBy": "Supported by the variants of the formula",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb3h0s1",
+         "text": "Some copies say “for its lord, and I contented him”.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmohesi",
+           "passageId": "mmghesilord"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h0s2",
+         "text": "Others say “for its lord, and I contented the god”.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mmb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmoqar",
+           "passageId": "mmgqargod"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h0s3",
+         "text": "“Him” and “the god” mean the same, and “him” is the lord.",
+         "from": [
+          "mmgb3h0s1",
+          "mmgb3h0s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h0s4",
+         "text": "The lord for whom maat is done is a god.",
+         "from": [
+          "mmgb3h0s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [
+          "mmjlordgod"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb3h0o0",
+         "text": "The variants could name two receivers: a lord on earth and the god.",
+         "against": "mmgb3h0s3",
+         "reply": "Then “him” in the first group would have changed its meaning for the reader.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmohesi",
+           "passageId": "mmghesilord"
+          }
+         ]
+        },
+        {
+         "id": "mmgb3h0o1",
+         "text": "It does not say which god.",
+         "against": "mmgb3h0s4",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Seven texts carry the argument, five of them from Saqqara."
+       ]
+      }
+     },
+     {
+      "id": "mmb3h1",
+      "label": "The king",
+      "summary": "Every official served the king, and “god” might be a word for him.",
+      "heldBy": "A reading in line with later texts",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb3h1s1",
+         "text": "“God” could mean the king.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmoqar",
+           "passageId": "mmgqargod"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h1s2",
+         "text": "Officials owed right conduct to the king.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "mmb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h1s3",
+         "text": "The lord could be the king.",
+         "from": [
+          "mmgb3h1s1",
+          "mmgb3h1s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb3h1o0",
+         "text": "The texts that say so are of the Middle Kingdom.",
+         "against": "mmgb3h1s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mmfmaatfor"
+         ]
+        },
+        {
+         "id": "mmgb3h1o1",
+         "text": "A man would hardly name the king by an indirect word where he names him openly elsewhere in the tomb.",
+         "against": "mmgb3h1s3",
+         "refs": [],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "No copy of the formula names the king."
+       ]
+      }
+     },
+     {
+      "id": "mmb3h2",
+      "label": "The lord of the town",
+      "summary": "The man left his town after he had done right for its master, human or divine.",
+      "heldBy": "The corpus, in its note on ORAEC 1031",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mmgb3h2s1",
+         "text": "The sentence begins with the town and the district.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmohesi",
+           "passageId": "mmghesilord"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h2s2",
+         "text": "=s can refer to the town.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mmb3e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mmgb3h2s3",
+         "text": "The lord is the master or god of the town.",
+         "from": [
+          "mmgb3h2s1",
+          "mmgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mmgb3h2o0",
+         "text": "The nearest feminine word is maat.",
+         "against": "mmgb3h2s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmohesi",
+           "passageId": "mmghesilord"
+          }
+         ]
+        },
+        {
+         "id": "mmgb3h2o1",
+         "text": "The Eloquent Peasant knows a “lord of maat”.",
+         "against": "mmgb3h2s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "mmopeasant"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Grammar alone cannot decide.",
+        "If the lord is the god of the town, this answer becomes a form of the first."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mmb3e0",
+      "text": "Three texts say “for its lord, and I contented the god” where others say “and I contented him”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmohesi",
+        "passageId": "mmghesilord"
+       },
+       {
+        "sourceId": "mmoqar",
+        "passageId": "mmgqargod"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mmfmaatfor"
+      ],
+      "ratings": {
+       "mmb3h0": "favours",
+       "mmb3h1": "compatible",
+       "mmb3h2": "compatible"
+      },
+      "why": "The pronoun and the word “god” stand in the same place. The lord and the god are the same. It leaves open which god, and whether of a town.",
+      "restsOn": [
+       "mmjlordgod"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmb3e1",
+      "text": "Four texts have “maat, which the god loves”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mmfmaatfor"
+      ],
+      "ratings": {
+       "mmb3h0": "favours",
+       "mmb3h1": "against",
+       "mmb3h2": "compatible"
+      },
+      "why": "Here no lord is named, and the receiver is a god.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb3e2",
+      "text": "The possessive =s is feminine.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmohesi",
+        "passageId": "mmghesilord"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mmb3h0": "compatible",
+       "mmb3h1": "against",
+       "mmb3h2": "compatible"
+      },
+      "why": "It cannot refer to the speaker. It fits the town, the district and maat itself.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb3e3",
+      "text": "The Eloquent Peasant says “do maat for the lord of maat”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmopeasant"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mmfmaatfor"
+      ],
+      "ratings": {
+       "mmb3h0": "favours",
+       "mmb3h1": "compatible",
+       "mmb3h2": "against"
+      },
+      "why": "The noun is written out. This favours maat as the word behind the pronoun, but the text is centuries younger.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmb3e4",
+      "text": "In the Middle Kingdom maat is done “for the king”, or is what “the king loved”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmoantef562",
+        "passageId": "mmgantef562king"
+       },
+       {
+        "sourceId": "mmoptahhotep"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mmfmaatfor"
+      ],
+      "ratings": {
+       "mmb3h0": "against",
+       "mmb3h1": "favours",
+       "mmb3h2": "compatible"
+      },
+      "why": "The king could be named openly when he was meant. In the older texts of the corpus he is not.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mmb3s0",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted reads the tomb biographies as the first voice of private conscience.",
+      "cause": "framing",
+      "why": "The measure of conduct lies in the family and the people, and only then in the gods.",
+      "refs": [
+       {
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 166"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mmc06"
+      ]
+     },
+     {
+      "id": "mmb3s1",
+      "year": 2018,
+      "yearLabel": "Corpus, state of 2018",
+      "view": "A note in the corpus explains “its lord” as the lord of the town.",
+      "cause": "rereading",
+      "why": "The note belongs to one copy (ORAEC 1031). The translations of the other copies leave the pronoun open.",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mmohesi",
+        "passageId": "mmghesilord"
+       }
+      ],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The lord is a god. The change of “him” and “the god” in one and the same sentence shows it. Whether he is the lord of maat or of the town cannot be decided from the grammar, and the later parallel speaks for maat. The king as the open receiver of maat is found in this corpus from the Middle Kingdom on. It would be wrong to conclude that Old Kingdom officials did not think of him.",
+    "unresolved": [
+     "Whether “the god” means the king in any of these tombs.",
+     "Whether the sentence differs between towns with a strong local cult and the royal cemeteries."
+    ],
+    "steps": [
+     {
+      "id": "mmb3t0",
+      "text": "Open the corpus finding and read the seven texts with “for its lord”."
+     },
+     {
+      "id": "mmb3t1",
+      "text": "Mark which have “him” and which have “the god”."
+     },
+     {
+      "id": "mmb3t2",
+      "text": "Look for a text that names the god."
+     }
+    ],
+    "decisive": [
+     "A copy of the formula that names the god or the king."
+    ],
+    "inaccessible": [
+     "Studies of the Old Kingdom biographies by Kloth (2002) and others were not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -3642,6 +6235,30 @@
     "reading": "“Doing maat” is common in every period. Two uses grow. In the Old Kingdom only kings and gods of the Pyramid Texts “live on maat”; in the New Kingdom the dead of the Book of the Dead and Akhenaten do so as well. “Giving” or “raising” Maat to a god is almost unknown before the New Kingdom, where it becomes a rite of the king. The two words for the opposite also spread late: 1 Old Kingdom text has jsf.t against 10 of the Middle and 37 of the New Kingdom.",
     "limits": "The kinds of text change too. The New Kingdom part of the corpus is full of Books of the Dead and temple texts, the Old Kingdom part of tomb inscriptions with fixed titles. A verb was counted only when it stands directly before Maat, so other constructions are missed.",
     "known": "Teeter dates the scene of presenting Maat to the reign of Thutmose III. The count of verbs was made for this project.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once.",
+      "Count or compute the table from the full corpus, as described below it."
+     ],
+     "parameters": [
+      {
+       "label": "Maat",
+       "value": "66620: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "wrong, jsf.t",
+       "value": "31500: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "falsehood, grg",
+       "value": "168040: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "node scripts/corpus-tables.mjs, with the ORAEC data"
+    },
     "examples": [
      {
       "oraec": "884",
@@ -3729,6 +6346,25 @@
     "reading": "The title stands in 62 texts, 56 of them from the Old Kingdom. The same people are “senior administrator of the province” in 22 texts, “support of the people” in 20, “pillar of Kenmut” in 18 and “great one of the ten of Upper Egypt” in 15. Six are keepers of the secrets of judgment. In all five Middle Kingdom texts “priest of Maat” follows directly on “speaker of Nekhen”, as if the two were one title.",
     "limits": "Texts were counted and not persons: one false door may give three texts. The translation of several of these titles is uncertain.",
     "known": "Teeter, following Strudwick, already says that the title belonged to legal officials. The list of accompanying titles from the whole corpus was made for this project.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "priest of Maat (ḥm-nṯr)",
+       "value": "850020: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "wab priest of Maat",
+       "value": "853149: anywhere in one text, in all texts of the corpus"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
     "examples": [
      {
       "oraec": "82",
@@ -3762,6 +6398,146 @@
     "claimIds": [
      "mmc09"
     ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmfmaatfor",
+    "projectId": "pmmdemo",
+    "title": "For whom maat is done",
+    "question": "Who receives the maat that a man does: a god, the king or other people?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Old Kingdom and First Intermediate Period",
+      "Middle Kingdom",
+      "New Kingdom and later",
+      "Texts (ORAEC)"
+     ],
+     "rows": [
+      {
+       "label": "for her lord (n nb=s)",
+       "cells": [
+        "7",
+        "0",
+        "0",
+        "754, 1031, 1810, 3162, 7204, 10741, 10862"
+       ]
+      },
+      {
+       "label": "which the god loves",
+       "cells": [
+        "4",
+        "0",
+        "0",
+        "659, 5391, 7048, 11968"
+       ]
+      },
+      {
+       "label": "for him who loves it",
+       "cells": [
+        "2",
+        "0",
+        "0",
+        "808, 10700"
+       ]
+      },
+      {
+       "label": "for the lord of maat (n nb mꜣꜥ.t)",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "19, 104"
+       ]
+      },
+      {
+       "label": "for the king",
+       "cells": [
+        "0",
+        "2",
+        "0",
+        "36, 128"
+       ]
+      },
+      {
+       "label": "which the king loved",
+       "cells": [
+        "0",
+        "1",
+        "0",
+        "2853"
+       ]
+      },
+      {
+       "label": "for Re or “the god”",
+       "cells": [
+        "0",
+        "1",
+        "1",
+        "315, 642"
+       ]
+      }
+     ],
+     "method": "Texts in which “do” (jri̯) stands one or two words before the noun mꜣꜥ.t (lemma 66620) and the next words name a receiver. Phrases with other words between, and those with the verb “say”, are not counted."
+    },
+    "reading": "In the tombs of the Old Kingdom the receiver is a god. Seven texts have “for its lord”. In some of them the next clause is “and I contented him”, in others “and I contented the god” (Qar, and ORAEC 7204 and 10741). The two words change places in the same sentence, so the lord is the god. Another variant has “maat which the god loves”. The king is never named as the receiver before the Middle Kingdom. There he appears beside the god: Ptahhotep did maat “for the king”, and Antef did what “the king loved”.",
+    "limits": "Thirteen texts are few, and two of them are uncertain (ORAEC 808 and 10700). Whether “the god” could mean the king was not examined. The formula says nothing about the many Old Kingdom officials who served the king and did not use it. That no text of the corpus names the king is not proof that none existed.",
+    "known": "The formula has been studied, for example in works on Old Kingdom biographies that were not accessible. The substitution was worked out here from the corpus.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Find every place where “do” stands one or two words before maat.",
+      "Sort by the words that follow.",
+      "Set the variants of the Old Kingdom formula beside each other and see which words change places.",
+      "Read each text of the table."
+     ],
+     "parameters": [],
+     "coverage": "All texts of the corpus. Thirteen texts up to the First Intermediate Period name a receiver in this way.",
+     "script": "scripts/corpus-tables.mjs, section “For whom maat is done”"
+    },
+    "examples": [
+     {
+      "oraec": "754",
+      "note": "Hesi, Saqqara: “for its lord, and I contented him”."
+     },
+     {
+      "oraec": "10741",
+      "note": "Door jamb, Saqqara: “for its lord, and I contented the god”."
+     },
+     {
+      "oraec": "659",
+      "note": "Lintel, Saqqara: “maat, which the god loves”."
+     },
+     {
+      "oraec": "36",
+      "note": "Ptahhotep: “doing maat for the king until the place of honour”."
+     },
+     {
+      "oraec": "315",
+      "note": "Khety-ankh, Heliopolis: “for the noble god”."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmohesi",
+      "passageId": "mmghesilord"
+     },
+     {
+      "sourceId": "mmoqar",
+      "passageId": "mmgqargod"
+     },
+     {
+      "sourceId": "mmoantef562",
+      "passageId": "mmgantef562king"
+     },
+     {
+      "sourceId": "mmoptahhotep"
+     }
+    ],
+    "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -4200,6 +6976,121 @@
     ],
     "reading": "In these five texts the image of the balance belongs to literature and to the judgment of the dead. The biography and the court record, where right conduct is claimed or decided, do without it. An account of Maat that begins with the balance would, on this evidence, begin with a literary image.",
     "limits": "One text stands for each kind. The choice follows what could be read in full.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "foundations": [
+   {
+    "id": "mmjsamegenre",
+    "projectId": "pmmdemo",
+    "kind": "assumption",
+    "title": "Kinds of text can be compared across periods",
+    "statement": "A difference in the use of a word between periods is a difference in thought.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "mmjsamegenrea0",
+      "text": "It is a difference between the kinds of text that survive.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The counts by period say nothing about a history of the idea.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "mmfverbs"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmjjsfrare",
+    "projectId": "pmmdemo",
+    "kind": "computation",
+    "title": "The word jsf.t is rare in the Old Kingdom",
+    "statement": "One text of the Old Kingdom part of the corpus has it.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "mmjjsfrarea0",
+      "text": "The word was common in kinds of text that are lost.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Maat and wrong would have been a pair from the start in private texts too.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "mmfverbs"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmjtitleset",
+    "projectId": "pmmdemo",
+    "kind": "assumption",
+    "title": "Titles that stand together belong together",
+    "statement": "A title is explained by the titles beside it.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "mmjtitleseta0",
+      "text": "Titles stand in order of rank, and neighbours need not share a task.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The administrative titles would not show what a priest of Maat did.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "mmfpriests"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmjlordgod",
+    "projectId": "pmmdemo",
+    "kind": "reading",
+    "title": "The lord in the formula is the god",
+    "statement": "“Him” and “the god” change places in the same clause and mean the same.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "mmjlordgoda0",
+      "text": "Lord and god are two receivers, one after the other.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The formula could name an earthly master first and a god second.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mmohesi",
+      "passageId": "mmghesilord"
+     },
+     {
+      "sourceId": "mmoqar",
+      "passageId": "mmgqargod"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "mmfmaatfor"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"

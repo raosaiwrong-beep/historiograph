@@ -1,0 +1,132 @@
+// Arguments, what they rest on, and the philological notes of the project on Egypt and Greek learning.
+const BW = [['littre8', '§ 214, pp. 414–417']];
+export default {
+  sources: {
+    berlin3038: { passages: [
+      { key: 'gourd', label: 'Verso 1.3–4, test with a plant and milk', or: [231, 6, 7, 8, 9, 10, 11], has: 'jr qrjꜣ=s msi̯=st',
+        en: '[Telling] a woman who will give birth from a woman who will [not give birth]: bededu-ka plant, ground, enclosed in the milk of a woman who has borne a boy, made into a draught, swallowed by the woman. If she vomits, she will give birth. If she passes wind, she will never give birth.',
+        com: [['textual', 'Lines 5–6 repeat the recipe as an injection, with the same two signs and the same meanings.'], ['interpretation', 'The corpus leaves the name of the plant untranslated here. In the entries for other medical texts it gives “bottle gourd” as a possible sense.']],
+        cruxes: [{ kind: 'translation', at: 'bdd,w-kꜣ', q: 'Which plant is ground for the draught?', certainty: 'uncertain', note: 'The question matters because the Greek test with milk had a gourd in the common text before Littré.', options: [{ text: 'A plant that cannot be named', by: 'Marc Brose, in this entry of the corpus' }, { text: 'A gourd or melon', by: 'Other entries of the corpus, with a question mark', why: 'The name occurs in the medical papyri among fruits.' }] }] },
+      { key: 'dung', label: 'Verso 1.7–8, test with smoke', or: [231, 18, 19, 20, 21], has: 'ꜥḥꜥ n=s',
+        en: 'Another way to see a woman who will not give birth […]: she shall be smoked with hippopotamus dung. If she passes urine with excrement or wind at once, she will give birth. If nothing of this happens, she will not give birth, because she is one in whom things have come to a stop.',
+        com: [['interpretation', 'This is the only test in the three papyri that gives a reason. The body of the woman who will not bear is blocked.']],
+        cruxes: [{ kind: 'translation', at: 'st ꜥḥꜥ n=s (j)ḫ,t nb', q: 'What stands still or stands in the way?', certainty: 'probable', options: [{ text: 'Things have been put in her way', by: 'Marc Brose, translated from the German of the corpus' }, { text: 'Things have come to a stop in her', by: 'Rendering used here', why: 'ꜥḥꜥ is “to stand, to stand still”. The clause gives the reason for the lack of any discharge.' }] }] },
+    ] },
+    carlsberg8: { passages: [{ key: 'smoke', label: 'Verso A, x+6 – B+C, 1, test with smoke', or: [605, 22, 23, 24, 25], has: 'm tp n(,j) ḫꜣꜥ',
+      en: 'Another way to know one who will give birth from one who will not give birth. You shall smoke her with d[ung …] her flesh. If she vomits from her mouth before(?) letting go, she will never give birth. If she passes wind from her behind [before(?)] letting go, she will give birth.',
+      com: [['textual', 'Vomiting is a bad sign here and a good one in the draught test of the Berlin papyrus. The procedures differ, so this need not be a mistake in copying: both smoke tests count what leaves the body below as good.']] }] },
+    kahungyn: { passages: [{ key: 'dregs', label: 'Column 3.15–16, test with beer dregs', or: [55, 169, 170, 171, 172, 173], has: 'tnw qjs nb',
+      en: 'Another method: you shall let her sit on the ground, smeared with the dregs of sweet beer, with date meal put […]. [If she] vomits, she will give birth. As to the number of every vomiting that will come out of her mouth, it is the number of her births. But if she does not vomit, she will never give birth.',
+      com: [['interpretation', 'The sign is again something that rises and comes out of the mouth.']] }] },
+  },
+  findings: {
+    passagetests: {
+      title: 'Most Egyptian tests ask whether the way through the body is open', weight: 'exploratory', table: {
+        columns: ['Procedure', 'Good sign', 'Bad sign', 'What it tries'],
+        rows: [
+          { label: 'Kahun 3.12–14', cells: ['oil on the breast', 'vessels full; beating means late birth', 'like skin(?)', 'state of the vessels'], oraec: '55' },
+          { label: 'Kahun 3.15–16', cells: ['sitting on beer dregs and dates', 'vomiting, once for each birth', 'no vomiting', 'way upward'], oraec: '55' },
+          { label: 'Kahun 3.17–18', cells: ['bulb at the belly', 'smell found, perhaps at the nose', 'not found', 'way upward'], oraec: '55' },
+          { label: 'Berlin vs. 1.3–4 and 5–6', cells: ['plant and milk, drunk or injected', 'vomiting', 'wind', 'way upward'], oraec: '231' },
+          { label: 'Berlin vs. 1.7–8', cells: ['smoke of dung', 'urine, excrement or wind at once', 'nothing: “things have come to a stop”', 'way downward'], oraec: '231' },
+          { label: 'Berlin vs. 1.9–13', cells: ['oil at night; feeling the arm', 'vessels fresh, beating', 'sunken', 'state of the vessels'], oraec: '231' },
+          { label: 'Berlin vs. 2.1–2 = Carlsberg', cells: ['eyes seen in a doorway', 'one colour', 'two colours', 'look'], oraec: '231' },
+          { label: 'Berlin vs. 2.2–4 = Carlsberg', cells: ['urine on barley and emmer', 'growth', 'no growth', 'power of the urine'], oraec: '231' },
+          { label: 'Carlsberg A x+4–5', cells: ['garlic in the body overnight', 'smell in the mouth', 'no smell', 'way upward'], oraec: '605' },
+          { label: 'Carlsberg A x+6', cells: ['smoke of dung', 'wind from below', 'vomiting', 'way downward'], oraec: '605' },
+        ],
+        method: 'All tests for birth in the Kahun, Berlin and Carlsberg papyri that preserve procedure and sign, from the corpus. The last column is an interpretation made for this project.',
+      },
+      question: 'Did Egyptian practitioners have the idea of a passage through the body, on which the Greek tests rely?',
+      how: { steps: ['Read every test in ORAEC 55, 231 and 605.', 'Note procedure, sign and verdict.', 'Sort the tests by what the sign shows.'], covers: 'Three papyri from the Twelfth to the Twentieth Dynasty. Damaged tests without a sign were left out.' },
+      reading: 'Six of the ten rows ask whether something can pass through the body, upward or downward. One of them gives the reason in words: a woman who shows no sign will not give birth, “because things have come to a stop” in her. The idea of an open way was thus written down in Egypt some eight centuries before the Hippocratic books. It cannot serve as a sign that the Greeks found the test by themselves.',
+      limits: 'The Egyptian texts do not name a channel from womb to mouth. The classification is ours. The reason rests on one clause, whose translation is not certain.',
+      known: 'That the Egyptian tests and vessels belong together has been discussed by historians of medicine. Those works were not accessible, so nothing is claimed about novelty.',
+      refs: [['kahunpap', 'pp. 5–11']], on: ['berlin3038/dung', 'berlin3038/gourd', 'kahungyn/dregs', 'carlsberg8/smoke', 'carlsberg8/garlic'],
+    },
+    milk: {
+      title: 'A second parallel: the milk of a woman who bore a boy', weight: 'exploratory',
+      question: 'Is the garlic test the only one that Barren Women shares with Egypt?', queries: [],
+      how: { steps: ['Compare all tests of Barren Women §§ 214–215 and 219 with the tests of the Kahun, Berlin and Carlsberg papyri.', 'Count as shared only what is said in both texts.'], covers: 'The tests of three papyri, and three sections of one Hippocratic book in Littré’s Greek and French.' },
+      reading: 'Barren Women § 214 opens with another test. The woman drinks butter and the milk of a woman who is nursing a boy, fasting, in the morning. If she belches, she will conceive. In the Berlin papyrus the woman swallows a ground plant in the milk of a woman who has borne a boy, and vomiting is the good sign. The milk of the mother of a boy, the draught and the upward sign agree. In the common Greek text before Littré the first substance was a gourd “or butter”, as far as his apparatus can be read in the scan. If the Egyptian plant is a gourd too, the two recipes agree in their main substance as well.',
+      limits: 'Milk of a woman who bore a boy is a common ingredient in Egyptian medicine, and Greek medicine knows it too. Belching is not vomiting. The apparatus was read in a poor machine-made text, and the identity of the plant is open.',
+      known: 'That Egyptian and Hippocratic recipes share this milk is known in the literature. Studies by Iversen and others were not accessible, and this comparison may have been made before.',
+      examples: [['231', 'Berlin, verso 1.3–4: the draught.']], refs: BW, on: ['berlin3038/gourd'],
+    },
+  },
+  foundations: {
+    onecompilation: { kind: 'source', title: 'The Greek tests come from one collection', says: 'The tests that agree with Egypt stand side by side in Barren Women § 214.', standing: 'attested', refs: BW, wrong: 'Two parallels in one list are not two independent borrowings. If the list was taken over, both came with it.' },
+    bulbgarlic: { kind: 'reading', title: 'The Egyptian bulb is garlic', says: 'The word ḥḏ.w and its short form in the papyri mean garlic.', standing: 'disputed', on: ['carlsberg8/garlic', 'kahungyn/bulb'], find: ['tests'], else: ['It means onion.'], wrong: 'The substance of the test is similar and no longer the same.' },
+    kahunnose: { kind: 'reading', title: 'The Kahun test ends at the nose or mouth', says: 'The broken words of the Kahun papyrus name a place in the face where the smell is sought.', standing: 'disputed', on: ['kahungyn/bulb'], refs: [['kahunpap', 'p. 11']], else: ['The words are too damaged for any reading.'], wrong: 'Only one Egyptian papyrus has the decisive feature, and the test cannot be followed back to the Twelfth Dynasty in this form.' },
+    passageidea: { kind: 'assumption', title: 'A free passage as the shared idea', says: 'Both traditions think that a woman can bear a child if there is an open way through her body.', standing: 'inferred', on: ['berlin3038/dung'], refs: [['littre8', '§ 219, pp. 424–425']], find: ['passagetests'], else: ['The Egyptian tests follow no common idea.'], wrong: 'The likeness of the tests would be more arbitrary, and that speaks for borrowing.' },
+    greekdate: { kind: 'dating', title: 'The Hippocratic books on women belong to about 400 BCE', says: 'Nature of Women and Barren Women were written in the late fifth or early fourth century BCE.', standing: 'inferred', on: ['hippocratic'], else: ['They contain older material of unknown age.'], wrong: 'The gap to the latest Egyptian copy changes.' },
+    corpuswindow: { kind: 'edition', title: 'What the corpus covers after 664 BCE', says: 'Only 308 of 13,026 texts are of the Late Period or after, and none is Demotic.', standing: 'attested', find: ['houseoflife'], wrong: 'The silence of the corpus would weigh more.' },
+  },
+  rests: {
+    1: { 1: ['bulbgarlic', 'onecompilation'], 2: ['kahunnose'], 3: ['bulbgarlic', 'kahunnose'], 4: ['greekdate'], 6: ['passageidea'], 7: ['onecompilation'], 8: ['onecompilation'] },
+    2: { 1: ['corpuswindow'], 3: ['corpuswindow'], 4: ['corpuswindow'] },
+  },
+  arguments: {
+    1: [
+      { steps: [
+        ['Substance, place, time and sign of the test agree.', 'attested', [], { ev: [1, 2] }],
+        ['A second test beside it shares the milk of a boy’s mother, the draught and the upward sign.', 'supported', [], { ev: [8] }],
+        ['So many arbitrary features do not meet by chance.', 'probable', [1, 2]],
+        ['The Egyptian texts are older by at least six centuries.', 'attested', [], { ev: [3, 4] }],
+        ['The Greek tests go back to Egyptian practice.', 'probable', [3, 4]],
+      ],
+        against: [[3, 'If both cultures looked for an open passage, a strong smell and the mouth are the natural choices and not arbitrary ones.', 'The milk of a boy’s mother does not follow from that idea.', { find: ['passagetests'] }], [5, 'Older does not mean source. Both could go back to something older still.']],
+        weak: ['No copy bridges the time between the Twentieth Dynasty and the Hippocratic books.', 'The two shared tests stand next to each other in one Greek chapter and count as one witness for the contact.'] },
+      { steps: [
+        ['A Greek writer explains such tests by a smell that travels from the womb to the mouth or the head.', 'attested', [], { refs: [['littre8', '§ 219, pp. 424–425']] }],
+        ['From this idea the test with garlic can be invented.', 'possible', [1], { rests: ['passageidea'] }],
+        ['No source or route of a borrowing is named.', 'attested', [], { ev: [4, 5] }],
+        ['The Greek test may be a Greek invention.', 'possible', [2, 3]],
+      ],
+        against: [[2, 'The same idea is written down in Egypt much earlier. It explains why the test made sense in both places and not where it began.', undefined, { on: ['berlin3038/dung'], find: ['passagetests'] }], [4, 'It leaves the milk of a boy’s mother unexplained.', undefined, { on: ['berlin3038/gourd'], refs: BW }]],
+        weak: ['The argument shows what was possible.', 'It has to assume two inventions for two tests that stand together in both cultures.'] },
+      { steps: [
+        ['The test was in use in Egypt for centuries, in more than one version.', 'attested', [], { ev: [3] }],
+        ['The Greek writers give no source.', 'attested', [], { ev: [5] }],
+        ['Such tests may have passed by word of mouth among healers and midwives.', 'possible', [1, 2]],
+        ['They belonged to a common stock without one origin.', 'possible', [3]],
+      ],
+        against: [[4, 'No example is known here from any third region.', 'None was looked for in Mesopotamian texts.']],
+        weak: ['It can hardly be refuted, since oral use leaves no text.', 'It does not exclude that the stock itself was Egyptian.'] },
+    ],
+    2: [
+      { steps: [
+        ['Egyptian texts name the House of Life and never a foreign pupil.', 'supported', [], { ev: [4] }],
+        ['A foreign pupil would have been worth a mention.', 'hypothetical', [], { find: ['houseoflife'] }],
+        ['There was none.', 'leap', [1, 2]],
+      ],
+        against: [[2, 'The texts name the House of Life in passing. None describes any teaching.', undefined, { find: ['houseoflife'] }], [3, 'The same corpus never names the Greeks of Naukratis, who certainly existed.', undefined, { find: ['houseoflife'] }]],
+        weak: ['The second premise has no source.'] },
+      { steps: [
+        ['Greeks lived at Naukratis, and the corpus has nothing from there.', 'supported', [], { ev: [1] }],
+        ['Its few late texts are ritual and funerary.', 'supported', [], { ev: [3], rests: ['corpuswindow'] }],
+        ['These texts would not mention a visitor.', 'probable', [1, 2]],
+        ['Their silence says nothing about Pythagoras or Plato.', 'follows', [3]],
+      ],
+        against: [[4, 'Demotic papyri and temple archives outside the corpus might have spoken. They were not searched.']],
+        weak: ['It removes an argument against the visits and gives none for them.'] },
+    ],
+  },
+  literal: {
+    'berlin3038/dung': '(An)other seeing (of a) woman who does not give birth in … in anything(?): one shall smoke her on dung of hippopotamus. If she passes urine with excrement or wind at the same moment, she is to give birth. If (it) does not (come) of it, she is not to give birth, because she (is one for whom) all things stand.',
+    'carlsberg8/garlic': '[(An)other knowing (of) one who gives birth] from one who does [not give birth]. You shall let spend-the-night (a) tooth of white, moistened […] her flesh until whitening-of-the-land. If smell comes-into-being in her mouth, she is to give birth. If … […] she [does not give birth], for ever.',
+  },
+  language: {
+    'berlin3038/gourd': [
+      ['grammar', 'jr qrjꜣ=s msi̯=st', 'jr with a suffix conjugation states the condition, and a bare form gives the verdict. All the tests are built in this way.'],
+      ['lexicon', 'sꜥm,w', 'A thing to be swallowed, from ꜥm, “to swallow”. The same verb follows in the next clause. The substance is drunk and not chewed or worn.'],
+    ],
+    'berlin3038/dung': [
+      ['grammar', 'nn jw=st r msi̯', 'The future with jw … r is negated by nn before it, a construction of Late Egyptian. The verdicts of the older Kahun papyrus use nn msi̯=s.'],
+      ['lexicon', 'ꜥḥꜥ', '“To stand”, of water or a boat also “to stand still”. Here it gives the ground of the verdict.'],
+    ],
+    'carlsberg8/garlic': [['lexicon', 'ṯꜣ n(,j) ḥḏ', 'ṯꜣ is a small round thing, a pellet or a clove. ḥḏ, “white”, is short for the name of the bulb. The word is thus “a clove of the white one”.']],
+    'kahungyn/bulb': [['script', '⸮šr,t?=s', 'The reading “her nose” is marked as uncertain in the corpus. Griffith thought of it with a question mark. The sense of the whole test depends on it.', 'kahunpap', 'p. 11']],
+  },
+  weights: { verdicts: 'established', houseoflife: 'negative', tests: 'supported' },
+};
