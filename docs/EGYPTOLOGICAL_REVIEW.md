@@ -2,7 +2,7 @@
 
 Second review, December 2026, on the branch `claude/egyptological-review`. It follows version 1.1.0-beta.1. The [first review](#the-first-review) is kept at the end.
 
-**Both reviews were made by an AI assistant, the same one that wrote the projects. They are not the judgement of an Egyptologist and do not replace one.** The first review compared the projects with the works they quote. It left about 30 statements that rested on general knowledge, and a list of questions for a specialist. This second review took those statements and questions to primary sources, specialist publications and databases. No statement in the projects rests on general knowledge any more: each has a reference with a page, or says that it could not be verified, or was removed.
+**Both reviews were made by an AI assistant, the same one that wrote the projects. They are not the judgement of an Egyptologist and do not replace one.** The first review compared the projects with the works they quote. It left 26 places that rested on general knowledge, and a list of questions for a specialist. This second review took those statements and questions to primary sources, specialist publications and databases. No statement in the projects rests on general knowledge any more: each has a reference with a page, or says that it could not be verified, or was removed.
 
 Contents: [how firm the statements are](#how-firm-the-statements-are) · [corrections](#corrections-with-their-references) · [unresolved questions](#unresolved-questions) · [what could not be read](#what-could-not-be-read) · [what a specialist should still check](#what-a-specialist-should-still-check) · [first review](#the-first-review)
 
