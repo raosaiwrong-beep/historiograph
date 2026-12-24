@@ -7,7 +7,7 @@ Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptologi
 | Check | Command | Result |
 |---|---|---|
 | Unit tests | `npm test` | 355 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 73 passed, 0 failed in Chromium 159. The run in Firefox and WebKit is recorded once it has finished |
+| Browser tests | `npm run test:e2e` | 73 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
 | General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
 | Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word (406 checks) |
 | Word index and corpus tables | `CORPUS=<folder> node scripts/build-corpus-index.mjs --check` and `… node scripts/corpus-tables.mjs --check` | Built again from the 13,026 corpus files with the same result |

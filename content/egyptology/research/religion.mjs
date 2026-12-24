@@ -17,10 +17,13 @@ export default {
       from: 'Transliteration and German translation from the corpus (Gunnar Sperveslage), compared with the translation of Davies (1908).',
       events: [['davies', 'published', 1908, 'Davies publishes the tomb and the hymn', { src: 'davies6', at: 'pp. 29–31' }]],
       passages: [{ key: 'sole', label: 'Lines 7–8', or: [175, 40, 41, 42], has: 'nṯr wꜥ,tj', en: 'O sole god, there is no other beside you. You created the earth after your wish, when you were alone, with people, all cattle and small beasts, all that is on earth and goes on its feet, and what rises up and flies with its wings. The foreign lands Syria and Kush: they belong to Egypt.',
-        com: [['interpretation', 'Davies translates “to whom none other is rival”. Breasted translates “whose powers no other possesseth” and notes that shorter hymns say “beside whom there is no other”.', 'davies6', 'p. 30']],
+        com: [['interpretation', 'Davies translates “to whom none other is rival”.', 'davies6', 'p. 30'], ['interpretation', 'Breasted translates “whose powers no other possesseth” and notes that shorter hymns say “beside whom there is no other”.', 'development', 'p. 326 with note 1']],
         cruxes: [{ kind: 'translation', at: 'nn ky ḥr-ḫw=f', q: 'Does the phrase deny that other gods exist?', certainty: 'uncertain', options: [
           { text: '“There is no other but you”', by: 'Gunnar Sperveslage, in the corpus', why: 'The words are taken as a denial of all others.' },
-          { text: '“To whom none other is rival”', by: 'Davies (1908)', why: 'The god is beyond comparison. Nothing is said about whether others exist.', src: 'davies6', at: 'p. 30' }] }] }],
+          { text: '“To whom none other is rival”', by: 'Davies (1908)', why: 'The god is beyond comparison. Nothing is said about whether others exist.', src: 'davies6', at: 'p. 30' }] },
+          { kind: 'reading', at: 's⟨n⟩ n Km,t', q: 'Is Egypt one land beside Syria and Kush, or do they belong to it?', certainty: 'uncertain', options: [
+            { text: '“They belong to Egypt”', by: 'Gunnar Sperveslage, in the corpus', why: 'One letter is supplied, so that a pronoun takes up the two lands.' },
+            { text: '“The land of Egypt”', by: 'Breasted (1912)', why: 'Egypt is the third in a list of lands that the god made.', src: 'development', at: 'p. 326' }], note: 'The choice bears on what the hymn says about the world: three lands under one sun, or two that are ruled by the third. The copy on the wall was not checked for this project.' }] }],
     },
     wepwawet: {
       title: 'Hymn to Wepwawet on the stela of Amenemhat', cat: 'stela', siglum: 'BM EA 893', language: 'Middle Egyptian', script: 'Hieroglyphic', genre: 'Hymn', findspot: 'Thebes', holding: 'British Museum, London', dynasty: '13–14', date: [-1760, -1650, 'Thirteenth or Fourteenth Dynasty'],

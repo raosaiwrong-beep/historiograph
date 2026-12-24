@@ -38,6 +38,7 @@ Contents: [new results](#new-results) · [corrected interpretations](#corrected-
 ## Corrected interpretations
 
 - **The garlic test.** The project had treated the idea of an open passage through the body as a mark of Greek medicine, and so as a sign of independent invention. A Berlin papyrus some eight centuries older states the idea. It speaks neither for nor against borrowing, and the piece of evidence was changed.
+- **Egypt among the lands of the Aten.** The Great Hymn was given with one reading, "Syria and Kush: they belong to Egypt". It depends on a letter that the corpus supplies. Breasted reads a list, "Syria and Kush, the land of Egypt". Both now stand side by side as a disputed place.
 - **The sums of the scribes.** The project had checked six sums and now has sixteen. The larger number brought failures that the smaller one did not show.
 - **Four openings are no longer called promising**, because a first study is now in the projects: how Egyptians equated two counts of years, what a corpus inherits from its editions, verbs of Maat within one genre, and the dates of the texts with other gods under Akhenaten. They are marked *partly studied*. Seven are still called promising.
 - Two premises about early writing and about the bricks of the ramp said more than their sources do. They now say what was read.

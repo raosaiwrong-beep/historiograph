@@ -3686,7 +3686,7 @@
         "kind": "translation",
         "style": "literal",
         "language": "English",
-        "text": "The god only, not (is) another except him. You created the earth to your heart when you were alone, (with) people, cattle, all small beasts; what is upon the earth and goes on feet; what is on high and flies with their wings; the foreign lands of Syria and Kush, and the land of Egypt.",
+        "text": "The god only, not (is) another except him. You created the earth to your heart when you were alone, (with) people, cattle, all small beasts; what is upon the earth and goes on feet; what is on high and flies with their wings; the foreign lands (of) Syria (and) Kush, they (are) for Egypt.",
         "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
         "licence": "CC BY-SA 4.0",
         "origin": "demo"
@@ -4029,10 +4029,18 @@
       "commentary": [
        {
         "id": "rlmgreathymnsole0",
-        "text": "Davies translates “to whom none other is rival”. Breasted translates “whose powers no other possesseth” and notes that shorter hymns say “beside whom there is no other”.",
+        "text": "Davies translates “to whom none other is rival”.",
         "kind": "interpretation",
         "publicationId": "rlpdavies6",
         "locator": "p. 30",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmgreathymnsole1",
+        "text": "Breasted translates “whose powers no other possesseth” and notes that shorter hymns say “beside whom there is no other”.",
+        "kind": "interpretation",
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 326 with note 1",
         "origin": "demo"
        }
       ],
@@ -4059,6 +4067,32 @@
           "argument": "The god is beyond comparison. Nothing is said about whether others exist.",
           "publicationId": "rlpdavies6",
           "locator": "p. 30"
+         }
+        ]
+       },
+       {
+        "id": "rlxgreathymnsole1",
+        "kind": "reading",
+        "at": "s⟨n⟩ n Km,t",
+        "question": "Is Egypt one land beside Syria and Kush, or do they belong to it?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The choice bears on what the hymn says about the world: three lands under one sun, or two that are ruled by the third. The copy on the wall was not checked for this project.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxgreathymnsole1o0",
+          "text": "“They belong to Egypt”",
+          "proposedBy": "Gunnar Sperveslage, in the corpus",
+          "argument": "One letter is supplied, so that a pronoun takes up the two lands."
+         },
+         {
+          "id": "rlxgreathymnsole1o1",
+          "text": "“The land of Egypt”",
+          "proposedBy": "Breasted (1912)",
+          "argument": "Egypt is the third in a list of lands that the god made.",
+          "publicationId": "rlpdevelopment",
+          "locator": "p. 326"
          }
         ]
        }

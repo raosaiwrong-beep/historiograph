@@ -128,7 +128,7 @@ export default {
     ],
   },
   literal: {
-    'greathymn/sole': 'The god only, not (is) another except him. You created the earth to your heart when you were alone, (with) people, cattle, all small beasts; what is upon the earth and goes on feet; what is on high and flies with their wings; the foreign lands of Syria and Kush, and the land of Egypt.',
+    'greathymn/sole': 'The god only, not (is) another except him. You created the earth to your heart when you were alone, (with) people, cattle, all small beasts; what is upon the earth and goes on feet; what is on high and flies with their wings; the foreign lands (of) Syria (and) Kush, they (are) for Egypt.',
     'shorthymn/noother': 'The Aten living, not (is) another except him, who makes healthy eyes with his rays, who makes that which is, all.',
   },
   language: {
