@@ -1,9 +1,13 @@
 import { openDB, type IDBPDatabase } from 'idb';
 import type { ID } from '../domain/types';
 
-export const RECORD_STORES = [
+/** Collections present since the first release. Every project file contains them. */
+export const BASE_STORES = [
   'publications', 'sources', 'annotations', 'claims', 'relations', 'concepts', 'controversies', 'gaps', 'notes',
 ] as const;
+/** Added in database version 2. Earlier databases gain them empty; nothing else changes. */
+export const ADDED_STORES = ['ancientSources', 'names'] as const;
+export const RECORD_STORES = [...BASE_STORES, ...ADDED_STORES] as const;
 export const STORES = ['projects', ...RECORD_STORES, 'sourceTexts', 'files', 'settings'] as const;
 export type StoreName = (typeof STORES)[number];
 
@@ -24,7 +28,7 @@ export interface StorageAdapter {
 }
 
 const DB_NAME = 'historiograph';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 class IndexedDbAdapter implements StorageAdapter {
   readonly persistent = true;
@@ -64,12 +68,12 @@ export async function openStorage(name = DB_NAME): Promise<StorageAdapter> {
   try {
     const db = await openDB(name, DB_VERSION, {
       upgrade(database, oldVersion) {
-        if (oldVersion < 1) {
-          for (const store of STORES) {
-            const s = database.createObjectStore(store, { keyPath: 'id' });
-            if (store !== 'projects' && store !== 'settings') s.createIndex('projectId', 'projectId');
-          }
-        }
+        const create = (store: StoreName) => {
+          const s = database.createObjectStore(store, { keyPath: 'id' });
+          if (store !== 'projects' && store !== 'settings') s.createIndex('projectId', 'projectId');
+        };
+        if (oldVersion < 1) for (const store of STORES) if (!(ADDED_STORES as readonly string[]).includes(store)) create(store);
+        if (oldVersion < 2) for (const store of ADDED_STORES) create(store);
       },
       // Let a newer version of the application open in another tab.
       blocking: (_c, _b, event) => (event.target as IDBDatabase).close(),

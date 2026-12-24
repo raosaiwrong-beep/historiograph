@@ -11,6 +11,7 @@ import { ClaimEditor } from '../components/ClaimEditor';
 import { RelationEditor } from '../components/RelationEditor';
 import { RelationRow } from '../components/RelationRow';
 import { Inline } from '../components/markdown';
+import { KindTag, passageLabel } from '../components/ancient';
 
 type Sort = 'date' | 'holder' | 'updated';
 // Filters survive moving between a claim and the list.
@@ -89,6 +90,7 @@ function Detail({ claim: c }: { claim: Claim }) {
         <a className="btn btn-primary" href={href('verification', c.id)}>{c.status === 'verified' ? 'Review again' : 'Verify against source'}</a>
         <Button onClick={() => setDialog('edit')}>Edit</Button>
         <a className="btn" href={href('genealogy', c.id)}>Show in genealogy</a>
+        {relations.length > 0 && <a className="btn" href={href('interpretations', c.id)}>Trace its history</a>}
         <Button onClick={() => void copy('cite', `${c.quotation ? `“${c.quotation}” ` : `${c.normalized} `}(${claimCitation(c, pub)}).${pub ? ` ${fullReference(pub)}` : ''}`)}>{copied === 'cite' ? 'Copied' : 'Copy with citation'}</Button>
       </div>
 
@@ -104,12 +106,14 @@ function Detail({ claim: c }: { claim: Claim }) {
         <div><dt>Confidence in the reading</dt><dd>{confidenceLabel(c.confidence)}</dd></div>
         <div><dt>Discipline</dt><dd>{c.discipline || <span className="dim">Not recorded</span>}</dd></div>
         <div><dt>Concepts</dt><dd>{c.conceptIds.length ? c.conceptIds.map((i, n) => <span key={i}>{n > 0 && ', '}<a href={href('concepts', i)}>{concepts.get(i)?.name}</a></span>) : <span className="dim">None</span>}</dd></div>
+        {!!c.sourceRefs?.length && <div><dt>Primary sources</dt><dd>{c.sourceRefs.map((r, n) => <span key={r.sourceId + (r.passageId ?? '')}>{n > 0 && '; '}<a href={href('sources', r.sourceId)}>{passageLabel(data.ancientSources, r)}</a></span>)}</dd></div>}
+        {!!c.nameIds?.length && <div><dt>Names</dt><dd>{c.nameIds.map((i, n) => <span key={i}>{n > 0 && ', '}<a href={href('names', i)}>{data.names.find((x) => x.id === i)?.name}</a></span>)}</dd></div>}
       </dl>
 
       <section className="block"><h2>Evidence</h2>
         {!c.evidence.length && <p className="dim">No evidence has been recorded for this claim. That is a gap in the record, not a judgement on the claim.</p>}
-        {forms.length > 0 && <><h3>Offered in support</h3><ul className="evidence">{forms.map((e) => <li key={e.id}>{e.text}{e.locator && <span className="dim"> ({e.locator})</span>} <OriginTag origin={e.origin} /></li>)}</ul></>}
-        {against.length > 0 && <><h3>Counting against</h3><ul className="evidence">{against.map((e) => <li key={e.id}>{e.text}{e.locator && <span className="dim"> ({e.locator})</span>} <OriginTag origin={e.origin} /></li>)}</ul></>}
+        {forms.length > 0 && <><h3>Offered in support</h3><ul className="evidence">{forms.map((e) => <li key={e.id}><KindTag kind={e.kind} /> {e.text}{e.locator && <span className="dim"> ({e.locator})</span>} <OriginTag origin={e.origin} /></li>)}</ul></>}
+        {against.length > 0 && <><h3>Counting against</h3><ul className="evidence">{against.map((e) => <li key={e.id}><KindTag kind={e.kind} /> {e.text}{e.locator && <span className="dim"> ({e.locator})</span>} <OriginTag origin={e.origin} /></li>)}</ul></>}
       </section>
 
       <section className="block"><div className="block-head"><h2>Relations</h2><Button small onClick={() => setDialog('relate')} disabled={data.claims.length < 2}>Relate to another claim</Button></div>

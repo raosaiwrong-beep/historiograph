@@ -1,0 +1,2616 @@
+{
+ "data": {
+  "project": {
+   "id": "pdmdemo",
+   "title": "The workmen of Deir el-Medina",
+   "question": "What can the texts and houses of one unusual village tell us about work, kinship and hardship in ancient Egypt?",
+   "description": "The men who cut the royal tombs left letters, accounts, legal records and houses. The project reads two of their letters in the original, follows the rations dispute under Ramesses III from Erman’s first account to later interpretations, and asks how far this village can stand for Egypt as a whole.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "dmh1",
+     "text": "Did the workmen starve, or did they use the language of hunger to press a claim?",
+     "status": "open",
+     "note": "Neferhotep’s letter speaks of dying in a sentence that also asks for provisions. Compare the accounts of grain deliveries."
+    },
+    {
+     "id": "dmh2",
+     "text": "Did workmen own and farm land?",
+     "status": "partial",
+     "note": "McDowell thinks it possible, against a lack of explicit texts."
+    },
+    {
+     "id": "dmh3",
+     "text": "How literate was the village, and when did private writing become common?",
+     "status": "partial",
+     "note": "Haring dates the standard formulas of private records to the first half of the Twentieth Dynasty."
+    },
+    {
+     "id": "dmh4",
+     "text": "Can evidence from Deir el-Medina be used for daily life elsewhere?",
+     "status": "open",
+     "note": "Meskell calls it a contradiction to treat the site as an exception and as the rule."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "dmplife",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Life in Ancient Egypt",
+    "translators": [
+     {
+      "family": "Tirard",
+      "given": "H. M."
+     }
+    ],
+    "year": 1885,
+    "editionYear": 1894,
+    "edition": "English translation of 1894; first published in German in 1885",
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/lifeinancientegy00ermauoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmphandbook",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Handbook of Egyptian Religion",
+    "translators": [
+     {
+      "family": "Griffith",
+      "given": "A. S."
+     }
+    ],
+    "year": 1905,
+    "editionYear": 1907,
+    "edition": "English translation of 1907; first published in German in 1905",
+    "publisher": "Archibald Constable & Co.",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/handbookofegypti00erma",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmphistory",
+    "projectId": "pdmdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Egypt from the Earliest Times to the Persian Conquest",
+    "year": 1905,
+    "editionYear": 1909,
+    "edition": "Second edition, fully revised",
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/historyofegyptfr00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm1",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Agricultural Activity by the Workmen of Deir El-Medina",
+    "authors": [
+     {
+      "family": "Mcdowell",
+      "given": "Andrea"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 1992,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "78",
+    "issue": "1",
+    "pages": "195–206",
+    "doi": "10.1177/030751339207800111",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm2",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Deir el Medina in Hyperreality",
+    "authors": [
+     {
+      "family": "Meskell",
+      "given": "Lynn"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 1994,
+    "containerTitle": "Journal of Mediterranean Archaeology",
+    "publisher": "Equinox Publishing",
+    "volume": "7",
+    "issue": "2",
+    "pages": "193–216",
+    "doi": "10.1558/jmea.v7i2.193",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm5",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Friendship and Frustration: A Study in Papyri Deir El-Medina IV-VI",
+    "authors": [
+     {
+      "family": "Sweeney",
+      "given": "Deborah"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 1998,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "84",
+    "issue": "1",
+    "pages": "101–122",
+    "doi": "10.1177/030751339808400109",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm3",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "From Oral Practice to Written Record in Ramesside Deir el-Medina",
+    "authors": [
+     {
+      "family": "Haring",
+      "given": "Ben"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2003,
+    "containerTitle": "Journal of the Economic and Social History of the Orient",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "46",
+    "issue": "3",
+    "pages": "249–272",
+    "doi": "10.1163/156852003322316643",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm4",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Personal Religious Practice: House Altars at Deir El-Medina *",
+    "authors": [
+     {
+      "family": "Weiss",
+      "given": "Lara"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2009,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "95",
+    "issue": "1",
+    "pages": "193–208",
+    "doi": "10.1177/030751330909500111",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm8",
+    "projectId": "pdmdemo",
+    "type": "chapter",
+    "title": "The IFAO Excavations at Deir el-Medina",
+    "authors": [
+     {
+      "family": "Gobeil",
+      "given": "Cédric"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2015,
+    "containerTitle": "Online Only -- Archaeology",
+    "publisher": "Oxford University Press",
+    "isbn": "9780199935413",
+    "doi": "10.1093/oxfordhb/9780199935413.013.32",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm7",
+    "projectId": "pdmdemo",
+    "type": "book",
+    "title": "Mrs. Naunakhte & Family",
+    "authors": [
+     {
+      "family": "Donker van Heel",
+      "given": "Koenraad"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2016,
+    "publisher": "American University in Cairo Press",
+    "isbn": "9789774167737",
+    "doi": "10.5743/cairo/9789774167737.001.0001",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm9",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Embodying the Divine: A Tattooed Female Mummy from Deir el-Medina",
+    "authors": [
+     {
+      "family": "Austin",
+      "given": "Anne"
+     },
+     {
+      "family": "Gobeil",
+      "given": "Cédric"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2017,
+    "containerTitle": "Bulletin de l'Institut français d'archéologie orientale",
+    "publisher": "OpenEdition",
+    "volume": "116",
+    "pages": "23–46",
+    "doi": "10.4000/bifao.296",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpdm6",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "The Strength of the Deir el Medina Workforce in the Years Following the Ramesside Renaissance",
+    "authors": [
+     {
+      "family": "Thijs",
+      "given": "Ad"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2025,
+    "containerTitle": "Zeitschrift für Ägyptische Sprache und Altertumskunde",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "152",
+    "issue": "1",
+    "pages": "107–116",
+    "doi": "10.1515/zaes-2024-0008",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "dmslife",
+    "projectId": "pdmdemo",
+    "publicationId": "dmplife",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 3,
+    "charCount": 1595,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/lifeinancientegy00ermauoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "dmshistory",
+    "projectId": "pdmdemo",
+    "publicationId": "dmphistory",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 1441,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofegyptfr00brea. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "dmshandbook",
+    "projectId": "pdmdemo",
+    "publicationId": "dmphandbook",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 456,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/handbookofegypti00erma. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "dmsdm1",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm1",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 259,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm2",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm2",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 370,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm3",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm3",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 134,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm7",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm7",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 278,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm4",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm4",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 196,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm5",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm5",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 131,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm9",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm9",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 198,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsdm6",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm6",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 139,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "dmc01",
+    "projectId": "pdmdemo",
+    "publicationId": "dmplife",
+    "quotation": "they seem to have been accustomed to such treatment",
+    "anchor": {
+     "sourceId": "dmslife",
+     "start": 1234,
+     "end": 1285
+    },
+    "normalized": "Late payment was normal for the crew, who protested when it went too far.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter VI, pp. 125–126",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": -1187,
+    "periodEnd": -1157,
+    "periodLabel": "Reign of Ramesses III",
+    "conceptIds": [
+     "dmkrations",
+     "dmkcrew"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmostrike",
+      "passageId": "dmgstrikewalls"
+     }
+    ],
+    "nameIds": [
+     "dmnvillage"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc02",
+    "projectId": "pdmdemo",
+    "publicationId": "dmphistory",
+    "quotation": "while the poor in the employ of the state were starving at the door of an empty treasury, the store-houses of the gods were groaning with plenty",
+    "anchor": {
+     "sourceId": "dmshistory",
+     "start": 530,
+     "end": 674
+    },
+    "normalized": "The workmen went hungry because the wealth of the state had passed to the temples.",
+    "normalizedOrigin": "demo",
+    "page": "496",
+    "type": "causal",
+    "discipline": "Ancient history",
+    "periodStart": -1187,
+    "periodEnd": -1157,
+    "periodLabel": "Reign of Ramesses III",
+    "conceptIds": [
+     "dmkrations"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmostrike",
+      "passageId": "dmgstrikewalls"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "dmvc020",
+      "stance": "for",
+      "text": "The vizier told the men that there was nothing in the treasury.",
+      "publicationId": "dmphistory",
+      "locator": "p. 496",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "dmvc021",
+      "stance": "for",
+      "text": "Amun received over 205,000 bushels of grain a year for his feasts.",
+      "publicationId": "dmphistory",
+      "locator": "p. 496",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "dmvc022",
+      "stance": "against",
+      "text": "Breasted himself says that payments were always slow in Egypt.",
+      "locator": "p. 496",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc03",
+    "projectId": "pdmdemo",
+    "publicationId": "dmplife",
+    "quotation": "they received their rations each day whether they worked or not",
+    "anchor": {
+     "sourceId": "dmslife",
+     "start": 820,
+     "end": 883
+    },
+    "normalized": "The men were supplied on idle days too; lack of work did not mean lack of food.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter VI, p. 125",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkrations",
+     "dmkcrew"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Erman takes this from another journal of the workmen, not from that of year 29.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc04",
+    "projectId": "pdmdemo",
+    "publicationId": "dmplife",
+    "quotation": "Many were of exemplary industry, and rarely missed a day throughout the year",
+    "anchor": {
+     "sourceId": "dmslife",
+     "start": 197,
+     "end": 273
+    },
+    "normalized": "Attendance was recorded man by man, and many hardly missed a day.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter VI, p. 124",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkcrew",
+     "dmkwriting"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoabsences"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc05",
+    "projectId": "pdmdemo",
+    "publicationId": "dmphandbook",
+    "quotation": "She was benevolent, but she was also addicted to warfare",
+    "anchor": {
+     "sourceId": "dmshandbook",
+     "start": 110,
+     "end": 166
+    },
+    "normalized": "The goddess of the peak helped her worshippers and also struck them.",
+    "normalizedOrigin": "demo",
+    "page": "78",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": -1292,
+    "periodEnd": -1077,
+    "periodLabel": "Ramesside Period",
+    "conceptIds": [
+     "dmkdevotion"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoneferabustela",
+      "passageId": "dmgneferabustelaconfession"
+     }
+    ],
+    "nameIds": [
+     "dmnmeretseger",
+     "dmnneferabu"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc06",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm1",
+    "quotation": "It is generally agreed that the workmen engaged in agricultural activity, although not to what extent.",
+    "anchor": {
+     "sourceId": "dmsdm1",
+     "start": 0,
+     "end": 102
+    },
+    "normalized": "Workmen farmed, but how much is disputed.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Social history",
+    "periodStart": -1292,
+    "periodEnd": -1077,
+    "periodLabel": "Ramesside Period",
+    "conceptIds": [
+     "dmkhousehold",
+     "dmkcrew"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "dmnvillage"
+    ],
+    "evidence": [
+     {
+      "id": "dmvc060",
+      "stance": "for",
+      "text": "Tools and silos were found in the village.",
+      "publicationId": "dmpdm1",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     },
+     {
+      "id": "dmvc061",
+      "stance": "for",
+      "text": "The men kept oxen and donkeys.",
+      "publicationId": "dmpdm1",
+      "locator": "abstract",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc07",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm1",
+    "quotation": "a few texts suggest that workmen themselves owned land",
+    "anchor": {
+     "sourceId": "dmsdm1",
+     "start": 204,
+     "end": 258
+    },
+    "normalized": "Some workmen may have owned land and drawn an extra income from it.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Social history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkhousehold"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "dmvc070",
+      "stance": "against",
+      "text": "There is no explicit textual evidence, as McDowell says.",
+      "locator": "abstract",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc08",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm2",
+    "quotation": "this is a contradiction in terms",
+    "anchor": {
+     "sourceId": "dmsdm2",
+     "start": 149,
+     "end": 181
+    },
+    "normalized": "Egyptologists call the village an exception and yet use it as the model of daily life.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmktypical"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "dmnvillage"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc09",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm2",
+    "quotation": "The concept of settlement archaeology, rather than text-based discourse alone, offers a systematic theoretical and methodological framework",
+    "anchor": {
+     "sourceId": "dmsdm2",
+     "start": 187,
+     "end": 326
+    },
+    "normalized": "Houses and finds, and not texts alone, should be the basis for the study of the village.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmktypical",
+     "dmkhousehold"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohouses"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc10",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm3",
+    "quotation": "writing became only gradually popular in village life",
+    "anchor": {
+     "sourceId": "dmsdm3",
+     "start": 80,
+     "end": 133
+    },
+    "normalized": "Writing spread slowly from administration into private and legal affairs.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Social history",
+    "periodStart": -1292,
+    "periodEnd": -1077,
+    "periodLabel": "Ramesside Period",
+    "conceptIds": [
+     "dmkwriting"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "dmvc100",
+      "stance": "for",
+      "text": "Private formulas appear only in the first half of the Twentieth Dynasty; administrative ones are older.",
+      "publicationId": "dmpdm3",
+      "locator": "abstract",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc11",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm7",
+    "quotation": "the remarkable role played by ordinary women in ancient Egypt",
+    "anchor": {
+     "sourceId": "dmsdm7",
+     "start": 216,
+     "end": 277
+    },
+    "normalized": "Records of Naunakhte’s family show ordinary women acting for themselves in property, marriage and divorce.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Social history",
+    "periodStart": -1190,
+    "periodEnd": -1131,
+    "periodLabel": "Twentieth Dynasty",
+    "conceptIds": [
+     "dmkhousehold",
+     "dmkwriting"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmowill"
+     }
+    ],
+    "nameIds": [
+     "dmnnaunakhte"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc12",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm4",
+    "quotation": "The household assemblage at Deir el-Medina reflects the abandonment process of the village rather than the areas of household activity.",
+    "anchor": {
+     "sourceId": "dmsdm4",
+     "start": 0,
+     "end": 135
+    },
+    "normalized": "Objects found in the houses show how the village was left, not how its rooms were used.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkhousehold"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohouses"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc13",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm4",
+    "quotation": "It is shown that these platforms served as house altars.",
+    "anchor": {
+     "sourceId": "dmsdm4",
+     "start": 140,
+     "end": 196
+    },
+    "normalized": "The platforms in the front rooms were altars, not beds.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkhousehold",
+     "dmkdevotion"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmohouses"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "dmvc130",
+      "stance": "for",
+      "text": "Similar platforms occur at Malkata and Amarna.",
+      "publicationId": "dmpdm4",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc14",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm5",
+    "quotation": "they are probably the work of three distinct correspondents",
+    "anchor": {
+     "sourceId": "dmsdm5",
+     "start": 71,
+     "end": 130
+    },
+    "normalized": "Three papyrus letters about friendship, often treated as a set, had three different writers.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": -1292,
+    "periodEnd": -1077,
+    "periodLabel": "Ramesside Period",
+    "conceptIds": [
+     "dmkwriting",
+     "dmkhousehold"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc15",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm9",
+    "quotation": "women’s roles in Egyptian magic, medicine, and religion during the New Kingdom",
+    "anchor": {
+     "sourceId": "dmsdm9",
+     "start": 119,
+     "end": 197
+    },
+    "normalized": "A heavily tattooed woman suggests that some women had a recognised part in magic, healing and worship.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "dmkdevotion",
+     "dmkhousehold"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmomummy"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc16",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpdm6",
+    "quotation": "the workforce still functioned under a third reign following the Renaissance is highly unlikely",
+    "anchor": {
+     "sourceId": "dmsdm6",
+     "start": 43,
+     "end": 138
+    },
+    "normalized": "The crew did not survive into a third reign after the “Renaissance” era of Ramesses XI.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": -1080,
+    "periodEnd": -1045,
+    "periodLabel": "End of the Twentieth and beginning of the Twenty-first Dynasty",
+    "conceptIds": [
+     "dmkcrew"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Written against an article by J.-C. Antoine of 2019, which was not consulted.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "dmt1",
+    "projectId": "pdmdemo",
+    "from": "dmc02",
+    "to": "dmc01",
+    "type": "reinterprets",
+    "basis": "documented",
+    "rationale": "Breasted takes his facts from Erman and turns a bad habit of the administration into a symptom of decline.",
+    "evidenceQuote": "Erman, Life in Ancient Egypt, 124-126.",
+    "evidencePublicationId": "dmphistory",
+    "evidenceLocator": "p. 496",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt2",
+    "projectId": "pdmdemo",
+    "from": "dmc03",
+    "to": "dmc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Erman describes both the regular supply and its failures; the two do not exclude each other.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt3",
+    "projectId": "pdmdemo",
+    "from": "dmc02",
+    "to": "dmc03",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Men supplied whether or not they worked do not look like the starving poor, unless the supply had broken down. Erman’s sentence is drawn from another journal than the one on the protests of year 29.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt4",
+    "projectId": "pdmdemo",
+    "from": "dmc04",
+    "to": "dmc03",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both rest on day-by-day notes kept by the scribes of the crew.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt5",
+    "projectId": "pdmdemo",
+    "from": "dmc07",
+    "to": "dmc02",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "If some workmen drew income from land, the picture of men wholly dependent on the treasury needs correction.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt6",
+    "projectId": "pdmdemo",
+    "from": "dmc06",
+    "to": "dmc03",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Farming adds a source of food that Erman did not discuss in the passage quoted.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt7",
+    "projectId": "pdmdemo",
+    "from": "dmc07",
+    "to": "dmc06",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "From farming in general to the ownership of land.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt8",
+    "projectId": "pdmdemo",
+    "from": "dmc08",
+    "to": "dmc02",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Breasted drew the state of Egypt from one crew. Meskell asks by what right that is done.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt9",
+    "projectId": "pdmdemo",
+    "from": "dmc09",
+    "to": "dmc08",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "The method is offered as the way out of the contradiction.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt10",
+    "projectId": "pdmdemo",
+    "from": "dmc09",
+    "to": "dmc06",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "McDowell had already set tools and silos beside the texts.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt11",
+    "projectId": "pdmdemo",
+    "from": "dmc10",
+    "to": "dmc04",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Administrative notes like the register of absences came first; private records followed.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt12",
+    "projectId": "pdmdemo",
+    "from": "dmc12",
+    "to": "dmc09",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Meskell wants houses and finds to be the basis of study. Weiss warns that loose finds show how the village was left, not where people did things.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt13",
+    "projectId": "pdmdemo",
+    "from": "dmc13",
+    "to": "dmc12",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "Fixed features stay where they were built and can be interpreted with more confidence.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt14",
+    "projectId": "pdmdemo",
+    "from": "dmc13",
+    "to": "dmc05",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Devotion is found not only on stelae for the mountain but in the front room of the house.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt15",
+    "projectId": "pdmdemo",
+    "from": "dmc11",
+    "to": "dmc10",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "The family papers belong to the phase in which private affairs came to be written down.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt16",
+    "projectId": "pdmdemo",
+    "from": "dmc10",
+    "to": "dmc14",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Letters between friends show another private use of writing.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt17",
+    "projectId": "pdmdemo",
+    "from": "dmc15",
+    "to": "dmc11",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Texts and a body both make women of the village visible.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt18",
+    "projectId": "pdmdemo",
+    "from": "dmc16",
+    "to": "dmc04",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Thijs also counts the crew man by man, from ostraca and graffiti.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "dmkrations",
+    "projectId": "pdmdemo",
+    "name": "Rations",
+    "scopeNote": "Grain and other supplies owed by the state to the crew.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "dmarationshtr",
+      "term": "ḥtr",
+      "language": "Egyptian",
+      "tradition": "Letter of the vizier Khay",
+      "periodLabel": "Reign of Ramesses II",
+      "periodStart": -1279,
+      "periodEnd": -1213,
+      "meaning": "What is due to the crew from the treasury.",
+      "claimIds": [
+       "dmc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "dmarationscorn",
+      "term": "corn-rations",
+      "language": "English",
+      "tradition": "Erman",
+      "periodLabel": "1885–1894",
+      "periodStart": 1885,
+      "periodEnd": 1894,
+      "meaning": "Pay in kind from the government; delivered late and claimed by protest.",
+      "publicationId": "dmplife",
+      "locator": "Chapter VI, pp. 124–126",
+      "claimIds": [
+       "dmc01",
+       "dmc02"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "dmqrations0",
+      "a": "dmarationshtr",
+      "b": "dmarationscorn",
+      "judgement": "partial",
+      "reasoning": "The Egyptian word is wider than grain and is also used of taxes. In the letter it is what the crew receives.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "dmkcrew",
+    "projectId": "pdmdemo",
+    "name": "The crew",
+    "scopeNote": "The body of workmen, called jz.t in the letters, with foremen and scribes.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "dmkwriting",
+    "projectId": "pdmdemo",
+    "name": "Writing in the village",
+    "scopeNote": "Thousands of ostraca and papyri. Administrative and private writing have different histories.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "dmktypical",
+    "projectId": "pdmdemo",
+    "name": "Typical or exceptional",
+    "scopeNote": "Whether one well-documented place may stand for many poorly documented ones.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "dmkhousehold",
+    "projectId": "pdmdemo",
+    "name": "Household and kin",
+    "scopeNote": "Marriage, divorce, inheritance, women’s property and the house as a place of worship.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "dmkdevotion",
+    "projectId": "pdmdemo",
+    "name": "Personal devotion",
+    "scopeNote": "Prayers and thanks of people of modest rank to gods who punish and forgive.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "dmw1",
+    "projectId": "pdmdemo",
+    "title": "Why did the men stop work?",
+    "centralQuestion": "Were the protests under Ramesses III a sign of the decline of the state?",
+    "methodological": [
+     "Can one crew show the state of the treasury?",
+     "How should complaints addressed to a superior be read?"
+    ],
+    "unresolved": [
+     "Neither position quoted here compares the price of grain."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "dmw1p0",
+      "label": "An old habit gone too far",
+      "summary": "Officials paid late, and the men knew how to make them pay.",
+      "claimIds": [
+       "dmc01",
+       "dmc03"
+      ]
+     },
+     {
+      "id": "dmw1p1",
+      "label": "Decline",
+      "summary": "The treasury was empty while the temples were rich.",
+      "claimIds": [
+       "dmc02"
+      ]
+     },
+     {
+      "id": "dmw1p2",
+      "label": "Not wholly dependent",
+      "summary": "Some men had other resources.",
+      "claimIds": [
+       "dmc06",
+       "dmc07"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dmw2",
+    "projectId": "pdmdemo",
+    "title": "Exception or model?",
+    "centralQuestion": "May this village stand for Egyptian daily life?",
+    "methodological": [
+     "What would a comparable site have to provide?"
+    ],
+    "unresolved": [
+     "No other settlement is entered in this project."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "dmw2p0",
+      "label": "It is used so, inconsistently",
+      "summary": "Scholars call it unusual and generalise from it all the same.",
+      "claimIds": [
+       "dmc08"
+      ]
+     },
+     {
+      "id": "dmw2p1",
+      "label": "It can be used with the right method",
+      "summary": "Systematic archaeology of houses makes comparison possible.",
+      "claimIds": [
+       "dmc09",
+       "dmc13"
+      ]
+     },
+     {
+      "id": "dmw2p2",
+      "label": "Its finds need care",
+      "summary": "What was found is what was left behind.",
+      "claimIds": [
+       "dmc12"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "dmu1",
+    "projectId": "pdmdemo",
+    "key": "demo-dm-1",
+    "kind": "custom",
+    "title": "Hunger in letters and grain in accounts",
+    "reasoning": "Neferhotep’s letter and the protest journal speak of hunger in the same reign. None of the works quoted here sets them beside the records of deliveries.",
+    "limitations": "The works are few, and several are known only by abstract. Studies of grain deliveries to the crew exist and were not consulted.",
+    "nextStep": "Collect the dated delivery accounts of the reign of Ramesses III, and mark the months for which a complaint survives.",
+    "claimIds": [
+     "dmc01",
+     "dmc02",
+     "dmc03"
+    ],
+    "conceptIds": [
+     "dmkrations"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "dmz1",
+    "projectId": "pdmdemo",
+    "title": "Two letters about supplies",
+    "body": "The vizier Khay orders that nothing be held back. In the reign of Ramesses III the scribe Neferhotep tells the vizier To that everything has been held back.\n\nThe pair shows the same system from above and from below. It does not show a trend: two letters are not a series.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "dmoletterto",
+    "projectId": "pdmdemo",
+    "title": "Letter of the scribe Neferhotep to the vizier To",
+    "aliases": [
+     "oOIC 16991",
+     "Ostracon Oriental Institute 16991"
+    ],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "oOIC 16991",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Deir el-Medina",
+    "holding": "Oriental Institute Museum, Chicago",
+    "dynasty": "20",
+    "reign": "Ramesses III",
+    "dateLabel": "Reign of Ramesses III",
+    "dateNotBefore": -1187,
+    "dateNotAfter": -1157,
+    "description": "After prayers for the vizier and assurances that the work goes well, the scribe reports that all supplies have been held back.",
+    "ids": {
+     "oraec": "oraec852",
+     "tla": "UPM2TUGTBNDEBCA4RJRAA32TMY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmglettertosupplies",
+      "label": "Verso, lines 7–11",
+      "versions": [
+       {
+        "id": "dmvlettertosuppliesli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ky swḏꜣ-jb n pꜣy=j nb r-n,tj tw={t}n gbi̯ r-jqr wꜣḥ ꜣḫ,t.pl nb.t n=n n,tj pꜣ pr-ḥḏ n,tj ḥr tꜣ šnw,t n,tj pꜣ wḏꜣ wꜥb […] nḥm [...] n=n ẖꜣr 1 1/2 m jp,t jt m-rʾ-ꜥ ⟨r⟩ ḏi̯.tw=w n=n m ẖꜣr 1 1/2 m jp,t jwt,w jri̯ p[ꜣy]=j nb jri̯ n=n ꜥ n sꜥnḫ yꜣ tw=n mwt m-rʾ-ꜥ bn tw=n ꜥnḫ jwnꜣ bn tw=tw ḥr ḏi̯.t=f n=n m ꜣḫ,t.pl nb zp-2",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec852)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvlettertosuppliesla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Aber eine weitere Mitteilung an meinen Herrn ist die, daß wir sehr geschwächt sind. Es wurden alle Sachen, die uns zustehen, zurückbehalten: die vom Schatzhaus, die von der Scheune und vom Vorratshaus, das leer ist. […] Genommen hat man uns ebenfalls das Char-Maß von 1 und 1/2 Oipe Getreide, um es uns wiederzugeben als Char Maß von 1 und 1/2 Oipe als Staub. Möge mein Herr für uns Portionen zum Überleben beschaffen, denn wahrlich - wir sterben bereits. Wir können nicht länger leben, wenn man uns nicht das gibt - in Form von allen (nötigen) Sachen.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec852)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvlettertosuppliesen",
+        "kind": "translation",
+        "language": "English",
+        "text": "A further communication to my lord is that we are greatly weakened. All the things due to us have been held back: those from the treasury, from the granary and from the storehouse, which is empty. […] One and a half khar of grain, by the oipe measure, was also taken from us, to be given back to us as one and a half khar of dust. May my lord obtain portions for us so that we survive, for truly, we are already dying. We can live no longer if we are not given it, in the form of all (necessary) things.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmlettertosupplies0",
+        "text": "The complaint follows a long report of good work. The writer reminds the vizier that the crew has kept its side.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "dmmlettertosupplies1",
+        "text": "This letter is of the same reign as the protests that Erman describes, but the text used here gives no year.",
+        "kind": "interpretation",
+        "publicationId": "dmplife",
+        "locator": "Chapter VI, pp. 124–126",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "dmxlettertosupplies0",
+        "kind": "interpretation",
+        "at": "yꜣ tw=n mwt m-rʾ-ꜥ",
+        "question": "Is “we are already dying” a report or a figure of speech?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxlettertosupplies0o0",
+          "text": "Real want",
+          "proposedBy": "Suggested by Breasted’s account of the same reign",
+          "argument": "He describes workmen starving at the door of an empty treasury.",
+          "publicationId": "dmphistory",
+          "locator": "p. 496",
+          "claimId": "dmc02"
+         },
+         {
+          "id": "dmxlettertosupplies0o1",
+          "text": "The strong language of a petition",
+          "proposedBy": "Editorial alternative",
+          "argument": "The same writer says that he never tires. Letters to superiors have their own conventions."
+         }
+        ]
+       },
+       {
+        "id": "dmxlettertosupplies1",
+        "kind": "translation",
+        "at": "m ẖꜣr 1 1/2 m jp.t jwt.w",
+        "question": "What was given back instead of the grain?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxlettertosupplies1o0",
+          "text": "Dust",
+          "proposedBy": "Ingelore Hafemann, translated from the German of the corpus"
+         },
+         {
+          "id": "dmxlettertosupplies1o1",
+          "text": "Dirt or rubbish",
+          "proposedBy": "Editorial alternative",
+          "argument": "The exact sense depends on the word jwt.w. No other edition was available for comparison."
+         }
+        ]
+       },
+       {
+        "id": "dmxlettertosupplies2",
+        "kind": "translation",
+        "at": "ẖꜣr 1 1/2 m jp.t",
+        "question": "How much grain is meant?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxlettertosupplies2o0",
+          "text": "One and a half khar, measured by the oipe",
+          "proposedBy": "Rendering used here",
+          "argument": "The figure follows the word khar. A khar of this period holds four oipe, so the amount would be six oipe (the value is added in review from general knowledge)."
+         },
+         {
+          "id": "dmxlettertosupplies2o1",
+          "text": "A khar measure of one and a half oipe",
+          "proposedBy": "Ingelore Hafemann, translated from the German of the corpus"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmoletterkhay",
+    "projectId": "pdmdemo",
+    "title": "Letter of the vizier Khay to the foreman Nebnefer",
+    "aliases": [
+     "oDeM 114"
+    ],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "oDeM 114",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter",
+    "findspot": "Deir el-Medina",
+    "holding": "Institut français d’archéologie orientale, Cairo",
+    "dynasty": "19",
+    "reign": "Ramesses II",
+    "dateLabel": "Reign of Ramesses II",
+    "dateNotBefore": -1279,
+    "dateNotAfter": -1213,
+    "description": "The vizier orders care in the work, forbids any delay in what is due to the crew, and says that he will tell Pharaoh of their needs.",
+    "ids": {
+     "oraec": "oraec2815",
+     "tla": "QOHIBRP3PVANTKPGWEGO5TDH3E"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgletterkhaydues",
+      "label": "Recto, lines 5–8",
+      "versions": [
+       {
+        "id": "dmvletterkhayduesli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥnꜥ ntk šni̯.t pꜣ ḥtr n tꜣ jz,t n,tj ḥr pr-ḥḏ n pr-ꜥꜣ ꜥnḫ-wḏꜣ-[s(nb)] m-dj ꜣsq (j)ḫ,t nb.t m-j:m=f pꜣ-wn hꜣb [n]=j rwḏ(,w) n,tj ḥr pꜣ pr-ḥḏ n [pr-ꜥꜣ] [ꜥnḫ-wḏꜣ-s(nb)] n pꜣ ḫr ḥr pꜣy=⟨t⟩n ḥ[t]r m-ḏd jmi̯ jni̯⟨t⟩.tw=f={f} n=sn",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2815)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvletterkhayduesla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Und du sollst das Einkommen der Truppe prüfen, die im Schatzhaus des Pharao, l.h.g. ist. Verhindere, daß irgendeine Sache davon verzögert wird, denn der Inspektor, welcher im Schatzhaus des Pharao von der Königsnekropole ist, hat mir wegen eurem Einkommen folgendes geschrieben: Laß es zu ihnen senden.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2815)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvletterkhayduesen",
+        "kind": "translation",
+        "language": "English",
+        "text": "And you shall check the income of the crew that is in the treasury of Pharaoh, l.p.h. Prevent any item of it from being delayed, for the inspector who is in the treasury of Pharaoh, of the royal necropolis, has written to me about your income as follows: Have it sent to them.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmletterkhaydues0",
+        "text": "Seen from above: supplies are a matter of written instruction, inspection and reproof.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmostrike",
+    "projectId": "pdmdemo",
+    "title": "Journal of the necropolis on the workmen’s protests",
+    "aliases": [
+     "Turin Strike Papyrus",
+     "Strike papyrus"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Journal",
+    "findspot": "Thebes, west bank",
+    "holding": "Museo Egizio, Turin",
+    "dynasty": "20",
+    "reign": "Ramesses III",
+    "dateLabel": "Year 29 of Ramesses III",
+    "dateNotBefore": -1159,
+    "dateNotAfter": -1158,
+    "description": "A scribe’s record of how the men crossed the walls of the necropolis and sat down behind the temples until they were paid.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgstrikewalls",
+      "label": "The crossing of the walls",
+      "versions": [
+       {
+        "id": "dmvstrikewalls0",
+        "kind": "translation",
+        "language": "English",
+        "text": "they crossed the five walls of the necropolis",
+        "credit": "Adolf Erman, English translation of 1894",
+        "publicationId": "dmplife",
+        "locator": "Chapter VI, pp. 125–126",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvstrikewalls1",
+        "kind": "translation",
+        "language": "English",
+        "text": "We have been starving for 18 days",
+        "credit": "Adolf Erman, English translation of 1894",
+        "publicationId": "dmplife",
+        "locator": "Chapter VI, p. 126",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmstrikewalls0",
+        "text": "Year 29 was not the first case. Erman tells before it, from another journal, how the men stopped work over late grain and afterwards gave two boxes and a writing tablet to an attendant of the governor.",
+        "kind": "interpretation",
+        "publicationId": "dmplife",
+        "locator": "Chapter VI, p. 125",
+        "origin": "demo"
+       },
+       {
+        "id": "dmmstrikewalls1",
+        "text": "Erman dates the day to the 10th of the month Mechir in year 29.",
+        "kind": "textual",
+        "publicationId": "dmplife",
+        "locator": "Chapter VI, p. 125",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "dmxstrikewalls0",
+        "kind": "translation",
+        "at": "18 days",
+        "question": "Had the men starved for eighteen days, or is the number a date in the month of supply?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxstrikewalls0o0",
+          "text": "They had been starving for eighteen days",
+          "proposedBy": "Erman",
+          "publicationId": "dmplife",
+          "locator": "Chapter VI, p. 126"
+         },
+         {
+          "id": "dmxstrikewalls0o1",
+          "text": "They were hungry, and eighteen days of the month had already passed",
+          "proposedBy": "Usual later translation; added in review from general knowledge",
+          "argument": "It makes the complaint one of late payment. How the number fits a protest dated to the 10th is not explained in the works read here. W. F. Edgerton’s article on the strikes (Journal of Near Eastern Studies, 1951) was not read, and the papyrus is not in the corpus used here."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Read only in Erman’s account (1885, English 1894) and in Breasted’s summary. The papyrus itself is not quoted.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmoabsences",
+    "projectId": "pdmdemo",
+    "title": "Register of absent workmen",
+    "aliases": [],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Account",
+    "holding": "British Museum, London",
+    "dateLabel": "Ramesside Period",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1077,
+    "description": "Names of forty-three men with the days they missed and, in red ink, the reasons.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Erman, Life in Ancient Egypt, Chapter VI. It is probably the ostracon BM EA 5634, of year 40 of Ramesses II (this identification is added in review from general knowledge).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmoneferabustela",
+    "projectId": "pdmdemo",
+    "title": "Stela of Neferabu for Meretseger",
+    "aliases": [
+     "Stela to the Peak of the West"
+    ],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Late Egyptian",
+    "script": "Hieroglyphs",
+    "genre": "Votive inscription",
+    "findspot": "Deir el-Medina",
+    "holding": "Museo Egizio, Turin",
+    "dateLabel": "Nineteenth Dynasty",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1191,
+    "description": "A public confession: the goddess punished an ignorant man, he called to her, and she relented.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgneferabustelaconfession",
+      "label": "Confession",
+      "versions": [
+       {
+        "id": "dmvneferabustelaconfession0",
+        "kind": "translation",
+        "language": "English",
+        "text": "She chastised me, and I was in her hand",
+        "credit": "Adolf Erman, translated by A. S. Griffith, 1907",
+        "publicationId": "dmphandbook",
+        "locator": "p. 78",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmneferabustelaconfession0",
+        "text": "Erman notes that the spelling of the inscription is very incorrect.",
+        "kind": "textual",
+        "publicationId": "dmphandbook",
+        "locator": "p. 78",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in Erman’s translation. The date entered is that commonly given and is not from Erman.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmowill",
+    "projectId": "pdmdemo",
+    "title": "Will of Naunakhte",
+    "aliases": [
+     "Naunakhte papyri"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Legal record",
+    "findspot": "Deir el-Medina",
+    "dynasty": "20",
+    "reign": "Ramesses V",
+    "dateLabel": "1154 BCE, as given by Donker van Heel",
+    "dateNotBefore": -1154,
+    "dateNotAfter": -1154,
+    "description": "Statement in court about an inheritance, naming eight surviving children, four of them daughters. She leaves nothing of her own to those who did not look after her in old age (the last point is added in review from general knowledge).",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstract of Donker van Heel (2016). His date is some years earlier than the reign list used in this program would give.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmohouses",
+    "projectId": "pdmdemo",
+    "title": "Houses of Deir el-Medina",
+    "aliases": [
+     "lits clos",
+     "House altars"
+    ],
+    "category": "site",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Deir el-Medina",
+    "dateLabel": "New Kingdom",
+    "dateNotBefore": -1539,
+    "dateNotAfter": -1077,
+    "description": "The front rooms often contain a built platform, long called a box-bed (lit clos).",
+    "ids": {},
+    "events": [
+     {
+      "id": "dmehousesbruyere",
+      "kind": "found",
+      "year": 1922,
+      "label": "Excavations of the French Institute, mainly under Bernard Bruyère",
+      "note": "The abstract says “since the early 20th century”. The year marks the start of Bruyère’s seasons as commonly given and was not checked against his reports.",
+      "publicationId": "dmpdm8",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstract of Weiss (2009).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmomummy",
+    "projectId": "pdmdemo",
+    "title": "Tattooed mummy of a woman",
+    "aliases": [],
+    "category": "object",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Deir el-Medina",
+    "dateLabel": "New Kingdom",
+    "dateNotBefore": -1539,
+    "dateNotAfter": -1077,
+    "description": "Torso with many tattoos on arms, shoulders, neck and back.",
+    "ids": {},
+    "events": [
+     {
+      "id": "dmemummyidentified",
+      "kind": "found",
+      "year": 2014,
+      "label": "Identified during the 2014 mission of the French Institute",
+      "publicationId": "dmpdm9",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstract of Austin and Gobeil (2017).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "dmnneferhotep",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Neferhotep",
+    "transliteration": "Nfr-ḥtp.w",
+    "variants": [],
+    "start": -1187,
+    "end": -1157,
+    "dateLabel": "Reign of Ramesses III",
+    "description": "Scribe who wrote to the vizier To about missing supplies. Several men of this village had the same name.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterto"
+    ],
+    "roles": [
+     {
+      "id": "dmrneferhotep0",
+      "periodLabel": "Reign of Ramesses III",
+      "start": -1187,
+      "end": -1157,
+      "role": "Scribe working on tombs of royal children",
+      "basis": "textual",
+      "sourceId": "dmoletterto",
+      "claimIds": [
+       "dmc03"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [
+     {
+      "id": "dmlneferhotep0",
+      "to": "dmnto",
+      "label": "writes to",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnto",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "To",
+    "transliteration": "Tʾ",
+    "variants": [],
+    "start": -1187,
+    "end": -1157,
+    "dateLabel": "Reign of Ramesses III",
+    "description": "Vizier under Ramesses III.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterto",
+     "dmostrike"
+    ],
+    "roles": [
+     {
+      "id": "dmrto0",
+      "periodLabel": "Reign of Ramesses III",
+      "start": -1187,
+      "end": -1157,
+      "role": "Vizier, overseer of the city, fan-bearer on the right of the king",
+      "basis": "textual",
+      "sourceId": "dmoletterto",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnkhay",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Khay",
+    "transliteration": "Ḫꜥj",
+    "variants": [],
+    "start": -1279,
+    "end": -1213,
+    "dateLabel": "Reign of Ramesses II",
+    "description": "Vizier under Ramesses II.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterkhay"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "dmlkhay0",
+      "to": "dmnnebnefer",
+      "label": "gives orders to",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnnebnefer",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Nebnefer",
+    "transliteration": "Nb-nfr.w",
+    "variants": [],
+    "start": -1279,
+    "end": -1213,
+    "dateLabel": "Reign of Ramesses II",
+    "description": "Foreman to whom the vizier Khay wrote.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterkhay"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnneferabu",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Neferabu",
+    "variants": [
+     "Nefer-abu"
+    ],
+    "start": -1292,
+    "end": -1191,
+    "dateLabel": "Nineteenth Dynasty",
+    "description": "Man of the village who confessed an offence against the goddess of the peak.",
+    "ids": {},
+    "sourceIds": [
+     "dmoneferabustela"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnmeretseger",
+    "projectId": "pdmdemo",
+    "kind": "deity",
+    "name": "Meretseger",
+    "variants": [
+     "Merit-seger",
+     "The Peak of the West"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Goddess of the mountain above the cemetery. Her name means “she loves silence” or, as Erman has it, “beloved of him who maketh silent”.",
+    "ids": {},
+    "sourceIds": [
+     "dmoneferabustela"
+    ],
+    "roles": [
+     {
+      "id": "dmrmeretseger0",
+      "periodLabel": "Ramesside Period",
+      "start": -1292,
+      "end": -1077,
+      "role": "Goddess who strikes the guilty and forgives them",
+      "basis": "textual",
+      "sourceId": "dmoneferabustela",
+      "publicationId": "dmphandbook",
+      "locator": "p. 78",
+      "claimIds": [
+       "dmc05"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnnaunakhte",
+    "projectId": "pdmdemo",
+    "kind": "person",
+    "name": "Naunakhte",
+    "variants": [],
+    "start": -1190,
+    "end": -1131,
+    "dateLabel": "Twentieth Dynasty",
+    "description": "Woman who declared in court how her property should be divided among her children.",
+    "ids": {},
+    "sourceIds": [
+     "dmowill"
+    ],
+    "roles": [
+     {
+      "id": "dmrnaunakhte0",
+      "periodLabel": "1154 BCE",
+      "start": -1154,
+      "end": -1154,
+      "role": "Testator before the village court",
+      "basis": "textual",
+      "sourceId": "dmowill",
+      "publicationId": "dmpdm7",
+      "locator": "abstract",
+      "claimIds": [
+       "dmc11"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnforeman",
+    "projectId": "pdmdemo",
+    "kind": "title",
+    "name": "Foreman of the crew",
+    "transliteration": "ꜥꜣ-n-jz.t",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Literally “great one of the crew”. Nebnefer is addressed by this title.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterkhay"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnvizier",
+    "projectId": "pdmdemo",
+    "kind": "title",
+    "name": "Vizier",
+    "transliteration": "ṯꜣ.tj",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Highest official, to whom the crew answered.",
+    "ids": {},
+    "sourceIds": [
+     "dmoletterto",
+     "dmoletterkhay"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnvillage",
+    "projectId": "pdmdemo",
+    "kind": "place",
+    "name": "Deir el-Medina",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Village of the workmen, on the west bank at Thebes.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "dmrvillage0",
+      "periodLabel": "New Kingdom",
+      "start": -1539,
+      "end": -1077,
+      "role": "Settlement of the crew that cut the royal tombs",
+      "basis": "archaeological",
+      "publicationId": "dmpdm8",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmnplaceoftruth",
+    "projectId": "pdmdemo",
+    "kind": "institution",
+    "name": "Place of Truth",
+    "transliteration": "s.t-mꜣꜥ.t",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Name used for the necropolis and in the titles of its workmen.",
+    "ids": {
+     "tla": "125240"
+    },
+    "sourceIds": [],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "dmslife",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Chapter VI, p. 124",
+     "text": "On a rough tablet of chalk in the British Museum 7 a chief workman has written down the names of his forty-three workmen and, by each name, the days of the month on which the man failed to appear. Many were of exemplary industry, and rarely missed a day throughout the year; less confidence could be placed in others, who failed more than a fortnight. Numberless are the excuses for the missing days, which the chief workman has written down in red ink; the commonest is of course ill, in a few instances we find lazy noted down."
+    },
+    {
+     "label": "Chapter VI, p. 125",
+     "text": "For two full months (from the 5th of Phamenoth to the i ith of Pachons) no work was required, though by permission the time was registered as working days; during the next two months also half the time was kept as a festival. Nevertheless the workmen did not suffer owing to lack of work, they received their rations each day whether they worked or not. Four times in the month they seem to have received from different officials a larger allowance (perhaps 200-300 kgrm.) of fish, which appears to have formed their chief food."
+    },
+    {
+     "label": "Chapter VI, pp. 125–126",
+     "text": "Documents have come down to us showing that at this time the sad state of things went on for half a year. The month Tybi passed without the people receiving their supplies; they seem to have been accustomed to such treatment, for they waited full nine days 126 LIFE JN ANCIENT EGYl'T CHAP. before again pushing affairs to extremities. They then lost patience, and on the loth of Mechir \"they crossed the five walls of the necropolis and said: 'We have been starving for 18 days:' they placed themselves behind the temple of Thothmes III.\""
+    }
+   ]
+  },
+  {
+   "id": "dmshistory",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "496",
+     "text": "Month after month they are obliged to resort to the extremest measures, climbing the necropolis wall and driven by hunger, threatening to storm the very granary itself if food is not given them. Told by the vizier himself that there is nothing in the treasury or deceived by the glib promises of some intermediate scribe they would return to their daily task only to find starvation forcing them to throw down their work and to gather with cries and 'tumult at the office of their superior, demanding their monthly rations.1 Thus while the poor in the employ of the state were starving at the door of an empty treasury, the store-houses of the gods were groaning with plenty, and Amon was yearly receiving over two hundred and five thousand bushels of grain for the offerings at his annual feasts alone.2 The only forces which Ramses III and his contemporaries could bring into play against the powerful priestly coteries were the numerous foreigners among the slaves owned by the crown. These, branded with the name of the king, were poured into the ranks of the army in large numbers,3 augmenting the voluntary service of the mercenaries already there. The armies with which Ramses III beat off the assailants of his empire were, as we have already remarked, largely made up of foreigners, and their numbers constantly increased as the Pharaoh found himself less and less able i Erman, Life in Ancient Egypt, 124-126. 2 IV, 174. * IV, 405."
+    }
+   ]
+  },
+  {
+   "id": "dmshandbook",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "78",
+     "text": "She had her place on a mountain above the necropolis and therefore is herself called also the western summit. She was benevolent, but she was also addicted to warfare, as is shown on a stone tablet where Nefer-abu, a subordinate official of the necropolis, tells us, in an inscription of which the orthography is very incorrect,^ I was a man without Icnowledge, foolish, and knew not what is good and what evil. I committed sin against the mountain summit."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm1",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It is generally agreed that the workmen engaged in agricultural activity, although not to what extent. […] The source of land is a matter of speculation; some fields may have belonged to local cults, but a few texts suggest that workmen themselves owned land."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm2",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Whilst Deir el Medina is considered an anomaly by Egyptologists, they have continuously used evidence gleaned from that site to describe daily life; this is a contradiction in terms. […] The concept of settlement archaeology, rather than text-based discourse alone, offers a systematic theoretical and methodological framework from which to conduct Egyptian archaeology."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm3",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The later increase in and formalization of private and legal texts suggest that writing became only gradually popular in village life."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm7",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "By carefully studying the documents mentioning members of the family and including all the material mentioning the women of the New Kingdom village of Deir al-Medina and other sources, the book puts to the forefront the remarkable role played by ordinary women in ancient Egypt."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm4",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The household assemblage at Deir el-Medina reflects the abandonment process of the village rather than the areas of household activity. […] It is shown that these platforms served as house altars."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm5",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Although these three letters have sometimes been presented as a group, they are probably the work of three distinct correspondents."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm9",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Finally, we discuss the potential implications this woman has not only for the history of tattooing in Egypt, but also women’s roles in Egyptian magic, medicine, and religion during the New Kingdom."
+    }
+   ]
+  },
+  {
+   "id": "dmsdm6",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It is shown that Antoine’s conclusion that the workforce still functioned under a third reign following the Renaissance is highly unlikely."
+    }
+   ]
+  }
+ ]
+}

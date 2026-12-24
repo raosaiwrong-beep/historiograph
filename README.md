@@ -2,13 +2,15 @@
 
 Historiograph is a research workbench for intellectual history and related fields. Its unit is the **scholarly claim**, not the publication. You record what an author asserts in the author's own words, check it against the source, relate it to other claims, and see where the evidence runs out.
 
+Its first specialised module is for **Egyptology and ancient history**: primary sources with hieroglyphs, transliteration and parallel translations, disputed readings, names, competing chronologies, and nine demonstration projects on debates in the field.
+
 It runs in a browser. There is no account, no server and no charge, and your work stays on your computer.
 
 ## Start
 
 **Online.** Use it at <https://raosaiwrong-beep.github.io/historiograph/>. Your projects are still stored only in your own browser.
 
-**As a file.** Download [`Historiograph.html`](https://raosaiwrong-beep.github.io/historiograph/Historiograph.html) and open it in a current version of Chrome, Edge, Firefox or Safari. Everything is in that one file, and it works offline. Choose *Open the demonstration* to see a finished project, or *Start a project* to begin your own.
+**As a file.** Download [`Historiograph.html`](https://raosaiwrong-beep.github.io/historiograph/Historiograph.html) and open it in a current version of Chrome, Edge, Firefox or Safari. Everything is in that one file, and it works offline. Choose *Open the demonstration* or one of the Egyptology projects to see a finished project, or *Start a project* to begin your own.
 
 **On your own website.** Copy the contents of `dist/` to any static host. Paths are relative, so a subfolder works. No server code or database is needed. In this repository, `.github/workflows/pages.yml` does this for GitHub Pages on every push to `main`.
 
@@ -41,6 +43,16 @@ Browsers can clear this storage, for instance when you delete site data. **Downl
 
 Press Ctrl K (⌘ K on a Mac) to search.
 
+### Working with ancient sources
+
+1. **Primary sources › Add source**, or **Import from ORAEC** to fetch a text of the *Thesaurus Linguae Aegyptiae* with its editor and licence.
+2. Add translations beside the original. *Compare versions* marks the words that differ.
+3. *Record a disputed place* for a reading, translation, restoration or date on which scholars disagree, with each proposal and its argument.
+4. *Add event* for a find, a publication or a rereading. A relation between claims can then name the discovery that prompted it.
+5. When you record a claim, link the source and the names it is about. **Interpretations** then shows how the reading of that source developed.
+
+[The Egyptology module](docs/EGYPTOLOGY.md) describes these tools and their limits.
+
 ## Rules the program enforces
 
 | Rule | What it means in practice |
@@ -66,12 +78,15 @@ Press Ctrl K (⌘ K on a Mac) to search.
 Nothing is sent anywhere unless you use one of these.
 
 - **DOI lookup** sends the DOI to Crossref and, if Crossref has no record, to OpenAlex. If neither answers, the program says so and offers a record marked *incomplete*. It never fills in guesses.
+- **ORAEC import** sends the number of the text to GitHub, which hosts the corpus. Searching by title first downloads the list of texts.
 - **Language model (optional).** Under Preferences you can use Anthropic with your own API key, or a server that follows the OpenAI format, including a local one such as Ollama. It can propose claims and relations, which are labelled as AI-generated and are not saved until you review them. The passages you choose are sent to that provider, and the provider may charge you.
   - No key is included with the program. Yours is forgotten when you close the page unless you ask for it to be remembered. If you do, it is stored unencrypted in that browser. It is never exported.
   - The default model, Claude Opus 5.6, needs an account with 30-day data retention. If a request is declined, Anthropic may answer with another of its models, because the app turns that option on.
 
 ## Known limits
 
+- The Egyptology projects quote recent scholarship from abstracts only, and no Egyptologist has reviewed them. An AI assistant checked them against their sources and [listed what it corrected and what it could not decide](docs/EGYPTOLOGICAL_REVIEW.md).
+- Once a newer version has opened your projects, version 1.0 can no longer show them at the same address. [Details](docs/EGYPTOLOGY.md#compatibility-with-version-10).
 - The browser tests run in Chromium, Firefox and WebKit (the engine of Safari), on Linux. Safari itself and real phones have not been tested.
 - Scanned PDFs without recognized text can be stored but not quoted or checked. Run them through text recognition first.
 - PDFs with several columns, footnotes or complex scripts may give text in the wrong order. Compare with *Page image* in Verification.
@@ -87,8 +102,9 @@ Nothing is sent anywhere unless you use one of these.
 - [Test report](docs/TEST_REPORT.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Sources of the demonstration](docs/DEMO_SOURCES.md)
+- [Egyptology module](docs/EGYPTOLOGY.md), its [sources](docs/EGYPTOLOGY_SOURCES.md), the [review of its projects](docs/EGYPTOLOGICAL_REVIEW.md), and the [databases examined](docs/EGYPTOLOGY_RESOURCES.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Licence
 
-Historiograph's own code is available under the [MIT License](LICENSE). The libraries and fonts in the built files keep their own licences, listed in the [third-party notices](THIRD_PARTY_NOTICES.md).
+Historiograph's own code is available under the [MIT License](LICENSE). The libraries, fonts, sign list, reign dates and Egyptian texts in the built files keep their own licences (the Egyptian texts are CC BY-SA 4.0), listed in the [third-party notices](THIRD_PARTY_NOTICES.md).

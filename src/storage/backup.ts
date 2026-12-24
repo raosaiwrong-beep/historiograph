@@ -1,9 +1,20 @@
 import type { ID, ProjectData, SourceText } from '../domain/types';
-import { RECORD_STORES } from './adapter';
+import { ADDED_STORES, RECORD_STORES } from './adapter';
 import { newId } from '../domain/util';
 
 export const FORMAT = 'historiograph-project';
-export const FORMAT_VERSION = 1;
+/** Newest format this version reads. */
+export const FORMAT_VERSION = 2;
+
+/**
+ * Version 2 adds original sources, names, chronologies and the fields that point
+ * at them. A project that uses none of these is still written as version 1, so
+ * that Historiograph 1.0 can open it.
+ */
+export function formatNeeded(data: ProjectData): 1 | 2 {
+  const extended = ADDED_STORES.some((s) => data[s].length > 0) || !!data.project.chronologies?.length || !!data.project.modules?.length;
+  return extended ? 2 : 1;
+}
 
 export interface Backup {
   format: typeof FORMAT;
@@ -16,11 +27,19 @@ export interface Backup {
 }
 
 export const makeBackup = (data: ProjectData, sourceTexts: SourceText[], at = new Date().toISOString()): Backup => ({
-  format: FORMAT, version: FORMAT_VERSION, exportedAt: at,
+  format: FORMAT, version: formatNeeded(data), exportedAt: at,
   notice: 'Extracted source text is included. Original PDF files are not; re-attach them after restoring if page images are needed.',
-  data: { ...data, sources: data.sources.map((s) => ({ ...s, hasFile: false })) },
+  data: withoutEmptyAdditions({ ...data, sources: data.sources.map((s) => ({ ...s, hasFile: false })) }),
   sourceTexts,
 });
+
+/** Version 1 files must look exactly as version 1.0 wrote them. */
+function withoutEmptyAdditions(data: ProjectData): ProjectData {
+  if (formatNeeded(data) > 1) return data;
+  const copy: Partial<ProjectData> = { ...data };
+  for (const s of ADDED_STORES) delete copy[s];
+  return copy as ProjectData;
+}
 
 export function parseBackup(json: string): Backup {
   let raw: unknown;

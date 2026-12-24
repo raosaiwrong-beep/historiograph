@@ -1,0 +1,3043 @@
+{
+ "data": {
+  "project": {
+   "id": "pgkdemo",
+   "title": "What did the Greeks learn in Egypt?",
+   "question": "Which parts of Greek philosophy, mathematics and medicine can be traced to Egypt, and on what evidence?",
+   "description": "Follows the claim of an Egyptian origin from the Greek writers who first made it, through its rejection in 1908 and the quarrel over the rope-stretchers, to the present debate about African philosophy and shared mathematical traditions. It looks at the same broad question as the general demonstration, but from the Egyptian side: what the papyri and tombs show, and which statements about Egypt rest on Greek report alone.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "gkh1",
+     "text": "Did Egyptian surveyors know that a triangle of 3, 4 and 5 has a right angle?",
+     "status": "partial",
+     "note": "Heath had no doubt that they did. Peet found nothing in the papyri. Neither cites a text that settles it. Demotic problems of the Ptolemaic period use such triangles, but they are later than Pythagoras (added in review from general knowledge)."
+    },
+    {
+     "id": "gkh2",
+     "text": "Which Greek visits to Egypt are attested by writers who lived within a century of them?",
+     "status": "partial",
+     "note": "For Pythagoras, Burnet finds the statement first in Isocrates, Busiris 28, in the fourth century (pp. 94, 142). Herodotus, II.81 and II.123, compares customs and beliefs but does not say that Pythagoras went there."
+    },
+    {
+     "id": "gkh3",
+     "text": "Do Egyptian texts contain what a historian would call philosophy?",
+     "status": "open",
+     "note": "The answer depends on the definition. Compare Burnet with Anakwue before looking for examples."
+    },
+    {
+     "id": "gkh4",
+     "text": "Did Egyptian mathematics reach Greece in the time of Thales, or only in the Ptolemaic period?",
+     "status": "open"
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "gkpherodotus",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Herodotus"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "An Account of Egypt (Histories, Book II)",
+    "translators": [
+     {
+      "family": "Macaulay",
+      "given": "G. C."
+     }
+    ],
+    "year": -430,
+    "yearLabel": "c. 430 BCE",
+    "editionYear": 1890,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/2131",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpphaedrus",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Plato"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "Phaedrus",
+    "translators": [
+     {
+      "family": "Jowett",
+      "given": "Benjamin"
+     }
+    ],
+    "year": -370,
+    "yearLabel": "c. 370 BCE",
+    "editionYear": 1892,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/1636",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkptimaeus",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Plato"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "Timaeus",
+    "translators": [
+     {
+      "family": "Jowett",
+      "given": "Benjamin"
+     }
+    ],
+    "year": -360,
+    "yearLabel": "c. 360 BCE",
+    "editionYear": 1892,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/1572",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpstrabo",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Strabo"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "The Geography of Strabo, vol. III",
+    "translators": [
+     {
+      "family": "Hamilton",
+      "given": "H. C."
+     },
+     {
+      "family": "Falconer",
+      "given": "W."
+     }
+    ],
+    "year": 20,
+    "yearLabel": "c. 20 CE",
+    "editionYear": 1857,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/44886",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpdiogenes",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Diogenes Laertius"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "The Lives and Opinions of Eminent Philosophers",
+    "translators": [
+     {
+      "family": "Yonge",
+      "given": "C. D."
+     }
+    ],
+    "year": 230,
+    "yearLabel": "3rd century CE",
+    "editionYear": 1853,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/57342",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpburnet",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Burnet",
+      "given": "John"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Early Greek Philosophy",
+    "year": 1908,
+    "edition": "Second edition; first published in 1892",
+    "publisher": "A. & C. Black",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/67097",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkprosetta",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rosetta Stone",
+    "year": 1913,
+    "publisher": "British Museum",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/48649",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpheath",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Heath",
+      "given": "Thomas"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Greek Mathematics",
+    "year": 1921,
+    "volume": "I",
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "url": "https://archive.org/details/historyofgreekm01heat",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkppeet",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Peet",
+      "given": "T. Eric"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rhind Mathematical Papyrus, British Museum 10057 and 10058",
+    "year": 1923,
+    "editionYear": 1970,
+    "edition": "Kraus reprint of 1970",
+    "publisher": "University Press of Liverpool",
+    "place": "Liverpool",
+    "language": "English",
+    "url": "https://archive.org/details/Peet_1923",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpchace",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Chace",
+      "given": "Arnold Buffum"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rhind Mathematical Papyrus",
+    "year": 1927,
+    "volume": "I",
+    "publisher": "Mathematical Association of America",
+    "place": "Oberlin, Ohio",
+    "language": "English",
+    "url": "https://archive.org/details/TheRhindPapyrusVolume1",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpanakwue",
+    "projectId": "pgkdemo",
+    "type": "article",
+    "title": "The African Origins of Greek Philosophy: Ancient Egypt in Retrospect",
+    "authors": [
+     {
+      "family": "Anakwue",
+      "given": "Nicholas Chukwudike"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2018,
+    "containerTitle": "Phronimon",
+    "publisher": "UNISA Press",
+    "volume": "18",
+    "pages": "167–180",
+    "doi": "10.25159/2413-3086/2361",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpimhausengreek",
+    "projectId": "pgkdemo",
+    "type": "other",
+    "title": "mathematics, Egyptian (relations to Greek)",
+    "authors": [
+     {
+      "family": "Imhausen",
+      "given": "Annette"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Oxford Classical Dictionary",
+    "publisher": "Oxford University PressNew York, NY",
+    "isbn": "9780197851371",
+    "doi": "10.1093/acrefore/9780199381135.013.8586",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkpreggiani",
+    "projectId": "pgkdemo",
+    "type": "chapter",
+    "title": "The Rational Roots of Medical Science Between Greece and Egypt",
+    "authors": [
+     {
+      "family": "Reggiani",
+      "given": "Nicola"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Wisdom Between East and West: Mesopotamia, Greece and Beyond",
+    "publisher": "Fondazione Università Ca’ Foscari",
+    "isbn": "9788869697777",
+    "doi": "10.30687/978-88-6969-776-0/007",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkplefkowitz",
+    "projectId": "pgkdemo",
+    "type": "chapter",
+    "title": "Egyptian philosophy: influence on ancient Greek thought",
+    "authors": [
+     {
+      "family": "Lefkowitz",
+      "given": "Mary R."
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": null,
+    "containerTitle": "Routledge Encyclopedia of Philosophy",
+    "publisher": "Routledge",
+    "isbn": "9780415250696",
+    "doi": "10.4324/9780415249126-z015-1",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "gksherodotus",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpherodotus",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 1088,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/2131/pg2131-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "gksphaedrus",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpphaedrus",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 637,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/1636/pg1636-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "gkstimaeus",
+    "projectId": "pgkdemo",
+    "publicationId": "gkptimaeus",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 352,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/1572/pg1572-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "gksstrabo",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpstrabo",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1157,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/44886/pg44886-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "gksdiogenes",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpdiogenes",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 949,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/57342/pg57342-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "gksburnet",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 5,
+    "charCount": 2435,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/67097/pg67097-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "gksheath",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpheath",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 2408,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofgreekm01heat. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "gkspeet",
+    "projectId": "pgkdemo",
+    "publicationId": "gkppeet",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1556,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/Peet_1923. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "gksimhausengreek",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpimhausengreek",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 463,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "gkslefkowitz",
+    "projectId": "pgkdemo",
+    "publicationId": "gkplefkowitz",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 382,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "gksanakwue",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpanakwue",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 261,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "gksreggiani",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpreggiani",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 291,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "gkc01",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpherodotus",
+    "quotation": "thus the art of geometry was found out and afterwards came into Hellas also",
+    "anchor": {
+     "sourceId": "gksherodotus",
+     "start": 876,
+     "end": 951
+    },
+    "normalized": "Geometry was invented in Egypt to remeasure flooded land and later reached Greece.",
+    "normalizedOrigin": "demo",
+    "locator": "II.109",
+    "type": "causal",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktestimony",
+     "gkktransmission"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoherodotus",
+      "passageId": "gkgherodotusa"
+     }
+    ],
+    "nameIds": [
+     "gknsesostris"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc010",
+      "stance": "for",
+      "text": "Plots were remeasured after the flood so that the rent could be adjusted.",
+      "publicationId": "gkpherodotus",
+      "locator": "II.109",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc011",
+      "stance": "against",
+      "text": "The equal division of land “has probably little historical value”.",
+      "publicationId": "gkppeet",
+      "locator": "p. 31",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc02",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpphaedrus",
+    "quotation": "he was the inventor of many arts, such as arithmetic and calculation and geometry and astronomy",
+    "anchor": {
+     "sourceId": "gksphaedrus",
+     "start": 261,
+     "end": 356
+    },
+    "normalized": "An Egyptian god is said to have invented arithmetic, geometry and astronomy.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "Socrates, repeating a tale",
+    "locator": "274c–d",
+    "type": "historical",
+    "discipline": "Classics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktestimony"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkophaedrus",
+      "passageId": "gkgphaedrusa"
+     }
+    ],
+    "nameIds": [
+     "gknthoth"
+    ],
+    "evidence": [],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Socrates introduces this as a tradition whose truth only the ancients know.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc18",
+    "projectId": "pgkdemo",
+    "publicationId": "gkptimaeus",
+    "quotation": "there is no opinion or tradition of knowledge among you which is white with age",
+    "anchor": {
+     "sourceId": "gkstimaeus",
+     "start": 99,
+     "end": 178
+    },
+    "normalized": "The Greeks have no ancient knowledge of their own.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "An Egyptian priest, as reported by Critias",
+    "locator": "22b",
+    "type": "evaluative",
+    "discipline": "Classics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktestimony"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkotimaeus",
+      "passageId": "gkgtimaeusa"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc03",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpstrabo",
+    "quotation": "It is thought that geometry was introduced into Greece from Egypt, and astronomy and arithmetic from Phœnicia.",
+    "anchor": {
+     "sourceId": "gksstrabo",
+     "start": 445,
+     "end": 555
+    },
+    "normalized": "Geometry is thought to have come to Greece from Egypt, and arithmetic and astronomy from Phoenicia.",
+    "normalizedOrigin": "demo",
+    "page": "173",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktestimony",
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "gkvc030",
+      "stance": "for",
+      "text": "The Nile’s flood made repeated measurement necessary.",
+      "publicationId": "gkpstrabo",
+      "locator": "pp. 173, 222",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc04",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpstrabo",
+    "quotation": "the barbarians concealed the greater part of them",
+    "anchor": {
+     "sourceId": "gksstrabo",
+     "start": 1045,
+     "end": 1094
+    },
+    "normalized": "Egyptian priests taught Plato and Eudoxus a little of their astronomy and hid the rest.",
+    "normalizedOrigin": "demo",
+    "page": "246",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktestimony",
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "gknheliopolis"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc040",
+      "stance": "for",
+      "text": "Guides at Heliopolis showed the houses where the two had lived.",
+      "publicationId": "gkpstrabo",
+      "locator": "p. 246",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc041",
+      "stance": "against",
+      "text": "When Strabo came, nobody there practised these studies any longer.",
+      "locator": "p. 246",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc05",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpdiogenes",
+    "quotation": "he never had any teacher except during the time that he went to Egypt, and associated with the priests",
+    "anchor": {
+     "sourceId": "gksdiogenes",
+     "start": 213,
+     "end": 315
+    },
+    "normalized": "Thales had no teacher but the Egyptian priests.",
+    "normalizedOrigin": "demo",
+    "page": "16",
+    "type": "historical",
+    "discipline": "History of philosophy",
+    "periodStart": -624,
+    "periodEnd": -480,
+    "periodLabel": "Early Greek philosophy",
+    "conceptIds": [
+     "gkktestimony",
+     "gkktransmission"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoshadow",
+      "passageId": "gkgshadowa"
+     }
+    ],
+    "nameIds": [
+     "gknthales"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc050",
+      "stance": "against",
+      "text": "The report was written some eight centuries after Thales.",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc06",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpdiogenes",
+    "quotation": "he learnt the Egyptian language, as Antipho tells us",
+    "anchor": {
+     "sourceId": "gksdiogenes",
+     "start": 539,
+     "end": 591
+    },
+    "normalized": "Pythagoras learned Egyptian.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "Antiphon, cited by Diogenes Laertius",
+    "page": "339",
+    "type": "historical",
+    "discipline": "History of philosophy",
+    "periodStart": -624,
+    "periodEnd": -480,
+    "periodLabel": "Early Greek philosophy",
+    "conceptIds": [
+     "gkktestimony",
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "gknpythagoras"
+    ],
+    "evidence": [],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc19",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "quotation": "no writer of the period during which Greek philosophy flourished knows anything at all of its having come from the East",
+    "anchor": {
+     "sourceId": "gksburnet",
+     "start": 241,
+     "end": 360
+    },
+    "normalized": "No Greek writer of the classical period says that philosophy came from the East.",
+    "normalizedOrigin": "demo",
+    "page": "17",
+    "type": "historiographical",
+    "discipline": "History of philosophy",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy",
+     "gkktestimony"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "gkvc190",
+      "stance": "for",
+      "text": "Herodotus thought that Greek religion and civilisation came from Egypt and yet says nothing of philosophy. Aristotle names only mathematics.",
+      "publicationId": "gkpburnet",
+      "locator": "pp. 17–18",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc191",
+      "stance": "against",
+      "text": "Burnet notes elsewhere that Isocrates, Busiris 28, already connects Pythagoras with Egypt. The passage says that he brought philosophy from there (its content is added in review from general knowledge).",
+      "publicationId": "gkpburnet",
+      "locator": "p. 142, note",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Isocrates wrote in the fourth century BCE, within the period that Burnet means. His speech is a display piece in praise of a mythical king, so its worth as testimony is doubtful; but “no writer” is too strong.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc07",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "quotation": "It is a mere residuum of the Alexandrian passion for allegory.",
+    "anchor": {
+     "sourceId": "gksburnet",
+     "start": 719,
+     "end": 781
+    },
+    "normalized": "Belief in an Egyptian philosophy survives from late writers who read philosophy into myth.",
+    "normalizedOrigin": "demo",
+    "page": "19",
+    "type": "historiographical",
+    "discipline": "History of philosophy",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy",
+     "gkkeurocentrism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc08",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "quotation": "we know of no Greek, in the times we are dealing with, who knew enough of any Oriental language to read an Egyptian book",
+    "anchor": {
+     "sourceId": "gksburnet",
+     "start": 954,
+     "end": 1074
+    },
+    "normalized": "No early Greek is known to have understood Egyptian well enough to take over philosophical ideas.",
+    "normalizedOrigin": "demo",
+    "page": "20",
+    "type": "historical",
+    "discipline": "History of philosophy",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy",
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "gkvc080",
+      "stance": "against",
+      "text": "Diogenes Laertius, citing Antiphon, says that Pythagoras learned Egyptian.",
+      "publicationId": "gkpdiogenes",
+      "locator": "p. 339",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc09",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "quotation": "there is not the slightest trace of what the Greeks called ἀριθμητική, or the scientific study of numbers",
+    "anchor": {
+     "sourceId": "gksburnet",
+     "start": 1577,
+     "end": 1682
+    },
+    "normalized": "The Rhind Papyrus shows reckoning but no study of number as such.",
+    "normalizedOrigin": "demo",
+    "page": "23",
+    "type": "evaluative",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc10",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpburnet",
+    "quotation": "Thales probably learnt the use of it in Egypt",
+    "anchor": {
+     "sourceId": "gksburnet",
+     "start": 2269,
+     "end": 2314
+    },
+    "normalized": "Thales probably learned the 3-4-5 triangle in Egypt.",
+    "normalizedOrigin": "demo",
+    "page": "24",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -624,
+    "periodEnd": -480,
+    "periodLabel": "Early Greek philosophy",
+    "conceptIds": [
+     "gkkropes",
+     "gkktransmission"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkofragment",
+      "passageId": "gkgfragmenta"
+     }
+    ],
+    "nameIds": [
+     "gknthales",
+     "gknharpedonaptai"
+    ],
+    "evidence": [],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc11",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpheath",
+    "quotation": "There seems to be no doubt that the Egyptians knew that the triangle (3, 4, 5)",
+    "anchor": {
+     "sourceId": "gksheath",
+     "start": 2052,
+     "end": 2130
+    },
+    "normalized": "The Egyptians certainly knew that a triangle of 3, 4 and 5 is right-angled.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter IV, on rope-stretching",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkropes"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkofragment",
+      "passageId": "gkgfragmenta"
+     }
+    ],
+    "nameIds": [
+     "gknharpedonaptai"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc110",
+      "stance": "for",
+      "text": "Indian and probably Chinese geometers laid out right angles with a divided rope.",
+      "publicationId": "gkpheath",
+      "locator": "Chapter IV",
+      "kind": "interpretation",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc111",
+      "stance": "for",
+      "text": "A leather roll in Berlin mentions rope-stretching.",
+      "publicationId": "gkpheath",
+      "locator": "Chapter IV",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc112",
+      "stance": "against",
+      "text": "No mathematical papyrus known to Peet uses the relation.",
+      "publicationId": "gkppeet",
+      "locator": "p. 32",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc12",
+    "projectId": "pgkdemo",
+    "publicationId": "gkppeet",
+    "quotation": "nothing in Egyptian mathematics suggests that the Egyptians were acquainted even with special cases of Pythagoras' theorem",
+    "anchor": {
+     "sourceId": "gkspeet",
+     "start": 827,
+     "end": 949
+    },
+    "normalized": "No Egyptian mathematical text shows knowledge of the 3-4-5 triangle.",
+    "normalizedOrigin": "demo",
+    "page": "32",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkropes"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkorhind"
+     },
+     {
+      "sourceId": "gkofragment",
+      "passageId": "gkgfragmenta"
+     }
+    ],
+    "nameIds": [
+     "gknharpedonaptai"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc120",
+      "stance": "against",
+      "text": "Papyrus Berlin 6619, of the Middle Kingdom, has a problem whose numbers satisfy 6² + 8² = 10². It concerns squares and does not mention a triangle (added in review from general knowledge; no source was checked)",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Peet had seen photographs of the Moscow papyrus but said that he could not report its contents (p. 6).",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc13",
+    "projectId": "pgkdemo",
+    "publicationId": "gkppeet",
+    "quotation": "were land-measurers on the other hand is most probable",
+    "anchor": {
+     "sourceId": "gkspeet",
+     "start": 1037,
+     "end": 1091
+    },
+    "normalized": "The rope-stretchers were most probably surveyors.",
+    "normalizedOrigin": "demo",
+    "page": "32",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkropes"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkosurveyors"
+     },
+     {
+      "sourceId": "gkofragment",
+      "passageId": "gkgfragmenta"
+     }
+    ],
+    "nameIds": [
+     "gknharpedonaptai"
+    ],
+    "evidence": [
+     {
+      "id": "gkvc130",
+      "stance": "for",
+      "text": "Tomb paintings show men with ropes and writing material measuring a field.",
+      "publicationId": "gkppeet",
+      "locator": "p. 32",
+      "kind": "archaeological",
+      "origin": "demo"
+     },
+     {
+      "id": "gkvc131",
+      "stance": "for",
+      "text": "The unit for fields was a reel of rope of 100 cubits.",
+      "publicationId": "gkppeet",
+      "locator": "p. 32",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc14",
+    "projectId": "pgkdemo",
+    "publicationId": "gkppeet",
+    "quotation": "we need have no doubts as to the soundness of the derivation of Greek geometry from Egypt",
+    "anchor": {
+     "sourceId": "gkspeet",
+     "start": 222,
+     "end": 311
+    },
+    "normalized": "Greek geometry did come from Egypt.",
+    "normalizedOrigin": "demo",
+    "page": "31",
+    "type": "causal",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission",
+     "gkktestimony"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoherodotus",
+      "passageId": "gkgherodotusa"
+     },
+     {
+      "sourceId": "gkorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "gkvc140",
+      "stance": "for",
+      "text": "Geometry would arise first where farmland was valuable and measured.",
+      "publicationId": "gkppeet",
+      "locator": "p. 31",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc15",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpimhausengreek",
+    "quotation": "the mathematical knowledge of both cultures served as the basis for the evolution of Greek mathematics",
+    "anchor": {
+     "sourceId": "gksimhausengreek",
+     "start": 360,
+     "end": 462
+    },
+    "normalized": "Greek mathematics developed from both Egyptian and Mesopotamian knowledge.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "causal",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc16",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpimhausengreek",
+    "quotation": "the source material of the earliest Greek mathematical texts is probably too scarce to trace its beginnings",
+    "anchor": {
+     "sourceId": "gksimhausengreek",
+     "start": 6,
+     "end": 113
+    },
+    "normalized": "Too little early Greek mathematics survives to follow how it began.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc20",
+    "projectId": "pgkdemo",
+    "publicationId": "gkplefkowitz",
+    "quotation": "The existence of such a formal Egyptian mystery system of education was not confirmed by actual Egyptian sources once they could be read and translated.",
+    "anchor": {
+     "sourceId": "gkslefkowitz",
+     "start": 0,
+     "end": 152
+    },
+    "normalized": "Egyptian texts, once readable, gave no support to the idea of an Egyptian system of mysteries that trained philosophers.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "Classics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy",
+     "gkkeurocentrism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkodecipherment"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc21",
+    "projectId": "pgkdemo",
+    "publicationId": "gkplefkowitz",
+    "quotation": "what has always been known as Greek philosophy derives from the original work of Greeks",
+    "anchor": {
+     "sourceId": "gkslefkowitz",
+     "start": 294,
+     "end": 381
+    },
+    "normalized": "Greek philosophy is the Greeks’ own work.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "causal",
+    "discipline": "Classics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc17",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpanakwue",
+    "quotation": "the Eurocentric travesty of history in recognising influences of philosophy as from Europe alone, apart from Egypt",
+    "anchor": {
+     "sourceId": "gksanakwue",
+     "start": 146,
+     "end": 260
+    },
+    "normalized": "Tracing philosophy to Europe alone, and leaving out Egypt, distorts history.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "African philosophy",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkkphilosophy",
+     "gkkeurocentrism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc22",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpreggiani",
+    "quotation": "in the attempt to outline a framework of interactions and cross‑connections",
+    "anchor": {
+     "sourceId": "gksreggiani",
+     "start": 215,
+     "end": 290
+    },
+    "normalized": "Greek and Egyptian medicine should be compared through their interactions, not set against each other as rational and irrational.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "History of science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The restatement follows the abstract as a whole, which speaks of factors of rationality and irrationality on the Greek side as well.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "gkt1",
+    "projectId": "pgkdemo",
+    "from": "gkc03",
+    "to": "gkc01",
+    "type": "supports",
+    "basis": "documented",
+    "rationale": "Strabo repeats the explanation from the flooding of fields. Heath suspects that all later versions rest on Herodotus, so this is hardly a second witness.",
+    "evidenceQuote": "may all be founded on the passage of Herodotus",
+    "evidencePublicationId": "gkpheath",
+    "evidenceLocator": "Chapter IV, tradition as to the origin of geometry",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt2",
+    "projectId": "pgkdemo",
+    "from": "gkc19",
+    "to": "gkc05",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Burnet’s test is the date of the witness: stories of philosophers taught in Egypt come from later writers.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt3",
+    "projectId": "pgkdemo",
+    "from": "gkc07",
+    "to": "gkc06",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Burnet traces belief in an Egyptian philosophy to Alexandrian allegory, which would explain the late biographies.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt4",
+    "projectId": "pgkdemo",
+    "from": "gkc09",
+    "to": "gkc01",
+    "type": "revises",
+    "basis": "documented",
+    "rationale": "Burnet accepts that the Greeks borrowed reckoning from Egypt but not the study of number.",
+    "evidenceQuote": "they certainly borrowed that from Egypt",
+    "evidencePublicationId": "gkpburnet",
+    "evidenceLocator": "p. 23",
+    "promptedBy": {
+     "sourceId": "gkorhind",
+     "eventId": "gkerhindeisenlohr"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt5",
+    "projectId": "pgkdemo",
+    "from": "gkc08",
+    "to": "gkc06",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The report about Pythagoras is just what Burnet says is not known. On p. 94 he calls the visit to Egypt “far from improbable” but without sufficient authority.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt6",
+    "projectId": "pgkdemo",
+    "from": "gkc11",
+    "to": "gkc10",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Heath turns Burnet’s “probably” into “no doubt”.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt7",
+    "projectId": "pgkdemo",
+    "from": "gkc12",
+    "to": "gkc11",
+    "type": "contradicts",
+    "basis": "documented",
+    "rationale": "Peet cites Heath in his footnote and says that he finds no foundation for the statement.",
+    "evidenceQuote": "I can find no foundation whatsoever",
+    "evidencePublicationId": "gkppeet",
+    "evidenceLocator": "p. 32",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt8",
+    "projectId": "pgkdemo",
+    "from": "gkc12",
+    "to": "gkc10",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "If the Egyptians did not know the triangle, Thales could not have learned it from them.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt9",
+    "projectId": "pgkdemo",
+    "from": "gkc13",
+    "to": "gkc11",
+    "type": "reinterprets",
+    "basis": "inferred",
+    "rationale": "The ropes are explained by surveying, which the tomb paintings show, instead of by the construction of right angles.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt10",
+    "projectId": "pgkdemo",
+    "from": "gkc14",
+    "to": "gkc01",
+    "type": "supports",
+    "basis": "documented",
+    "rationale": "Peet doubts Herodotus’s story of the equal plots but accepts his conclusion.",
+    "evidenceQuote": "The statement with regard to the equal division of land between the people has probably little historical value",
+    "evidencePublicationId": "gkppeet",
+    "evidenceLocator": "p. 31",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt11",
+    "projectId": "pgkdemo",
+    "from": "gkc15",
+    "to": "gkc14",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "The debt is no longer to Egypt alone but to Egypt and Mesopotamia together.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt12",
+    "projectId": "pgkdemo",
+    "from": "gkc16",
+    "to": "gkc14",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "If the beginnings cannot be traced, a confident derivation from Egypt is out of reach, however likely some debt may be.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt13",
+    "projectId": "pgkdemo",
+    "from": "gkc15",
+    "to": "gkc09",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Imhausen asks for shared features to be studied, where Burnet measured Egypt by what it lacked.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt14",
+    "projectId": "pgkdemo",
+    "from": "gkc17",
+    "to": "gkc07",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Anakwue reads the denial of an Egyptian contribution as prejudice. Burnet had described the belief in it as prejudice.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt15",
+    "projectId": "pgkdemo",
+    "from": "gkc21",
+    "to": "gkc19",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "Both hold that Greek philosophy is original. The entry is undated in the record and need not depend on Burnet.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt16",
+    "projectId": "pgkdemo",
+    "from": "gkc20",
+    "to": "gkc07",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Lefkowitz adds a modern stage to the story: a French novel of 1731 as the source of the “mystery system”.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt17",
+    "projectId": "pgkdemo",
+    "from": "gkc21",
+    "to": "gkc17",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The two authors reach opposite conclusions about the origin of Greek philosophy.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt18",
+    "projectId": "pgkdemo",
+    "from": "gkc22",
+    "to": "gkc15",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "The same approach, common features instead of a single origin, applied to medicine.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt19",
+    "projectId": "pgkdemo",
+    "from": "gkc02",
+    "to": "gkc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both credit Egypt with geometry, but Plato offers a tale about a god and Herodotus an explanation from taxation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt20",
+    "projectId": "pgkdemo",
+    "from": "gkc04",
+    "to": "gkc18",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Greek writers in both cases give the priests an older knowledge that Greeks lack. In Plato a priest says so; in Strabo they part with some of it “by courtesy” and conceal the rest.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "gkktestimony",
+    "projectId": "pgkdemo",
+    "name": "Greek testimony about Egypt",
+    "scopeNote": "Statements by Greek writers that something came from Egypt. They show what Greeks believed, which is not the same as what happened.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "gkatestimonyart",
+      "term": "geometry (as found out by land measurement)",
+      "language": "Greek, read in translation",
+      "tradition": "Herodotus and writers who follow him",
+      "periodLabel": "5th century BCE to 1st century CE",
+      "periodStart": -430,
+      "periodEnd": 20,
+      "meaning": "The skill of measuring fields after the flood.",
+      "publicationId": "gkpherodotus",
+      "locator": "II.109",
+      "claimIds": [
+       "gkc01",
+       "gkc03"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkatestimonytheuth",
+      "term": "the inventions of Theuth",
+      "language": "Greek, read in translation",
+      "tradition": "Plato",
+      "periodLabel": "c. 370 BCE",
+      "periodStart": -370,
+      "periodEnd": -370,
+      "meaning": "A tale told by Socrates in which a god invents number, geometry and writing.",
+      "publicationId": "gkpphaedrus",
+      "locator": "274c–d",
+      "claimIds": [
+       "gkc02"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkatestimonyscience",
+      "term": "knowledge of the heavenly bodies",
+      "language": "Greek, read in translation",
+      "tradition": "Strabo at Heliopolis",
+      "periodLabel": "c. 20 CE",
+      "periodStart": 20,
+      "periodEnd": 20,
+      "meaning": "A learning that the priests guarded and only partly shared with Plato and Eudoxus.",
+      "publicationId": "gkpstrabo",
+      "locator": "p. 246",
+      "claimIds": [
+       "gkc04"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "gkqtestimony0",
+      "a": "gkatestimonyart",
+      "b": "gkatestimonytheuth",
+      "judgement": "distinct",
+      "reasoning": "Herodotus gives a historical cause; Plato tells a story whose truth his Socrates leaves open.",
+      "origin": "demo"
+     },
+     {
+      "id": "gkqtestimony1",
+      "a": "gkatestimonyart",
+      "b": "gkatestimonyscience",
+      "judgement": "partial",
+      "reasoning": "Both credit Egypt with a science, but Strabo describes instruction by priests, which Herodotus does not mention.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "gkkphilosophy",
+    "projectId": "pgkdemo",
+    "name": "Philosophy",
+    "scopeNote": "Whether Egypt had philosophy depends on whether the word is kept for abstract argument or includes instruction and theology.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "gkaphilosophyargument",
+      "term": "philosophy",
+      "language": "English",
+      "tradition": "Burnet",
+      "periodLabel": "1908",
+      "periodStart": 1908,
+      "periodEnd": 1908,
+      "meaning": "Thought that “can only be expressed in abstract language”.",
+      "publicationId": "gkpburnet",
+      "locator": "p. 20",
+      "claimIds": [
+       "gkc08",
+       "gkc07"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkaphilosophyafrican",
+      "term": "African philosophy",
+      "language": "English",
+      "tradition": "African philosophy today",
+      "periodLabel": "2018",
+      "periodStart": 2018,
+      "periodEnd": 2018,
+      "meaning": "A tradition of thinking in Africa that includes ancient Egypt and is said to have shaped Greek thought.",
+      "publicationId": "gkpanakwue",
+      "locator": "abstract",
+      "claimIds": [
+       "gkc17"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "gkqphilosophy0",
+      "a": "gkaphilosophyargument",
+      "b": "gkaphilosophyafrican",
+      "judgement": "partial",
+      "reasoning": "The two authors disagree about history partly because they do not use the word in the same sense.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "gkkropes",
+    "projectId": "pgkdemo",
+    "name": "Rope-stretching",
+    "scopeNote": "Measuring with a cord. Three practices are easily confused: surveying fields, laying out temples, and constructing right angles.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "gkktransmission",
+    "projectId": "pgkdemo",
+    "name": "Transmission",
+    "scopeNote": "How knowledge passed from one people to another: by travel, translation, shared practice or later invention.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "gkkeurocentrism",
+    "projectId": "pgkdemo",
+    "name": "Prejudice in the history of the question",
+    "scopeNote": "Both sides have been accused of it: Greek dependence was denied, and asserted, for reasons other than the evidence.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "gkw1",
+    "projectId": "pgkdemo",
+    "title": "The 3-4-5 triangle in Egypt",
+    "centralQuestion": "Did Egyptian rope-stretchers use a cord of 3, 4 and 5 units to make a right angle?",
+    "methodological": [
+     "May a practice be inferred from its usefulness?",
+     "What can one Greek word say about an Egyptian profession?"
+    ],
+    "unresolved": [
+     "No text that would decide the matter is quoted in this project.",
+     "Demotic problems with such triangles would show Egyptian knowledge in the Ptolemaic period, not in that of Thales."
+    ],
+    "consensusNote": "The first position is still often repeated in popular books. Peet’s objection of 1923 shows that wide repetition is not evidence.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "gkw1p0",
+      "label": "They did",
+      "summary": "Inferred from the word harpedonaptai, from other ancient peoples and from the accuracy of the monuments.",
+      "claimIds": [
+       "gkc10",
+       "gkc11"
+      ]
+     },
+     {
+      "id": "gkw1p1",
+      "label": "There is no evidence",
+      "summary": "The papyri are silent, and the ropes have other explanations.",
+      "claimIds": [
+       "gkc12",
+       "gkc13"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gkw2",
+    "projectId": "pgkdemo",
+    "title": "Was Greek philosophy Egyptian?",
+    "centralQuestion": "Do the origins of Greek philosophy lie in Egypt?",
+    "methodological": [
+     "What counts as philosophy?",
+     "How much weight can a biography bear that was written centuries after its subject?"
+    ],
+    "unresolved": [
+     "No Egyptian text is discussed in the abstracts quoted here. The argument needs to move from testimony about Egypt to Egyptian sources."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "gkw2p0",
+      "label": "Independent",
+      "summary": "Philosophy began in Greece; most stories of Egyptian teachers are late, and Isocrates is an exception.",
+      "claimIds": [
+       "gkc19",
+       "gkc07",
+       "gkc21",
+       "gkc20"
+      ]
+     },
+     {
+      "id": "gkw2p1",
+      "label": "Indebted to Egypt",
+      "summary": "Egypt shaped Greek thought, and the denial of it reflects Eurocentrism.",
+      "claimIds": [
+       "gkc17"
+      ]
+     },
+     {
+      "id": "gkw2p2",
+      "label": "Look for contacts and shared features",
+      "summary": "Single origins cannot be traced; compare what the cultures had in common.",
+      "claimIds": [
+       "gkc15",
+       "gkc16",
+       "gkc22"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "gku1",
+    "projectId": "pgkdemo",
+    "key": "demo-gk-1",
+    "kind": "custom",
+    "title": "Demotic mathematics is missing from the argument",
+    "reasoning": "The authors quoted here compare the Rhind Papyrus with Greek writers a thousand years later. Texts from the centuries when Greeks actually lived in Egypt are not discussed.",
+    "limitations": "Only a few abstracts and older books are quoted. Demotic mathematical papyri have been published and studied, first of all by Richard Parker; this project does not cover them.",
+    "nextStep": "Search for editions of the demotic mathematical papyri and add those with problems that also occur in Greek texts.",
+    "claimIds": [
+     "gkc14",
+     "gkc15"
+    ],
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "gkz1",
+    "projectId": "pgkdemo",
+    "title": "What each witness could have known",
+    "body": "Herodotus visited Egypt and gives his own inference [[claim:gkc01]]. Strabo visited too, four centuries later, and saw buildings said to have housed Plato and Eudoxus [[claim:gkc04]]. Diogenes Laertius compiled from books [[claim:gkc05]].\n\nBurnet’s argument from silence [[claim:gkc19]] applies to philosophy only. He never doubted a debt in reckoning [[claim:gkc09]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkz2",
+    "projectId": "pgkdemo",
+    "title": "Works named but not consulted",
+    "body": "George G. M. James, *Stolen Legacy*, and Martin Bernal, *Black Athena*, are central to the modern dispute. They are under copyright and were not read for this demonstration, so no claim is attributed to them. The same holds for Mary Lefkowitz’s *Not Out of Africa*; only the abstract of her encyclopedia entry is quoted.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "gkoherodotus",
+    "projectId": "pgkdemo",
+    "title": "Herodotus, Histories II.109",
+    "aliases": [
+     "Origin of geometry"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "History",
+    "dateLabel": "5th century BCE",
+    "dateNotBefore": -450,
+    "dateNotAfter": -420,
+    "description": "The oldest surviving statement that geometry came to Greece from Egypt. Later versions may all depend on it.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgherodotusa",
+      "label": "II.109",
+      "versions": [
+       {
+        "id": "gkvherodotusa0",
+        "kind": "translation",
+        "language": "English",
+        "text": "I think that thus the art of geometry was found out and afterwards came into Hellas also.",
+        "credit": "G. C. Macaulay, 1890",
+        "publicationId": "gkpherodotus",
+        "locator": "II.109",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvherodotusa1",
+        "kind": "translation",
+        "language": "English",
+        "text": "It appears to me that geometry was discovered in this way and that it afterwards came over into Greece.",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "gkppeet",
+        "locator": "p. 31",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvherodotusa2",
+        "kind": "translation",
+        "language": "English",
+        "text": "was the origin of geometry, which then passed into Greece.",
+        "credit": "Thomas Heath, 1921",
+        "publicationId": "gkpheath",
+        "locator": "Chapter IV, tradition as to the origin of geometry",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmherodotusa0",
+        "text": "Each translator keeps Herodotus’s “I think” or “in my opinion”. He offers an inference, not a report.",
+        "kind": "interpretation",
+        "publicationId": "gkpheath",
+        "locator": "Chapter IV",
+        "origin": "demo"
+       },
+       {
+        "id": "gkmherodotusa1",
+        "text": "Peet thinks the equal division of land has little historical value, but accepts that Greek geometry came from Egypt.",
+        "kind": "interpretation",
+        "publicationId": "gkppeet",
+        "locator": "p. 31",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "gkxherodotusa0",
+        "kind": "identification",
+        "at": "Sesostris",
+        "question": "Which king is meant?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "gkxherodotusa0o0",
+          "text": "Ramesses II",
+          "proposedBy": "Heath",
+          "publicationId": "gkpheath",
+          "locator": "Chapter IV"
+         },
+         {
+          "id": "gkxherodotusa0o1",
+          "text": "A mixture of Ramesses II with one or more kings called Senwosret",
+          "proposedBy": "Peet",
+          "publicationId": "gkppeet",
+          "locator": "p. 31"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Read in the English translations quoted here; no Greek edition was consulted.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkophaedrus",
+    "projectId": "pgkdemo",
+    "title": "Plato, Phaedrus 274c–d",
+    "aliases": [
+     "Tale of Theuth and Thamus"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "Dialogue",
+    "dateLabel": "c. 370 BCE",
+    "dateNotBefore": -375,
+    "dateNotAfter": -365,
+    "description": "Socrates tells how the god Theuth brought his inventions to King Thamus. The tale is told to criticise writing.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgphaedrusa",
+      "label": "274c–d",
+      "versions": [
+       {
+        "id": "gkvphaedrusa0",
+        "kind": "translation",
+        "language": "English",
+        "text": "he was the inventor of many arts, such as arithmetic and calculation and geometry and astronomy and draughts and dice, but his great discovery was the use of letters",
+        "credit": "Benjamin Jowett",
+        "publicationId": "gkpphaedrus",
+        "locator": "274c–d",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmphaedrusa0",
+        "text": "Jowett himself warned that there is no real proof that Plato ever went to Egypt.",
+        "kind": "interpretation",
+        "publicationId": "gkpphaedrus",
+        "locator": "Introduction",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in Jowett’s translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkotimaeus",
+    "projectId": "pgkdemo",
+    "title": "Plato, Timaeus 22b",
+    "aliases": [
+     "Solon and the priest"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "Dialogue",
+    "dateLabel": "c. 360 BCE",
+    "dateNotBefore": -365,
+    "dateNotAfter": -350,
+    "description": "An Egyptian priest tells Solon that the Greeks are children beside the Egyptians.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgtimaeusa",
+      "label": "22b",
+      "versions": [
+       {
+        "id": "gkvtimaeusa0",
+        "kind": "translation",
+        "language": "English",
+        "text": "you Hellenes are ever young",
+        "credit": "Benjamin Jowett",
+        "publicationId": "gkptimaeus",
+        "locator": "22b",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in Jowett’s translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkoshadow",
+    "projectId": "pgkdemo",
+    "title": "Hieronymus of Rhodes on Thales and the pyramids",
+    "aliases": [],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "Biography",
+    "dateLabel": "Quoted by Diogenes Laertius, 3rd century CE",
+    "dateNotBefore": -300,
+    "dateNotAfter": 230,
+    "description": "The earliest form of the story that Thales measured the pyramids by their shadow, written some three centuries after Thales and preserved six centuries later still.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgshadowa",
+      "label": "Diogenes Laertius I.27",
+      "versions": [
+       {
+        "id": "gkvshadowa0",
+        "kind": "translation",
+        "language": "English",
+        "text": "he measured the Pyramids: watching their shadow, and calculating when they were of the same size as that was",
+        "credit": "C. D. Yonge, 1853",
+        "publicationId": "gkpdiogenes",
+        "locator": "p. 16",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvshadowa1",
+        "kind": "translation",
+        "language": "English",
+        "text": "he even succeeded in measuring the pyramids by observation of the length of their shadow at the moment when our shadows are equal to our own height",
+        "credit": "Thomas Heath, 1921",
+        "publicationId": "gkpheath",
+        "locator": "Chapter IV, measurement of height of pyramid",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmshadowa0",
+        "text": "Heath notes that even the more general method given by Plutarch needs no theory of similar triangles; it is a slope calculation like those of the Rhind Papyrus.",
+        "kind": "interpretation",
+        "publicationId": "gkpheath",
+        "locator": "Chapter IV",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in the English translation of Diogenes Laertius.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkofragment",
+    "projectId": "pgkdemo",
+    "title": "Democritus on the rope-stretchers",
+    "aliases": [
+     "Fragment 299 in the numbering used by Burnet"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "Fragment",
+    "dateLabel": "Attributed to Democritus; preserved by Clement of Alexandria",
+    "dateNotBefore": -430,
+    "dateNotAfter": 200,
+    "description": "One sentence in which Democritus boasts of surpassing the Egyptian harpedonaptai. It survives only because Clement quotes it some six centuries later, and Heath calls it a “fragment of doubtful authenticity”.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgfragmenta",
+      "label": "Clement, Stromata I",
+      "versions": [
+       {
+        "id": "gkvfragmenta0",
+        "kind": "translation",
+        "language": "English",
+        "text": "no one has yet surpassed me in the construction of figures out of lines accompanied by demonstration, not even the Egyptian harpedonapts, as they call them.",
+        "credit": "John Burnet, 1908",
+        "publicationId": "gkpburnet",
+        "locator": "p. 24",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvfragmenta1",
+        "kind": "translation",
+        "language": "English",
+        "text": "no one of his time had surpassed him in constructing figures from lines and in proving their properties",
+        "credit": "T. Eric Peet, 1923 (paraphrase)",
+        "publicationId": "gkppeet",
+        "locator": "p. 32",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmfragmenta0",
+        "text": "Heath doubts that the fragment is by Democritus. If it is not, it shows what a later writer thought of Egyptian surveyors.",
+        "kind": "interpretation",
+        "publicationId": "gkpheath",
+        "locator": "vol. I, on Democritus",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "gkxfragmenta0",
+        "kind": "identification",
+        "at": "harpedonaptai",
+        "question": "What did the rope-stretchers do with their ropes?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "gkxfragmenta0o0",
+          "text": "Made right angles with a cord divided 3, 4 and 5",
+          "proposedBy": "Burnet; Heath",
+          "argument": "Indian and Chinese geometers did so, and Egyptian temples are accurately laid out.",
+          "publicationId": "gkpheath",
+          "locator": "Chapter IV",
+          "claimId": "gkc11"
+         },
+         {
+          "id": "gkxfragmenta0o1",
+          "text": "Measured fields",
+          "proposedBy": "Peet",
+          "argument": "Tomb paintings show men measuring fields with ropes.",
+          "publicationId": "gkppeet",
+          "locator": "p. 32",
+          "claimId": "gkc13"
+         },
+         {
+          "id": "gkxfragmenta0o2",
+          "text": "Aligned temples by the pole star",
+          "proposedBy": "Peet, as a possibility",
+          "argument": "The foundation ceremony called “stretching the cord” used a sighting instrument and a cord.",
+          "publicationId": "gkppeet",
+          "locator": "p. 32"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Read in the translations quoted here.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkosurveyors",
+    "projectId": "pgkdemo",
+    "title": "Field-measuring scenes in the tombs of Khaemhet and Menna",
+    "aliases": [
+     "Rope-stretching scenes"
+    ],
+    "category": "tomb",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Thebes",
+    "dynasty": "18",
+    "dateLabel": "Eighteenth Dynasty",
+    "dateNotBefore": -1539,
+    "dateNotAfter": -1292,
+    "description": "Paintings of men with ropes and writing equipment measuring a field.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of the Rhind Papyrus, p. 32.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkorhind",
+    "projectId": "pgkdemo",
+    "title": "Rhind Mathematical Papyrus",
+    "aliases": [
+     "pBM EA 10057 + 10058"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Mathematical problems and tables",
+    "holding": "British Museum, London",
+    "dynasty": "15",
+    "reign": "Apophis",
+    "dateLabel": "Year 33 of Apophis",
+    "dateNotBefore": -1570,
+    "dateNotAfter": -1530,
+    "description": "The main Egyptian witness for what a Greek visitor could have learned about reckoning and measuring, although it is a thousand years older than Thales.",
+    "ids": {},
+    "events": [
+     {
+      "id": "gkerhindeisenlohr",
+      "kind": "published",
+      "year": 1877,
+      "label": "First full edition, by August Eisenlohr",
+      "publicationId": "gkpchace",
+      "locator": "Bibliography",
+      "origin": "demo"
+     },
+     {
+      "id": "gkerhindpeet",
+      "kind": "published",
+      "year": 1923,
+      "label": "New edition by T. Eric Peet",
+      "publicationId": "gkppeet",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of 1923.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkodecipherment",
+    "projectId": "pgkdemo",
+    "title": "Egyptian texts made readable by the decipherment",
+    "aliases": [],
+    "category": "other",
+    "evidence": [
+     "textual"
+    ],
+    "dateNotBefore": null,
+    "dateNotAfter": null,
+    "description": "Entered so that the change of evidence after 1822 can be seen on the timeline. Before then every statement about Egyptian learning rested on Greek and Latin writers.",
+    "ids": {},
+    "events": [
+     {
+      "id": "gkedeciphermentread",
+      "kind": "reread",
+      "year": 1822,
+      "label": "Champollion announces his reading of the hieroglyphs",
+      "publicationId": "gkprosetta",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Editorial entry.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "gknthoth",
+    "projectId": "pgkdemo",
+    "kind": "deity",
+    "name": "Thoth",
+    "transliteration": "Ḏḥw.tj",
+    "signs": "𓅝𓅆",
+    "variants": [
+     "Theuth",
+     "Djehuty"
+    ],
+    "start": null,
+    "end": null,
+    "description": "God of writing and reckoning. Plato calls him Theuth and makes him an inventor.",
+    "ids": {
+     "tla": "185290"
+    },
+    "sourceIds": [
+     "gkophaedrus"
+    ],
+    "roles": [
+     {
+      "id": "gkrthoth0",
+      "periodLabel": "c. 370 BCE",
+      "start": -370,
+      "end": -370,
+      "role": "Inventor of number, geometry, astronomy and writing",
+      "basis": "textual",
+      "sourceId": "gkophaedrus",
+      "publicationId": "gkpphaedrus",
+      "locator": "274c–d",
+      "claimIds": [
+       "gkc02"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gknthales",
+    "projectId": "pgkdemo",
+    "kind": "person",
+    "name": "Thales of Miletus",
+    "variants": [],
+    "start": -624,
+    "end": -547,
+    "dateLabel": "624–547 BCE, dates given by Heath",
+    "description": "Said by late writers to have brought geometry from Egypt. Nothing written by him survives.",
+    "ids": {},
+    "sourceIds": [
+     "gkoshadow"
+    ],
+    "roles": [
+     {
+      "id": "gkrthales0",
+      "periodLabel": "Early Greek philosophy",
+      "start": -624,
+      "end": -480,
+      "role": "Pupil of the Egyptian priests who measured the pyramids by their shadow",
+      "basis": "textual",
+      "sourceId": "gkoshadow",
+      "publicationId": "gkpdiogenes",
+      "locator": "p. 16",
+      "claimIds": [
+       "gkc05"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gknpythagoras",
+    "projectId": "pgkdemo",
+    "kind": "person",
+    "name": "Pythagoras",
+    "variants": [],
+    "start": -570,
+    "end": -490,
+    "dateLabel": "6th century BCE",
+    "description": "Credited by late biographers with long study in Egypt.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "gkrpythagoras0",
+      "periodLabel": "Early Greek philosophy",
+      "start": -624,
+      "end": -480,
+      "role": "Learned Egyptian and entered the innermost parts of the temples",
+      "basis": "textual",
+      "publicationId": "gkpdiogenes",
+      "locator": "p. 339",
+      "claimIds": [
+       "gkc06"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkndemocritus",
+    "projectId": "pgkdemo",
+    "kind": "person",
+    "name": "Democritus of Abdera",
+    "variants": [
+     "Demokritos"
+    ],
+    "start": -460,
+    "end": -370,
+    "dateLabel": "5th to 4th century BCE",
+    "description": "Philosopher who compared his own geometry with that of the Egyptian rope-stretchers.",
+    "ids": {},
+    "sourceIds": [
+     "gkofragment"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gknharpedonaptai",
+    "projectId": "pgkdemo",
+    "kind": "title",
+    "name": "Harpedonaptai",
+    "variants": [
+     "rope-stretchers",
+     "cord-fasteners"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Greek name for a group of Egyptians skilled with the cord. The Egyptian title behind it is not known.",
+    "ids": {},
+    "sourceIds": [
+     "gkofragment",
+     "gkosurveyors"
+    ],
+    "roles": [
+     {
+      "id": "gkrharpedonaptai0",
+      "periodLabel": "As Democritus knew them",
+      "start": -430,
+      "end": -400,
+      "role": "Constructors of figures out of lines",
+      "basis": "textual",
+      "sourceId": "gkofragment",
+      "publicationId": "gkpburnet",
+      "locator": "p. 24",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "gkrharpedonaptai1",
+      "periodLabel": "Eighteenth Dynasty scenes",
+      "start": -1539,
+      "end": -1292,
+      "role": "Men with ropes measuring fields, as painted in tombs at Thebes",
+      "basis": "archaeological",
+      "sourceId": "gkosurveyors",
+      "publicationId": "gkppeet",
+      "locator": "p. 32",
+      "claimIds": [
+       "gkc13"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gknsesostris",
+    "projectId": "pgkdemo",
+    "kind": "ruler",
+    "name": "Sesostris",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "King in Herodotus’s story of the origin of geometry. Not one historical ruler.",
+    "ids": {},
+    "sourceIds": [
+     "gkoherodotus"
+    ],
+    "roles": [
+     {
+      "id": "gkrsesostris0",
+      "periodLabel": "In Herodotus",
+      "start": -430,
+      "end": -430,
+      "role": "Divided the land into equal plots and taxed them",
+      "basis": "textual",
+      "sourceId": "gkoherodotus",
+      "publicationId": "gkpherodotus",
+      "locator": "II.109",
+      "claimIds": [
+       "gkc01"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkrsesostris1",
+      "periodLabel": "Modern identification",
+      "start": 1923,
+      "end": 1923,
+      "role": "A combination of Ramesses II with at least one Senwosret",
+      "basis": "interpretation",
+      "publicationId": "gkppeet",
+      "locator": "p. 31",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gknheliopolis",
+    "projectId": "pgkdemo",
+    "kind": "place",
+    "name": "Heliopolis",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "City of the sun god, where Strabo was shown the lodgings of Plato and Eudoxus.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "gkrheliopolis0",
+      "periodLabel": "Strabo’s visit, about 25 BCE",
+      "start": -26,
+      "end": -24,
+      "role": "Former seat of learned priests, deserted when Strabo saw it (year of the visit added in review from general knowledge)",
+      "basis": "textual",
+      "publicationId": "gkpstrabo",
+      "locator": "pp. 245–246",
+      "claimIds": [
+       "gkc04"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "gksherodotus",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "II.109",
+     "text": "But the reason why the king cut up the land was this, namely because those of the Egyptians who had their cities not on the river but in the middle of the country, being in want of water when the river went down from them, found their drink brackish because they had it from wells. For this reason Egypt was cut up: and they said that this king distributed the land to all the Egyptians, giving an equal square portion to each man, and from this he made his revenue, having appointed them to pay a certain rent every year: and if the river should take away anything from any man's portion, he would come to the king and declare that which had happened, and the king used to send men to examine and to find out by measurement how much less the piece of land had become, in order that for the future the man might pay less, in proportion to the rent appointed: and I think that thus the art of geometry was found out and afterwards came into Hellas also. For as touching the sun-dial and the gnomon and the twelve divisions of the day, they were learnt by the Hellenes from the Babylonians."
+    }
+   ]
+  },
+  {
+   "id": "gksphaedrus",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "274c–d",
+     "text": "PHAEDRUS: Your question needs no answer; but I wish that you would tell me what you say that you have heard. SOCRATES: At the Egyptian city of Naucratis, there was a famous old god, whose name was Theuth; the bird which is called the Ibis is sacred to him, and he was the inventor of many arts, such as arithmetic and calculation and geometry and astronomy and draughts and dice, but his great discovery was the use of letters. Now in those days the god Thamus was the king of the whole country of Egypt; and he dwelt in that great city of Upper Egypt which the Hellenes call Egyptian Thebes, and the god himself is called by them Ammon."
+    }
+   ]
+  },
+  {
+   "id": "gkstimaeus",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "22b",
+     "text": "‘What do you mean?’ he asked. ‘In mind,’ replied the priest, ‘I mean to say that you are children; there is no opinion or tradition of knowledge among you which is white with age; and I will tell you why. Like the rest of mankind you have suffered from convulsions of nature, which are chiefly brought about by the two great agencies of fire and water."
+    }
+   ]
+  },
+  {
+   "id": "gksstrabo",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "173",
+     "text": "Besides, they cultivate science and study astronomy and arithmetic, to which they were led by the application of numbers (in accounts) and night sailing, each of which (branches of knowledge) concerns the merchant and seaman; in the same manner the Egyptians were led to the invention of geometry by the mensuration of ground, which was required in consequence of the Nile confounding, by its overflow, the respective boundaries of the country. It is thought that geometry was introduced into Greece from Egypt, and astronomy and arithmetic from Phœnicia. At present the best opportunities are afforded in these cities of acquiring a knowledge of these, and of all other branches of philosophy."
+    },
+    {
+     "label": "246",
+     "text": "Eudoxus came here with Plato, and, according to some writers, lived thirteen years in the society of the priests. For the latter were distinguished for their knowledge of the heavenly bodies, but were mysterious and uncommunicative, yet after a time were prevailed upon by courtesy to acquaint them with some of the principles of their science, but the barbarians concealed the greater part of them. They had, however, communicated the knowledge of the additional"
+    }
+   ]
+  },
+  {
+   "id": "gksdiogenes",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "16",
+     "text": "and that the world had life, and was full of dæmons: they say, too, that he was the original definer of the seasons of the year, and that it was he who divided the year into three hundred and sixty-five days. And he never had any teacher except during the time that he went to Egypt, and associated with the priests. Hieronymus also says that he measured the Pyramids: watching their shadow, and calculating when they were of the same size as that was."
+    },
+    {
+     "label": "339",
+     "text": "Egypt, on which occasion Polycrates gave him a letter of introduction to Amasis; and he learnt the Egyptian language, as Antipho tells us, in his treatise on those men who have been conspicuous for virtue, and he associated with the Chaldæans and with the Magi. Afterwards he went to Crete, and in company with Epimenides, he descended into the Idæan cave, (and in Egypt too, he entered into the holiest parts of their temples,) and learned all the most secret mysteries that relate to their Gods."
+    }
+   ]
+  },
+  {
+   "id": "gksburnet",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "17",
+     "text": "It is a common idea even now that the Greeks in some way derived their philosophy from Egypt and Babylon, and we must therefore try to understand as clearly as possible what such a statement really means. To begin with, we must observe that no writer of the period during which Greek philosophy flourished knows anything at all of its having come from the East. Herodotos would not have omitted to say so, had he ever heard of it; for it would have confirmed his own belief in the Egyptian origin of Greek religion and civilisation."
+    },
+    {
+     "label": "19",
+     "text": "It does not come from modern researches into the beliefs of ancient peoples; for these have disclosed absolutely nothing in the way of evidence for a Phoenician or Egyptian philosophy. It is a mere residuum of the Alexandrian passion for allegory."
+    },
+    {
+     "label": "20",
+     "text": "Philosophy, on the other hand, can only be expressed in abstract language, and it can only be transmitted by educated men, whether by means of books or oral teaching. Now we know of no Greek, in the times we are dealing with, who knew enough of any Oriental language to read an Egyptian book or even to listen to the discourse of an Egyptian priest, and we never hear till a late date of Oriental teachers who wrote or spoke in Greek. The Greek traveller in Egypt would no doubt pick up a few words of Egyptian, and it is certain that somehow or other the priests could make themselves understood by the Greeks."
+    },
+    {
+     "label": "23",
+     "text": "people, the pairing of boxers and wrestlers, and so forth. This is clearly the origin of the art which the Greeks called λογιστική, and they certainly borrowed that from Egypt; but there is not the slightest trace of what the Greeks called ἀριθμητική, or the scientific study of numbers. The geometry of the Rhind papyrus is of a similarly utilitarian character, and Herodotos, who tells us that Egyptian geometry arose from the necessity of measuring the land afresh after the inundations, is obviously far nearer the mark than Aristotle, who says that it grew out of the leisure enjoyed by the priestly caste."
+    },
+    {
+     "label": "24",
+     "text": "These things point to the use of the triangle of which the sides are 3, 4, 5, and which has always a right angle. We know that this triangle was used from an early date among the Chinese and the Hindus, who doubtless got it from Babylon, and we shall see that Thales probably learnt the use of it in Egypt. There is no reason whatever for supposing that any of these peoples had in any degree troubled themselves to give a theoretical"
+    }
+   ]
+  },
+  {
+   "id": "gksheath",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "Chapter IV, tradition as to the origin of geometry",
+     "text": "Many Greek writers besides Proclus give a similar account of the origin of geometry. Herodotus says that Sesostris (Ramses II, circa 1300 B.C.) distributed the land among all the Egyptians in equal rectangular plots, on which he levied an annual tax; when therefore the river swept away a portion of a plot and the owner applied for a corresponding reduction in the tax, surveyors had to be sent down to certify what the reduction in the area had been. ' This, in my opinion (SoKeei fjioi) ', he continues, ' was the origin of geometry, which then passed into Greece.'1 The same story, a little amplified, is repeated by other writers, Heron of Alexandria,2 Diodorus Siculus,3 and Strabo.4 True, all these statements (even if that in Proclus was taken directly from Eudemus's History of Geometry) may all be founded on the passage of Herodotus, and Herodotus may have stated as his own inference what he was told in Egypt; for Diodorus gives it as an Egyptian tradition that geometry and astronomy were the discoveries of Egypt, and says that the Egyptian priests claimed Solon, Pythagoras, Plato, Democritus, Oenopides of Chios, and Eudoxus as their pupils. But the Egyptian claim to the discoveries was never disputed by the Greeks."
+    },
+    {
+     "label": "Chapter IV, on rope-stretching",
+     "text": "The Egyptians were extremely careful about the orientation of their temples, and the use of ropes and pegs for marking out the limits, e.g. corners, of the sacred precincts is portrayed in all pictures of the laying of foundation stones of temples.1 The operation of ' rope-stretching ' is mentioned in an inscription on leather in the Berlin Museum as having been in use as early as Amenemhat I (say 2300 B.C.).2 Now it was the practice of ancient Indian and probably also of Chinese geometers to make, for instance, a right angle by stretching a rope divided into three lengths in the ratio of the sides of a rightangled triangle in rational numbers, e.g. 3, 4, 5, in such a way that the three portions formed a triangle, when of course a right angle would be formed at the point where the two smaller sides meet. There seems to be no doubt that the Egyptians knew that the triangle (3, 4, 5), the sides of which are so related that the square on the greatest side is equal to the sum of the squares on the other two, is right-angled; if this is so, they were acquainted with at least one case of the famous proposition of Pythagoras. Egyptian geometry, i. e. mensuration."
+    }
+   ]
+  },
+  {
+   "id": "gkspeet",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "31",
+     "text": "It appears to me that geometry was discovered in this way and that it afterwards came over into Greece.” The statement with regard to the equal division of land between the people has probably little historical value, but we need have no doubts as to the soundness of the derivation of Greek geometry from Egypt. Geometry is an intensely practical science and would naturally first appear in a country where land was of very great value, in other words, in a highly agricultural country."
+    },
+    {
+     "label": "32",
+     "text": "The literal meaning of the word is “ ropestretchers, and it is suggested 2 * that they were acquainted with the fact that a triangle whose sides were 3, 4 and 5 contained a right-angle, and that they constructed right-angles accordingly, as did the Chinese and the Indians. J H or this last statement I can find no foundation whatsoever; nothing in Egyptian mathematics suggests that the Egyptians were acquainted even with special cases of Pythagoras' theorem concerning the squares on the sides of a right-angled triangle. That the harpedonaptai were land-measurers on the other hand is most probable, indeed we can even see such persons at work in the pictures on the walls of Egyptian tombs. In the tomb of Ivhaemhet at Thebes we see a number of men equipped with ropes and writing material measuring a field, and there is a similar scene in the tomb of Menena/ In either case the persons engaged in the work might most suitably be described as \"rope-stretchers\"; the very unit by which fields were measured was a “ reel of rope of 100 cubits in length (see p. 24)."
+    }
+   ]
+  },
+  {
+   "id": "gksimhausengreek",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "While the source material of the earliest Greek mathematical texts is probably too scarce to trace its beginnings, a comparison of extant Egyptian and Greek sources reveals not only differences but also similarities. It is noteworthy in this respect that specific links to Egyptian and also Mesopotamian mathematical sources can be drawn, which indicates that the mathematical knowledge of both cultures served as the basis for the evolution of Greek mathematics."
+    }
+   ]
+  },
+  {
+   "id": "gkslefkowitz",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The existence of such a formal Egyptian mystery system of education was not confirmed by actual Egyptian sources once they could be read and translated. […] This entry reviews the evidence for these claims and concludes that although the Greeks had great respect for Egyptian wisdom and piety, what has always been known as Greek philosophy derives from the original work of Greeks."
+    }
+   ]
+  },
+  {
+   "id": "gksanakwue",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It then goes ahead to posit the three hypotheses that link Greek philosophy to have developed from the cultural materiality of Ancient Egypt, and the Eurocentric travesty of history in recognising influences of philosophy as from Europe alone, apart from Egypt."
+    }
+   ]
+  },
+  {
+   "id": "gksreggiani",
+   "projectId": "pgkdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The chapter focuses on the most relevant features of Greek medicine in its historical development, highlighting the main factors of ‘rationality’ and ‘irrationality’ by means of a comparison with Egyptian medicine, in the attempt to outline a framework of interactions and cross‑connections."
+    }
+   ]
+  }
+ ]
+}

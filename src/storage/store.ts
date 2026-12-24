@@ -18,7 +18,7 @@ export type Change =
 const LAST_PROJECT = 'last-project';
 
 const emptyData = (project: Project): ProjectData => ({
-  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [],
+  project, publications: [], sources: [], annotations: [], claims: [], relations: [], concepts: [], controversies: [], gaps: [], notes: [], ancientSources: [], names: [],
 });
 
 /**
@@ -77,7 +77,7 @@ export class Store {
     this.set({ projects, data: id ? await this.load(id) : null });
   }
 
-  async createProject(input: Pick<Project, 'title' | 'question' | 'description' | 'discipline'>): Promise<Project> {
+  async createProject(input: Pick<Project, 'title' | 'question' | 'description' | 'discipline' | 'modules'>): Promise<Project> {
     const t = now();
     const project: Project = { ...input, id: newId('p'), questions: [], createdAt: t, updatedAt: t };
     await this.db.write({ puts: [{ store: 'projects', value: project }] });
@@ -200,12 +200,57 @@ export class Store {
         .map((c): Change => ({ op: 'put', in: 'claims', value: { ...c, evidence: c.evidence.map((e) => (e.publicationId && gone.has(e.publicationId) ? { ...e, publicationId: undefined } : e)) } })),
       ...d.annotations.filter((a) => gone.has(a.publicationId)).map((a): Change => ({ op: 'delete', in: 'annotations', id: a.id })),
       ...sources.map((s): Change => ({ op: 'delete', in: 'sources', id: s.id })),
+      ...this.detachFromSourcesAndNames(goneClaims, gone),
       ...ids.map((id): Change => ({ op: 'delete', in: 'publications', id })),
     ];
     return this.commit(changes, { deletes: sources.flatMap((s) => [{ store: 'sourceTexts' as const, id: s.id }, { store: 'files' as const, id: s.id }]) });
   }
 
-  removeClaims(ids: ID[]): Promise<() => Promise<void>> { return this.commit(this.detachClaims(new Set(ids))); }
+  removeClaims(ids: ID[]): Promise<() => Promise<void>> {
+    const gone = new Set(ids);
+    return this.commit([...this.detachClaims(gone), ...this.detachFromSourcesAndNames(gone, new Set())]);
+  }
+
+  /** Clears references to deleted claims and publications inside original sources and names. */
+  private detachFromSourcesAndNames(goneClaims: Set<ID>, gonePubs: Set<ID>): Change[] {
+    const d = this.require();
+    // Drops `publicationId` and `claimId` values, and entries of `claimIds`, that point at a deleted record.
+    const clean = <T>(value: T): T => {
+      if (Array.isArray(value)) return value.map(clean) as T;
+      if (!value || typeof value !== 'object') return value;
+      return Object.fromEntries(Object.entries(value).map(([k, v]) => {
+        if (k === 'publicationId' && gonePubs.has(v as ID)) return [k, undefined];
+        if (k === 'claimId' && goneClaims.has(v as ID)) return [k, undefined];
+        if (k === 'claimIds') return [k, (v as ID[]).filter((id) => !goneClaims.has(id))];
+        return [k, clean(v)];
+      })) as T;
+    };
+    const affected = (r: unknown) => { const t = JSON.stringify(r); return [...goneClaims, ...gonePubs].some((id) => t.includes(`"${id}"`)); };
+    return [
+      ...d.ancientSources.filter(affected).map((v): Change => ({ op: 'put', in: 'ancientSources', value: clean(v) })),
+      ...d.names.filter(affected).map((v): Change => ({ op: 'put', in: 'names', value: clean(v) })),
+    ];
+  }
+
+  removeAncientSource(id: ID): Promise<() => Promise<void>> {
+    const d = this.require();
+    return this.commit([
+      ...d.claims.filter((c) => c.sourceRefs?.some((r) => r.sourceId === id)).map((c): Change => ({ op: 'put', in: 'claims', value: { ...c, sourceRefs: c.sourceRefs!.filter((r) => r.sourceId !== id) } })),
+      ...d.relations.filter((r) => r.promptedBy?.sourceId === id).map((r): Change => ({ op: 'put', in: 'relations', value: { ...r, promptedBy: undefined } })),
+      ...d.names.filter((n) => n.sourceIds.includes(id) || n.roles.some((r) => r.sourceId === id))
+        .map((n): Change => ({ op: 'put', in: 'names', value: { ...n, sourceIds: n.sourceIds.filter((x) => x !== id), roles: n.roles.map((r) => (r.sourceId === id ? { ...r, sourceId: undefined } : r)) } })),
+      { op: 'delete', in: 'ancientSources', id },
+    ]);
+  }
+
+  removeName(id: ID): Promise<() => Promise<void>> {
+    const d = this.require();
+    return this.commit([
+      ...d.claims.filter((c) => c.nameIds?.includes(id)).map((c): Change => ({ op: 'put', in: 'claims', value: { ...c, nameIds: c.nameIds!.filter((x) => x !== id) } })),
+      ...d.names.filter((n) => n.id !== id && n.links.some((l) => l.to === id)).map((n): Change => ({ op: 'put', in: 'names', value: { ...n, links: n.links.filter((l) => l.to !== id) } })),
+      { op: 'delete', in: 'names', id },
+    ]);
+  }
 
   private detachClaims(gone: Set<ID>): Change[] {
     if (!gone.size) return [];

@@ -20,6 +20,8 @@ export function Search({ onClose }: { onClose: () => void }) {
       ...data.claims.filter((c) => m(c.normalized, c.quotation, claimHolder(c, pubs.get(c.publicationId)), c.notes)).slice(0, 12).map((c): Hit => ({ view: 'claims', id: c.id, kind: 'Claim', title: c.normalized, note: `${claimHolder(c, pubs.get(c.publicationId))}${pubs.get(c.publicationId) ? `, ${shortYear(pubs.get(c.publicationId)!)}` : ''}` })),
       ...data.publications.filter((p) => m(p.title, p.containerTitle, ...p.authors.map((a) => `${a.given ?? ''} ${a.family}`))).slice(0, 8).map((p): Hit => ({ view: 'library', id: p.id, kind: 'Publication', title: p.title, note: `${authorsShort(p)}, ${shortYear(p)}` })),
       ...data.concepts.filter((k) => m(k.name, k.scopeNote, ...k.attestations.map((a) => `${a.term} ${a.tradition}`))).slice(0, 6).map((k): Hit => ({ view: 'concepts', id: k.id, kind: 'Concept', title: k.name, note: truncate(k.scopeNote, 80) })),
+      ...data.ancientSources.filter((s) => m(s.title, ...s.aliases, s.siglum, s.description, ...s.passages.flatMap((p) => p.versions.map((v) => v.text)))).slice(0, 6).map((s): Hit => ({ view: 'sources', id: s.id, kind: 'Source', title: s.title, note: s.siglum ?? '' })),
+      ...data.names.filter((n) => m(n.name, n.transliteration, ...n.variants)).slice(0, 6).map((n): Hit => ({ view: 'names', id: n.id, kind: 'Name', title: n.name, note: n.transliteration ?? '' })),
       ...data.controversies.filter((v) => m(v.title, v.centralQuestion)).slice(0, 4).map((v): Hit => ({ view: 'controversies', id: v.id, kind: 'Controversy', title: v.title, note: '' })),
       ...data.notes.filter((n) => m(n.title, n.body)).slice(0, 6).map((n): Hit => ({ view: 'notebook', id: n.id, kind: 'Note', title: n.title || 'Untitled note', note: '' })),
     ];
@@ -31,7 +33,7 @@ export function Search({ onClose }: { onClose: () => void }) {
       <input type="search" autoFocus aria-label="Search" placeholder="Wording, author, title, concept or note" value={query} onChange={(e) => { setQuery(e.target.value); setAt(0); }}
         onKeyDown={(e) => { if (e.key === 'ArrowDown') { e.preventDefault(); setAt(Math.min(hits.length - 1, at + 1)); } else if (e.key === 'ArrowUp') { e.preventDefault(); setAt(Math.max(0, at - 1)); } }} />
       <ul className="hits" ref={list}>{hits.map((h, i) => <li key={h.view + h.id}><button type="button" className={i === at ? 'hit-on' : ''} onClick={() => open(h)}><span className="hit-kind">{h.kind}</span><span>{h.title}{h.note && <span className="dim"> {h.note}</span>}</span></button></li>)}</ul>
-      <p className="hint" role="status">{query.trim() ? (hits.length ? '' : 'Nothing found.') : 'Search covers claims, publications, concepts, controversies and notes.'}</p>
+      <p className="hint" role="status">{query.trim() ? (hits.length ? '' : 'Nothing found.') : 'Search covers claims, publications, primary sources, names, concepts, controversies and notes.'}</p>
     </Dialog>
   );
 }

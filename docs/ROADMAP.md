@@ -2,7 +2,14 @@
 
 This is a proposed order, not a set of commitments. User research with working scholars should come first and may change it.
 
-## 1.1: Trust and daily use
+## Egyptology
+- Review of the nine projects by Egyptologists, beginning with the [open points of the AI review](EGYPTOLOGICAL_REVIEW.md#what-an-egyptologist-should-decide).
+- Full texts of recent works, where a researcher has lawful access, in place of abstracts.
+- Trismegistos and the Topographical Bibliography, after reading their terms and asking their editors.
+- Quadrats, the extended sign block, Demotic and Coptic.
+- Assyriology or Classics as the second module, to test whether the general parts are general enough.
+
+## 1.2: Trust and daily use
 - Usability sessions with historians, classicists and graduate students.
 - Tests in Safari itself, on real phones, and with screen readers.
 - Zotero connection through its web API, reusing the `Registry` interface, with collections and tags.
@@ -10,13 +17,12 @@ This is a proposed order, not a set of commitments. User research with working s
 - Reminders to back up, and automatic saving of the project file to a chosen folder where the browser allows it.
 - Optional PDFs inside project files.
 
-## 1.2: Harder sources
+## 1.3: Harder sources
 - Text recognition for scans, run locally and labelled as recognized text.
 - Better reading order for columns, footnotes and critical apparatus.
-- Quotations in the original beside a translation, including right-to-left scripts.
-- Parallel editions: match one claim against several texts and show the variants.
+- Right-to-left scripts.
 
-## 1.3: Scale
+## 1.4: Scale
 - Bundled lines and collapsed groups for genealogies of several hundred claims.
 - Merge publications, concepts and projects, with a review of differences.
 - Saved filters and views.

@@ -1,0 +1,47 @@
+# The Egyptology module
+
+Egyptology is the first specialised module. The general platform does not depend on it: a project shows the module's tools only if they are switched on under *Overview › Edit project › Specialised tools*. They are suggested when the discipline of a new project is Egyptology.
+
+## What it adds
+
+Three parts are useful in any field that works with original sources, so they are available in every project.
+
+| View | What it does |
+|---|---|
+| **Primary sources** | Papyri, ostraca, stelae, tombs, temples, objects, sites and datasets, recorded apart from the modern works that discuss them. A passage can hold original signs, transliterations, several translations and a commentary side by side. Two versions can be compared word by word. |
+| **Names** | People, rulers, deities, places, titles and institutions, with spellings, dictionary numbers, ties to each other and the roles they had at different times. |
+| **Interpretations** | Every publication that discusses one source, name, concept or controversy, in order of date, with the finds and rereadings between them. *Trace its history* on a claim follows its answers in both directions. |
+
+Two are specific to Egyptology.
+
+| View | What it does |
+|---|---|
+| **Chronology** | Dynasties and reigns under competing reconstructions, with the size of the disagreement. You can add your own scheme. The page for a dynasty lists the sources, rulers and claims of your project that belong to it. |
+| **Signs and transliteration** | Keyboard letters become transliteration (`mAat` → `mꜣꜥt`) in the house style you choose. Gardiner numbers and Manuel de Codage become hieroglyphs, and hieroglyphs give their numbers. 1,072 signs can be searched by number, sound or description. |
+
+**Import from ORAEC**, under *Primary sources*, fetches one of about 13,000 texts of the *Thesaurus Linguae Aegyptiae*, with its editor and licence.
+
+## How certainty is recorded
+
+- **Kinds of evidence.** *Textual*, *archaeological*, *scientific* and *modern interpretation* are separate labels. They are given to sources, to the evidence for a claim, to each comment on a passage and to each role of a name.
+- **Disputed places.** A passage can carry disputed readings, alternative translations, uncertain restorations, identifications, dates and interpretations. Each lists the proposals, who made them, the argument and the publication, and stays open until you settle it. Open ones are collected under *Interpretations*.
+- **Discoveries.** A source keeps the dates on which it was found, published, reread or dated. A relation between two claims can name the discovery that prompted it.
+
+## The demonstration projects
+
+Nine projects show the tools on real debates. Their [sources](EGYPTOLOGY_SOURCES.md) are listed, and an [AI review](EGYPTOLOGICAL_REVIEW.md) records what was corrected and what an Egyptologist still has to decide. Statements marked “added in review from general knowledge” rest on no source that was checked.
+
+## Limits
+
+- Signs are shown in a line. Grouping marks (`:`, `*`) are read, but quadrats are not drawn. For typeset hieroglyphs, use JSesh or a similar program.
+- The sign list covers the basic Unicode block. The extended block of Unicode 16 has no entries, and the bundled font may not draw all of it.
+- A sign that a corpus could not encode appears as ⯑. A few signs in the list have no description in the Unicode data.
+- The reference dates follow the *Thesaurus Linguae Aegyptiae*. They are a convention, and early dates in particular are uncertain. The dates of Breasted (1905) and Petrie (1906) are superseded and are shown for the history of the debate.
+- Texts from ORAEC have German translations. The program does not translate them.
+- Coptic, Demotic and cuneiform can be typed or pasted into any text field, but there is no sign list or keyboard for them.
+
+## Compatibility with version 1.0
+
+- Projects made with version 1.0 open unchanged. The browser's database gains two empty collections.
+- A project that uses none of the new records is still exported in format 1, which version 1.0 can open. Otherwise the file has format 2, which version 1.0 refuses with a message.
+- **Going back.** Once this version has opened the database, version 1.0 at the same address cannot read it. It warns and works in temporary memory. Nothing is deleted, and the projects reappear in the newer version. Download project files before trying a new version if you may want to return.

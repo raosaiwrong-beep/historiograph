@@ -1,8 +1,8 @@
-import type { Claim, Controversy, Origin, ProjectData, Publication, Relation } from '../domain/types';
+import type { AncientSource, Claim, Controversy, Origin, ProjectData, Publication, Relation } from '../domain/types';
 import { claimCitation, claimHolder, fullReference } from '../domain/citation';
-import { formatPeriod, publicationYearLabel } from '../domain/dates';
+import { formatPeriod, formatYear, publicationYearLabel } from '../domain/dates';
 import { byId } from '../domain/util';
-import { STATUSES, claimTypeLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
+import { categoryLabel, cruxKindLabel, eventKindLabel, evidenceKindLabel, nameKindLabel, STATUSES, claimTypeLabel, versionKindLabel, confidenceLabel, equivalenceLabel, isMachine, ORIGIN_LABEL, relationTerm, statusLabel } from '../domain/vocab';
 import { positionViews } from '../analysis/controversies';
 import { toCsv } from './csv';
 
@@ -13,16 +13,56 @@ const oneLine = (s: string): string => s.replace(/\s+/g, ' ').trim();
 const cellMd = (s: string): string => oneLine(s).replace(/\|/g, '\\|');
 
 export function claimsCsv(d: ProjectData): string {
-  const pubs = byId(d.publications), concepts = byId(d.concepts);
+  const pubs = byId(d.publications), concepts = byId(d.concepts), sources = byId(d.ancientSources), names = byId(d.names);
+  // Extra columns come last and only when they hold something, so that older spreadsheets and scripts keep working.
+  const extra = d.claims.some((c) => c.sourceRefs?.length || c.nameIds?.length || c.evidence.some((e) => e.kind));
   return toCsv(
-    ['id', 'claim', 'claim_origin', 'quotation', 'held_by', 'publication', 'publication_year', 'publication_date_label', 'page', 'locator', 'period_discussed', 'period_start', 'period_end', 'type', 'concepts', 'confidence', 'verification_status', 'evidence_for', 'evidence_against', 'citation'],
+    ['id', 'claim', 'claim_origin', 'quotation', 'held_by', 'publication', 'publication_year', 'publication_date_label', 'page', 'locator', 'period_discussed', 'period_start', 'period_end', 'type', 'concepts', 'confidence', 'verification_status', 'evidence_for', 'evidence_against', 'citation', ...(extra ? ['evidence_kinds', 'primary_sources', 'names'] : [])],
     chronological(d).map((c) => {
       const p = pubs.get(c.publicationId);
       return [c.id, c.normalized, ORIGIN_LABEL[c.normalizedOrigin], c.quotation, claimHolder(c, p), p?.title, p?.year, p ? publicationYearLabel(p) : '', c.page, c.locator, formatPeriod(c.periodStart, c.periodEnd, c.periodLabel), c.periodStart, c.periodEnd,
         claimTypeLabel(c.type), c.conceptIds.map((i) => concepts.get(i)?.name).filter(Boolean).join('; '), confidenceLabel(c.confidence), statusLabel(c.status),
-        c.evidence.filter((e) => e.stance === 'for').map((e) => e.text).join(' | '), c.evidence.filter((e) => e.stance === 'against').map((e) => e.text).join(' | '), claimCitation(c, p)];
+        c.evidence.filter((e) => e.stance === 'for').map((e) => e.text).join(' | '), c.evidence.filter((e) => e.stance === 'against').map((e) => e.text).join(' | '), claimCitation(c, p),
+        ...(extra ? [[...new Set(c.evidence.flatMap((e) => (e.kind ? [evidenceKindLabel(e.kind)] : [])))].join('; '), (c.sourceRefs ?? []).map((r) => refText(sources.get(r.sourceId), r.passageId)).filter(Boolean).join('; '), (c.nameIds ?? []).map((i) => names.get(i)?.name).filter(Boolean).join('; ')] : [])];
     }),
   );
+}
+
+const refText = (s?: AncientSource, passageId?: string): string => (s ? `${s.title}${passageId ? `, ${s.passages.find((p) => p.id === passageId)?.label ?? ''}` : ''}` : '');
+
+/** One row for each version of each passage, so that editions can be compared in a spreadsheet. */
+export function sourcesCsv(d: ProjectData): string {
+  const pubs = byId(d.publications);
+  return toCsv(
+    ['source', 'kind', 'evidence', 'number', 'date', 'findspot', 'holding', 'trismegistos', 'oraec', 'passage', 'signs', 'version', 'language', 'text', 'made_by', 'publication', 'locator', 'licence', 'disputed_places'],
+    d.ancientSources.flatMap((s) => {
+      const head = [s.title, categoryLabel(s.category), s.evidence.map(evidenceKindLabel).join('; '), s.siglum, s.dateLabel || formatPeriod(s.dateNotBefore, s.dateNotAfter), s.findspot, s.holding, s.ids.tm, s.ids.oraec];
+      const rows = s.passages.flatMap((p) => {
+        const tail = p.cruxes.map((c) => `${cruxKindLabel(c.kind)}: ${c.at}. ${c.question} ${c.options.map((o) => `${o.text}${o.proposedBy ? ` (${o.proposedBy})` : ''}`).join(' / ')}`).join(' | ');
+        return (p.versions.length ? p.versions : [undefined]).map((v) => [...head, p.label, p.signs, v && versionKindLabel(v.kind), v?.language, v?.text, v?.credit, v?.publicationId && pubs.get(v.publicationId)?.title, v?.locator, v?.licence, tail]);
+      });
+      return rows.length ? rows : [[...head, ...Array<undefined>(10).fill(undefined)]];
+    }),
+  );
+}
+
+function sourceMarkdown(s: AncientSource, d: ProjectData): string[] {
+  const pubs = byId(d.publications);
+  const at = (id?: string, loc?: string) => { const p = id ? pubs.get(id) : undefined; return p ? ` (${claimHolderless(p)}${loc ? `, ${loc}` : ''})` : loc ? ` (${loc})` : ''; };
+  const facts = [categoryLabel(s.category), s.siglum, s.dateLabel || formatPeriod(s.dateNotBefore, s.dateNotAfter), s.findspot && `found at ${s.findspot}`, s.holding, s.evidence.length && `evidence: ${s.evidence.map((e) => evidenceKindLabel(e).toLowerCase()).join(', ')}`, s.ids.tm && `TM ${s.ids.tm}`].filter(Boolean);
+  const out = [`### ${s.title}`, '', `*${facts.join('; ')}.*`, '', ...(s.description ? [s.description, ''] : [])];
+  for (const p of s.passages.slice(0, 40)) {
+    out.push(`**${p.label}**`, '');
+    if (p.signs) out.push(p.signs, '');
+    for (const v of p.versions) out.push(`- ${versionKindLabel(v.kind)}${v.language && v.kind !== 'transliteration' ? ` (${v.language})` : ''}: ${oneLine(v.text)} — ${v.credit}${at(v.publicationId, v.locator)}${v.licence ? `, ${v.licence}` : ''}`);
+    for (const c of p.commentary) out.push(`- ${evidenceKindLabel(c.kind)}: ${oneLine(c.text)}${at(c.publicationId, c.locator)}${machineNote(c.origin)}`);
+    for (const c of p.cruxes) out.push(`- ${cruxKindLabel(c.kind)} (${c.settled ? 'settled' : 'open'}, ${c.certainty}): ${c.at}. ${c.question} ${c.options.map((o) => `*${o.text}*${o.proposedBy ? `, ${o.proposedBy}` : ''}${at(o.publicationId, o.locator)}`).join('; ')}.`);
+    out.push('');
+  }
+  if (s.passages.length > 40) out.push(`*${s.passages.length - 40} more passages are left out here. The CSV export of primary sources has all of them.*`, '');
+  if (s.events.length) out.push(...[...s.events].sort((a, b) => a.year - b.year).map((e) => `- ${formatYear(e.year)}, ${eventKindLabel(e.kind).toLowerCase()}: ${e.label}${at(e.publicationId, e.locator)}`), '');
+  if (s.provenance) out.push(`*${s.provenance}*`, '');
+  return out;
 }
 
 export function relationsCsv(d: ProjectData): string {
@@ -73,8 +113,8 @@ export function resolveNoteReferences(body: string, d: ProjectData): string {
   return body.replace(/\[\[claim:([a-z0-9]+)\]\]/gi, (_m, id: string) => { const c = claims.get(id); return c ? `(${claimCitation(c, pubs.get(c.publicationId))})` : '[reference to a deleted claim]'; });
 }
 
-export interface ReportOptions { questions: boolean; claims: boolean; relations: boolean; controversies: boolean; concepts: boolean; gaps: boolean; notes: boolean; bibliography: boolean; onlyVerified: boolean }
-export const DEFAULT_REPORT: ReportOptions = { questions: true, claims: true, relations: true, controversies: true, concepts: true, gaps: true, notes: true, bibliography: true, onlyVerified: false };
+export interface ReportOptions { sources: boolean; names: boolean; questions: boolean; claims: boolean; relations: boolean; controversies: boolean; concepts: boolean; gaps: boolean; notes: boolean; bibliography: boolean; onlyVerified: boolean }
+export const DEFAULT_REPORT: ReportOptions = { sources: true, names: true, questions: true, claims: true, relations: true, controversies: true, concepts: true, gaps: true, notes: true, bibliography: true, onlyVerified: false };
 
 export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date()): string {
   const pubs = byId(d.publications), claims = byId(d.claims), concepts = byId(d.concepts);
@@ -98,7 +138,8 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
       if (period) out.push(`- Period discussed: ${period}`);
       const names = c.conceptIds.map((i) => concepts.get(i)?.name).filter(Boolean);
       if (names.length) out.push(`- Concepts: ${names.join('; ')}`);
-      for (const e of c.evidence) out.push(`- ${e.stance === 'for' ? 'Evidence' : 'Counter-evidence'}: ${e.text}${machineNote(e.origin)}`);
+      if (c.sourceRefs?.length) out.push(`- Primary sources: ${c.sourceRefs.map((r) => refText(d.ancientSources.find((s) => s.id === r.sourceId), r.passageId)).join('; ')}`);
+      for (const e of c.evidence) out.push(`- ${e.stance === 'for' ? 'Evidence' : 'Counter-evidence'}${e.kind ? ` (${evidenceKindLabel(e.kind).toLowerCase()})` : ''}: ${e.text}${machineNote(e.origin)}`);
       out.push('');
     }
   }
@@ -111,6 +152,8 @@ export function markdownReport(d: ProjectData, o: ReportOptions, date = new Date
     if (inf.length) out.push('### Inferred relations', '', 'A reader proposes each of these connections; no source states them.', '', ...list(inf), '');
   }
   if (o.controversies && d.controversies.length) out.push('## Controversies', '', ...d.controversies.map((v) => controversyMarkdown(v, d)), '');
+  if (o.sources && d.ancientSources.length) out.push('## Primary sources', '', ...d.ancientSources.flatMap((s) => sourceMarkdown(s, d)));
+  if (o.names && d.names.length) out.push('## Names', '', ...d.names.map((n) => `- **${n.name}**${n.transliteration ? ` (*${n.transliteration}*)` : ''}, ${nameKindLabel(n.kind).toLowerCase()}${formatPeriod(n.start, n.end, n.dateLabel) ? `, ${formatPeriod(n.start, n.end, n.dateLabel)}` : ''}. ${n.description}${n.roles.length ? ` ${n.roles.map((r) => `${r.periodLabel}: ${r.role} [${evidenceKindLabel(r.basis).toLowerCase()}]`).join('; ')}.` : ''}`), '');
   if (o.concepts && d.concepts.some((c) => c.attestations.length)) {
     out.push('## Concepts compared', '');
     for (const k of d.concepts.filter((c) => c.attestations.length)) {

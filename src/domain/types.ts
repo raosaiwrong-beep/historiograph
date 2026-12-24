@@ -63,6 +63,9 @@ export interface ResearchQuestion {
   note?: string;
 }
 
+/** Optional sets of tools for one field. The general platform works without any. */
+export type ModuleId = 'egyptology';
+
 export interface Project {
   id: ID;
   title: string;
@@ -70,6 +73,10 @@ export interface Project {
   description: string;
   discipline: string;
   questions: ResearchQuestion[];
+  /** Specialised tools switched on for this project. Absent means none. */
+  modules?: ModuleId[];
+  /** Chronologies entered by the researcher, beside the built-in ones. */
+  chronologies?: ChronologyScheme[];
   isDemo?: boolean;
   createdAt: string;
   updatedAt: string;
@@ -188,8 +195,13 @@ export interface EvidenceItem {
   /** Where the evidence is stated, if it has been traced. */
   publicationId?: ID;
   locator?: string;
+  /** What sort of evidence it is. Absent in records made before 1.1. */
+  kind?: EvidenceKind;
   origin: Origin;
 }
+
+/** Keeps what survives from antiquity apart from what scholars make of it. */
+export type EvidenceKind = 'textual' | 'archaeological' | 'scientific' | 'interpretation';
 
 export interface StatusEvent {
   status: VerificationStatus;
@@ -220,6 +232,10 @@ export interface Claim {
   periodEnd?: number | null;
   periodLabel?: string;
   conceptIds: ID[];
+  /** Ancient or original sources the claim is about. */
+  sourceRefs?: SourceRef[];
+  /** People, deities, places, titles or institutions the claim is about. */
+  nameIds?: ID[];
   evidence: EvidenceItem[];
   confidence: Confidence;
   status: VerificationStatus;
@@ -242,6 +258,8 @@ export interface Relation {
   evidenceQuote?: string;
   evidencePublicationId?: ID;
   evidenceLocator?: string;
+  /** A discovery or rereading that prompted this response, if one is recorded. */
+  promptedBy?: EventRef;
   origin: Origin;
   createdAt: string;
 }
@@ -347,6 +365,184 @@ export interface Note {
   updatedAt: string;
 }
 
+// ---- Original sources and names ------------------------------------------
+
+export type SourceCategory =
+  | 'papyrus' | 'ostracon' | 'stela' | 'tomb' | 'temple' | 'statue' | 'tablet' | 'manuscript' | 'object' | 'site' | 'composition' | 'dataset' | 'other';
+
+/** Points at an original source, or at one passage of it. */
+export interface SourceRef { sourceId: ID; passageId?: ID }
+export interface EventRef { sourceId: ID; eventId: ID }
+
+export type TextVersionKind = 'transliteration' | 'translation' | 'edition';
+export type Certainty = 'secure' | 'probable' | 'uncertain';
+
+/** One scholar's text of a passage. Several can stand side by side. */
+export interface TextVersion {
+  id: ID;
+  kind: TextVersionKind;
+  language?: string;
+  text: string;
+  /** Who made it, in words fit for a citation. */
+  credit: string;
+  publicationId?: ID;
+  locator?: string;
+  /** Terms under which the text is reproduced. */
+  licence?: string;
+  origin: Origin;
+}
+
+export type CruxKind = 'reading' | 'translation' | 'restoration' | 'identification' | 'date' | 'interpretation';
+
+export interface CruxOption {
+  id: ID;
+  text: string;
+  /** Scholar or publication that proposes it. */
+  proposedBy?: string;
+  argument?: string;
+  publicationId?: ID;
+  locator?: string;
+  claimId?: ID;
+}
+
+/** A place where scholars read, restore, translate or identify differently. */
+export interface Crux {
+  id: ID;
+  kind: CruxKind;
+  /** The words, signs or object at issue. */
+  at: string;
+  question: string;
+  options: CruxOption[];
+  certainty: Certainty;
+  settled: boolean;
+  note?: string;
+  origin: Origin;
+}
+
+export interface Commentary {
+  id: ID;
+  text: string;
+  kind: EvidenceKind;
+  publicationId?: ID;
+  locator?: string;
+  origin: Origin;
+}
+
+export interface SourcePassage {
+  id: ID;
+  label: string;
+  /** Original signs in Unicode. */
+  signs?: string;
+  /** Sign-by-sign encoding, such as Gardiner numbers. */
+  encoding?: string;
+  versions: TextVersion[];
+  commentary: Commentary[];
+  cruxes: Crux[];
+}
+
+/** Something that changed what could be known: a find, a publication, a rereading. */
+export interface SourceEvent {
+  id: ID;
+  kind: 'found' | 'published' | 'reread' | 'dated' | 'lost' | 'other';
+  year: number;
+  label: string;
+  note?: string;
+  publicationId?: ID;
+  locator?: string;
+  origin: Origin;
+}
+
+/** The thing itself (a papyrus, a stela, a site), as opposed to modern books about it. */
+export interface AncientSource {
+  id: ID;
+  projectId: ID;
+  title: string;
+  aliases: string[];
+  category: SourceCategory;
+  /** What it offers a historian: words, material remains, or both. */
+  evidence: ('textual' | 'archaeological' | 'scientific')[];
+  siglum?: string;
+  language?: string;
+  script?: string;
+  genre?: string;
+  findspot?: string;
+  holding?: string;
+  dynasty?: string;
+  reign?: string;
+  dateLabel?: string;
+  dateNotBefore?: number | null;
+  dateNotAfter?: number | null;
+  description: string;
+  /** Numbers in outside databases. */
+  ids: { tm?: string; tla?: string; oraec?: string; topbib?: string; url?: string };
+  events: SourceEvent[];
+  passages: SourcePassage[];
+  /** Where the record itself was taken from. */
+  provenance?: string;
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type NameKind = 'person' | 'ruler' | 'deity' | 'place' | 'title' | 'institution';
+
+/** One role or meaning at one time, so that change can be followed. */
+export interface NameRole {
+  id: ID;
+  periodLabel: string;
+  start?: number | null;
+  end?: number | null;
+  role: string;
+  basis: EvidenceKind;
+  sourceId?: ID;
+  publicationId?: ID;
+  locator?: string;
+  claimIds: ID[];
+  origin: Origin;
+}
+
+export interface NameEntry {
+  id: ID;
+  projectId: ID;
+  kind: NameKind;
+  name: string;
+  transliteration?: string;
+  signs?: string;
+  variants: string[];
+  start?: number | null;
+  end?: number | null;
+  dateLabel?: string;
+  description: string;
+  ids: { tla?: string; tm?: string; url?: string };
+  sourceIds: ID[];
+  roles: NameRole[];
+  /** Ties to other names: family, office, worship. */
+  links: { id: ID; to: ID; label: string; publicationId?: ID; locator?: string; origin: Origin }[];
+  origin: Origin;
+  createdAt: string;
+  updatedAt: string;
+}
+
+/** One proposed set of dates. Several are kept side by side; none is "the" chronology. */
+export interface ChronologyScheme {
+  id: ID;
+  label: string;
+  source: string;
+  licence?: string;
+  note?: string;
+  entries: ChronologyEntry[];
+}
+export interface ChronologyEntry {
+  /** "18" for the Eighteenth Dynasty; empty for a period that is not a dynasty. */
+  dynasty?: string;
+  period?: string;
+  ruler?: string;
+  start: number;
+  end: number;
+  /** "estimate": the source's own estimate. "order": years given only to keep rulers in sequence. */
+  quality?: 'estimate' | 'order';
+}
+
 /** Everything belonging to one project except bulky source text and files. */
 export interface ProjectData {
   project: Project;
@@ -359,6 +555,8 @@ export interface ProjectData {
   controversies: Controversy[];
   gaps: Gap[];
   notes: Note[];
+  ancientSources: AncientSource[];
+  names: NameEntry[];
 }
 
 export type Collection = Exclude<keyof ProjectData, 'project'>;
@@ -373,4 +571,6 @@ export interface CollectionRecord {
   controversies: Controversy;
   gaps: Gap;
   notes: Note;
+  ancientSources: AncientSource;
+  names: NameEntry;
 }

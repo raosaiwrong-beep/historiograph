@@ -1,0 +1,2799 @@
+{
+ "data": {
+  "project": {
+   "id": "pcndemo",
+   "title": "Which year was it? Competing chronologies of ancient Egypt",
+   "question": "How were absolute dates won for ancient Egypt, and where do the methods still disagree?",
+   "description": "From the king list of Manetho to radiocarbon models. In 1905 and 1906 Breasted and Petrie put Menes more than two thousand years apart with the same star and the same calendar. A century later the dynastic dates are largely agreed, while the eruption of Thera and the site of Tell el-Dab‘a still set radiocarbon against archaeology.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "cnh1",
+     "text": "Why do radiocarbon dates at Tell el-Dab‘a run about 120 years earlier than the archaeology?",
+     "status": "open",
+     "note": "Kutschera and colleagues published the difference without a solution in 2012."
+    },
+    {
+     "id": "cnh2",
+     "text": "Did the eruption of Thera fall before the Eighteenth Dynasty?",
+     "status": "partial",
+     "note": "Manning (2022) and Bruins and van der Plicht (2025) say so. Bietak objected in 2014 to the way the dates were used."
+    },
+    {
+     "id": "cnh3",
+     "text": "From which place was the rising of Sirius observed?",
+     "status": "open",
+     "note": "The papyri name a day and no place, and the place of observation changes the date."
+    },
+    {
+     "id": "cnh4",
+     "text": "How long did the Second Intermediate Period last?",
+     "status": "partial",
+     "note": "A high Middle Kingdom and a low New Kingdom would leave more time between them."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "cnpherodotus",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Herodotus"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "An Account of Egypt (Histories, Book II)",
+    "translators": [
+     {
+      "family": "Macaulay",
+      "given": "G. C."
+     }
+    ],
+    "year": -430,
+    "yearLabel": "c. 430 BCE",
+    "editionYear": 1890,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/2131",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpapion",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Josephus",
+      "given": "Flavius"
+     }
+    ],
+    "tags": [],
+    "type": "primary-source",
+    "title": "Against Apion",
+    "translators": [
+     {
+      "family": "Whiston",
+      "given": "William"
+     }
+    ],
+    "year": 95,
+    "yearLabel": "c. 95 CE",
+    "editionYear": 1737,
+    "language": "English",
+    "originalLanguage": "Ancient Greek",
+    "url": "https://www.gutenberg.org/ebooks/2849",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnplife",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Life in Ancient Egypt",
+    "translators": [
+     {
+      "family": "Tirard",
+      "given": "H. M."
+     }
+    ],
+    "year": 1885,
+    "editionYear": 1894,
+    "edition": "English translation of 1894; first published in German in 1885",
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/lifeinancientegy00ermauoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnphistory",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Egypt from the Earliest Times to the Persian Conquest",
+    "year": 1905,
+    "editionYear": 1909,
+    "edition": "Second edition, fully revised",
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/historyofegyptfr00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpsinai",
+    "projectId": "pcndemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Researches in Sinai",
+    "year": 1906,
+    "publisher": "John Murray",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/researchesinsina00petruoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpbonani",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Radiocarbon Dates of Old and Middle Kingdom Monuments in Egypt",
+    "authors": [
+     {
+      "family": "Bonani",
+      "given": "Georges"
+     },
+     {
+      "family": "Haas",
+      "given": "Herbert"
+     },
+     {
+      "family": "Hawass",
+      "given": "Zahi"
+     },
+     {
+      "family": "Lehner",
+      "given": "Mark"
+     },
+     {
+      "family": "Nakhla",
+      "given": "Shawki"
+     },
+     {
+      "family": "Nolan",
+      "given": "John"
+     },
+     {
+      "family": "Wenke",
+      "given": "Robert"
+     },
+     {
+      "family": "Wölfli",
+      "given": "Willy"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2001,
+    "containerTitle": "Radiocarbon",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "43",
+    "issue": "3",
+    "pages": "1297–1320",
+    "doi": "10.1017/s0033822200038558",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpkutschera",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "The Chronology of Tell El-Daba: A Crucial Meeting Point of 14 C Dating, Archaeology, and Egyptology in the 2nd Millennium BC",
+    "authors": [
+     {
+      "family": "Kutschera",
+      "given": "Walter"
+     },
+     {
+      "family": "Bietak",
+      "given": "Manfred"
+     },
+     {
+      "family": "Wild",
+      "given": "Eva Maria"
+     },
+     {
+      "family": "Ramsey",
+      "given": "Christopher Bronk"
+     },
+     {
+      "family": "Dee",
+      "given": "Michael"
+     },
+     {
+      "family": "Golser",
+      "given": "Robin"
+     },
+     {
+      "family": "Kopetzky",
+      "given": "Karin"
+     },
+     {
+      "family": "Stadler",
+      "given": "Peter"
+     },
+     {
+      "family": "Steier",
+      "given": "Peter"
+     },
+     {
+      "family": "Thanheiser",
+      "given": "Ursula"
+     },
+     {
+      "family": "Weninger",
+      "given": "Franz"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "Radiocarbon",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "54",
+    "issue": "3-4",
+    "pages": "407–422",
+    "doi": "10.1017/s0033822200047172",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpbietak",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Radiocarbon and the date of the Thera eruption",
+    "authors": [
+     {
+      "family": "Bietak",
+      "given": "Manfred"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2014,
+    "containerTitle": "Antiquity",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "88",
+    "issue": "339",
+    "pages": "277–282",
+    "doi": "10.1017/s0003598x00050389",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpmanning2014",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Dating the Thera (Santorini) eruption: archaeological and scientific evidence supporting a high chronology",
+    "authors": [
+     {
+      "family": "Manning",
+      "given": "Sturt W."
+     },
+     {
+      "family": "Höflmayer",
+      "given": "Felix"
+     },
+     {
+      "family": "Moeller",
+      "given": "Nadine"
+     },
+     {
+      "family": "Dee",
+      "given": "Michael W."
+     },
+     {
+      "family": "Ramsey",
+      "given": "Christopher Bronk"
+     },
+     {
+      "family": "Fleitmann",
+      "given": "Dominik"
+     },
+     {
+      "family": "Higham",
+      "given": "Thomas"
+     },
+     {
+      "family": "Kutschera",
+      "given": "Walter"
+     },
+     {
+      "family": "Wild",
+      "given": "Eva Maria"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2014,
+    "containerTitle": "Antiquity",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "88",
+    "issue": "342",
+    "pages": "1164–1179",
+    "doi": "10.1017/s0003598x00115388",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpmanning2022",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Second Intermediate Period date for the Thera (Santorini) eruption and historical implications",
+    "authors": [
+     {
+      "family": "Manning",
+      "given": "Sturt W."
+     }
+    ],
+    "editors": [
+     {
+      "family": "Biehl",
+      "given": "Peter F."
+     }
+    ],
+    "translators": [],
+    "year": 2022,
+    "containerTitle": "PLOS ONE",
+    "publisher": "Public Library of Science (PLoS)",
+    "volume": "17",
+    "issue": "9",
+    "pages": "e0274835",
+    "doi": "10.1371/journal.pone.0274835",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpcn6",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "DATING THE END OF THE EGYPTIAN OLD KINGDOM: NEW CONTEXTUALIZED DATES FROM THE REIGN OF KING PEPY II",
+    "authors": [
+     {
+      "family": "Quiles",
+      "given": "Anita"
+     },
+     {
+      "family": "Sowada",
+      "given": "Karin"
+     },
+     {
+      "family": "Kanawati",
+      "given": "Naguib"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "containerTitle": "Radiocarbon",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "65",
+    "issue": "5",
+    "pages": "1080–1097",
+    "doi": "10.1017/rdc.2023.94",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpcn8",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "RADIOCARBON-BASED MODELING OF THE REIGN OF KING DEN (1ST DYNASTY, EGYPT) AND THE START OF THE OLD KINGDOM",
+    "authors": [
+     {
+      "family": "Quiles",
+      "given": "Anita"
+     },
+     {
+      "family": "Tristant",
+      "given": "Yann"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "containerTitle": "Radiocarbon",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "65",
+    "issue": "2",
+    "pages": "485–504",
+    "doi": "10.1017/rdc.2023.15",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpcn7",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "Dating the Egyptian Old Kingdom: The reign of Djedkare (5th dynasty)",
+    "authors": [
+     {
+      "family": "Quiles",
+      "given": "Anita"
+     },
+     {
+      "family": "Vymazalová",
+      "given": "Hana"
+     },
+     {
+      "family": "Bárta",
+      "given": "Miroslav"
+     },
+     {
+      "family": "Megahed",
+      "given": "Mohamed"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Radiocarbon",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "67",
+    "issue": "1",
+    "pages": "155–175",
+    "doi": "10.1017/rdc.2024.100",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnpbruins",
+    "projectId": "pcndemo",
+    "type": "article",
+    "title": "The Minoan Thera eruption predates Pharaoh Ahmose: Radiocarbon dating of Egyptian 17th to early 18th Dynasty museum objects",
+    "authors": [
+     {
+      "family": "Bruins",
+      "given": "Hendrik J."
+     },
+     {
+      "family": "van der Plicht",
+      "given": "Johannes"
+     }
+    ],
+    "editors": [
+     {
+      "family": "Gimatzidis",
+      "given": "Stefanos"
+     }
+    ],
+    "translators": [],
+    "year": 2025,
+    "containerTitle": "PLOS One",
+    "publisher": "Public Library of Science (PLoS)",
+    "volume": "20",
+    "issue": "9",
+    "pages": "e0330702",
+    "doi": "10.1371/journal.pone.0330702",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "cnsapion",
+    "projectId": "pcndemo",
+    "publicationId": "cnpapion",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 1017,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/2849/pg2849-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "cnslife",
+    "projectId": "pcndemo",
+    "publicationId": "cnplife",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 957,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/lifeinancientegy00ermauoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "cnshistory",
+    "projectId": "pcndemo",
+    "publicationId": "cnphistory",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 2862,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofegyptfr00brea. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "cnssinai",
+    "projectId": "pcndemo",
+    "publicationId": "cnpsinai",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 802,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/researchesinsina00petruoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "cnsbonani",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbonani",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 155,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnskutschera",
+    "projectId": "pcndemo",
+    "publicationId": "cnpkutschera",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 287,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnsbietak",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbietak",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 219,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnsmanning2014",
+    "projectId": "pcndemo",
+    "publicationId": "cnpmanning2014",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 457,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnsmanning2022",
+    "projectId": "pcndemo",
+    "publicationId": "cnpmanning2022",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 239,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnsbruins",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbruins",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 138,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnscn6",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn6",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 137,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnscn7",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn7",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 140,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "cnscn8",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn8",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 124,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "cnc01",
+    "projectId": "pcndemo",
+    "publicationId": "cnpapion",
+    "quotation": "kept possession of Egypt five hundred and eleven years",
+    "anchor": {
+     "sourceId": "cnsapion",
+     "start": 776,
+     "end": 830
+    },
+    "normalized": "The foreign “shepherds” held Egypt for 511 years.",
+    "normalizedOrigin": "demo",
+    "locator": "Book I, 14",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkkinglists"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnomanetho",
+      "passageId": "cngmanethoshepherds"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Josephus quotes Manetho.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc02",
+    "projectId": "pcndemo",
+    "publicationId": "cnplife",
+    "quotation": "one is as impossible to prove as another",
+    "anchor": {
+     "sourceId": "cnslife",
+     "start": 333,
+     "end": 373
+    },
+    "normalized": "No date for the kings of the pyramid age could be proved.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter III",
+    "type": "methodological",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkreckoning",
+     "cnkkinglists"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoturin"
+     },
+     {
+      "sourceId": "cnomanetho"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "cnvc020",
+      "stance": "for",
+      "text": "The Turin papyrus is a heap of fragments and Manetho survives in scanty quotations.",
+      "publicationId": "cnplife",
+      "locator": "Chapter III",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc03",
+    "projectId": "pcndemo",
+    "publicationId": "cnphistory",
+    "quotation": "The value of the work was slight, as it was built up on folk-tales and popular traditions of the early kings.",
+    "anchor": {
+     "sourceId": "cnshistory",
+     "start": 117,
+     "end": 226
+    },
+    "normalized": "Manetho is a poor authority; his dynasties are kept only for convenience.",
+    "normalizedOrigin": "demo",
+    "page": "14",
+    "type": "evaluative",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkkinglists"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnomanetho"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc04",
+    "projectId": "pcndemo",
+    "publicationId": "cnphistory",
+    "quotation": "another date of the rising of Sirius, fixes the advent of the Twelfth Dynasty at 2000 B. C.",
+    "anchor": {
+     "sourceId": "cnshistory",
+     "start": 2451,
+     "end": 2542
+    },
+    "normalized": "The rising of Sirius fixes the beginning of the Twelfth Dynasty at 2000 BCE.",
+    "normalizedOrigin": "demo",
+    "page": "22",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnksothic",
+     "cnkreckoning"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoillahun",
+      "passageId": "cngillahunrising"
+     }
+    ],
+    "nameIds": [
+     "cnnsothis",
+     "cnnsenwosret3"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc05",
+    "projectId": "pcndemo",
+    "publicationId": "cnphistory",
+    "quotation": "the calendar year of 365 days was introduced in 4241 B. C., the earliest fixed date in the history of the world as known to us",
+    "anchor": {
+     "sourceId": "cnshistory",
+     "start": 953,
+     "end": 1079
+    },
+    "normalized": "The Egyptian calendar began in 4241 BCE, the first exact date in history.",
+    "normalizedOrigin": "demo",
+    "page": "14",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnksothic"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "cnvc050",
+      "stance": "for",
+      "text": "Breasted gives the year on this page without setting out the reckoning.",
+      "publicationId": "cnphistory",
+      "locator": "p. 14",
+      "kind": "interpretation",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc051",
+      "stance": "against",
+      "text": "No text shows that the calendar and the star agreed at the start, and there is no Egyptian writing from so early a time (added in review from general knowledge; no source was checked)",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The year follows from the assumption that calendar and star agreed when the calendar was introduced.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc06",
+    "projectId": "pcndemo",
+    "publicationId": "cnpsinai",
+    "quotation": "if we accept the shorter period, both Manetho and the Turin papyrus have to be rejected",
+    "anchor": {
+     "sourceId": "cnssinai",
+     "start": 436,
+     "end": 523
+    },
+    "normalized": "The Twelfth Dynasty must be placed one Sothic cycle earlier, because the king lists demand it.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 173",
+    "type": "methodological",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnksothic",
+     "cnkkinglists"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnomanetho"
+     },
+     {
+      "sourceId": "cnoturin"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "cnvc060",
+      "stance": "for",
+      "text": "Petrie finds a total of 2,300 years for the first eleven dynasties in both lists.",
+      "publicationId": "cnpsinai",
+      "locator": "p. 171",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "cnvc061",
+      "stance": "for",
+      "text": "Evans needed a long interval for Crete.",
+      "publicationId": "cnpsinai",
+      "locator": "p. 173",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc07",
+    "projectId": "pcndemo",
+    "publicationId": "cnpsinai",
+    "quotation": "This work was in its original form an authority of the highest order.",
+    "anchor": {
+     "sourceId": "cnssinai",
+     "start": 20,
+     "end": 89
+    },
+    "normalized": "Manetho deserves trust; the errors arose in copying.",
+    "normalizedOrigin": "demo",
+    "page": "171",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkkinglists"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnomanetho"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc08",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbonani",
+    "quotation": "The purpose was to establish a radiocarbon chronology with samples from secure context",
+    "anchor": {
+     "sourceId": "cnsbonani",
+     "start": 0,
+     "end": 86
+    },
+    "normalized": "Monuments of the Old and Middle Kingdoms can be dated by many samples and compared with the written record.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc09",
+    "projectId": "pcndemo",
+    "publicationId": "cnpkutschera",
+    "quotation": "provides strong evidence for an absolute chronology shifted by about 120 yr",
+    "anchor": {
+     "sourceId": "cnskutschera",
+     "start": 180,
+     "end": 255
+    },
+    "normalized": "At Tell el-Dab‘a two sound methods differ by about 120 years, and no solution has been found.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": -2000,
+    "periodEnd": -1400,
+    "periodLabel": "Middle to New Kingdom",
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnodabalayers"
+     }
+    ],
+    "nameIds": [
+     "cnndaba"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc10",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbietak",
+    "quotation": "is much more problematic than is acknowledged by scientists, since it clashes distinctly with historical and archaeological dating",
+    "anchor": {
+     "sourceId": "cnsbietak",
+     "start": 88,
+     "end": 218
+    },
+    "normalized": "Radiocarbon dates for Thera cannot be accepted while they clash with history and archaeology.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnothera"
+     }
+    ],
+    "nameIds": [
+     "cnntherap"
+    ],
+    "evidence": [
+     {
+      "id": "cnvc100",
+      "stance": "for",
+      "text": "Olive trees do not form regular annual rings.",
+      "publicationId": "cnpbietak",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc11",
+    "projectId": "pcndemo",
+    "publicationId": "cnpmanning2014",
+    "quotation": "They reject the need to choose between alternative approaches to the problem",
+    "anchor": {
+     "sourceId": "cnsmanning2014",
+     "start": 199,
+     "end": 275
+    },
+    "normalized": "Typology, stratigraphy and radiocarbon can be made to agree on a late seventeenth-century eruption.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnothera"
+     }
+    ],
+    "nameIds": [
+     "cnntherap"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc12",
+    "projectId": "pcndemo",
+    "publicationId": "cnpmanning2022",
+    "quotation": "placing the eruption during the earlier and very different Second Intermediate Period",
+    "anchor": {
+     "sourceId": "cnsmanning2022",
+     "start": 101,
+     "end": 186
+    },
+    "normalized": "The eruption fell in the Second Intermediate Period, about 1609–1560 BCE.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": -1759,
+    "periodEnd": -1539,
+    "periodLabel": "Second Intermediate Period",
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnothera"
+     }
+    ],
+    "nameIds": [
+     "cnntherap"
+    ],
+    "evidence": [
+     {
+      "id": "cnvc120",
+      "stance": "for",
+      "text": "68.3%: about 1606–1589 BCE. 95.4%: about 1609–1560 BCE.",
+      "publicationId": "cnpmanning2022",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc13",
+    "projectId": "pcndemo",
+    "publicationId": "cnpbruins",
+    "quotation": "The Minoan eruption is older than the reign of Nebpehtire Ahmose",
+    "anchor": {
+     "sourceId": "cnsbruins",
+     "start": 0,
+     "end": 64
+    },
+    "normalized": "Egyptian objects of the time of Ahmose are younger, by radiocarbon, than the eruption.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": -1580,
+    "periodEnd": -1515,
+    "periodLabel": "Seventeenth to early Eighteenth Dynasty",
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnksynchronism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnothera"
+     }
+    ],
+    "nameIds": [
+     "cnnahmose",
+     "cnntherap"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc14",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn6",
+    "quotation": "between 2422 to 2297 BCE with 68.3%",
+    "anchor": {
+     "sourceId": "cnscn6",
+     "start": 101,
+     "end": 136
+    },
+    "normalized": "Pepi II probably came to the throne between 2422 and 2297 BCE.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnosamples"
+     }
+    ],
+    "nameIds": [
+     "cnnpepi2"
+    ],
+    "evidence": [
+     {
+      "id": "cnvc140",
+      "stance": "for",
+      "text": "95.4%: 2492–2256 BCE.",
+      "publicationId": "cnpcn6",
+      "locator": "abstract",
+      "kind": "scientific",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The reign list in this program begins his reign in 2278, within the wider range and after the narrower one.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc15",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn7",
+    "quotation": "thus slightly older than expected by literature",
+    "anchor": {
+     "sourceId": "cnscn7",
+     "start": 92,
+     "end": 139
+    },
+    "normalized": "Djedkare reigned between 2503 and 2449 BCE, a little earlier than had been thought.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnosamples"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnc16",
+    "projectId": "pcndemo",
+    "publicationId": "cnpcn8",
+    "quotation": "with the more likely date being 3011–2921 BCE (1σ)",
+    "anchor": {
+     "sourceId": "cnscn8",
+     "start": 73,
+     "end": 123
+    },
+    "normalized": "Den became king between 3104 and 2913 BCE, more probably between 3011 and 2921.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeological science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "cnkradiocarbon"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnosamples"
+     }
+    ],
+    "nameIds": [
+     "cnnden"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "cnt1",
+    "projectId": "pcndemo",
+    "from": "cnc03",
+    "to": "cnc01",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Breasted denies authority to Manetho’s narrative, from which the 511 years come.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt2",
+    "projectId": "pcndemo",
+    "from": "cnc06",
+    "to": "cnc04",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Both use Sirius. Petrie keeps the king lists and adds a cycle; Breasted keeps the shorter interval and gives up the lists.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt3",
+    "projectId": "pcndemo",
+    "from": "cnc07",
+    "to": "cnc03",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "“An authority of the highest order” against “the value of the work was slight”.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt4",
+    "projectId": "pcndemo",
+    "from": "cnc07",
+    "to": "cnc02",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Erman would not trust the lists even if they were complete.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt5",
+    "projectId": "pcndemo",
+    "from": "cnc04",
+    "to": "cnc02",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Erman thought that before the New Kingdom no date could be proved. Eleven years after the English edition, Breasted holds that astronomy has fixed the Twelfth Dynasty.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt6",
+    "projectId": "pcndemo",
+    "from": "cnc07",
+    "to": "cnc06",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "The long chronology rests on trust in Manetho.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt7",
+    "projectId": "pcndemo",
+    "from": "cnc08",
+    "to": "cnc05",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both look for a fixed point outside the reigns, one in the sky and the other in the decay of carbon.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt8",
+    "projectId": "pcndemo",
+    "from": "cnc08",
+    "to": "cnc06",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "A clock that does not repeat removes the choice between cycles.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt9",
+    "projectId": "pcndemo",
+    "from": "cnc10",
+    "to": "cnc09",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Bietak was one of the authors who published the difference in 2012 without a solution. Two years later he uses such a clash against radiocarbon dates for Thera.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt10",
+    "projectId": "pcndemo",
+    "from": "cnc11",
+    "to": "cnc10",
+    "type": "contradicts",
+    "basis": "documented",
+    "rationale": "The reply appeared in the same journal in the same year.",
+    "evidenceQuote": "the authors respond to those recent contributions",
+    "evidencePublicationId": "cnpmanning2014",
+    "evidenceLocator": "Abstract",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt11",
+    "projectId": "pcndemo",
+    "from": "cnc12",
+    "to": "cnc11",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "From “late seventeenth century” to a range that reaches down to 1560.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt12",
+    "projectId": "pcndemo",
+    "from": "cnc12",
+    "to": "cnc10",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Manning claims a method that avoids the objection about volcanic carbon dioxide; Bietak had raised others.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt13",
+    "projectId": "pcndemo",
+    "from": "cnc13",
+    "to": "cnc12",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "A comparison of Egyptian and Aegean samples without calibration leads to the same order of events.",
+    "promptedBy": {
+     "sourceId": "cnothera",
+     "eventId": "cnetheramuseum"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt14",
+    "projectId": "pcndemo",
+    "from": "cnc14",
+    "to": "cnc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "One official’s burial is used to model the accession of one king.",
+    "promptedBy": {
+     "sourceId": "cnosamples",
+     "eventId": "cnesamplespepi"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt15",
+    "projectId": "pcndemo",
+    "from": "cnc15",
+    "to": "cnc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Samples from royal and private tombs are combined in one model.",
+    "promptedBy": {
+     "sourceId": "cnosamples",
+     "eventId": "cnesamplesdjedkare"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnt16",
+    "projectId": "pcndemo",
+    "from": "cnc16",
+    "to": "cnc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "The method reaches the First Dynasty.",
+    "promptedBy": {
+     "sourceId": "cnosamples",
+     "eventId": "cnesamplesden"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "cnksothic",
+    "projectId": "pcndemo",
+    "name": "Sothic dating",
+    "scopeNote": "Dating by a recorded rising of Sirius (Sothis) in the calendar of 365 days, which moves by one day in four years.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "cnasothicpr",
+      "term": "pr.t-Spd.t",
+      "language": "Egyptian",
+      "tradition": "Papyrus Ebers",
+      "periodLabel": "Papyrus Ebers, reign of Amenhotep I",
+      "periodStart": -1515,
+      "periodEnd": -1494,
+      "meaning": "The “coming forth of Sothis”, a day of the year worth noting.",
+      "claimIds": [
+       "cnc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnasothiccycle",
+      "term": "Sirius’ risings",
+      "language": "English",
+      "tradition": "Petrie",
+      "periodLabel": "1906",
+      "periodStart": 1906,
+      "periodEnd": 1906,
+      "meaning": "A measure that repeats every 1,460 years, so that a further cycle can be added.",
+      "publicationId": "cnpsinai",
+      "locator": "pp. 172–173",
+      "claimIds": [
+       "cnc06"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnasothicfixed",
+      "term": "the rising of Sirius",
+      "language": "English",
+      "tradition": "Breasted",
+      "periodLabel": "1905",
+      "periodStart": 1905,
+      "periodEnd": 1905,
+      "meaning": "A fixed point that needs no choice between cycles.",
+      "publicationId": "cnphistory",
+      "locator": "p. 22",
+      "claimIds": [
+       "cnc04"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "cnqsothic0",
+      "a": "cnasothiccycle",
+      "b": "cnasothicfixed",
+      "judgement": "distinct",
+      "reasoning": "The same record gives two dates 1,460 years apart. The astronomy cannot choose between them.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnqsothic1",
+      "a": "cnasothicpr",
+      "b": "cnasothicfixed",
+      "judgement": "partial",
+      "reasoning": "The Egyptian scribe announced a festival. He was not fixing a date for historians.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "cnkreckoning",
+    "projectId": "pcndemo",
+    "name": "Dead reckoning",
+    "scopeNote": "Adding up known reigns from a fixed point. Gaps and overlaps make it uncertain.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "cnkkinglists",
+    "projectId": "pcndemo",
+    "name": "King lists",
+    "scopeNote": "The Turin papyrus, the Palermo stone and Manetho in extracts.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "cnkradiocarbon",
+    "projectId": "pcndemo",
+    "name": "Radiocarbon modelling",
+    "scopeNote": "Calibrated dates combined with the order of reigns or layers by Bayesian statistics.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "cnksynchronism",
+    "projectId": "pcndemo",
+    "name": "Synchronism",
+    "scopeNote": "A link between two cultures, through letters, imports or an event such as the eruption of Thera.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "cnw1",
+    "projectId": "pcndemo",
+    "title": "The long and the short chronology",
+    "centralQuestion": "Did the Twelfth Dynasty begin about 3459 or about 2000 BCE?",
+    "methodological": [
+     "May a written list outweigh the lack of monuments for the kings it names?"
+    ],
+    "unresolved": [
+     "The long chronology was given up long ago, and no recent work quoted here considers it. It is kept here because the argument shows how much depends on which source is trusted."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "cnw1p0",
+      "label": "Long",
+      "summary": "The king lists leave no choice.",
+      "claimIds": [
+       "cnc06",
+       "cnc07"
+      ]
+     },
+     {
+      "id": "cnw1p1",
+      "label": "Short",
+      "summary": "Reckoning and astronomy agree without the lists.",
+      "claimIds": [
+       "cnc03",
+       "cnc04"
+      ]
+     },
+     {
+      "id": "cnw1p2",
+      "label": "Undecidable",
+      "summary": "No proof was available.",
+      "claimIds": [
+       "cnc02"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cnw2",
+    "projectId": "pcndemo",
+    "title": "Thera and the Hyksos capital",
+    "centralQuestion": "Which should give way, radiocarbon or the archaeological links?",
+    "methodological": [
+     "How secure is an imported pot as a link between two calendars?",
+     "What would count as a decisive sample?"
+    ],
+    "unresolved": [
+     "The full articles, with their tables, should be read before any position is taken. Only abstracts were used here."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "cnw2p0",
+      "label": "Radiocarbon has a problem",
+      "summary": "It clashes with history and archaeology.",
+      "claimIds": [
+       "cnc10"
+      ]
+     },
+     {
+      "id": "cnw2p1",
+      "label": "The links have a problem",
+      "summary": "All methods can agree on an early date.",
+      "claimIds": [
+       "cnc11",
+       "cnc12",
+       "cnc13"
+      ]
+     },
+     {
+      "id": "cnw2p2",
+      "label": "Unsolved",
+      "summary": "Each method is strong by itself.",
+      "claimIds": [
+       "cnc09"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "cnu1",
+    "projectId": "pcndemo",
+    "key": "demo-cn-1",
+    "kind": "custom",
+    "title": "One frame for Den, Djedkare and Pepi II",
+    "reasoning": "Three studies in two years model three reigns separately. No work quoted here joins them in one model.",
+    "limitations": "The search was confined to a few recent articles. Such a model may exist; Bronk Ramsey and colleagues published one in 2010, cited by Kutschera.",
+    "nextStep": "Compare the intervals between the three modelled dates with the sums of the reigns known from the monuments.",
+    "claimIds": [
+     "cnc14",
+     "cnc15",
+     "cnc16"
+    ],
+    "conceptIds": [
+     "cnkradiocarbon",
+     "cnkreckoning"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "cnz1",
+    "projectId": "pcndemo",
+    "title": "The same letter, 1,460 years apart",
+    "body": "Open the source “Letter announcing the rising of Sothis”. A mayor tells a priest on which day the star will rise. Breasted [[claim:cnc04]] and Petrie [[claim:cnc06]] both turned risings of this star into dates.\n\nThe star’s cycle repeats, so the difference between them lies in what each was ready to believe about Manetho [[claim:cnc03]] [[claim:cnc07]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnz2",
+    "projectId": "pcndemo",
+    "title": "Reading the comparison of chronologies",
+    "body": "The view “Dynasties and reigns” sets three schemes side by side. Two of them are more than a century old and must not be used for dating.\n\nThe current list is a convention as well. The radiocarbon dates for Djedkare [[claim:cnc15]] lie several decades earlier.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "cnoillahun",
+    "projectId": "pcndemo",
+    "title": "Letter announcing the rising of Sothis",
+    "aliases": [
+     "pBerlin 10012",
+     "Illahun letter",
+     "Sothic date of Illahun"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBerlin 10012",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Letter in a temple journal",
+    "findspot": "Illahun",
+    "holding": "Ägyptisches Museum und Papyrussammlung, Berlin",
+    "dynasty": "12",
+    "reign": "Senwosret III",
+    "dateLabel": "Reign of Senwosret III",
+    "dateNotBefore": -1837,
+    "dateNotAfter": -1819,
+    "description": "The oldest notice of the rising of Sirius with a day of the calendar, and the base of the dates proposed for the Twelfth Dynasty by Sothic reckoning.",
+    "ids": {
+     "oraec": "oraec2349",
+     "tla": "LPZ5X4FEKVBILDMJ4TAKEZQ7SQ"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "cngillahunrising",
+      "label": "Line 1 (18 in Möller’s edition)",
+      "versions": [
+       {
+        "id": "cnvillahunrisingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥꜣ,t(j)-ꜥ (j)m(,j)-rʾ-⸢ḥw,t-nṯr⸣ Nb-kꜣ,w-[Rꜥw] ḏd n ẖr(,j)-ḥꜣb,t-ḥr(,j)-tp Ppy-Ḥtp(,w) ⟨r⟩-ḏd rḫ=k r-n,tt ḫpr pr,t Spd,t m ꜣbd 4 pr,t sw 16",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2349)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvillahunrisingla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Der Bürgermeister und Vorsteher des Temples, Neb-kau-re ist es, der zu dem obersten Vorlesepriester Pepi-hetepu sagt: Du sollst wissen, daß der Aufgang des Sothis stattfinden wird im 4. Monat der Peret-Zeit, am Tag 16.",
+        "credit": "Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2349)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvillahunrisingen",
+        "kind": "translation",
+        "language": "English",
+        "text": "The mayor and overseer of the temple, Nebkaure, says to the chief lector priest Pepihetepu: You should know that the rising of Sothis will take place in the 4th month of Peret, on day 16.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "cnmillahunrising0",
+        "text": "The letter speaks of a coming event: “you should know that the rising of Sothis will occur”. The day is thus a prediction, not an observation.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "cnmillahunrising1",
+        "text": "The letter names no reigning king and no year. It mentions the temple “Sekhem-Senwosret”, that of the dead Senwosret II. Year 7 of Senwosret III, on which the dating rests, is inferred from the temple journal (the last point is added in review from general knowledge).",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "cnmillahunrising2",
+        "text": "Breasted’s date of 2000 BCE for the beginning of the Twelfth Dynasty is taken from a rising of Sirius.",
+        "kind": "interpretation",
+        "publicationId": "cnphistory",
+        "locator": "p. 22",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "cnxillahunrising0",
+        "kind": "interpretation",
+        "at": "pr.t Spd.t",
+        "question": "In which cycle of the star does this day fall?",
+        "certainty": "probable",
+        "settled": true,
+        "note": "The later cycle is accepted today. The earlier one is of interest for the history of the subject.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxillahunrising0o0",
+          "text": "Later cycle: the Twelfth Dynasty begins about 2000 BCE",
+          "proposedBy": "Breasted, with the Berlin school",
+          "publicationId": "cnphistory",
+          "locator": "p. 22",
+          "claimId": "cnc04"
+         },
+         {
+          "id": "cnxillahunrising0o1",
+          "text": "Earlier cycle: the Twelfth Dynasty begins in 3459 BCE",
+          "proposedBy": "Petrie",
+          "publicationId": "cnpsinai",
+          "locator": "pp. 173–175",
+          "claimId": "cnc06"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnoebers",
+    "projectId": "pcndemo",
+    "title": "Calendar on the verso of Papyrus Ebers",
+    "aliases": [
+     "Ebers calendar"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pEbers verso",
+    "language": "Egyptian",
+    "script": "Hieratic",
+    "genre": "Calendar",
+    "findspot": "Thebes",
+    "holding": "Universitätsbibliothek Leipzig",
+    "dynasty": "18",
+    "reign": "Amenhotep I",
+    "dateLabel": "Reign of Amenhotep I, if the king is rightly identified",
+    "dateNotBefore": -1515,
+    "dateNotAfter": -1494,
+    "description": "A table of months headed by a ninth year. The rising of Sothis is entered beside the first month.",
+    "ids": {
+     "oraec": "oraec439",
+     "tla": "3RU7Z4VQ45CYFIQ4PUGQ3HDJFU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "cngebersyear9",
+      "label": "Lines 1–2",
+      "signs": "𓆳𓏏𓊗 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤 𓐍𓂋 𓍛𓏤 𓈖 𓇓𓆤 𓇳𓂦𓂓𓏤 𓋹 𓆓𓏏𓇾 𓄋𓆳𓇳𓎱 𓇹 𓏤𓏤𓏤 𓈙𓈗 𓇳 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤 𓉐𓂋𓏏𓂻𓇮𓏏𓇼",
+      "versions": [
+       {
+        "id": "cnvebersyear9li",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "rnp,t-zp 9 ḫr ḥm n(,j) nsw-by,t Ḏsr-kꜣ.Rꜥ ꜥnḫ ḏ,t wp-rnp,t ꜣbd 3 šm,w sw 9 pr,t-Spd,t",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvebersyear9la",
+        "kind": "translation",
+        "language": "German",
+        "text": "___ – Regierungsjahr 9 unter der Majestät des Königs von Ober- und Unterägypten, der ewig leben möge: (Monat) „Eröffner des Jahres“ – Monat 3 der Schemu-Jahreszeit, Tag 9 – Herauskunft der Sothis.",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnvebersyear9en",
+        "kind": "translation",
+        "language": "English",
+        "text": "[…] Regnal year 9 under the Majesty of the King of Upper and Lower Egypt, may he live forever: (month) “Opener of the year”, month 3 of the Shemu season, day 9, coming forth of Sothis.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "cnmebersyear90",
+        "text": "The king is given by the throne name Djeserkare, which is that of Amenhotep I.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "cnxebersyear90",
+        "kind": "interpretation",
+        "at": "pr.t-Spd.t",
+        "question": "Does the table record an observed rising of the star?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxebersyear90o0",
+          "text": "A rising in year 9 that can be turned into a date",
+          "proposedBy": "The use made of the text in Sothic dating",
+          "claimId": "cnc04"
+         },
+         {
+          "id": "cnxebersyear90o1",
+          "text": "A table for converting two calendars, without an observation",
+          "proposedBy": "Editorial alternative",
+          "argument": "Day 9 stands beside every month, and after the first line there is only a dot in place of the rising, perhaps for “ditto”. The star cannot have risen anew on day 9 of each month."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnomanetho",
+    "projectId": "pcndemo",
+    "title": "Manetho, History of Egypt, in extracts",
+    "aliases": [
+     "Manetho",
+     "Aegyptiaca"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Greek",
+    "genre": "King list with stories",
+    "dateLabel": "Early third century BCE",
+    "dateNotBefore": -285,
+    "dateNotAfter": -245,
+    "description": "Lost as a whole. Known from Josephus and from later epitomes whose numbers differ.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "cngmanethoshepherds",
+      "label": "Josephus, Against Apion I.14",
+      "versions": [
+       {
+        "id": "cnvmanethoshepherds0",
+        "kind": "translation",
+        "language": "English",
+        "text": "kept possession of Egypt five hundred and eleven years",
+        "credit": "William Whiston, 1737",
+        "publicationId": "cnpapion",
+        "locator": "Book I, 14",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "cnmmanethoshepherds0",
+        "text": "The reign list used in this program allows the Hyksos kings 170 years.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "cnmmanethoshepherds1",
+        "text": "The Turin king list, although broken, is read as giving about 108 years to six foreign rulers (added in review from general knowledge; no source was checked)",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in Whiston’s Josephus and through Breasted and Petrie.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnoturin",
+    "projectId": "pcndemo",
+    "title": "Turin king list",
+    "aliases": [
+     "Turin papyrus",
+     "Royal Canon of Turin"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Egyptian",
+    "script": "Hieratic",
+    "genre": "King list",
+    "holding": "Museo Egizio, Turin",
+    "dynasty": "19",
+    "dateLabel": "Nineteenth Dynasty",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1191,
+    "description": "A list of kings with lengths of reign, badly broken.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Petrie and Erman. Petrie placed it in the Eighteenth Dynasty or before; the date entered here is the one now usual.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnopriests",
+    "projectId": "pcndemo",
+    "title": "The list read to Herodotus",
+    "aliases": [
+     "Three hundred and thirty kings"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Greek",
+    "genre": "Report of a king list",
+    "dateLabel": "c. 450–430 BCE",
+    "dateNotBefore": -450,
+    "dateNotAfter": -430,
+    "description": "Priests read out the names of 330 kings from a papyrus roll.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "cngpriestsnames",
+      "label": "Herodotus 2.100",
+      "versions": [
+       {
+        "id": "cnvpriestsnames0",
+        "kind": "translation",
+        "language": "English",
+        "text": "the priests enumerated to me from a papyrus roll the names of other kings, three hundred and thirty in number",
+        "credit": "G. C. Macaulay, 1890",
+        "publicationId": "cnpherodotus",
+        "locator": "Book II, 100",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Herodotus 2.100 in Macaulay’s translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnosamples",
+    "projectId": "pcndemo",
+    "title": "Dated organic samples from Old Kingdom and First Dynasty tombs",
+    "aliases": [],
+    "category": "dataset",
+    "evidence": [
+     "scientific",
+     "archaeological"
+    ],
+    "dateLabel": "First to Sixth Dynasty",
+    "dateNotBefore": -3104,
+    "dateNotAfter": -2184,
+    "description": "Wood, textiles and plants from tombs at Abu Rawash, South Saqqara, Abusir South and Deir el-Gebrawi.",
+    "ids": {},
+    "events": [
+     {
+      "id": "cnesamplesden",
+      "kind": "published",
+      "year": 2023,
+      "label": "Model for the accession of Den",
+      "publicationId": "cnpcn8",
+      "origin": "demo"
+     },
+     {
+      "id": "cnesamplespepi",
+      "kind": "published",
+      "year": 2023,
+      "label": "Model for the accession of Pepi II",
+      "publicationId": "cnpcn6",
+      "origin": "demo"
+     },
+     {
+      "id": "cnesamplesdjedkare",
+      "kind": "published",
+      "year": 2024,
+      "label": "Model for the reign of Djedkare",
+      "publicationId": "cnpcn7",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstracts of Quiles and colleagues.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnodabalayers",
+    "projectId": "pcndemo",
+    "title": "Stratigraphy of Tell el-Dab‘a",
+    "aliases": [],
+    "category": "site",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Tell el-Dab‘a",
+    "dateLabel": "About 600 years",
+    "dateNotBefore": -2000,
+    "dateNotAfter": -1400,
+    "description": "Fourteen phases with finds from many cultures of the eastern Mediterranean.",
+    "ids": {},
+    "events": [
+     {
+      "id": "cnedabalayersc14",
+      "kind": "published",
+      "year": 2012,
+      "label": "Forty radiocarbon measurements on short-lived plants",
+      "publicationId": "cnpkutschera",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstract of Kutschera and colleagues (2012).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnothera",
+    "projectId": "pcndemo",
+    "title": "Samples from the eruption of Thera and from Egyptian museum objects",
+    "aliases": [
+     "Thera eruption",
+     "Santorini eruption"
+    ],
+    "category": "dataset",
+    "evidence": [
+     "scientific",
+     "archaeological"
+    ],
+    "dateLabel": "Range of dates proposed",
+    "dateNotBefore": -1700,
+    "dateNotAfter": -1500,
+    "description": "An olive branch and short-lived samples from the Aegean; a mud brick, a linen cloth and wooden shabtis from Egypt.",
+    "ids": {},
+    "events": [
+     {
+      "id": "cnetheraolive",
+      "kind": "published",
+      "year": 2006,
+      "label": "Olive branch from Thera dated by Friedrich and colleagues",
+      "note": "Known here from Bietak’s criticism. The article itself was not consulted.",
+      "publicationId": "cnpbietak",
+      "origin": "demo"
+     },
+     {
+      "id": "cnetheramuseum",
+      "kind": "published",
+      "year": 2025,
+      "label": "Objects of the Seventeenth and early Eighteenth Dynasties measured",
+      "publicationId": "cnpbruins",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstracts cited.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "cnnmenes",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Menes",
+    "variants": [],
+    "start": -3150,
+    "end": -3062,
+    "dateLabel": "Beginning of the First Dynasty",
+    "description": "First king in the later lists. He is often identified with Narmer or Aha.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "cnrmenes0",
+      "periodLabel": "3400 BCE",
+      "start": -3400,
+      "end": -3400,
+      "role": "First king, dated by Breasted",
+      "basis": "interpretation",
+      "publicationId": "cnphistory",
+      "locator": "p. 21",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "cnrmenes1",
+      "periodLabel": "5510 BCE",
+      "start": -5510,
+      "end": -5510,
+      "role": "Beginning of the First Dynasty, dated by Petrie",
+      "basis": "interpretation",
+      "publicationId": "cnpsinai",
+      "locator": "p. 175",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnsenwosret3",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Senwosret III",
+    "variants": [
+     "Sesostris III",
+     "Senusret III"
+    ],
+    "start": -1837,
+    "end": -1819,
+    "dateLabel": "Twelfth Dynasty",
+    "description": "King under whom the Sothic letter from Illahun is usually placed.",
+    "ids": {},
+    "sourceIds": [
+     "cnoillahun"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnamenhotep1",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Amenhotep I",
+    "transliteration": "Ḏsr-kꜣ-Rꜥ",
+    "variants": [],
+    "start": -1515,
+    "end": -1494,
+    "dateLabel": "Eighteenth Dynasty",
+    "description": "King usually recognised in the throne name on the Ebers calendar.",
+    "ids": {},
+    "sourceIds": [
+     "cnoebers"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnahmose",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Ahmose",
+    "transliteration": "Jꜥḥ-ms",
+    "signs": "𓇹𓄟𓋴",
+    "variants": [],
+    "start": -1539,
+    "end": -1515,
+    "dateLabel": "Eighteenth Dynasty",
+    "description": "First king of the Eighteenth Dynasty.",
+    "ids": {},
+    "sourceIds": [
+     "cnothera"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnpepi2",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Pepi II",
+    "variants": [
+     "Pepy II"
+    ],
+    "start": -2278,
+    "end": -2184,
+    "dateLabel": "Sixth Dynasty",
+    "description": "King with a very long reign near the end of the Old Kingdom.",
+    "ids": {},
+    "sourceIds": [
+     "cnosamples"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnden",
+    "projectId": "pcndemo",
+    "kind": "ruler",
+    "name": "Den",
+    "variants": [],
+    "start": -2974,
+    "end": -2930,
+    "dateLabel": "First Dynasty",
+    "description": "Fifth ruler of the First Dynasty.",
+    "ids": {},
+    "sourceIds": [
+     "cnosamples"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnsothis",
+    "projectId": "pcndemo",
+    "kind": "deity",
+    "name": "Sothis",
+    "transliteration": "Spd.t",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "The star Sirius as a goddess.",
+    "ids": {},
+    "sourceIds": [
+     "cnoillahun",
+     "cnoebers"
+    ],
+    "roles": [
+     {
+      "id": "cnrsothis0",
+      "periodLabel": "Twelfth Dynasty",
+      "start": -1837,
+      "end": -1819,
+      "role": "Star whose rising is announced to a temple in advance",
+      "basis": "textual",
+      "sourceId": "cnoillahun",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnnnebkaure",
+    "projectId": "pcndemo",
+    "kind": "person",
+    "name": "Nebkaure",
+    "transliteration": "Nb-kꜣ.w-Rꜥ.w",
+    "variants": [],
+    "start": -1837,
+    "end": -1819,
+    "dateLabel": "Twelfth Dynasty",
+    "description": "Mayor and overseer of the temple who wrote the letter about the rising of Sothis.",
+    "ids": {},
+    "sourceIds": [
+     "cnoillahun"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "cnlnebkaure0",
+      "to": "cnnsenwosret3",
+      "label": "official in the time of",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnndaba",
+    "projectId": "pcndemo",
+    "kind": "place",
+    "name": "Tell el-Dab‘a",
+    "variants": [
+     "Avaris",
+     "Tell el-Daba"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Site of the Hyksos capital in the eastern Delta.",
+    "ids": {},
+    "sourceIds": [
+     "cnodabalayers"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnntherap",
+    "projectId": "pcndemo",
+    "kind": "place",
+    "name": "Thera",
+    "variants": [
+     "Santorini"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Aegean island destroyed by a Bronze Age eruption.",
+    "ids": {},
+    "sourceIds": [
+     "cnothera"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "cnsapion",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Book I, 14",
+     "text": "This whole nation was styled Hycsos, that is, Shepherd-kings: for the first syllable Hyc, according to the sacred dialect, denotes a king, as is Sos a shepherd; but this according to the ordinary dialect; and of these is compounded Hycsos: but some say that these people were Arabians.\" Now in another copy it is said that this word does not denote Kings, but, on the contrary, denotes Captive Shepherds, and this on account of the particle Hyc; for that Hyc, with the aspiration, in the Egyptian tongue again denotes Shepherds, and that expressly also; and this to me seems the more probable opinion, and more agreeable to ancient history. [But Manetho goes on]: \"These people, whom we have before named kings, and called shepherds also, and their descendants,\" as he says, \"kept possession of Egypt five hundred and eleven years.\" After these, he says, \"That the kings of Thebais and the other parts of Egypt made an insurrection against the shepherds, and that there a terrible and long war was made between them.\""
+    }
+   ]
+  },
+  {
+   "id": "cnslife",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Chapter III",
+     "text": "Amenemhe't I. is placed by one scholar about 2130 B.C., by another about 2380 B.C., and by yet another about 2466 B.C.; and the various dates suggested for King Snofru and his successors are quite endless. Whether we follow the date given by Edward Meyer, 2830 B.C., or that of Lepsius, 3 I 24 B.C., or that of'Brugsch, | 3766 B.C., one is as impossible to prove as another. \\Ve should have been able to draw up an approximately correct chronology had we possessed the whole of the Turin Papyrus instead of a few fragments, for this document contained a list of the kings, with the length of their reigns, or again had the Greek history of Egypt by Manetho been preserved to us intact, instead of in a few scanty quotations. Even then our dates would not have been quite trustworthy, for we know that neither the compiler of the 1 The form Thothmes will l>e used in the English edition instead of Dhutmose, the former being more familiar to English readers."
+    }
+   ]
+  },
+  {
+   "id": "cnshistory",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "14",
+     "text": "The work has perished, and we only know it in an epitome by Julius Africanus and Eusebius, and extracts by Josephus. The value of the work was slight, as it was built up on folk-tales and popular traditions of the early kings. Manetho divided the long succession of Pharaohs as known to him, into thirty royal houses or dynasties, and although we know that many of his divisions are arbitrary, and that there was many a dynastic change where he indicates none, yet his dynasties divide the kings into convenient groups, which have so long been employed in modern study of Egyptian history, that it is now impossible to dispense with them. After an archaic age of primitive civilization, and a period of small and local kingdoms, the various centres of civilization on the Nile gradually coalesced into two kingdoms: one comprising the valley down to the Delta; and the other made up of the Delta itself. In the Delta, civilization rapidly advanced, and the calendar year of 365 days was introduced in 4241 B. C., the earliest fixed date in the history of the world as known to us.1 A long development, as the \"Two Lands, ': which left their imprint forever after, on the civilization of later centuries, preceded a united Egypt, which emerged upon our historic horizon at the consolidation of the two kingdoms into one nation under Menes about 3400 B. C. His accession marks the beginning of the dynasties, and the preceding, earliest period may be conveniently designated as the predynastic age. In the excavations of the last ten years, the predynastic civilization has been gradually revealed in material documents exhibiting the various stages in the slow evolution which at last produced the dynastic culture."
+    },
+    {
+     "label": "22",
+     "text": "Employing all the latest dates from recent discoveries, it is mathematically certain that from the accession of the Eighteenth Dynasty to the conquest of the Persians in 525 B. C. the successive Pharaohs reigned at least 1052 years in all.1 The Eighteenth Dynasty therefore began not later than 1577 B. C. Astronomical calculations based on the date of the rising of Sirius, and of the occurrence of new moons, both in terms of the shifting Egyptian calendar, place the date of the accession of the Eighteenth Dynasty with fair precision in 1580 B. C.2 For the periods earlier than the Eighteenth Dynasty, we can no longer employ the method of dead reckoning alone, because of the scantiness of the contemporary documents. Fortunately another date of the rising of Sirius, fixes the advent of the Twelfth Dynasty at 2000 B. C., with a margin of uncertainty of not more than a year or two either way. From this date the beginning of the Eleventh Dynasty is again only a matter of \"dead reckoning.'1 The uncertainty as to the duration of the Heracleopolitan supremacy makes the length of the period between the Old and Middle Kingdoms very uncertain."
+    }
+   ]
+  },
+  {
+   "id": "cnssinai",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "171",
+     "text": "History of Manetho. This work was in its original form an authority of the highest order. Compiled under the acti\\'e patron of learning — Ptolemy Philadelphos — and \\'ery possibly for the great library which he created, and written by an Egyptian priest who knew how to use all the documents that had come down to his day, it has the strongest external claims to belief."
+    },
+    {
+     "label": "p. 173",
+     "text": "Its evidence for the early date is conclusive. On the one hand, if we accept the shorter period, both Manetho and the Turin papyrus have to be rejected — that is to say, nearly all the consecutive historical documents that we possess. If, on the other hand, we accept the longer period, there is nothing whatev^er against it but a prejudice, and it accords closely with Manetho and agrees with all that remains of the Turin papyrus."
+    }
+   ]
+  },
+  {
+   "id": "cnsbonani",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The purpose was to establish a radiocarbon chronology with samples from secure context and collected with the careful techniques required for 14 C samples."
+    }
+   ]
+  },
+  {
+   "id": "cnskutschera",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "On the other hand, the extensive archaeological evidence from Tell el-Daba linked to many different cultures in the eastern Mediterranean and to the Egyptian historical chronology provides strong evidence for an absolute chronology shifted by about 120 yr with respect to the 14 C dates."
+    }
+   ]
+  },
+  {
+   "id": "cnsbietak",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The other issue in this scientific discussion is that dating the Thera eruption by 14 C is much more problematic than is acknowledged by scientists, since it clashes distinctly with historical and archaeological dating."
+    }
+   ]
+  },
+  {
+   "id": "cnsmanning2014",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Here, the authors respond to those recent contributions, citing evidence that closes the gap between the conclusions offered by previous typological, stratigraphic and radiometric dating techniques. They reject the need to choose between alternative approaches to the problem and make a case for the synchronisation of eastern Mediterranean and Egyptian chronologies with agreement on a ‘high’ date in the late seventeenth century BC for the Thera eruption."
+    }
+   ]
+  },
+  {
+   "id": "cnsmanning2022",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "This dating clarifies long-disputed synchronizations between Aegean and East Mediterranean cultures, placing the eruption during the earlier and very different Second Intermediate Period with its Canaanite-Levantine dominated world-system."
+    }
+   ]
+  },
+  {
+   "id": "cnsbruins",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The Minoan eruption is older than the reign of Nebpehtire Ahmose, the first king of the 18 th Dynasty, who reunited Upper and Lower Egypt."
+    }
+   ]
+  },
+  {
+   "id": "cnscn6",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The results place king Pepy II’s accession date between 2492 to 2256 BCE with 95.4% probability, and between 2422 to 2297 BCE with 68.3%."
+    }
+   ]
+  },
+  {
+   "id": "cnscn7",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It shows that Djedkare’s reign can be currently modelled between 2503 and 2449 BCE (95.4%), thus slightly older than expected by literature."
+    }
+   ]
+  },
+  {
+   "id": "cnscn8",
+   "projectId": "pcndemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "These results place King Den’s accession between 3104 and 2913 BCE (2σ), with the more likely date being 3011–2921 BCE (1σ)."
+    }
+   ]
+  }
+ ]
+}

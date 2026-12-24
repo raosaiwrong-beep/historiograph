@@ -1,0 +1,2886 @@
+{
+ "data": {
+  "project": {
+   "id": "pmtdemo",
+   "title": "Was Egyptian mathematics only practical?",
+   "question": "Did Egyptian scribes reason about numbers and figures for their own sake, or only to solve the problems of administration?",
+   "description": "Fractions, measurement and reasoning in the Rhind Mathematical Papyrus, as judged by its editors and critics from 1877 to the present. The project follows three disputes that turn on the wording of one document: whether its problems are practical, whether its scribe could conceive a fraction such as 5/8, and whether he could find the area of a triangle. Quotations were matched against scans and abstracts; the restatements, links and assessments are illustrative editorial work.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "mth1",
+     "text": "Do the problems of the Rhind Papyrus show an interest that goes beyond practical need?",
+     "status": "partial",
+     "note": "Chace pointed to Problems 31, 40, 63, 64 and 67. Compare them with the problems that a grain account would really need."
+    },
+    {
+     "id": "mth2",
+     "text": "Does mryt mean the side or the height of a triangle?",
+     "status": "open",
+     "note": "Five scholars quoted here gave three answers between 1877 and 1927. Later work has mostly taken the word as the height (added in review from general knowledge). Gunn and Peet returned to the subject in 1929 in the Journal of Egyptian Archaeology 15; the article was not read for this project."
+    },
+    {
+     "id": "mth3",
+     "text": "Did the notation of unit fractions limit thought, or only writing?",
+     "status": "open"
+    },
+    {
+     "id": "mth4",
+     "text": "How old is the mathematics that the papyrus claims to copy?",
+     "status": "partial",
+     "note": "The papyrus names Amenemhat III. Nothing in it reaches back to the Old Kingdom by its own statement."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "mtplife",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Life in Ancient Egypt",
+    "translators": [
+     {
+      "family": "Tirard",
+      "given": "H. M."
+     }
+    ],
+    "year": 1885,
+    "editionYear": 1894,
+    "edition": "English translation of 1894; first published in German in 1885",
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/lifeinancientegy00ermauoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpheath",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Heath",
+      "given": "Thomas"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Greek Mathematics",
+    "year": 1921,
+    "volume": "I",
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "url": "https://archive.org/details/historyofgreekm01heat",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtppeet",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Peet",
+      "given": "T. Eric"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rhind Mathematical Papyrus, British Museum 10057 and 10058",
+    "year": 1923,
+    "editionYear": 1970,
+    "edition": "Kraus reprint of 1970",
+    "publisher": "University Press of Liverpool",
+    "place": "Liverpool",
+    "language": "English",
+    "url": "https://archive.org/details/Peet_1923",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpchace",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Chace",
+      "given": "Arnold Buffum"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rhind Mathematical Papyrus",
+    "year": 1927,
+    "volume": "I",
+    "publisher": "Mathematical Association of America",
+    "place": "Oberlin, Ohio",
+    "language": "English",
+    "url": "https://archive.org/details/TheRhindPapyrusVolume1",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpkatz",
+    "projectId": "pmtdemo",
+    "type": "chapter",
+    "title": "Egypt and Mesopotamia",
+    "authors": [
+     {
+      "family": "Katz",
+      "given": "Victor J."
+     },
+     {
+      "family": "Parshall",
+      "given": "Karen Hunger"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2014,
+    "containerTitle": "Taming the Unknown",
+    "publisher": "Princeton University Press",
+    "isbn": "9780691149059",
+    "doi": "10.23943/princeton/9780691149059.003.0002",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpimhausen",
+    "projectId": "pmtdemo",
+    "type": "book",
+    "title": "Mathematics in Ancient Egypt",
+    "authors": [
+     {
+      "family": "Imhausen",
+      "given": "Annette"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2016,
+    "publisher": "Princeton University Press",
+    "isbn": "9780691117133",
+    "doi": "10.23943/princeton/9780691117133.001.0001",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpimhausenend",
+    "projectId": "pmtdemo",
+    "type": "chapter",
+    "title": "Conclusion: Egyptian Mathematics in Historical Perspective",
+    "authors": [
+     {
+      "family": "Imhausen",
+      "given": "Annette"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2016,
+    "containerTitle": "Mathematics in Ancient Egypt",
+    "publisher": "Princeton University Press",
+    "isbn": "9780691117133",
+    "doi": "10.23943/princeton/9780691117133.003.0019",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtpimhausencalc",
+    "projectId": "pmtdemo",
+    "type": "chapter",
+    "title": "Calculation",
+    "authors": [
+     {
+      "family": "Imhausen",
+      "given": "Annette"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2026,
+    "containerTitle": "UCLA Encyclopedia of Egyptology",
+    "publisher": "eScholarship Publishing",
+    "doi": "10.5070/g9.3928",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "mtslife",
+    "projectId": "pmtdemo",
+    "publicationId": "mtplife",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 796,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/lifeinancientegy00ermauoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "mtsheath",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpheath",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 461,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofgreekm01heat. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "mtspeet",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 10,
+    "charCount": 6670,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/Peet_1923. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "mtschace",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 4,
+    "charCount": 4193,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/TheRhindPapyrusVolume1. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "mtskatz",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpkatz",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 148,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mtsimhausen",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausen",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 251,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mtsimhausenend",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausenend",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 226,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mtsimhausencalc",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausencalc",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 211,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "mtc17",
+    "projectId": "pmtdemo",
+    "publicationId": "mtplife",
+    "quotation": "Mathematics served merely a practical purpose for the ancient Egyptians",
+    "anchor": {
+     "sourceId": "mtslife",
+     "start": 232,
+     "end": 303
+    },
+    "normalized": "Egyptian mathematics existed only to serve practical ends.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter XIV",
+    "type": "evaluative",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [
+     "mtnscribe"
+    ],
+    "evidence": [
+     {
+      "id": "mtvc170",
+      "stance": "for",
+      "text": "The problems concern wages, bread and beer, fields and granaries.",
+      "publicationId": "mtplife",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc18",
+    "projectId": "pmtdemo",
+    "publicationId": "mtplife",
+    "quotation": "they never formulated and worked out problems for their own sake",
+    "anchor": {
+     "sourceId": "mtslife",
+     "start": 355,
+     "end": 419
+    },
+    "normalized": "Egyptian scribes never posed problems out of interest in the problems themselves.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter XIV",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc180",
+      "stance": "against",
+      "text": "Several problems of the Rhind Papyrus set conditions that daily life would not produce.",
+      "publicationId": "mtpchace",
+      "locator": "p. 42",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc01",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpheath",
+    "quotation": "in this they followed the Egyptians",
+    "anchor": {
+     "sourceId": "mtsheath",
+     "start": 316,
+     "end": 351
+    },
+    "normalized": "Greek writers took from the Egyptians the habit of writing a fraction as a sum of unit fractions.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter II, on Egyptian fractions",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc04",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "The outstanding feature of Egyptian mathematics is its intensely practical character.",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 1029,
+     "end": 1114
+    },
+    "normalized": "What most marks Egyptian mathematics is that it is practical.",
+    "normalizedOrigin": "demo",
+    "page": "10",
+    "type": "evaluative",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc040",
+      "stance": "for",
+      "text": "Everything in the Rhind Papyrus is expressed in concrete terms: loaves, sheep, fields.",
+      "publicationId": "mtppeet",
+      "locator": "p. 10",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc041",
+      "stance": "for",
+      "text": "The slope of a pyramid is given in the form a mason needs.",
+      "publicationId": "mtppeet",
+      "locator": "pp. 97–98",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc05",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "interest in or speculation concerning a subject for its own sake was totally foreign to their minds",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 1318,
+     "end": 1417
+    },
+    "normalized": "The Egyptians had no interest in any subject for its own sake.",
+    "normalizedOrigin": "demo",
+    "page": "10",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc050",
+      "stance": "for",
+      "text": "Peet appeals to Plato, Republic IV, for the view that the Egyptians were a nation of shopkeepers.",
+      "publicationId": "mtppeet",
+      "locator": "p. 10",
+      "kind": "interpretation",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc051",
+      "stance": "against",
+      "text": "The title of the papyrus promises an enquiry into all that exists.",
+      "locator": "p. 33",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc06",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "for the Egyptian there could be no theory of numbers, only a practice",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 1793,
+     "end": 1862
+    },
+    "normalized": "Egyptian scribes practised reckoning but had no theory of number.",
+    "normalizedOrigin": "demo",
+    "page": "10",
+    "type": "evaluative",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc07",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "we are justified in doubting whether such things as theoretical general treatises existed in Egypt",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 261,
+     "end": 359
+    },
+    "normalized": "General theoretical treatises on mathematics probably did not exist in Egypt.",
+    "normalizedOrigin": "demo",
+    "page": "4",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     },
+     {
+      "sourceId": "mtokahun"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc070",
+      "stance": "for",
+      "text": "None of the surviving mathematical papyri states general rules, apart from two problems of the Rhind Papyrus.",
+      "publicationId": "mtppeet",
+      "locator": "pp. 4, 10",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc08",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "all Egyptian fractions on paper were aliquot parts",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 2376,
+     "end": 2426
+    },
+    "normalized": "In writing, Egyptian scribes used only fractions with the numerator 1, apart from 2/3.",
+    "normalizedOrigin": "demo",
+    "page": "15",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc09",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "the argument from what he was capable of expressing in symbols to what he was capable of conceiving is a non sequitur",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 3293,
+     "end": 3410
+    },
+    "normalized": "That the scribe had no sign for a fraction such as 5/8 does not show that he could not think it.",
+    "normalizedOrigin": "demo",
+    "page": "16",
+    "type": "methodological",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc090",
+      "stance": "for",
+      "text": "2/3 was first written as “the two parts”, that is, two parts of a unit divided into three.",
+      "publicationId": "mtppeet",
+      "locator": "p. 16",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc091",
+      "stance": "for",
+      "text": "Scribes double a fraction such as 1/14 and write 1/7 without comment.",
+      "publicationId": "mtppeet",
+      "locator": "p. 16",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc10",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "quotation": "Wherever there was the notion there would have been already established the word and the sign.",
+    "anchor": {
+     "sourceId": "mtschace",
+     "start": 1274,
+     "end": 1368
+    },
+    "normalized": "Had the Egyptians conceived of such fractions, they would have had a word and a sign for them.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "Kurt Sethe, reviewing Peet",
+    "page": "10",
+    "type": "methodological",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Sethe’s review was not consulted. His words are given as Chace quotes them in English on p. 10.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc11",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "quotation": "there is no suggestion that",
+    "anchor": {
+     "sourceId": "mtschace",
+     "start": 553,
+     "end": 580
+    },
+    "normalized": "When the scribe works with a chosen number he is not finding a common denominator in the modern sense.",
+    "normalizedOrigin": "demo",
+    "page": "10",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkfractions"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The sentence goes on with fractions that the machine reading garbles. Chace’s example is that 1/3 of 105 is 35 and 1/5 of 105 is 21.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc12",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "it would, however, seem more logical to explain the words “ This is its rectangle ” by means of some such graphic solution",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 5265,
+     "end": 5387
+    },
+    "normalized": "The scribe probably found the triangle’s area by drawing it inside a rectangle, which would make the rule correct.",
+    "normalizedOrigin": "demo",
+    "page": "92",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind",
+      "passageId": "mtgrhindp51"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc120",
+      "stance": "for",
+      "text": "The text says “This is its rectangle”.",
+      "publicationId": "mtppeet",
+      "locator": "p. 92",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc121",
+      "stance": "against",
+      "text": "The word mryt means a bank or quay, which suggests an edge.",
+      "publicationId": "mtpchace",
+      "locator": "p. 37",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc13",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "we are hardly justified in arguing that",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 5818,
+     "end": 5857
+    },
+    "normalized": "The rough rule of Ptolemaic tax surveys does not show that Middle Kingdom scribes were ignorant of the correct one.",
+    "normalizedOrigin": "demo",
+    "page": "94",
+    "type": "methodological",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind",
+      "passageId": "mtgrhindp51"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc14",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "quotation": "I am inclined to think that this word does mean side in geometry",
+    "anchor": {
+     "sourceId": "mtschace",
+     "start": 1912,
+     "end": 1976
+    },
+    "normalized": "mryt means the side, so the rule was meant for narrow isosceles triangles.",
+    "normalizedOrigin": "demo",
+    "page": "36",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind",
+      "passageId": "mtgrhindp51"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc140",
+      "stance": "for",
+      "text": "In other texts the word means bank or wharf.",
+      "publicationId": "mtpchace",
+      "locator": "p. 37",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc141",
+      "stance": "against",
+      "text": "In Problem 53 the number is written at the point of the triangle, not along a side.",
+      "publicationId": "mtppeet",
+      "locator": "p. 92",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc15",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "The object is to provide the mason with a simple practical rule for dressing at the required angle the stones of the outer facing of the pyramid.",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 6377,
+     "end": 6522
+    },
+    "normalized": "The pyramid problems give the mason a rule for cutting facing stones to the right slope.",
+    "normalizedOrigin": "demo",
+    "page": "98",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure",
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind",
+      "passageId": "mtgrhindp56"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc16",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "There can be little doubt that this intellectual sense is to be given to tp hsb in the present passage",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 4521,
+     "end": 4623
+    },
+    "normalized": "tp-ḥsb in the title means accuracy or correct method, a sense the word also has for conduct.",
+    "normalizedOrigin": "demo",
+    "page": "33",
+    "type": "definitional",
+    "discipline": "Egyptian language",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical",
+     "mtkmeasure"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind",
+      "passageId": "mtgrhindtitle"
+     }
+    ],
+    "nameIds": [
+     "mtnahmose"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc20",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "it is tempting to suppose that the main discoveries of mathematics should be dated to the Old Kingdom",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 752,
+     "end": 853
+    },
+    "normalized": "The methods of the papyri may have been worked out in the Old Kingdom.",
+    "normalizedOrigin": "demo",
+    "page": "9",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -2686,
+    "periodEnd": -2181,
+    "periodLabel": "Old Kingdom",
+    "conceptIds": [
+     "mtkorigin"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     },
+     {
+      "sourceId": "mtomethen"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc200",
+      "stance": "for",
+      "text": "The tomb of Methen already uses the land measures of the Rhind Papyrus.",
+      "publicationId": "mtppeet",
+      "locator": "p. 9",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc201",
+      "stance": "against",
+      "text": "Peet adds: “Of definite evidence for this early date there is none.”",
+      "locator": "p. 9",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "low",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc02",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "quotation": "the Egyptians were not a nation of shopkeepers, interested only in that which they could use",
+    "anchor": {
+     "sourceId": "mtschace",
+     "start": 3442,
+     "end": 3534
+    },
+    "normalized": "The Egyptians were not concerned only with what was useful.",
+    "normalizedOrigin": "demo",
+    "page": "42",
+    "type": "evaluative",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc03",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpchace",
+    "quotation": "they are more like theoretical problems put in concrete form",
+    "anchor": {
+     "sourceId": "mtschace",
+     "start": 3963,
+     "end": 4023
+    },
+    "normalized": "Many problems of the papyrus are theoretical questions dressed as practical ones.",
+    "normalizedOrigin": "demo",
+    "page": "42",
+    "type": "interpretive",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mtvc030",
+      "stance": "for",
+      "text": "In Problem 63, 700 loaves are shared among four men in proportion to four different fractions.",
+      "publicationId": "mtpchace",
+      "locator": "p. 42",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc031",
+      "stance": "for",
+      "text": "Problems 40 and 64 divide goods into shares in arithmetical progression.",
+      "publicationId": "mtpchace",
+      "locator": "p. 42",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mtvc032",
+      "stance": "against",
+      "text": "A teacher may invent artificial examples to train a practical skill.",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc21",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpkatz",
+    "quotation": "Both also fostered scribes of a mathematical bent who carried out mathematical ideas well beyond the immediate necessity of solving a given problem.",
+    "anchor": {
+     "sourceId": "mtskatz",
+     "start": 0,
+     "end": 148
+    },
+    "normalized": "Some Egyptian and Mesopotamian scribes pursued mathematical ideas further than their tasks required.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mtnscribe"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc24",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausen",
+    "quotation": "Even during the Old Kingdom, a variety of metrological systems had already been devised.",
+    "anchor": {
+     "sourceId": "mtsimhausen",
+     "start": 0,
+     "end": 88
+    },
+    "normalized": "Several systems of measurement existed by the Old Kingdom.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -2686,
+    "periodEnd": -2181,
+    "periodLabel": "Old Kingdom",
+    "conceptIds": [
+     "mtkorigin",
+     "mtkmeasure"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtomethen"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc19",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausen",
+    "quotation": "By the Middle Kingdom, procedures had been established to teach mathematical techniques to scribes in order to make them proficient administrators for their king.",
+    "anchor": {
+     "sourceId": "mtsimhausen",
+     "start": 89,
+     "end": 251
+    },
+    "normalized": "By the Middle Kingdom scribes were taught mathematics so that they could administer for the king.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -2055,
+    "periodEnd": -1650,
+    "periodLabel": "Middle Kingdom",
+    "conceptIds": [
+     "mtkpractical",
+     "mtkorigin"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mtnscribe"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc22",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausenend",
+    "quotation": "mathematics is a cultural activity depending on the culture that developed and used it",
+    "anchor": {
+     "sourceId": "mtsimhausenend",
+     "start": 139,
+     "end": 225
+    },
+    "normalized": "Mathematics takes the form that a culture’s own needs and habits give it.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc23",
+    "projectId": "pmtdemo",
+    "publicationId": "mtpimhausencalc",
+    "quotation": "comprised concepts and methods different from those of contemporary Mesopotamia",
+    "anchor": {
+     "sourceId": "mtsimhausencalc",
+     "start": 131,
+     "end": 210
+    },
+    "normalized": "Egyptian reckoning rested on concepts and methods of its own, unlike those of Mesopotamia.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -3200,
+    "periodEnd": -1070,
+    "periodLabel": "From the first writing to the New Kingdom",
+    "conceptIds": [
+     "mtkfractions",
+     "mtkpractical"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc25",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "the world was in possession of two separate and highly developed systems of mathematics, the Egyptian and the Babylonian",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 3874,
+     "end": 3994
+    },
+    "normalized": "By about 3000 BCE Egypt and Babylonia each had a developed mathematics.",
+    "normalizedOrigin": "demo",
+    "page": "27",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": -3000,
+    "periodEnd": -2900,
+    "periodLabel": "c. 3000 BCE",
+    "conceptIds": [
+     "mtkorigin"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Peet writes “it would seem”. No mathematical text of that age is quoted. The Babylonian mathematical tablets known today are mostly of the Old Babylonian period, more than a thousand years later (added in review from general knowledge; no source was checked)",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "mtt1",
+    "projectId": "pmtdemo",
+    "from": "mtc04",
+    "to": "mtc17",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Peet restates Erman’s judgement and adds a reason: Egyptian mathematics stopped once it met every ordinary need.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt2",
+    "projectId": "pmtdemo",
+    "from": "mtc05",
+    "to": "mtc18",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Where Erman denies that problems were posed for their own sake, Peet denies the interest altogether.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt3",
+    "projectId": "pmtdemo",
+    "from": "mtc02",
+    "to": "mtc05",
+    "type": "contradicts",
+    "basis": "documented",
+    "rationale": "Chace answers Peet in Peet’s own phrase, “a nation of shopkeepers”.",
+    "evidenceQuote": "the Egyptians were not a nation of shopkeepers",
+    "evidencePublicationId": "mtpchace",
+    "evidenceLocator": "p. 42",
+    "promptedBy": {
+     "sourceId": "mtorhind",
+     "eventId": "mterhindpeet"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt4",
+    "projectId": "pmtdemo",
+    "from": "mtc03",
+    "to": "mtc04",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Peet infers practical purpose from concrete wording. Chace holds that the wording is a dress for theoretical questions.",
+    "promptedBy": {
+     "sourceId": "mtorhind",
+     "eventId": "mterhindpeet"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt5",
+    "projectId": "pmtdemo",
+    "from": "mtc03",
+    "to": "mtc18",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Chace names problems that would not arise in daily life, which Erman said the Egyptians never posed.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt6",
+    "projectId": "pmtdemo",
+    "from": "mtc21",
+    "to": "mtc03",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "A recent history reaches the same judgement about scribes who went beyond the task. It is not known from the abstract whether it draws on Chace.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt7",
+    "projectId": "pmtdemo",
+    "from": "mtc19",
+    "to": "mtc17",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "Imhausen keeps the link with administration but describes a taught discipline instead of a lack of theory.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt8",
+    "projectId": "pmtdemo",
+    "from": "mtc22",
+    "to": "mtc06",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "If mathematics depends on its culture, the absence of a Greek theory of numbers is not a defect to be explained.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt9",
+    "projectId": "pmtdemo",
+    "from": "mtc10",
+    "to": "mtc09",
+    "type": "criticizes",
+    "basis": "documented",
+    "rationale": "Sethe rejects Peet’s distinction between conceiving a fraction and writing it.",
+    "evidenceQuote": "expresses emphatic dissent from this view",
+    "evidencePublicationId": "mtpchace",
+    "evidenceLocator": "p. 10",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt10",
+    "projectId": "pmtdemo",
+    "from": "mtc11",
+    "to": "mtc09",
+    "type": "challenges-assumption",
+    "basis": "documented",
+    "rationale": "Peet reads the scribe’s auxiliary number as a common denominator under another name. Chace denies that the idea is there.",
+    "evidenceQuote": "I do not think that the idea of a common denominator",
+    "evidencePublicationId": "mtpchace",
+    "evidenceLocator": "p. 10",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt11",
+    "projectId": "pmtdemo",
+    "from": "mtc09",
+    "to": "mtc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Having described the notation, Peet warns against reading the limits of the notation as limits of thought.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt12",
+    "projectId": "pmtdemo",
+    "from": "mtc14",
+    "to": "mtc12",
+    "type": "contradicts",
+    "basis": "documented",
+    "rationale": "Chace takes mryt as the side, where Peet leans towards the height.",
+    "evidenceQuote": "his reasoning is rather inconclusive and not very clear",
+    "evidencePublicationId": "mtpchace",
+    "evidenceLocator": "p. 37",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt13",
+    "projectId": "pmtdemo",
+    "from": "mtc13",
+    "to": "mtc12",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "Setting aside the Ptolemaic evidence removes Eisenlohr’s strongest argument against the height.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt14",
+    "projectId": "pmtdemo",
+    "from": "mtc16",
+    "to": "mtc05",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Peet’s own reading of the title, “rules for enquiring into nature”, sits badly with his denial of any interest in enquiry.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt15",
+    "projectId": "pmtdemo",
+    "from": "mtc15",
+    "to": "mtc04",
+    "type": "evidence-for",
+    "basis": "inferred",
+    "rationale": "The pyramid problems are Peet’s best example of a calculation shaped by its use.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt16",
+    "projectId": "pmtdemo",
+    "from": "mtc07",
+    "to": "mtc06",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "The lack of general treatises is part of the case against a theory of numbers.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt17",
+    "projectId": "pmtdemo",
+    "from": "mtc24",
+    "to": "mtc20",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both look to the Old Kingdom. Imhausen speaks of systems of measurement; Peet had guessed at mathematical discoveries, which is a larger claim.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt18",
+    "projectId": "pmtdemo",
+    "from": "mtc23",
+    "to": "mtc25",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both describe Egyptian and Mesopotamian mathematics as separate. Imhausen compares concepts and methods and does not repeat Peet’s early date.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt19",
+    "projectId": "pmtdemo",
+    "from": "mtc08",
+    "to": "mtc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Peet and Heath describe the same way of writing fractions, one in Egyptian and one in Greek sources.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "mtkpractical",
+    "projectId": "pmtdemo",
+    "name": "Practical and theoretical mathematics",
+    "scopeNote": "The distinction is modern and has a Greek ancestry. The Egyptian sources do not name it.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "mtapracticalgreek",
+      "term": "theory of numbers",
+      "language": "English",
+      "tradition": "Editors who took Greek mathematics as the measure",
+      "periodLabel": "1885–1923",
+      "periodStart": 1885,
+      "periodEnd": 1923,
+      "meaning": "Study of numbers for its own sake, with general propositions and proofs.",
+      "context": "Used by Erman and Peet to mark what Egypt lacked.",
+      "publicationId": "mtppeet",
+      "locator": "p. 10",
+      "claimIds": [
+       "mtc06",
+       "mtc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtapracticaltphsb",
+      "term": "tp-ḥsb",
+      "language": "Egyptian",
+      "tradition": "Title of the Rhind Papyrus",
+      "periodLabel": "Copy of the Hyksos Period",
+      "periodStart": -1570,
+      "periodEnd": -1530,
+      "meaning": "“Accuracy”, “correct method”, in reckoning and also in conduct.",
+      "context": "The scribe announces rules for enquiring into things, not a list of sums.",
+      "publicationId": "mtppeet",
+      "locator": "p. 33",
+      "claimIds": [
+       "mtc16"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtapracticalcultural",
+      "term": "mathematics as a cultural activity",
+      "language": "English",
+      "tradition": "Recent history of mathematics",
+      "periodLabel": "2014–2026",
+      "periodStart": 2014,
+      "periodEnd": 2026,
+      "meaning": "Techniques shaped by the society that taught and used them, to be described in their own terms.",
+      "publicationId": "mtpimhausenend",
+      "locator": "abstract",
+      "claimIds": [
+       "mtc22"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "mtqpractical0",
+      "a": "mtapracticalgreek",
+      "b": "mtapracticaltphsb",
+      "judgement": "distinct",
+      "reasoning": "The Egyptian expression names correctness of procedure. It neither claims nor denies an interest in numbers for their own sake.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtqpractical1",
+      "a": "mtapracticalgreek",
+      "b": "mtapracticalcultural",
+      "judgement": "partial",
+      "reasoning": "Both compare Egypt with another culture, but the later approach no longer treats the Greek case as the standard.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "mtkfractions",
+    "projectId": "pmtdemo",
+    "name": "Unit fractions",
+    "scopeNote": "With the exception of 2/3, and of a rare sign for 3/4 (added in review from general knowledge), Egyptian scribes wrote fractions as sums of parts with the numerator 1.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "mtafractionsr",
+      "term": "r (rꜣ), “part”",
+      "language": "Egyptian",
+      "tradition": "Hieroglyphic and hieratic notation",
+      "periodLabel": "Pharaonic period",
+      "periodStart": -2600,
+      "periodEnd": -1000,
+      "meaning": "Sign written above a number to make one part of it: one thirteenth is the thirteenth part.",
+      "publicationId": "mtppeet",
+      "locator": "p. 15",
+      "claimIds": [
+       "mtc08"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtafractionsaliquot",
+      "term": "aliquot part",
+      "language": "English",
+      "tradition": "Modern editors",
+      "periodLabel": "1877–1927",
+      "periodStart": 1877,
+      "periodEnd": 1927,
+      "meaning": "A fraction with the numerator 1.",
+      "publicationId": "mtppeet",
+      "locator": "p. 15",
+      "claimIds": [
+       "mtc08",
+       "mtc09"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtafractionssubmultiple",
+      "term": "submultiple",
+      "language": "English",
+      "tradition": "Heath on Greek reckoning",
+      "periodLabel": "Hellenistic and Roman practice, as described in 1921",
+      "periodStart": -300,
+      "periodEnd": 300,
+      "meaning": "Greek writers also expressed a fraction as a sum of unit fractions.",
+      "publicationId": "mtpheath",
+      "locator": "Chapter II",
+      "claimIds": [
+       "mtc01"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "mtqfractions0",
+      "a": "mtafractionsr",
+      "b": "mtafractionssubmultiple",
+      "judgement": "equivalent",
+      "reasoning": "Heath says that the Greeks followed the Egyptians here; the arithmetic is the same although the notation differs.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtqfractions1",
+      "a": "mtafractionsr",
+      "b": "mtafractionsaliquot",
+      "judgement": "partial",
+      "reasoning": "“Aliquot part” describes the result, not the Egyptian idea of a numbered part within a series of parts.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "mtkmeasure",
+    "projectId": "pmtdemo",
+    "name": "Measurement",
+    "scopeNote": "Units of length, area and capacity, and the terms for the lines of a figure.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "mtkorigin",
+    "projectId": "pmtdemo",
+    "name": "Age of Egyptian mathematics",
+    "scopeNote": "When the methods of the surviving papyri were worked out.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "mtw1",
+    "projectId": "pmtdemo",
+    "title": "Practical reckoning or mathematics?",
+    "centralQuestion": "Do the problems of the Rhind Papyrus express a practical or a theoretical interest?",
+    "methodological": [
+     "What would count as evidence of interest “for its own sake” in a text written for teaching?",
+     "How far can one papyrus stand for a tradition of a thousand years?"
+    ],
+    "unresolved": [
+     "No text says why the artificial problems were set.",
+     "The mathematical papyri come from a short span; Old Kingdom practice is known only from accounts and tomb inscriptions."
+    ],
+    "consensusNote": "The older judgement is still widely repeated outside the field. That it is common does not make it right.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "mtw1p0",
+      "label": "Practical only",
+      "summary": "The problems serve administration and craft, and nothing suggests curiosity about numbers.",
+      "claimIds": [
+       "mtc17",
+       "mtc18",
+       "mtc04",
+       "mtc05",
+       "mtc06",
+       "mtc07",
+       "mtc15"
+      ]
+     },
+     {
+      "id": "mtw1p1",
+      "label": "Theoretical questions in concrete dress",
+      "summary": "The numbers and conditions are too artificial for daily life.",
+      "claimIds": [
+       "mtc02",
+       "mtc03",
+       "mtc21"
+      ]
+     },
+     {
+      "id": "mtw1p2",
+      "label": "The question is badly put",
+      "summary": "The contrast comes from Greek mathematics; the task is to describe what Egyptian scribes learned and used.",
+      "claimIds": [
+       "mtc19",
+       "mtc22",
+       "mtc23"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mtw2",
+    "projectId": "pmtdemo",
+    "title": "Could a scribe think of five eighths?",
+    "centralQuestion": "Does the absence of a notation show the absence of the idea?",
+    "methodological": [
+     "Arguments from silence in notation"
+    ],
+    "unresolved": [
+     "Sethe’s review of January 1925 should be read in full rather than through Chace."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "mtw2p0",
+      "label": "The notation lagged behind the idea",
+      "summary": "Scribes reasoned with several parts of a unit but had no way to write them.",
+      "claimIds": [
+       "mtc09"
+      ]
+     },
+     {
+      "id": "mtw2p1",
+      "label": "No word, no idea",
+      "summary": "The slow system of unit fractions would not have lasted if a simpler idea had been present.",
+      "claimIds": [
+       "mtc10"
+      ]
+     },
+     {
+      "id": "mtw2p2",
+      "label": "A different procedure",
+      "summary": "The scribe worked with a chosen number and scaled the result, which involves neither idea.",
+      "claimIds": [
+       "mtc11"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "mtu1",
+    "projectId": "pmtdemo",
+    "key": "demo-mt-1",
+    "kind": "custom",
+    "title": "No one here compares the Rhind problems with real accounts",
+    "reasoning": "Erman, Peet and Chace all argue about what daily life required, but none of the quoted passages sets a problem beside an account papyrus.",
+    "limitations": "The project quotes three editions and a handful of abstracts. Such comparisons may well exist in the recent literature.",
+    "nextStep": "Read the administrative papyri named by Peet on p. 7, starting with Papyrus Bulaq 18, beside Problems 63 to 68.",
+    "claimIds": [
+     "mtc04",
+     "mtc03"
+    ],
+    "conceptIds": [
+     "mtkpractical"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "mtz1",
+    "projectId": "pmtdemo",
+    "title": "How one title cuts both ways",
+    "body": "Peet translates the opening of the papyrus as “Rules for enquiring into nature” [[claim:mtc16]] and, some twenty pages earlier, denies that enquiry interested the Egyptians at all [[claim:mtc05]].\n\nThe two statements can be reconciled only if the title is a scribe’s boast. Chace took it more seriously [[claim:mtc02]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtz2",
+    "projectId": "pmtdemo",
+    "title": "Reading Sethe at second hand",
+    "body": "The reply to Peet [[claim:mtc10]] is known here only through Chace’s footnote. Before relying on it, find the review in the *Jahresbericht der deutschen Mathematiker-Vereinigung* and compare the German.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "mtorhind",
+    "projectId": "pmtdemo",
+    "title": "Rhind Mathematical Papyrus",
+    "aliases": [
+     "pBM EA 10057 + 10058",
+     "Ahmes Papyrus"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10057 + 10058",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Mathematical problems and tables",
+    "findspot": "Thebes, said to be near the Ramesseum",
+    "holding": "British Museum, London; fragments in New York",
+    "dynasty": "15",
+    "reign": "Apophis",
+    "dateLabel": "Year 33 of Apophis; copied from a roll of the reign of Amenemhat III",
+    "dateNotBefore": -1570,
+    "dateNotAfter": -1530,
+    "description": "A roll holding a table for the division of 2 by odd numbers and 84 numbered problems on loaves, grain, fields and pyramids. It is the longest surviving Egyptian mathematical text, and every general judgement on the subject before 1930 rests largely on it.",
+    "ids": {},
+    "events": [
+     {
+      "id": "mterhindbought",
+      "kind": "found",
+      "year": 1858,
+      "label": "A. H. Rhind buys the two large pieces at Luxor",
+      "publicationId": "mtppeet",
+      "locator": "p. 2",
+      "origin": "demo"
+     },
+     {
+      "id": "mterhindeisenlohr",
+      "kind": "published",
+      "year": 1877,
+      "label": "August Eisenlohr publishes the first full edition",
+      "publicationId": "mtpchace",
+      "locator": "Bibliography",
+      "origin": "demo"
+     },
+     {
+      "id": "mterhindfacsimile",
+      "kind": "published",
+      "year": 1898,
+      "label": "The British Museum issues its facsimile",
+      "publicationId": "mtpchace",
+      "locator": "Bibliography, under Ahmes, 1898",
+      "origin": "demo"
+     },
+     {
+      "id": "mterhindfragments",
+      "kind": "reread",
+      "year": 1922,
+      "label": "Percy Newberry recognises the New York fragments as pieces missing from the roll",
+      "publicationId": "mtpchace",
+      "locator": "Introduction",
+      "origin": "demo"
+     },
+     {
+      "id": "mterhindpeet",
+      "kind": "published",
+      "year": 1923,
+      "label": "T. Eric Peet publishes a new transcription and translation",
+      "publicationId": "mtppeet",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "mtgrhindtitle",
+      "label": "Title",
+      "versions": [
+       {
+        "id": "mtvrhindtitle0",
+        "kind": "translation",
+        "language": "English",
+        "text": "Rules for enquiring into nature, and for knowing all that exists",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 33",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvrhindtitle1",
+        "kind": "translation",
+        "language": "English",
+        "text": "Accurate reckoning. The entrance into the knowledge of all existing things and all obscure secrets.",
+        "credit": "Arnold Buffum Chace, 1927",
+        "publicationId": "mtpchace",
+        "locator": "Free Translation, title",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmrhindtitle0",
+        "text": "Peet compares tp-ḥsb in the Eloquent Peasant, where it covers right conduct as well as right counting, and settles on “rules for” or “correct method of”.",
+        "kind": "interpretation",
+        "publicationId": "mtppeet",
+        "locator": "p. 33",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxrhindtitle0",
+        "kind": "translation",
+        "at": "tp-ḥsb",
+        "question": "Does the title promise correct sums or a method of enquiry?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxrhindtitle0o0",
+          "text": "“Rules for enquiring into nature”",
+          "proposedBy": "Peet",
+          "argument": "The expression means accuracy in general, not only in reckoning.",
+          "publicationId": "mtppeet",
+          "locator": "p. 33",
+          "claimId": "mtc16"
+         },
+         {
+          "id": "mtxrhindtitle0o1",
+          "text": "“Accurate reckoning”, followed by a second title, “the entrance into the knowledge of all existing things”",
+          "proposedBy": "Chace",
+          "argument": "Chace gives no reason in the passage quoted. The wording keeps the literal sense of ḥsb, “to reckon”; that is an editorial remark.",
+          "publicationId": "mtpchace",
+          "locator": "Free Translation, title"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mtgrhindp24",
+      "label": "Problem 24: a quantity and its seventh",
+      "versions": [
+       {
+        "id": "mtvrhindp240",
+        "kind": "translation",
+        "language": "English",
+        "text": "A quantity whose seventh part is added to it",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 61",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmrhindp240",
+        "text": "The scribe starts from the convenient number 7 and corrects the result by proportion. Peet calls the word for “quantity”, literally “heap”, an example of the concrete nature of Egyptian mathematics.",
+        "kind": "interpretation",
+        "publicationId": "mtppeet",
+        "locator": "p. 61",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "mtgrhindp50",
+      "label": "Problem 50: a round field",
+      "versions": [
+       {
+        "id": "mtvrhindp500",
+        "kind": "translation",
+        "language": "English",
+        "text": "Method of reckoning a circular piece of land of diameter 9 khet. What is its area in land?",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 90",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvrhindp501",
+        "kind": "translation",
+        "language": "English",
+        "text": "Example of a round field of diameter 9 khet. What is its area?",
+        "credit": "Arnold Buffum Chace, 1927",
+        "publicationId": "mtpchace",
+        "locator": "Free Translation, Problem 50",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmrhindp500",
+        "text": "Taking 8/9 of the diameter and squaring it gives 64 for a circle whose area is about 63.6.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "mtgrhindp51",
+      "label": "Problem 51: a triangular field",
+      "versions": [
+       {
+        "id": "mtvrhindp510",
+        "kind": "translation",
+        "language": "English",
+        "text": "A triangle of 10 khet in its height and 4 khet in its base. What is its acreage?",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 91",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvrhindp511",
+        "kind": "translation",
+        "language": "English",
+        "text": "What is the area of a triangle of side",
+        "credit": "Arnold Buffum Chace, 1927",
+        "publicationId": "mtpchace",
+        "locator": "Free Translation, Problem 51",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvrhindp512",
+        "kind": "translation",
+        "language": "English",
+        "text": "You are to take half of 4, namely 2, in order to give its rectangle.",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 91",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmrhindp510",
+        "text": "The figure has 4 written beside the short side and 10 along the middle of a long side.",
+        "kind": "textual",
+        "publicationId": "mtppeet",
+        "locator": "p. 91",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmrhindp511",
+        "text": "In Problem 53 the corresponding number stands at the point of the triangle, where the height is written in the pyramid problems.",
+        "kind": "textual",
+        "publicationId": "mtppeet",
+        "locator": "p. 92",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmrhindp512",
+        "text": "Peet adds that the Moscow papyrus treats a right-angled triangle as half of a rectangle. The rule is exact for such a triangle whichever way the word is taken.",
+        "kind": "textual",
+        "publicationId": "mtppeet",
+        "locator": "p. 93",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxrhindp510",
+        "kind": "translation",
+        "at": "mryt",
+        "question": "Is the line of 10 khet the side or the height of the triangle?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "If it is the height, the rule is correct for every triangle. If it is the side, the rule is an approximation that serves only for tall, narrow, isosceles triangles.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxrhindp510o0",
+          "text": "The side",
+          "proposedBy": "Eisenlohr (1877), as reported by Peet",
+          "argument": "The same approximate rule was used in land surveys of the Ptolemaic period.",
+          "publicationId": "mtppeet",
+          "locator": "pp. 93–94"
+         },
+         {
+          "id": "mtxrhindp510o1",
+          "text": "Probably the height",
+          "proposedBy": "Peet",
+          "argument": "“This is its rectangle” is easiest to explain if the height was meant.",
+          "publicationId": "mtppeet",
+          "locator": "pp. 91–93",
+          "claimId": "mtc12"
+         },
+         {
+          "id": "mtxrhindp510o2",
+          "text": "Clearly the height",
+          "proposedBy": "Sethe, reviewing Peet",
+          "argument": "The number stands at the point of the triangle in Problem 53, and only one mryt is mentioned.",
+          "publicationId": "mtpchace",
+          "locator": "p. 37, note"
+         },
+         {
+          "id": "mtxrhindp510o3",
+          "text": "Two lines at right angles, one of them the height",
+          "proposedBy": "Gunn, reviewing Peet",
+          "argument": "Suggested by the section of a quay and the bank below it.",
+          "publicationId": "mtpchace",
+          "locator": "p. 37, note"
+         },
+         {
+          "id": "mtxrhindp510o4",
+          "text": "The side",
+          "proposedBy": "Chace",
+          "argument": "A bank or quay divides water from land, as a side divides a field from what lies outside it.",
+          "publicationId": "mtpchace",
+          "locator": "pp. 36–37",
+          "claimId": "mtc14"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mtgrhindp56",
+      "label": "Problem 56: the slope of a pyramid",
+      "versions": [
+       {
+        "id": "mtvrhindp560",
+        "kind": "translation",
+        "language": "English",
+        "text": "A cubit being 7 palms, you are to multiply by 7",
+        "credit": "T. Eric Peet, 1923",
+        "publicationId": "mtppeet",
+        "locator": "p. 97",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmrhindp560",
+        "text": "The answer, in palms per cubit, tells a mason how far to measure inwards for each cubit of height.",
+        "kind": "interpretation",
+        "publicationId": "mtppeet",
+        "locator": "p. 98",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxrhindp560",
+        "kind": "identification",
+        "at": "wḫꜣ-ṯbt and pr-m-ws",
+        "question": "Which lines of the pyramid are given?",
+        "certainty": "probable",
+        "settled": true,
+        "note": "Entered as settled because both editions of the 1920s reject the older view.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxrhindp560o0",
+          "text": "The diagonal of the base and the edge",
+          "proposedBy": "Eisenlohr (1877), as reported by Chace",
+          "publicationId": "mtpchace",
+          "locator": "p. 37"
+         },
+         {
+          "id": "mtxrhindp560o1",
+          "text": "The side of the base and the vertical height",
+          "proposedBy": "Borchardt (1893); accepted by Peet",
+          "argument": "Only this gives a measurement that a mason could use.",
+          "publicationId": "mtppeet",
+          "locator": "pp. 97–98",
+          "claimId": "mtc15"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Described from Peet’s edition of 1923, pp. 1–5.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtomoscow",
+    "projectId": "pmtdemo",
+    "title": "Moscow Mathematical Papyrus",
+    "aliases": [
+     "Golenishchev papyrus"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Mathematical problems",
+    "holding": "Museum of Fine Arts, Moscow",
+    "dateLabel": "Twelfth or Thirteenth Dynasty",
+    "dateNotBefore": -1939,
+    "dateNotAfter": -1630,
+    "description": "Holds a problem on the volume of a truncated pyramid that is solved correctly if the measurement given is the vertical height.",
+    "ids": {},
+    "events": [
+     {
+      "id": "mtemoscowturaev",
+      "kind": "published",
+      "year": 1917,
+      "label": "Boris Turaev publishes the problem of the truncated pyramid",
+      "publicationId": "mtppeet",
+      "locator": "pp. 6, 93",
+      "origin": "demo"
+     },
+     {
+      "id": "mtemoscowstruve",
+      "kind": "published",
+      "year": 1930,
+      "label": "W. W. Struve publishes the whole papyrus",
+      "note": "Added in review from general knowledge. The edition was not consulted.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of the Rhind Papyrus, pp. 6 and 93. Peet dates it to the Twelfth Dynasty. A date in the Thirteenth is now often given (added in review from general knowledge; no source was checked)",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtokahun",
+    "projectId": "pmtdemo",
+    "title": "Mathematical fragments from Kahun",
+    "aliases": [],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Mathematical tables and problems",
+    "findspot": "Kahun (Lahun)",
+    "dynasty": "12",
+    "dateLabel": "Twelfth Dynasty",
+    "dateNotBefore": -1939,
+    "dateNotAfter": -1760,
+    "description": "Includes a shorter table for the division of 2, which shows that the table of the Rhind Papyrus belonged to a tradition.",
+    "ids": {},
+    "events": [
+     {
+      "id": "mtekahunpetrie",
+      "kind": "found",
+      "year": 1889,
+      "label": "Flinders Petrie finds the fragments at Kahun",
+      "publicationId": "mtppeet",
+      "locator": "p. 6",
+      "origin": "demo"
+     },
+     {
+      "id": "mtekahungriffith",
+      "kind": "published",
+      "year": 1898,
+      "label": "F. Ll. Griffith publishes them in Hieratic Papyri from Kahun and Gurob",
+      "publicationId": "mtppeet",
+      "locator": "p. 6",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of the Rhind Papyrus, p. 6.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtomethen",
+    "projectId": "pmtdemo",
+    "title": "Tomb of Methen",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "textual",
+     "archaeological"
+    ],
+    "dynasty": "4",
+    "dateLabel": "Fourth Dynasty",
+    "dateNotBefore": -2613,
+    "dateNotAfter": -2494,
+    "description": "Its inscriptions already use the land measures of the Rhind Papyrus, with the area of a rectangle correctly found.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of the Rhind Papyrus, p. 9.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "mtnahmose",
+    "projectId": "pmtdemo",
+    "kind": "person",
+    "name": "Ahmose, the copyist",
+    "transliteration": "Jꜥḥ-ms",
+    "signs": "𓇹𓄟𓋴",
+    "variants": [
+     "Ahmes",
+     "A’h-mosè"
+    ],
+    "start": -1570,
+    "end": -1530,
+    "dateLabel": "Second Intermediate Period (copy); late Twelfth Dynasty (lost original)",
+    "description": "Scribe who names himself as the copyist of the Rhind Papyrus. Nothing else is known of him. The spelling in signs is one that the corpus records for the name, not a facsimile of the papyrus.",
+    "ids": {
+     "tla": "550247"
+    },
+    "sourceIds": [
+     "mtorhind"
+    ],
+    "roles": [
+     {
+      "id": "mtrahmose0",
+      "periodLabel": "Second Intermediate Period (copy); late Twelfth Dynasty (lost original)",
+      "start": -1570,
+      "end": -1530,
+      "role": "Copyist of an older roll",
+      "basis": "textual",
+      "sourceId": "mtorhind",
+      "publicationId": "mtppeet",
+      "locator": "p. 33",
+      "claimIds": [
+       "mtc16"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [
+     {
+      "id": "mtlahmose0",
+      "to": "mtnamenemhat",
+      "label": "Copied a roll dated to his reign",
+      "publicationId": "mtppeet",
+      "locator": "p. 33",
+      "origin": "demo"
+     },
+     {
+      "id": "mtlahmose1",
+      "to": "mtnapophis",
+      "label": "Dated his copy to the 33rd year of his reign",
+      "publicationId": "mtppeet",
+      "locator": "pp. 3, 33",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnamenemhat",
+    "projectId": "pmtdemo",
+    "kind": "ruler",
+    "name": "Amenemhat III",
+    "variants": [
+     "Amenemmes III",
+     "Nimaatre"
+    ],
+    "start": -1818,
+    "end": -1773,
+    "dateLabel": "Twelfth Dynasty",
+    "description": "King in whose time, according to the copyist, the original of the Rhind Papyrus was written. Dates differ between chronologies; those entered here follow the list of the Thesaurus Linguae Aegyptiae.",
+    "ids": {},
+    "sourceIds": [
+     "mtorhind"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnapophis",
+    "projectId": "pmtdemo",
+    "kind": "ruler",
+    "name": "Apophis",
+    "variants": [
+     "Aauserre",
+     "Apepi"
+    ],
+    "start": -1570,
+    "end": -1530,
+    "dateLabel": "Fifteenth (Hyksos) Dynasty",
+    "description": "Hyksos king whose 33rd year dates the copy. The dates are estimates from the list of the Thesaurus Linguae Aegyptiae.",
+    "ids": {},
+    "sourceIds": [
+     "mtorhind"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtnscribe",
+    "projectId": "pmtdemo",
+    "kind": "title",
+    "name": "Scribe",
+    "transliteration": "zẖꜣ.w",
+    "variants": [
+     "scribe of reckoning"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Holder of the training that the mathematical papyri served.",
+    "ids": {},
+    "sourceIds": [
+     "mtorhind",
+     "mtokahun"
+    ],
+    "roles": [
+     {
+      "id": "mtrscribe0",
+      "periodLabel": "Middle Kingdom",
+      "start": -2055,
+      "end": -1650,
+      "role": "Trained in mathematical procedures so as to administer for the king",
+      "basis": "interpretation",
+      "publicationId": "mtpimhausen",
+      "locator": "abstract",
+      "claimIds": [
+       "mtc19"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtrscribe1",
+      "periodLabel": "Second Intermediate Period (copy); late Twelfth Dynasty (lost original)",
+      "start": -1570,
+      "end": -1530,
+      "role": "Some followed problems “well beyond the immediate necessity”",
+      "basis": "interpretation",
+      "publicationId": "mtpkatz",
+      "locator": "abstract",
+      "claimIds": [
+       "mtc21"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "mtslife",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Chapter XIV",
+     "text": "The problems presented to the skill of the arithmetician were ever the same, and if the solution, which was often only an approximate one, had contented the government of the Old Empire, it sufficed also for that of the New Empire. Mathematics served merely a practical purpose for the ancient Egyptians, — they only solved the problems of everyday life, they never formulated and worked out problems for their own sake. How certain eatables were to be divided as payments of wages; how, in the exchange of bread for beer, the respective value was to be determined when converted into a quantity of corn; how to reckon the size of a field; how to determine whether a given quantity of corn would go into a granary of a certain size — these and similar problems were taught in the arithmetic book."
+    }
+   ]
+  },
+  {
+   "id": "mtsheath",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Chapter II, on Egyptian fractions",
+     "text": "A fraction may be either a submultiple (an ' aliquot part ', i. e. a fraction with numerator unity) or an ordinary proper fraction with a number not unity for numerator and a greater number for denominator. The Greeks had a preference for expressing ordinary proper fractions as the sum of two or more submultiples; in this they followed the Egyptians, who always expressed fractions in this way, with the exception that they had a single sign for §, whereas we"
+    }
+   ]
+  },
+  {
+   "id": "mtspeet",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "4",
+     "text": "This is a general rule, but, if we except No. 66, it is the only one in the papyrus. In content the papyrus does not stand alone, for none of those which we possess contain general rules, but merely series of tables and of examples worked out by their aid, and we are justified in doubting whether such things as theoretical general treatises existed in Egypt. It would be fully in keeping with what we know of the concrete nature of Egyptian thought had their mathematicians failed to formulate general principles and confined themselves to the working out of concrete instances."
+    },
+    {
+     "label": "9",
+     "text": "But how much earlier must we go to find the beginnings? Surely the complicated fabric of Egyptian mathematics can hardly have been built up in a century or even two, and it is tempting to suppose that the main discoveries of mathematics should be dated to the Old Kingdom. There is a very definite tendency among Egyptologists to put this period down as the Golden Age of Egyptian knowledge and wisdom."
+    },
+    {
+     "label": "10",
+     "text": "GENERAL CHARACTER OF EGYPTIAN MATHEMATICS. The outstanding feature of Egyptian mathematics is its intensely practical character. This is not peculiar to mathematics, for it is typical of all the sciences in Egypt. As Plato alone of the Greeks seems to have realized, 1 the Egyptians were essentially a “ nation of shopkeepers,” and interest in or speculation concerning a subject for its own sake was totally foreign to their minds. To realize this we have only to take a glance through the problems of the Rhind Papyrus. […] Here undoubtedly lies the main difference between Greek and Egyptian mathematics. When first the School of Pythagoras, somewhere round about 500 B.c., began to evolve the Theory of Numbers it had already taken a step which put Greek mathematics on a different plane from Egyptian: for the Egyptian there could be no theory of numbers, only a practice. Still less could an Egyptian have appreciated the metaphysical subtleties of Plato’s treatment of mathematics in the sixth and seventh books of the Republic. 1 Republic, iv, 436. 2 Nos. 61 b and 66 are perhaps the only exceptions. 3 The reasons for the stagnation of medicine, however, are quite different."
+    },
+    {
+     "label": "15",
+     "text": "Tlie Egyptian fractional notation was a very simple one. With the sole exception of | no fraction was ever written which had a numerator greater than unity, 1 or in other words, with this same exception, all Egyptian fractions on paper were aliquot parts, £, $, J, -J-, etc. If in the course of a problem, owing to a multiplication by 2 (the only digit except 10 by which the Egyptians multiplied directly) a fraction arose or threatened to arise whose numerator, as we should say, was 2, it was immediately resolved into the sum of two or more whose numerators were unity. In other words, the Egyptian never wrote the fraction T 2 r; if he multiplied -j'y by 2 the result was J + ~ (I L. How far this was a consequence and how far a cause of the very restricted notation of fractions it would be difficult to say."
+    },
+    {
+     "label": "16",
+     "text": "If this means that the Egyptian had no conception of a fraction whose numerator was greater than unity, and that he would have regarded our fraction § only as 5 divided by 8, and never as 5 eighth-parts of unity, it is too sweeping a statement. It is true that he had no notation for such quantities, but the argument from what he was capable of expressing in symbols to what he was capable of conceiving is a non sequitur, and the suggestion that his notation must surely have kept pace with his conception will fall on deaf ears in the case of those acquainted with the amazing conservatism of the Egyptian mind in every branch of life. What is more, there are at least certain cases in which it is obvious that a fraction with numerator greater than 1 was conceived and that very clearly."
+    },
+    {
+     "label": "27",
+     "text": "COMPARISON OF EGYPTIAN MATHEMATICS WITH BABYLONIAN. As early as 3000 b.c. it would seem that the world was in possession of two separate and highly developed systems of mathematics, the Egyptian and the Babylonian. Archaeology may never take us far enough back into the roots of civilization to enable us to decide whether these two systems had entirely independent origins, or, if not, what was their common source, and how much each owed to it and to the other."
+    },
+    {
+     "label": "33",
+     "text": "The most frequent use of the phrase is in the title f* ikr n tp hsb (Uric., IV, 122, 904), “Excellent scribe of correct reckoning,” where of course it is used in the more concrete sense, meaning that the scribe is accurate in copying down and in the computation of accounts. There can be little doubt that this intellectual sense is to be given to tp hsb in the present passage and that it simply means “ accuracy,” or still more concretely, “ accurate method of,’ i.e. “ rules of.” The whole phrase:! must therefore mean “ Rules for ” or “ Correct method of enquiring into facts ” or “ into nature.” sukt."
+    },
+    {
+     "label": "92",
+     "text": "It is of course just conceivable that the Egyptian, as Eisenlohr supposes, erected a rectangle on one of the long sides with half the base as the other dimension; but if this is the case, we must suppose that the solution only applied to tall isosceles triangles, isosceles because any other would yield two possible rectangles, tall because in the case of short triangles the solution is a manifest absurdity. It would, however, seem more logical to explain the words “ This is its rectangle ” by means of some such graphic solution as that shown in Figs. 3 and 4. If the triangle is isosceles and the mryt is its vertical height, we actually see in the drawing the rectangle contained by half the base and the height, Fig. 3."
+    },
+    {
+     "label": "94",
+     "text": "Thus the formula Area = (°-£ c) (-3 d), £ Sab, always gives a result smaller than the truth except in the case of a rectangle, when it is correct, or, in other words, the tenant never lost by this rough system of measurement. In short we are hardly justified in arguing that, because the tax-gatherers of later Egypt reckoned quadrilaterals in a manner which disregarded the correct solution for the area of a triangle, the Egyptian mathematician of the Middle Kingdom was not acquainted with this correct solution. The question must be decided on other grounds than these."
+    },
+    {
+     "label": "98",
+     "text": "The Egyptians always thought concretely, even when doing mathematics, and the clue to the understanding of this problem certainly lies in seizing the true significance of the reduction of the answer to palms per cubit. The object is to provide the mason with a simple practical rule for dressing at the required angle the stones of the outer facing of the pyramid. All he has to do in this case, when confronted with a solid block of stone, parallelopipedal in shape, is to measure one cubit upwards on the outer edge, and then 5?"
+    }
+   ]
+  },
+  {
+   "id": "mtschace",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "10",
+     "text": "In fact, he always takes a particular number, and when he has solved a problem he does not hesitate to take a more complicated one of the same kind and use the same method.. I do not think that the idea of a common denominator or of a fraction with numerator greater tham 1 is involved in the theory as I have explained it, even though the number used is the same number as our common denominator, and some of the numerical work is the same as when a common denominator is used.' When I say that }i of 105 is 35 and H is 21, together mciking 56 things, there is no suggestion that }i is equal to ^^{os and H to '^Hos- 2. The process of false position {positio falsa) consists in assuming a numerlcaT answer and then by performing the operations of the problem getting a number^which can be compared with a given number, the true answer having the same relation to the assumed answer that the given number has to the number thus obtMned.* In this method we see one point of distinction between arithmetic and algebra. In algebra a letter x represents exactly the amswer, and its value is obtained by solving an equation. In this method we take a number ' Sethe, in his review of Peet (See Bibliography under Peet, 1923, 2) expresses emphatic dissent from this view. He says \"Wherever there was the notion there would have been already established the word and the sign. Indeed, it would have been entirely incomprehensible that the Egyptians should have written }i %ot a YnU they did not also read these words, and that the Greeks, Romans, and Arabs should have held on so long to the really circuitous reckoning with fundamental fractions if the so much simpler method of mixed fractions [fractions with numerator greater than 1] had already so early been known.\""
+    },
+    {
+     "label": "36",
+     "text": "In case the triangle is isosceles with a narrow base as compared with its height, he would be nearly correct, even if meret means side. Personally I am inclined to think that this word does mean side in geometry, and that the author intended to consider only isosceles triangles with narrow bases. In Problem 51 the base is comparatively narrow, 4, with vieret equal to 10.' In 53 it seems to be 4)^ with meret 14, while in 52 the ' Sethe (1916) page 38."
+    },
+    {
+     "label": "37",
+     "text": "Borchardt (1893) contends that ukha-thebet and sentet both mean the side of the base, and that per-em-us and kayen-heru both mean altitude.* ' Sethe in his review of Peet (see Bibliography under Peet, 1923, 2) regards meret as \"clearly\" meaning height, because the 7 in S3 is written at the vertex of the triangle (but in SI the 10 is written along the middle of the side), and because mention is made of only one meret. Peet suggests, \"half doubtfully\" as Sethe says, that meret probably means height, but his reasoning is rather inconclusive and not very clear. Gunn suggests (page 133) that meret is a pair of lines forming a right angle with each other, one of them perpendicular to the base at one end, and the other passing through the vertex, or, with a truncated triangle, lying on the line opposite the base."
+    },
+    {
+     "label": "42",
+     "text": "We have some noteworthy indications of the limitations of the Egyptians, but we have also remarkable examples of what they could do, and in comparison the mere mistakes that we may find are of no importance or interest. A careful study of the Rhind papyrus convinced me several years ago that this work is not a mere selection of practical problems especially useful to determine land values, and that the Egyptians were not a nation of shopkeepers, interested only in that which they could use. Rather I believe that they studied mathematics and other subjects for their own sakes. […] Many of the arithmetical problems concern a division of loaves or of a quantity of grain among a certain number of men, or the relative values of different amounts of food or drink. But when we come to examine the conditions laid down and the numbers involved in these various problems as well as the purely numerical ones, we see that they are more like theoretical problems put in concrete form. In one (Problem 63) 700 loaves are divided among four men in shares that are proportional to the four fractions %, %, H and }i, the first four terms of their fraction-series."
+    }
+   ]
+  },
+  {
+   "id": "mtskatz",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Both also fostered scribes of a mathematical bent who carried out mathematical ideas well beyond the immediate necessity of solving a given problem."
+    }
+   ]
+  },
+  {
+   "id": "mtsimhausen",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Even during the Old Kingdom, a variety of metrological systems had already been devised. By the Middle Kingdom, procedures had been established to teach mathematical techniques to scribes in order to make them proficient administrators for their king."
+    }
+   ]
+  },
+  {
+   "id": "mtsimhausenend",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "This chapter presents a comparison between the mathematical techniques of Egypt and Mesopotamia to highlight differences, which prove that mathematics is a cultural activity depending on the culture that developed and used it."
+    }
+   ]
+  },
+  {
+   "id": "mtsimhausencalc",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Calculation is a form of professional numeracy that, from the first evidence of writing in Egypt to the period of the New Kingdom, comprised concepts and methods different from those of contemporary Mesopotamia."
+    }
+   ]
+  }
+ ]
+}

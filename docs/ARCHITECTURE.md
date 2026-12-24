@@ -8,10 +8,11 @@ Historiograph is a static single-page application in TypeScript and React. It ha
 src/ui          views, components, router, React state
    │
 src/storage     Store (in-memory project, undo, integrity) ── StorageAdapter ── IndexedDB or memory
-src/importers   BibTeX, RIS, text, Markdown, PDF, DOI registries
-src/analysis    quotation matching, candidates, similarity, genealogy, controversies, gaps, time scale
+src/importers   BibTeX, RIS, text, Markdown, PDF, DOI registries, ORAEC
+src/analysis    quotation matching, candidates, similarity, genealogy, controversies, gaps, time scale, interpretations
 src/export      Markdown, HTML, CSV, BibTeX, RIS, JSON, GraphML, SVG, PNG
 src/ai          optional providers and tasks
+src/egyptology  transliteration, sign list, chronologies
    │
 src/domain      types, vocabularies, citation, dates, editorial rules (no dependencies)
 ```
@@ -30,11 +31,17 @@ Only `src/ui` knows about React. Everything below it can be tested in Node or re
 | `Relation` | A typed link from one claim to another, `documented` or `inferred`, with a rationale. |
 | `Concept` | Attestations by tradition, language and period, and reasoned comparisons between them. |
 | `Controversy` | Central question, positions, disagreements of method, unresolved issues, note on consensus. |
+| `AncientSource` | An original source: category, kinds of evidence, date, dynasty, numbers in databases, `events` (found, published, reread, dated) and `passages`. A passage has signs, `versions`, `commentary` and `cruxes` (disputed places with their proposals). |
+| `NameEntry` | A person, ruler, deity, place, title or institution, with spellings, `roles` by period and `links` to other names. |
 | `Gap`, `Note`, `Annotation` | Pursued or dismissed prompts, notebook entries, comments on passages. |
 
 - **Origin.** Statements carry an `origin`: `researcher`, `ai`, `heuristic`, `demo` and so on. The interface labels anything made by a machine.
 - **Years** are signed integers; negative means BCE. Approximate dates keep a display label such as "c. 430 BCE".
 - **Page labels** record how they were obtained: `printed`, `section` or `sequence`. Only `printed` labels may be cited as pages.
+
+Claims point to sources, passages and names through `sourceRefs` and `nameIds`; a relation can point to a discovery through `promptedBy`. These fields are optional, so records from version 1.0 are valid as they are.
+
+A project lists its specialised tools in `modules`. Primary sources, names and interpretations belong to the general platform; chronology, signs and the ORAEC import appear only with the `egyptology` module. Another field would add an entry to `MODULES` in `src/domain/vocab.ts` and its own views.
 
 ## Editorial rules
 
@@ -55,7 +62,7 @@ Only `src/ui` knows about React. Everything below it can be tested in Node or re
 
 `StorageAdapter` is a small interface. The app ships with IndexedDB and an in-memory fallback, used with a warning when the browser refuses storage. A synchronizing or institutional back end would implement the same interface.
 
-Project files are JSON with a format name and version (`src/storage/backup.ts`). Newer versions, foreign files and damaged sections are refused with a reason.
+Project files are JSON with a format name and version (`src/storage/backup.ts`). Format 2 adds primary sources, names, chronologies and modules; a project without them is still written as format 1, which version 1.0 reads. The browser database went from version 1 to 2 by adding two empty collections. Newer versions, foreign files and damaged sections are refused with a reason.
 
 ## Analysis
 
@@ -65,6 +72,8 @@ All analysis is deterministic and local.
 - **Similarity**: TF-IDF cosine over restatements and quotations. It returns the shared terms and can only suggest *similar*.
 - **Genealogy**: columns by publication date. A relation that skips publications gets a lane of its own in each column it passes, so a line never runs behind a claim it does not concern (horizontal layout). Lines sharing a claim end at separate points, so none hides another.
 - **Controversies**: supporting relations join claims, opposing relations separate them. The result is a draft that states how each group was formed.
+- **Interpretations**: collects the claims about one subject, orders their publications, and places the recorded discoveries between them. It shows only recorded relations.
+- **Versions compared**: longest common subsequence of words, offered for versions in one language.
 - **Gaps**: eight rules, each producing reasoning, limitations and a next step, with a stable key so that dismissals last.
 
 ## Extending it
@@ -73,13 +82,15 @@ All analysis is deterministic and local.
 - **Another file format**: return `Draft` records or `ParsedText` from a parser and add the extension in `src/importers/index.ts`.
 - **Another model provider**: add a branch to `requestJson` in `src/ai/providers.ts`. Tasks and the quotation gate stay the same.
 
+- **A demonstration project**: write a file in `content/egyptology/` and run `npm run build:projects`. The build stops if a quotation is not found word for word in the scan, transcription, abstract or corpus file it is attributed to, if its page number is uncertain, if influence is asserted without a document, or if an earlier work is made to answer a later one. `npm run verify:projects` repeats the build and compares the results.
+
 ## Security and privacy
 
 - No API key is present in the source or the builds. The Anthropic SDK is called with `dangerouslyAllowBrowser` because the key belongs to the person using that browser and is sent only to the provider they chose. A hosted product that supplies its own key must not do this. It needs a server that holds the key.
 - Keys are kept in memory by default, never enter project data and are never exported.
 - Note and report rendering builds elements from parsed Markdown. No HTML from user content is inserted, and exported HTML is escaped.
 - CSV cells that a spreadsheet would run as formulas are neutralized.
-- The page contacts no outside service until the user asks for a DOI or a model.
+- The page contacts no outside service until the user asks for a DOI, an ORAEC text or a model.
 
 ## Interface
 

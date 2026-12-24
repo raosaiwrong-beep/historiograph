@@ -29,6 +29,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm test
       - run: npm run build:all
       - run: npm install --global playwright@1.63.0
       - run: npm run test:e2e

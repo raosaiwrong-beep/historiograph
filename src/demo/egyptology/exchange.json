@@ -1,0 +1,2887 @@
+{
+ "data": {
+  "project": {
+   "id": "pexdemo",
+   "title": "Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean",
+   "question": "How did Egypt and its neighbours shape each other, and how have scholars described the direction of influence?",
+   "description": "Egyptian kings, a Hyksos ruler and a prince of Byblos speak in their own words about neighbours. Around these texts stand a century of modern explanations, from migrating races and one-way diffusion to entanglement, alliance and a system of states. Several of the older books use racial categories that are quoted as evidence for the history of scholarship and not as knowledge.",
+   "discipline": "Ancient history",
+   "questions": [
+    {
+     "id": "exh1",
+     "text": "Was there Mesopotamian influence on Egypt at the beginning of the dynasties, and what kind?",
+     "status": "partial",
+     "note": "Cylinder seals and mace-heads are compared. A conquering people is no longer needed to explain them."
+    },
+    {
+     "id": "exh2",
+     "text": "Was Kush a province on the edge or a power of its own?",
+     "status": "partial",
+     "note": "Compare Senwosret III on the Nubians with the Hyksos king’s letter to Kush."
+    },
+    {
+     "id": "exh3",
+     "text": "Who painted the Aegean-style frescoes at Tell el-Dab‘a, and when?",
+     "status": "open",
+     "note": "Cline asked in 1998 for secondary writers to wait for the evidence."
+    },
+    {
+     "id": "exh4",
+     "text": "Did the Amarna letters belong to a system of equal states?",
+     "status": "open",
+     "note": "Petrie measured rank by gifts and daughters. Aissaoui sees a balance of power."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "exptenyears",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Ten Years’ Digging in Egypt, 1881–1891",
+    "year": 1892,
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/52570",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expamarnaletters",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Syria and Egypt from the Tell el Amarna Letters",
+    "year": 1898,
+    "publisher": "Methuen & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/syriaandegyptfr00petrgoog",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exphistory",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Egypt from the Earliest Times to the Persian Conquest",
+    "year": 1905,
+    "editionYear": 1909,
+    "edition": "Second edition, fully revised",
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/historyofegyptfr00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expkinghall",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "King",
+      "given": "L. W."
+     },
+     {
+      "family": "Hall",
+      "given": "H. R."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery",
+    "year": 1906,
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/17321",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expguide",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "British Museum"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Guide to the Egyptian Collections in the British Museum",
+    "year": 1909,
+    "publisher": "British Museum",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/76000",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expdubois",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Du Bois",
+      "given": "W. E. B."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Negro",
+    "year": 1915,
+    "publisher": "Holt",
+    "place": "New York",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/15359",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expelliotsmith",
+    "projectId": "pexdemo",
+    "authors": [
+     {
+      "family": "Smith",
+      "given": "Grafton Elliot"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Migrations of Early Culture",
+    "year": 1915,
+    "publisher": "Manchester University Press",
+    "place": "Manchester",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/62164",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expcline",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "Rich beyond the dreams of Avaris: Tell el-Dab c A and the Aegean world – a guide for the perplexed",
+    "authors": [
+     {
+      "family": "Cline",
+      "given": "Eric H."
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 1998,
+    "containerTitle": "The Annual of the British School at Athens",
+    "publisher": "Cambridge University Press (CUP)",
+    "volume": "93",
+    "pages": "199–219",
+    "doi": "10.1017/s0068245400003439",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expcole",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "The Wall Paintings of Tell el-Dab’a: Potential Aegean Connections",
+    "authors": [
+     {
+      "family": "Cole",
+      "given": "Sara"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2010,
+    "containerTitle": "Pursuit: The Journal of Undergraduate Research at the University of Tennessee",
+    "publisher": "University of Tennessee",
+    "volume": "1",
+    "issue": "1",
+    "doi": "10.7290/pur1kgnx",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exppunt",
+    "projectId": "pexdemo",
+    "type": "other",
+    "title": "Punt",
+    "authors": [
+     {
+      "family": "Meyrat",
+      "given": "Pierre"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "The Encyclopedia of Ancient History",
+    "publisher": "Wiley",
+    "isbn": "9781405179355",
+    "doi": "10.1002/9781444338386.wbeah15336",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expspencernubia",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "Creating and Re-Shaping Egypt in Kush: Responses at Amara West",
+    "authors": [
+     {
+      "family": "Spencer",
+      "given": "Neal"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2014,
+    "containerTitle": "Journal of Ancient Egyptian Interconnections",
+    "publisher": "University of Arizona",
+    "volume": "6",
+    "issue": "1",
+    "doi": "10.2458/azu_jaei_v06i1_spencer",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expmanzo",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "Weapons, Ideology and Identity at Kerma (Upper Nubia, 2500–1500 bc)",
+    "authors": [
+     {
+      "family": "Manzo",
+      "given": "Andrea"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2016,
+    "containerTitle": "Annali Sezione Orientale",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "76",
+    "issue": "1-2",
+    "pages": "3–29",
+    "doi": "10.1163/24685631-12340001",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expex12",
+    "projectId": "pexdemo",
+    "type": "article",
+    "title": "The Amarna Diplomacy in IR Perspective – A System of States in the Making",
+    "authors": [
+     {
+      "family": "Aissaoui",
+      "given": "Alex"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2018,
+    "containerTitle": "Estudos Internacionais: revista de relações internacionais da PUC Minas",
+    "publisher": "Pontificia Universidade Catolica de Minas Gerais",
+    "volume": "6",
+    "issue": "2",
+    "pages": "9–29",
+    "doi": "10.5752/p.2317-773x.2018v6n2p9",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expbonnet",
+    "projectId": "pexdemo",
+    "type": "chapter",
+    "title": "The Cities of Kerma and Pnubs-Dokki Gel",
+    "authors": [
+     {
+      "family": "Bonnet",
+      "given": "Charles"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "The Oxford Handbook of Ancient Nubia",
+    "publisher": "Oxford University Press",
+    "pages": "201–212",
+    "isbn": "0190496274",
+    "doi": "10.1093/oxfordhb/9780190496272.013.11",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expex10",
+    "projectId": "pexdemo",
+    "type": "other",
+    "title": "Diplomacy, Pharaonic Egypt",
+    "authors": [
+     {
+      "family": "Shaw",
+      "given": "Garry J."
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "The Encyclopedia of Ancient History",
+    "publisher": "Wiley",
+    "pages": "1–2",
+    "isbn": "9781405179355",
+    "doi": "10.1002/9781444338386.wbeah15110.pub2",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expwilliams",
+    "projectId": "pexdemo",
+    "type": "chapter",
+    "title": "Kush in the Wider World During the Kerma Period",
+    "authors": [
+     {
+      "family": "Williams",
+      "given": "Bruce Beyer"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "The Oxford Handbook of Ancient Nubia",
+    "publisher": "Oxford University Press",
+    "pages": "178–200",
+    "isbn": "0190496274",
+    "doi": "10.1093/oxfordhb/9780190496272.013.62",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "expstsmith",
+    "projectId": "pexdemo",
+    "type": "chapter",
+    "title": "Foodways and cultural entanglements in New Kingdom Nubia",
+    "authors": [
+     {
+      "family": "Smith",
+      "given": "Stuart Tyson"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Contributions to the Archaeology of Egypt, Nubia and the Levant",
+    "publisher": "Harrassowitz Verlag",
+    "pages": "173–198",
+    "isbn": "9783447121378",
+    "doi": "10.13173/9783447121378.173",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "exskinghall",
+    "projectId": "pexdemo",
+    "publicationId": "expkinghall",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 609,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/17321/pg17321-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "exsguide",
+    "projectId": "pexdemo",
+    "publicationId": "expguide",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 431,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/76000/pg76000-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "exsdubois",
+    "projectId": "pexdemo",
+    "publicationId": "expdubois",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 428,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/15359/pg15359-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "exselliotsmith",
+    "projectId": "pexdemo",
+    "publicationId": "expelliotsmith",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 750,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/62164/pg62164-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "exshistory",
+    "projectId": "pexdemo",
+    "publicationId": "exphistory",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1499,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofegyptfr00brea. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "exsamarnaletters",
+    "projectId": "pexdemo",
+    "publicationId": "expamarnaletters",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 328,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/syriaandegyptfr00petrgoog. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "exstenyears",
+    "projectId": "pexdemo",
+    "publicationId": "exptenyears",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 610,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/52570/pg52570-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "exswilliams",
+    "projectId": "pexdemo",
+    "publicationId": "expwilliams",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 210,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsspencernubia",
+    "projectId": "pexdemo",
+    "publicationId": "expspencernubia",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 161,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsstsmith",
+    "projectId": "pexdemo",
+    "publicationId": "expstsmith",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 350,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsbonnet",
+    "projectId": "pexdemo",
+    "publicationId": "expbonnet",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 264,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsex10",
+    "projectId": "pexdemo",
+    "publicationId": "expex10",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 256,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsex12",
+    "projectId": "pexdemo",
+    "publicationId": "expex12",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 246,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exscline",
+    "projectId": "pexdemo",
+    "publicationId": "expcline",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 593,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exscole",
+    "projectId": "pexdemo",
+    "publicationId": "expcole",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 408,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exsmanzo",
+    "projectId": "pexdemo",
+    "publicationId": "expmanzo",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 156,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "exspunt",
+    "projectId": "pexdemo",
+    "publicationId": "exppunt",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 160,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "exc01",
+    "projectId": "pexdemo",
+    "publicationId": "expkinghall",
+    "quotation": "it would seem probable that these conquerors were of Babylonian origin, or that the culture they brought with them (possibly from Arabia) was ultimately of Babylonian origin",
+    "anchor": {
+     "sourceId": "exskinghall",
+     "start": 148,
+     "end": 321
+    },
+    "normalized": "Conquerors with a culture of Babylonian origin founded the Egyptian monarchy.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter I",
+    "type": "causal",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkdiffusion",
+     "exkorigins"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "exvc010",
+      "stance": "for",
+      "text": "Early Egyptian and Babylonian mace-heads and cylinder seals are alike.",
+      "publicationId": "expkinghall",
+      "kind": "archaeological",
+      "origin": "demo"
+     },
+     {
+      "id": "exvc011",
+      "stance": "against",
+      "text": "The same book calls the early connection “very problematical”.",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc02",
+    "projectId": "pexdemo",
+    "publicationId": "expguide",
+    "quotation": "proves that the Egyptians were of African origin, and that they were akin to the light-skinned peoples who inhabited the north-east portion of the African Continent",
+    "anchor": {
+     "sourceId": "exsguide",
+     "start": 92,
+     "end": 256
+    },
+    "normalized": "The Egyptians were Africans, related to the peoples of the north-east of the continent.",
+    "normalizedOrigin": "demo",
+    "page": "20",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkorigins"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc03",
+    "projectId": "pexdemo",
+    "publicationId": "expdubois",
+    "quotation": "Egyptian civilization seems to have been African in its beginnings and in its main line of development, despite strong influences from all parts of Asia",
+    "anchor": {
+     "sourceId": "exsdubois",
+     "start": 235,
+     "end": 387
+    },
+    "normalized": "Egyptian civilisation was African from the start and in its main development; Asian influence came on top.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter III",
+    "type": "interpretive",
+    "discipline": "History",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkorigins",
+     "exkdiffusion"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc04",
+    "projectId": "pexdemo",
+    "publicationId": "expelliotsmith",
+    "quotation": "The custom of embalming the dead is in fact an integral part of the “heliolithic culture,”",
+    "anchor": {
+     "sourceId": "exselliotsmith",
+     "start": 300,
+     "end": 390
+    },
+    "normalized": "Embalming travelled the world together with megaliths and sun worship.",
+    "normalizedOrigin": "demo",
+    "page": "4",
+    "type": "causal",
+    "discipline": "Anthropology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkdiffusion"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc05",
+    "projectId": "pexdemo",
+    "publicationId": "exphistory",
+    "quotation": "Egyptian influences are clearly discernible in Mycenaean art",
+    "anchor": {
+     "sourceId": "exshistory",
+     "start": 191,
+     "end": 251
+    },
+    "normalized": "Under the empire, trade with the Mediterranean left traces on both sides.",
+    "normalizedOrigin": "demo",
+    "page": "18",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "exkkoine"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc06",
+    "projectId": "pexdemo",
+    "publicationId": "exphistory",
+    "quotation": "The Nubian province under the viceroy was now thoroughly Egyptianized",
+    "anchor": {
+     "sourceId": "exshistory",
+     "start": 723,
+     "end": 792
+    },
+    "normalized": "By the end of the Eighteenth Dynasty Nubia had become Egyptian.",
+    "normalizedOrigin": "demo",
+    "page": "394",
+    "type": "historical",
+    "discipline": "Ancient history",
+    "periodStart": -1333,
+    "periodEnd": -1324,
+    "periodLabel": "Reign of Tutankhamun",
+    "conceptIds": [
+     "exkegyptianisation"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "exnkush"
+    ],
+    "evidence": [
+     {
+      "id": "exvc060",
+      "stance": "for",
+      "text": "Nubian chiefs wear Egyptian clothing.",
+      "publicationId": "exphistory",
+      "locator": "p. 394",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc07",
+    "projectId": "pexdemo",
+    "publicationId": "expamarnaletters",
+    "quotation": "This points to his being a tributary, and not entirely independent.",
+    "anchor": {
+     "sourceId": "exsamarnaletters",
+     "start": 96,
+     "end": 163
+    },
+    "normalized": "The rich gifts of the king of Mittani show that he was half dependent on Egypt.",
+    "normalizedOrigin": "demo",
+    "page": "30",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": -1390,
+    "periodEnd": -1324,
+    "periodLabel": "Age of the Amarna letters",
+    "conceptIds": [
+     "exkdiplomacy"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exoamarna",
+      "passageId": "exgamarnabride"
+     }
+    ],
+    "nameIds": [
+     "exntushratta"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc08",
+    "projectId": "pexdemo",
+    "publicationId": "exptenyears",
+    "quotation": "most of the vases found were made here by a local school of potters",
+    "anchor": {
+     "sourceId": "exstenyears",
+     "start": 354,
+     "end": 421
+    },
+    "normalized": "The Greeks of Naukratis made their pottery in Egypt and did not only import it.",
+    "normalizedOrigin": "demo",
+    "page": "47",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": -664,
+    "periodEnd": -526,
+    "periodLabel": "Twenty-Sixth Dynasty",
+    "conceptIds": [
+     "exkkoine"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exonaukratisfinds"
+     }
+    ],
+    "nameIds": [
+     "exnnaukratis"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc09",
+    "projectId": "pexdemo",
+    "publicationId": "expwilliams",
+    "quotation": "Kush had led the way toward political unity and pharaonic culture in Nubia that would endure",
+    "anchor": {
+     "sourceId": "exswilliams",
+     "start": 117,
+     "end": 209
+    },
+    "normalized": "Kush was a great power in alliance with the Hyksos and itself brought unity to Nubia.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": -1759,
+    "periodEnd": -1539,
+    "periodLabel": "Second Intermediate Period",
+    "conceptIds": [
+     "exkkushite",
+     "exkegyptianisation"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exokamosestela",
+      "passageId": "exgkamosestelaletter"
+     },
+     {
+      "sourceId": "exokerma"
+     }
+    ],
+    "nameIds": [
+     "exnkush",
+     "exnrulerkush"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc10",
+    "projectId": "pexdemo",
+    "publicationId": "expspencernubia",
+    "quotation": "the evidence for an increasing heterogeneity of the town (and its inhabitants) is also covered",
+    "anchor": {
+     "sourceId": "exsspencernubia",
+     "start": 66,
+     "end": 160
+    },
+    "normalized": "In an Egyptian town in Nubia people responded in different ways, and the town became more mixed with time.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "exkegyptianisation"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exoamarawest"
+     }
+    ],
+    "nameIds": [
+     "exnkush"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc11",
+    "projectId": "pexdemo",
+    "publicationId": "expstsmith",
+    "quotation": "Entanglement complicates the binary dichotomy of Egyptian dominance and Nubian or Kushite subordination",
+    "anchor": {
+     "sourceId": "exsstsmith",
+     "start": 0,
+     "end": 103
+    },
+    "normalized": "What people cooked and ate shows mutual influence and not simple domination.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "exkegyptianisation",
+     "exkdiffusion"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exoamarawest"
+     }
+    ],
+    "nameIds": [
+     "exnkush"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc12",
+    "projectId": "pexdemo",
+    "publicationId": "expbonnet",
+    "quotation": "leads us to consider an external input from neighboring countries, probably from the south",
+    "anchor": {
+     "sourceId": "exsbonnet",
+     "start": 134,
+     "end": 224
+    },
+    "normalized": "The round buildings of Dokki Gel point to partners of Kush in the south, not to Egypt.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -1759,
+    "periodEnd": -1539,
+    "periodLabel": "Second Intermediate Period",
+    "conceptIds": [
+     "exkkushite"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exokerma"
+     }
+    ],
+    "nameIds": [
+     "exnkush",
+     "exnpuntland"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc13",
+    "projectId": "pexdemo",
+    "publicationId": "expex10",
+    "quotation": "gave rise to a philosophy of dangerous outsiders who threatened to disrupt the ordered world of the Egyptian state",
+    "anchor": {
+     "sourceId": "exsex10",
+     "start": 141,
+     "end": 255
+    },
+    "normalized": "Egyptian texts and images show foreigners as a danger to be subdued, although trade with them was old.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Ancient history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkdiplomacy"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exosemna",
+      "passageId": "exgsemnanubians"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc14",
+    "projectId": "pexdemo",
+    "publicationId": "expex12",
+    "quotation": "the ancient Near Eastern world constituted an international arena where we see the makings of a genuine system of states",
+    "anchor": {
+     "sourceId": "exsex12",
+     "start": 68,
+     "end": 188
+    },
+    "normalized": "The Amarna letters show an early system of states with power balancing and rules.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "International relations",
+    "periodStart": -1390,
+    "periodEnd": -1324,
+    "periodLabel": "Age of the Amarna letters",
+    "conceptIds": [
+     "exkdiplomacy"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exoamarna"
+     }
+    ],
+    "nameIds": [
+     "exntushratta"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc15",
+    "projectId": "pexdemo",
+    "publicationId": "expcline",
+    "quotation": "the wall paintings may not be associated with the Hyksos period at all, but rather with the early 18th Dynasty Egyptian reoccupation of the site",
+    "anchor": {
+     "sourceId": "exscline",
+     "start": 65,
+     "end": 209
+    },
+    "normalized": "The date of the Aegean-style paintings has moved, and theories built on the first date should wait.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkkoine"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exofrescoes"
+     }
+    ],
+    "nameIds": [
+     "exnavaris"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc16",
+    "projectId": "pexdemo",
+    "publicationId": "expcole",
+    "quotation": "it provides increased support for a system of an elite shared cultural koiné in the eastern Mediterranean",
+    "anchor": {
+     "sourceId": "exscole",
+     "start": 220,
+     "end": 325
+    },
+    "normalized": "The paintings belong to a style that the courts of the eastern Mediterranean had in common.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "exkkoine"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exofrescoes"
+     }
+    ],
+    "nameIds": [
+     "exnavaris"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Published in a journal of undergraduate research.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc17",
+    "projectId": "pexdemo",
+    "publicationId": "expmanzo",
+    "quotation": "their role in the identity building of the kingdom of Kush",
+    "anchor": {
+     "sourceId": "exsmanzo",
+     "start": 97,
+     "end": 155
+    },
+    "normalized": "Weapons helped to build the identity of the kingdom of Kush.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -2500,
+    "periodEnd": -1500,
+    "periodLabel": "Kerma period",
+    "conceptIds": [
+     "exkkushite"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "exokerma"
+     }
+    ],
+    "nameIds": [
+     "exnkush"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exc18",
+    "projectId": "pexdemo",
+    "publicationId": "exppunt",
+    "quotation": "Punt was probably situated in a zone including eastern Sudan, Eritrea, and northern and western Ethiopia",
+    "anchor": {
+     "sourceId": "exspunt",
+     "start": 55,
+     "end": 159
+    },
+    "normalized": "Punt lay between eastern Sudan and Ethiopia.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Historical geography",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "exkdiffusion"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "exnpuntland"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "ext1",
+    "projectId": "pexdemo",
+    "from": "exc02",
+    "to": "exc01",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Three years later the guide of the British Museum begins with Africa and not with Babylonia.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext2",
+    "projectId": "pexdemo",
+    "from": "exc03",
+    "to": "exc01",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Du Bois grants Asian influence and denies that it was the origin.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext3",
+    "projectId": "pexdemo",
+    "from": "exc03",
+    "to": "exc02",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "The guide says “African” and adds “light-skinned”. Du Bois rejects the separation from black Africa.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext4",
+    "projectId": "pexdemo",
+    "from": "exc04",
+    "to": "exc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Another single source for civilisation. The direction is turned round, from Egypt to the world.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext5",
+    "projectId": "pexdemo",
+    "from": "exc09",
+    "to": "exc06",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "Pharaonic culture in Nubia began with Kush itself, before the conquest.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext6",
+    "projectId": "pexdemo",
+    "from": "exc10",
+    "to": "exc06",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "A town that becomes more mixed was not “thoroughly Egyptianized”.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext7",
+    "projectId": "pexdemo",
+    "from": "exc11",
+    "to": "exc10",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "From one town to a theory of how influence works in both directions.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext8",
+    "projectId": "pexdemo",
+    "from": "exc11",
+    "to": "exc06",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The pair of giver and receiver is given up.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext9",
+    "projectId": "pexdemo",
+    "from": "exc12",
+    "to": "exc09",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Kush looks south as well as north.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext10",
+    "projectId": "pexdemo",
+    "from": "exc09",
+    "to": "exc17",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both describe Kush by its own institutions and not as a copy of Egypt.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext11",
+    "projectId": "pexdemo",
+    "from": "exc14",
+    "to": "exc07",
+    "type": "reinterprets",
+    "basis": "inferred",
+    "rationale": "A gift reads as tribute for Petrie and as a move between powers for Aissaoui.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext12",
+    "projectId": "pexdemo",
+    "from": "exc16",
+    "to": "exc15",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Cole works with the later date that Cline had reported.",
+    "promptedBy": {
+     "sourceId": "exofrescoes",
+     "eventId": "exefrescoesredated"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext13",
+    "projectId": "pexdemo",
+    "from": "exc16",
+    "to": "exc05",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both see likeness between Egyptian and Aegean art in this period. Breasted speaks of influence, Cole of a style that courts had in common.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext14",
+    "projectId": "pexdemo",
+    "from": "exc18",
+    "to": "exc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "King and Hall place Punt in “the modern Abyssinia and Somaliland” and suggest that its people and the conquerors of Egypt came together from Arabia. Meyrat only locates the country and says nothing of origins.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "ext15",
+    "projectId": "pexdemo",
+    "from": "exc05",
+    "to": "exc08",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Different centuries, the same question: did goods travel, or did craftsmen?",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "exkdiffusion",
+    "projectId": "pexdemo",
+    "name": "Diffusion",
+    "scopeNote": "Explaining likeness by the spread of people or customs from one centre.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "exadiffusionconquerors",
+      "term": "Babylonian origin",
+      "language": "English",
+      "tradition": "King and Hall",
+      "periodLabel": "1906",
+      "periodStart": 1906,
+      "periodEnd": 1906,
+      "meaning": "Conquerors brought civilisation from the east.",
+      "publicationId": "expkinghall",
+      "locator": "Chapter I",
+      "claimIds": [
+       "exc01"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "exadiffusionhelio",
+      "term": "heliolithic culture",
+      "language": "English",
+      "tradition": "Elliot Smith",
+      "periodLabel": "1915",
+      "periodStart": 1915,
+      "periodEnd": 1915,
+      "meaning": "A bundle of customs, with embalming, that travelled round the world.",
+      "publicationId": "expelliotsmith",
+      "locator": "p. 4",
+      "claimIds": [
+       "exc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "exadiffusionentangled",
+      "term": "entanglement",
+      "language": "English",
+      "tradition": "Smith",
+      "periodLabel": "2024",
+      "periodStart": 2024,
+      "periodEnd": 2024,
+      "meaning": "Mutual influence by many small choices, also in the kitchen.",
+      "publicationId": "expstsmith",
+      "locator": "abstract",
+      "claimIds": [
+       "exc11"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "exqdiffusion0",
+      "a": "exadiffusionconquerors",
+      "b": "exadiffusionhelio",
+      "judgement": "partial",
+      "reasoning": "Both make one centre active and the rest receptive. They differ about which centre.",
+      "origin": "demo"
+     },
+     {
+      "id": "exqdiffusion1",
+      "a": "exadiffusionhelio",
+      "b": "exadiffusionentangled",
+      "judgement": "distinct",
+      "reasoning": "Entanglement drops the single centre and the passive receiver.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "exkegyptianisation",
+    "projectId": "pexdemo",
+    "name": "Egyptianisation",
+    "scopeNote": "Used for Nubia under Egyptian rule. The word supposes one giver and one receiver.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "exkdiplomacy",
+    "projectId": "pexdemo",
+    "name": "Diplomacy",
+    "scopeNote": "Letters, envoys, gifts and marriages between courts.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "exkkushite",
+    "projectId": "pexdemo",
+    "name": "Kushite power",
+    "scopeNote": "Kerma and Kush as a kingdom with its own institutions and allies.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "exkkoine",
+    "projectId": "pexdemo",
+    "name": "Shared style of elites",
+    "scopeNote": "Images and techniques used at several courts of the eastern Mediterranean.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "exkorigins",
+    "projectId": "pexdemo",
+    "name": "Origins and race",
+    "scopeNote": "The question who the Egyptians “were” was put in racial terms in all the older books quoted here.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "exw1",
+    "projectId": "pexdemo",
+    "title": "Where did Egyptian civilisation come from?",
+    "centralQuestion": "From outside, from Africa, or is the question badly put?",
+    "methodological": [
+     "What does “origin” mean for something that took centuries to form?",
+     "Should descriptions of skin and skull have any place in the answer?"
+    ],
+    "unresolved": [
+     "The books quoted are more than a century old. Their racial terms are part of the history of the subject and prove nothing about ancient people."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "exw1p0",
+      "label": "From the east",
+      "summary": "Conquerors brought it.",
+      "claimIds": [
+       "exc01"
+      ]
+     },
+     {
+      "id": "exw1p1",
+      "label": "From Africa",
+      "summary": "It grew in Africa, with later influence from Asia.",
+      "claimIds": [
+       "exc02",
+       "exc03"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "exw2",
+    "projectId": "pexdemo",
+    "title": "Nubia under Egypt",
+    "centralQuestion": "Was Nubia made Egyptian?",
+    "methodological": [
+     "Do elite tombs and cooking pots answer the same question?"
+    ],
+    "unresolved": [
+     "No text written by a Kushite of this period is entered here."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "exw2p0",
+      "label": "Yes, thoroughly",
+      "summary": "Chiefs, dress and temples became Egyptian.",
+      "claimIds": [
+       "exc06"
+      ]
+     },
+     {
+      "id": "exw2p1",
+      "label": "It had begun before",
+      "summary": "Kush had taken the way itself.",
+      "claimIds": [
+       "exc09"
+      ]
+     },
+     {
+      "id": "exw2p2",
+      "label": "The question assumes too much",
+      "summary": "Influence ran both ways and differed from house to house.",
+      "claimIds": [
+       "exc10",
+       "exc11"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "exu1",
+    "projectId": "pexdemo",
+    "key": "demo-ex-1",
+    "kind": "custom",
+    "title": "Neighbours heard only through Egypt",
+    "reasoning": "In this project the Nubians, the Hyksos king and the prince of Byblos all speak in Egyptian texts. Only Tushratta writes for himself, and he is read here in a summary.",
+    "limitations": "This is a gap in the project. The Amarna letters have been fully edited and translated since.",
+    "nextStep": "Enter the letters of Tushratta from a modern edition and compare his words about gifts with the Egyptian texts.",
+    "claimIds": [
+     "exc07",
+     "exc13",
+     "exc14"
+    ],
+    "conceptIds": [
+     "exkdiplomacy"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "exz1",
+    "projectId": "pexdemo",
+    "title": "Three voices",
+    "body": "Senwosret III says of the Nubians that they are “not people to be respected”. Two centuries and a half later a king in Avaris writes to the ruler of Kush and offers to divide Egypt with him. Later still, a prince of Byblos in an Egyptian story grants that all skill came from Egypt and asks for payment all the same.\n\nThe modern works start from these texts and come to different ideas of the neighbours [[claim:exc13]] [[claim:exc09]] [[claim:exc11]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "exosemna",
+    "projectId": "pexdemo",
+    "title": "Boundary stela of Senwosret III from Semna",
+    "aliases": [
+     "Semna stela",
+     "Berlin ÄM 1157"
+    ],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Berlin ÄM 1157",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphs",
+    "genre": "Royal inscription",
+    "findspot": "Semna",
+    "holding": "Ägyptisches Museum und Papyrussammlung, Berlin",
+    "dynasty": "12",
+    "reign": "Senwosret III",
+    "dateLabel": "Year 16 of Senwosret III",
+    "dateNotBefore": -1837,
+    "dateNotAfter": -1819,
+    "description": "Sets the southern border and describes the Nubians as cowards whom the king has robbed.",
+    "ids": {
+     "oraec": "oraec1091",
+     "tla": "TXWYS7CRGBA25KZOWNAQLNPGJU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgsemnanubians",
+      "label": "Lines 11–14",
+      "versions": [
+       {
+        "id": "exvsemnanubiansli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏr-n,tjt ⸢sḏ⸣m nḥs(,j) r ḫr n(,j) rʾ […] ꜣd.t(w) r=f ḏḏ=f sꜣ=f […] n rmṯ(,t) js n(,j).t šfi̯.t st ḥwrw.pl pw sḏ.w.pl jb,pl jw mꜣ.n st ḥm=j ⸢nn⸣ m j(w)ms",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemnanubiansla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Denn der Nubier hört auf das, was dem Munde entfallen ist (lit. auf das Entfallene des Mundes) (d.h. reagiert gemäß der Art der Äußerung). […] Greift man ihn an, so zeigt er seinen Rücken. […] Das sind keine Leute, denen man Respekt erweist. Es sind Elende, mit gebrochenem (d.h. schwachem / feigem) Herzen. Meine Majestät hat es gesehen. Es ist ⸢keine⸣ falsche Behauptung!",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvsemnanubiansen",
+        "kind": "translation",
+        "language": "English",
+        "text": "For the Nubian listens to what falls from the mouth (that is, he reacts to how one speaks to him). […] If one attacks him, he shows his back. […] They are not people to be respected. They are wretches with broken (weak or cowardly) hearts. My Majesty has seen it. It is no false statement!",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmsemnanubians0",
+        "text": "The insult stands in the same text as the order to hold a fortified border. A harmless neighbour would not need one.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "exmsemnanubians1",
+        "text": "Williams calls Kush the proximate cause of the great fortresses at the Second Cataract.",
+        "kind": "interpretation",
+        "publicationId": "expwilliams",
+        "locator": "abstract",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "exxsemnanubians0",
+        "kind": "interpretation",
+        "at": "n rmṯ(.t) js n.jt šfi̯.t st",
+        "question": "Is this a report about Nubians or a convention of royal speech?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "exxsemnanubians0o0",
+          "text": "Convention: foreigners are shown subdued because the king must be shown victorious",
+          "proposedBy": "Shaw, on foreigners in Egyptian texts and images in general",
+          "publicationId": "expex10",
+          "locator": "abstract",
+          "claimId": "exc13"
+         },
+         {
+          "id": "exxsemnanubians0o1",
+          "text": "Report: the king claims to have seen it himself",
+          "proposedBy": "Editorial alternative",
+          "argument": "The next lines say “My Majesty has seen it” and “It is no false statement”."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exokamosestela",
+    "projectId": "pexdemo",
+    "title": "Second stela of Kamose",
+    "aliases": [
+     "Kamose stela"
+    ],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "Luxor Museum J.43",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphs",
+    "genre": "Royal inscription",
+    "findspot": "Karnak",
+    "holding": "Luxor Museum",
+    "dynasty": "17",
+    "reign": "Kamose",
+    "dateLabel": "Reign of Kamose",
+    "dateNotBefore": -1548,
+    "dateNotAfter": -1539,
+    "description": "Kamose tells how he caught a letter from the Hyksos king to the ruler of Kush, and quotes it.",
+    "ids": {
+     "oraec": "oraec126",
+     "tla": "SXQSUAMQH5F2HORTAGXSEWEUGM"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgkamosestelaletter",
+      "label": "Lines 18–24, the captured letter",
+      "versions": [
+       {
+        "id": "exvkamosestelaletterli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "kfꜥ.n=j wp(w),t=f m ḥr,t wḥꜣ,t ḥr ḫnt.yt r Kšj ḥr šꜥ,t zẖꜣ.w […] ꜥꜣ-⸢wsr⸣-Rꜥ zꜣ-Rꜥ Jppj ḥr nḏ ḫr,t n(,j).t zꜣ ḥqꜣ n(,j) Kšj ḥr-m ꜥḥꜥ=k m ḥqꜣ nn rḏi̯.t rḫ=j jn jw gmḥ=k jri̯.t.n Km,t r=j […] mj ḫdi̯ m ꜣꜥ […] kꜣ psš=n nꜣ-n dmj.w.pl n(,j).w tꜣ Km,t ⸢wn⸣[n] [Ḫnt-ḥn]-nfr ẖr rš,wt",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec126)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvkamosestelaletterla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich habe eine Botschaft von ihm abgefangen oberhalb (d.h. südlich von) der Oase bei der Reise südwärts nach Kusch, in einem geschriebenen Brief. […] Aa-⸢user⸣-re, der Sohn des Re, Apophis, grüßt den Sohn, den Herrscher von Kusch: Weshalb bist du aufgestanden als Herrscher (d.h. hast die Herrschaft angetreten), ohne es micht wissen zu lassen? Siehst du, was Ägypten gegen mich unternommen hat? […] Komm! Fahre nach Norden! Hab keine Furcht (?)! […] Dann werden wir die Städte von diesem (Teil von) Ägypten aufteilen und [Chent-hen]-nefer [wird] voller Freude sein.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec126)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvkamosestelaletteren",
+        "kind": "translation",
+        "language": "English",
+        "text": "I intercepted a message of his above (that is, south of) the oasis, travelling south to Kush, in a written letter. […] Aauserre, the Son of Re, Apophis, greets the son, the ruler of Kush: Why have you risen as ruler without letting me know? Do you see what Egypt has done against me? […] Come! Sail north! Have no fear (?)! […] Then we shall divide up the towns of this (part of) Egypt, and [Khent-hen]-nefer [will] be full of joy.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmkamosestelaletter0",
+        "text": "Apopi calls the ruler of Kush “son” and yet asks him to divide Egypt. The letter is known only from the enemy’s monument.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "exmkamosestelaletter1",
+        "text": "Khent-hen-nefer is a name for Nubia south of the Egyptian border (added in review from general knowledge; no source was checked)",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "exmkamosestelaletter2",
+        "text": "Williams describes the alliance from the side of Kush.",
+        "kind": "interpretation",
+        "publicationId": "expwilliams",
+        "locator": "abstract",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exoamarna",
+    "projectId": "pexdemo",
+    "title": "Letters of Tushratta of Mittani",
+    "aliases": [
+     "Amarna letters",
+     "Amarna correspondence",
+     "Amarna diplomacy"
+    ],
+    "category": "tablet",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Akkadian",
+    "script": "Cuneiform",
+    "genre": "Letters",
+    "findspot": "Tell el-Amarna",
+    "dynasty": "18",
+    "dateLabel": "Age of the Amarna letters",
+    "dateNotBefore": -1390,
+    "dateNotAfter": -1324,
+    "description": "Clay tablets about brides, gold and envoys.",
+    "ids": {},
+    "events": [
+     {
+      "id": "exeamarnafind",
+      "kind": "found",
+      "year": 1887,
+      "label": "Tablets found at Tell el-Amarna",
+      "note": "The year commonly given. It was not checked against a report of the find.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "exgamarnabride",
+      "label": "Petrie’s number 5",
+      "versions": [
+       {
+        "id": "exvamarnabride0",
+        "kind": "translation",
+        "language": "English",
+        "text": "D. asks much gold, as N. sent to his father Shutama a dish, cup, and brick of solid gold.",
+        "credit": "W. M. F. Petrie, 1898, summary",
+        "publicationId": "expamarnaletters",
+        "locator": "p. 29",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmamarnabride0",
+        "text": "D. is Tushratta (Petrie: Dushratta), N. is Amenhotep III.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in Petrie’s English summaries of 1898, which are not translations of the full text.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exowenamun",
+    "projectId": "pexdemo",
+    "title": "The story of Wenamun",
+    "aliases": [
+     "Report of Wenamun",
+     "pMoscow 120"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pMoscow 120",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Tale or report",
+    "findspot": "el-Hiba",
+    "holding": "Pushkin Museum, Moscow",
+    "dynasty": "21",
+    "dateLabel": "Twenty-First to Twenty-Third Dynasty",
+    "dateNotBefore": -1076,
+    "dateNotAfter": -712,
+    "description": "A poor envoy of Amun seeks timber in Byblos at a time when Egypt has lost its standing abroad.",
+    "ids": {
+     "oraec": "oraec47",
+     "tla": "HSPTIJABEREHFI6HCEUABYSFGE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "exgwenamuncrafts",
+      "label": "Column 2, lines 19–22",
+      "signs": "𓐍𓂋 𓇋𓀁𓁹𓂋𓅱 𓇋𓏠𓈖𓅆 𓎼𓂋𓍅𓏛 𓈖 𓈖𓄿 𓇥𓂋𓅱𓅱𓏛𓏥 𓇋𓀁𓁹𓂋𓅱 𓆑 𓎼𓂋𓍅𓏛 𓅱𓏥 𓇋𓅱 𓎼𓂋𓍅𓏛 𓆑 𓅯𓄿 𓇾𓏤𓈇 𓈖 𓆎𓅓𓏏𓊖 𓅯𓄿 𓂻𓅱⯑𓂻 𓎡 𓈖𓇋𓅓 𓌨𓂋𓏭𓏛𓄂𓏏𓏤 𓐍𓂋 𓇋𓀁𓁹𓂋𓅱 𓏠𓈖𓐍𓏏𓀗𓍊𓏛𓂡 𓉐𓂋𓂻 𓇋𓅓 𓆑 𓂋 𓄖𓅱⯑𓂻 𓂋 𓅯𓄿 𓈖𓏏𓏭 𓏏𓅱𓀀 𓇋𓅓 𓐍𓂋 𓇋𓀁𓁹𓂋𓅱 𓋴𓃀𓇼𓇋𓅱⯑𓏛𓄑𓀁 𓉐𓂋𓂻 𓈖𓇋𓅓 𓆑⯑ 𓂋 𓄖𓅱⯑𓂻 𓂋 𓅯𓄿 𓈖𓏏𓏭 𓏏𓅱𓀀 𓇋𓅓 𓇋𓐍𓏛 𓈖𓄿𓏥 [⯑] 𓋴𓅱𓎼𓄿𓀉𓀁 𓇋𓀁𓂞 𓅱𓏥 𓁹𓇋𓇋 𓎡",
+      "versions": [
+       {
+        "id": "exvwenamuncraftsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḫr j:jri̯ Jmn grg n nꜣ ⟨tꜣ⟩.pl ⟨r-⟩ḏr.w.pl j:jri̯=f grg=w jw grg=f pꜣ tꜣ n Km,t pꜣ jwi̯=k n-jm ẖrj-ḥꜣ,t ḫr j:jri̯ mnḫ,t pri̯ jm=f r pḥ r pꜣ n,tj tw≡j jm ḫr j:jri̯ sbꜣ,jw pri̯ n-jm=f r pḥ r pꜣ n,tj tw≡j jm jḫ nꜣ mšꜥ swgꜣ j:ḏi̯=w jry=k",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec47)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvwenamuncraftsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Denn Amun hat alle Länder gegründet; er hat sie (aber erst) gegründet, nachdem er zuvor das Land Ägypten, aus dem du gekommen bist, gegründet hat (oder: Wenn Amun auch alle Länder gegründet hat, (dann) hat er sie (aber erst) gegründet, nachdem er zuvor das Land Ägypten ... gegründet hat). Denn die Kunstfertigkeit ist von dort hervorgegangen, um dahin zu gelangen, wo ich bin. Denn die Weisheit ist von dort hervorgegangen, um dahin zu gelangen, wo ich bin. Was sind das für dumme Reisen, die sie dich machen lassen?\"",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec47)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "exvwenamuncraftsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "For Amun has founded all lands; he founded them (only) after he had first founded the land of Egypt, from which you have come (or: Although Amun founded all lands, he founded them only after he had first founded the land of Egypt). For skill came forth from there to reach the place where I am. For wisdom came forth from there to reach the place where I am. What are these foolish journeys that they make you undertake?",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "exmwenamuncrafts0",
+        "text": "An Egyptian author lets a foreign prince say that skill and learning came from Egypt, and lets him use the point against the envoy.",
+        "kind": "interpretation",
+        "origin": "demo"
+       },
+       {
+        "id": "exmwenamuncrafts1",
+        "text": "It is an ancient statement about cultural influence, spoken by a character in a story.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "exxwenamuncrafts0",
+        "kind": "interpretation",
+        "at": "mnḫ.t pri̯ jm=f",
+        "question": "Can the speech be used as evidence for what people in Byblos thought?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "exxwenamuncrafts0o0",
+          "text": "Yes, as the memory of a real negotiation",
+          "proposedBy": "Reading as a report",
+          "argument": "Names, prices and places are exact."
+         },
+         {
+          "id": "exxwenamuncrafts0o1",
+          "text": "No, it is an Egyptian author’s irony",
+          "proposedBy": "Reading as literature",
+          "argument": "The manuscript is later than the events and the envoy is made to look foolish."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exokerma",
+    "projectId": "pexdemo",
+    "title": "Kerma and Dokki Gel",
+    "aliases": [],
+    "category": "site",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Kerma, Sudan",
+    "dateLabel": "Kerma period",
+    "dateNotBefore": -2500,
+    "dateNotAfter": -1500,
+    "description": "Two cities of the Nubian kingdom, one with rectangular and one with round and oval buildings.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstracts of Bonnet (2021), Williams (2021) and Manzo (2016).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exoamarawest",
+    "projectId": "pexdemo",
+    "title": "Amara West, Askut and Tombos",
+    "aliases": [],
+    "category": "site",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Nubia",
+    "dateLabel": "New Kingdom",
+    "dateNotBefore": -1539,
+    "dateNotAfter": -1077,
+    "description": "Settlements of the time of Egyptian rule, with houses, kitchens and cemeteries.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstracts of Spencer (2014) and Smith (2024).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exofrescoes",
+    "projectId": "pexdemo",
+    "title": "Aegean-style wall paintings of Tell el-Dab‘a",
+    "aliases": [
+     "Minoan frescoes",
+     "wall paintings of Tell el-Dab’a"
+    ],
+    "category": "object",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Tell el-Dab‘a",
+    "dateLabel": "Hyksos period or early Eighteenth Dynasty",
+    "dateNotBefore": -1689,
+    "dateNotAfter": -1425,
+    "description": "Fragments of painting in Aegean technique, whose date was changed by the excavator.",
+    "ids": {},
+    "events": [
+     {
+      "id": "exefrescoesdug",
+      "kind": "found",
+      "year": 1991,
+      "label": "Paintings discovered by Manfred Bietak",
+      "publicationId": "expcole",
+      "origin": "demo"
+     },
+     {
+      "id": "exefrescoesredated",
+      "kind": "reread",
+      "year": 1996,
+      "label": "Excavator’s view changes from the Hyksos period to the early Eighteenth Dynasty",
+      "note": "Cline follows the announcements made between 1992 and 1996.",
+      "publicationId": "expcline",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstracts of Cline (1998) and Cole (2010).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exonaukratisfinds",
+    "projectId": "pexdemo",
+    "title": "Greek pottery and dedications from Naukratis and Daphnae",
+    "aliases": [
+     "Naukratis"
+    ],
+    "category": "object",
+    "evidence": [
+     "archaeological",
+     "textual"
+    ],
+    "findspot": "Naukratis; Tell Defenneh",
+    "dynasty": "26",
+    "dateLabel": "Twenty-Sixth Dynasty",
+    "dateNotBefore": -664,
+    "dateNotAfter": -526,
+    "description": "Vases, workshops and hundreds of dedications.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Petrie, Ten Years’ Digging in Egypt.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "exnsenwosret3",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Senwosret III",
+    "variants": [
+     "Sesostris III"
+    ],
+    "start": -1837,
+    "end": -1819,
+    "dateLabel": "Twelfth Dynasty",
+    "description": "Set the southern border at Semna.",
+    "ids": {},
+    "sourceIds": [
+     "exosemna"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnkamose",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Kamose",
+    "transliteration": "Kꜣ-ms",
+    "variants": [],
+    "start": -1548,
+    "end": -1539,
+    "dateLabel": "Seventeenth Dynasty",
+    "description": "Theban king who fought the Hyksos.",
+    "ids": {},
+    "sourceIds": [
+     "exokamosestela"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "exlkamose0",
+      "to": "exnapopi",
+      "label": "at war with",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnapopi",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Apopi",
+    "transliteration": "Jppj",
+    "variants": [
+     "Apophis",
+     "Aauserre"
+    ],
+    "start": -1570,
+    "end": -1530,
+    "dateLabel": "Fifteenth Dynasty",
+    "description": "Hyksos king in Avaris.",
+    "ids": {},
+    "sourceIds": [
+     "exokamosestela"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "exlapopi0",
+      "to": "exnrulerkush",
+      "label": "seeks alliance with",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnrulerkush",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Ruler of Kush",
+    "transliteration": "ḥqꜣ n.j Kꜣš",
+    "variants": [],
+    "start": -1570,
+    "end": -1530,
+    "dateLabel": "Time of Apopi",
+    "description": "Addressed in the captured letter without a name.",
+    "ids": {},
+    "sourceIds": [
+     "exokamosestela"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnzakarbaal",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Tjekerbaal, prince of Byblos",
+    "transliteration": "Ṯꜣ-kꜣ-rw-Bꜥ-rʾ",
+    "variants": [
+     "Zakarbaal",
+     "Prince of Byblos"
+    ],
+    "start": -1100,
+    "end": -1070,
+    "dateLabel": "In the story of Wenamun",
+    "description": "Refuses to give timber without payment and debates with the Egyptian envoy.",
+    "ids": {},
+    "sourceIds": [
+     "exowenamun"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "exlzakarbaal0",
+      "to": "exnwenamunp",
+      "label": "negotiates with",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnwenamunp",
+    "projectId": "pexdemo",
+    "kind": "person",
+    "name": "Wenamun",
+    "variants": [],
+    "start": -1100,
+    "end": -1070,
+    "dateLabel": "In the story",
+    "description": "Envoy of the temple of Amun. Whether he ever lived is not settled.",
+    "ids": {},
+    "sourceIds": [
+     "exowenamun"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exntushratta",
+    "projectId": "pexdemo",
+    "kind": "ruler",
+    "name": "Tushratta",
+    "variants": [
+     "Dushratta"
+    ],
+    "start": -1390,
+    "end": -1336,
+    "dateLabel": "Time of Amenhotep III and Akhenaten",
+    "description": "King of Mittani who wrote to the Egyptian court.",
+    "ids": {},
+    "sourceIds": [
+     "exoamarna"
+    ],
+    "roles": [],
+    "links": [
+     {
+      "id": "exltushratta0",
+      "to": "exntadukhipa",
+      "label": "father of",
+      "publicationId": "expamarnaletters",
+      "locator": "p. 33",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exntadukhipa",
+    "projectId": "pexdemo",
+    "kind": "person",
+    "name": "Tadukhipa",
+    "variants": [],
+    "start": -1390,
+    "end": -1336,
+    "dateLabel": "Time of Amenhotep III and Akhenaten",
+    "description": "Daughter of Tushratta, sent to Egypt as a bride. Petrie identified her with Nefertiti, which is no longer accepted (the last point is added in review from general knowledge).",
+    "ids": {},
+    "sourceIds": [
+     "exoamarna"
+    ],
+    "roles": [
+     {
+      "id": "exrtadukhipa0",
+      "periodLabel": "End of the reign of Amenhotep III and after",
+      "start": -1360,
+      "end": -1336,
+      "role": "Bride in a diplomatic marriage",
+      "basis": "textual",
+      "sourceId": "exoamarna",
+      "publicationId": "expamarnaletters",
+      "locator": "p. 33",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnkush",
+    "projectId": "pexdemo",
+    "kind": "place",
+    "name": "Kush",
+    "transliteration": "Kꜣš",
+    "signs": "𓎡𓈙𓌙𓈉",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Kingdom on the Nile south of Egypt, with its centre at Kerma in the period treated here.",
+    "ids": {
+     "tla": "163680"
+    },
+    "sourceIds": [
+     "exokamosestela",
+     "exokerma"
+    ],
+    "roles": [
+     {
+      "id": "exrkush0",
+      "periodLabel": "After 1750 BCE",
+      "start": -1759,
+      "end": -1539,
+      "role": "Leading power on the middle Nile and ally of the Hyksos",
+      "basis": "textual",
+      "sourceId": "exokamosestela",
+      "publicationId": "expwilliams",
+      "locator": "abstract",
+      "claimIds": [
+       "exc09"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "exrkush1",
+      "periodLabel": "New Kingdom",
+      "start": -1539,
+      "end": -1077,
+      "role": "Land under Egyptian rule",
+      "basis": "archaeological",
+      "publicationId": "expspencernubia",
+      "locator": "abstract",
+      "claimIds": [
+       "exc10"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnpuntland",
+    "projectId": "pexdemo",
+    "kind": "place",
+    "name": "Punt",
+    "transliteration": "Pwn.t",
+    "signs": "𓊪𓃹𓈖𓏏𓈉",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Land of incense in the south-east, known from Egyptian texts.",
+    "ids": {
+     "tla": "59790"
+    },
+    "sourceIds": [],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnavaris",
+    "projectId": "pexdemo",
+    "kind": "place",
+    "name": "Avaris",
+    "transliteration": "Ḥw.t-wꜥr.t",
+    "variants": [
+     "Tell el-Dab‘a"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Hyksos capital in the eastern Delta.",
+    "ids": {
+     "tla": "99860"
+    },
+    "sourceIds": [
+     "exofrescoes",
+     "exokamosestela"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnnaukratis",
+    "projectId": "pexdemo",
+    "kind": "place",
+    "name": "Naukratis",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Greek trading town in the western Delta.",
+    "ids": {},
+    "sourceIds": [
+     "exonaukratisfinds"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "exnbyblos",
+    "projectId": "pexdemo",
+    "kind": "place",
+    "name": "Byblos",
+    "transliteration": "Kpn",
+    "variants": [
+     "Kbn"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Port on the Lebanese coast that supplied Egypt with timber.",
+    "ids": {},
+    "sourceIds": [
+     "exowenamun"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "exskinghall",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Chapter I",
+     "text": "The chiefs of this superior tribe founded the monarchy, conquered the North, unified the kingdom, and began Egyptian history. From many indications it would seem probable that these conquerors were of Babylonian origin, or that the culture they brought with them (possibly from Arabia) was ultimately of Babylonian origin. They themselves would seem to have been Semites, or rather proto-Semites, who came from Arabia to Africa by way of the straits of Bab el-Mandeb, and proceeded up the coast to about the neighbourhood of Kusêr, whence the Wadi Hammamat offered them an open road to the valley of the Nile."
+    }
+   ]
+  },
+  {
+   "id": "exsguide",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "20",
+     "text": "Writing Materials. The Egyptians.—The evidence of the monuments and the literature of Egypt proves that the Egyptians were of African origin, and that they were akin to the light-skinned peoples who inhabited the north-east portion of the African Continent. Further evidence of this fact is supplied by the “table of nations” preserved in the tenth chapter of Genesis, where it is stated that Cush and Mizraim were the sons of Ham."
+    }
+   ]
+  },
+  {
+   "id": "exsdubois",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Chapter III",
+     "text": "Like all civilizations it drew largely from without and undoubtedly arose in the valley of the Nile, because that valley was so easily made a center for the meeting of men of all types and from all parts of the world. At the same time Egyptian civilization seems to have been African in its beginnings and in its main line of development, despite strong influences from all parts of Asia. Of what race, then, were the Egyptians?"
+    }
+   ]
+  },
+  {
+   "id": "exselliotsmith",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "4",
+     "text": "It is due to the fact that in most regions the people who introduced the habit of megalithic building and sun-worship (a combination for which it is convenient to use Professor Brockwell’s distinctive term “heliolithic culture”) also brought with them the practice of mummification at the same time. The custom of embalming the dead is in fact an integral part of the “heliolithic culture,” and perhaps, as I shall endeavour to demonstrate, its most important component. For this practice and the beliefs which grew up in association with it were responsible for the development of some of the chief elements of this culture-complex, and incidentally of the bond of union with other factors not so intimately connected, in the genetic sense, with it."
+    }
+   ]
+  },
+  {
+   "id": "exshistory",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "18",
+     "text": "Thebes grew into a great metropolis, the earliest monumental city. Extensive trade relations with the East and the Mediterranean world developed; Mycenaean products were common in Egypt, and Egyptian influences are clearly discernible in Mycenaean art. For two hundred and thirty years (1580-1350 B. C.) the Empire flourished, but was wrecked at last by a combination of adverse influences both within and without."
+    },
+    {
+     "label": "394",
+     "text": "to another serious concession to the priests of Amon; he changed his name to Tutenkhamon. ''Living image of Amon,\" showing that he was now completely in the hands of the priestly party.1 The empire which he ruled was still no mean one, extending as it did from the Delta of the Nile to the fourth cataract. The Nubian province under the viceroy was now thoroughly Egyptianized, and the native chiefs wore Egyptian clothing, assumed since Thutmose Ill's time.2 The revolution in Egypt had not affected Nubia seriously, and it continued to pay its annual dues into the Pharaoh's treasury.3 He also received tribute from the north which, as his viceroy of Kush, Huy claimed,4 came from Syria. Although this is probably in some degree an exaggeration in view of our information from the Amarna letters; yet one of Ikhnaton's successors fought a battle in Asia, and this can hardly have been any other than Tutenkhaton.5 He may thus have recovered sufficient power in Palestine to collect some tribute or at least some spoil, which fact may then have been interpreted to include Syria also."
+    }
+   ]
+  },
+  {
+   "id": "exsamarnaletters",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "30",
+     "text": "Here Dushratta is sending grand presents, besides being willing to give up a daughter to Egypt. This points to his being a tributary, and not entirely independent. Amenhotep III. sends an envoy to negotiate for a princess to be the *' mistress of Egypt,\" and this was not for himself, but for his son, as the later letters show."
+    }
+   ]
+  },
+  {
+   "id": "exstenyears",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "47",
+     "text": "The potteries of Naukratis were famous in the time of Athenaios, and long before that also, as we see by the great heaps of burnt earth and potters’ waste, and by the distinctive style of much of the early pottery. On comparing the characteristic styles of this place with those of Defenneh, also inhabited by Greeks of the same period, it is plain that most of the vases found were made here by a local school of potters. And though the clay is apparently of Greek origin, yet it would be immeasurably easier to import a ton of clay as ballast in a boat, than to move about a thousand brittle and bulky vases."
+    }
+   ]
+  },
+  {
+   "id": "exswilliams",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Resurgent Egypt gave priority to campaigns against Kush, subjugating it completely by or shortly after 1500 bce, but Kush had led the way toward political unity and pharaonic culture in Nubia that would endure."
+    }
+   ]
+  },
+  {
+   "id": "exsspencernubia",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Alongside consideration of the limitations of the available data, the evidence for an increasing heterogeneity of the town (and its inhabitants) is also covered."
+    }
+   ]
+  },
+  {
+   "id": "exsstsmith",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Entanglement complicates the binary dichotomy of Egyptian dominance and Nubian or Kushite subordination, instead allowing us to document mutual influence by tracing the different cultural threads that entangled to produce a new fabric that was itself dynamic, evolving over time as individual tastes shifted over the course of the colonial encounter."
+    }
+   ]
+  },
+  {
+   "id": "exsbonnet",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "On the other hand, the city of Dokki Gel is different in nature, and its unusual architecture, displaying oval or circular monuments, leads us to consider an external input from neighboring countries, probably from the south, like Punt or ancient powers of Darfur."
+    }
+   ]
+  },
+  {
+   "id": "exsex10",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Abstract Bounded by deserts to the east and west, the Mediterranean Sea to the north, and the Nile cataracts to the south, Egypt's geography gave rise to a philosophy of dangerous outsiders who threatened to disrupt the ordered world of the Egyptian state."
+    }
+   ]
+  },
+  {
+   "id": "exsex12",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "While there are question marks and lacunas, this paper asserts that the ancient Near Eastern world constituted an international arena where we see the makings of a genuine system of states more than a millennium before the writings of Thucydides."
+    }
+   ]
+  },
+  {
+   "id": "exscline",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Given the bombshell dropped most recently by Bietak, namely that the wall paintings may not be associated with the Hyksos period at all, but rather with the early 18th Dynasty Egyptian reoccupation of the site, it is here suggested that the spate of literature published by secondary authors (i.e. those not immediately involved in the excavation and interpretation of the site) be brought to a temporary halt, until Bietak and his team have completed their exploration of the relevant areas of Tell el-Dab c a and have published all of the pertinent data, to both their satisfaction and ours."
+    }
+   ]
+  },
+  {
+   "id": "exscole",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "A close examination of the paintings regarding materials and techniques, iconography, style and context sheds new light on the relationship between Egypt and the Aegean world during the 2nd millennium B.C. Additionally, it provides increased support for a system of an elite shared cultural koiné in the eastern Mediterranean during this time, which the elites of each culture appropriated for their own use."
+    }
+   ]
+  },
+  {
+   "id": "exsmanzo",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The importance of military ideology and of weapons in the Kerma society is suggested, as well as their role in the identity building of the kingdom of Kush."
+    }
+   ]
+  },
+  {
+   "id": "exspunt",
+   "projectId": "pexdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Abstract The exotic land par excellence for Egyptians, Punt was probably situated in a zone including eastern Sudan, Eritrea, and northern and western Ethiopia."
+    }
+   ]
+  }
+ ]
+}

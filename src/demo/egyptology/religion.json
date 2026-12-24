@@ -1,0 +1,3032 @@
+{
+ "data": {
+  "project": {
+   "id": "prldemo",
+   "title": "One god or many? Gods whose roles changed",
+   "question": "How did the roles of individual Egyptian deities change, and do those changes amount to a history of monotheism?",
+   "description": "Follows Osiris, Set, Re, the Aten and Amenhotep III through changes of role, each tied to a kind of evidence. Beside them stands the modern debate about whether Egyptian religion began with one god, tended towards one god, or met the idea only in the reign of Akhenaten.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "rlh1",
+     "text": "Was Osiris a local god of the Delta before he ruled the dead?",
+     "status": "partial",
+     "note": "Sayce and Erman say so. Neither gives a text that shows Osiris without the dead."
+    },
+    {
+     "id": "rlh2",
+     "text": "When did Set become an enemy?",
+     "status": "open",
+     "note": "Breasted wrote in 1912 that the sources do not disclose how it happened."
+    },
+    {
+     "id": "rlh3",
+     "text": "Was the worship of the Aten monotheism?",
+     "status": "partial",
+     "note": "Compare the hymns with the finds of other cults in the city of Akhenaten."
+    },
+    {
+     "id": "rlh4",
+     "text": "Was Amenhotep III himself the first focus of the Aten cult?",
+     "status": "open",
+     "note": "Johnson proposed it in 1996. The proposal depends on a joint reign, which Dodson thinks less likely."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "rlpwiedemann",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Wiedemann",
+      "given": "Alfred"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Ancient Egyptian Doctrine of the Immortality of the Soul",
+    "year": 1895,
+    "publisher": "H. Grevel & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/48875",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpsayce",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Sayce",
+      "given": "Archibald Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Religions of Ancient Egypt and Babylonia",
+    "year": 1903,
+    "publisher": "T. & T. Clark",
+    "place": "Edinburgh",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/35856",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpgods",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Gods of the Egyptians, or Studies in Egyptian Mythology",
+    "year": 1904,
+    "volume": "I",
+    "publisher": "Methuen & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/godsofegyptianso00budg",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlphandbook",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Handbook of Egyptian Religion",
+    "translators": [
+     {
+      "family": "Griffith",
+      "given": "A. S."
+     }
+    ],
+    "year": 1905,
+    "editionYear": 1907,
+    "edition": "English translation of 1907; first published in German in 1905",
+    "publisher": "Archibald Constable & Co.",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/handbookofegypti00erma",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpkinghall",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "King",
+      "given": "L. W."
+     },
+     {
+      "family": "Hall",
+      "given": "H. R."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery",
+    "year": 1906,
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/17321",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpreligion",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Religion of Ancient Egypt",
+    "year": 1906,
+    "publisher": "Archibald Constable & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/29010",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpakhnaton",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Weigall",
+      "given": "Arthur E. P."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Life and Times of Akhnaton, Pharaoh of Egypt",
+    "year": 1910,
+    "place": "Edinburgh",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/62434",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlpdevelopment",
+    "projectId": "prldemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Development of Religion and Thought in Ancient Egypt",
+    "year": 1912,
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/developmentofrel00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl1",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Amenhotep III and Amarna: Some New Considerations",
+    "authors": [
+     {
+      "family": "Johnson",
+      "given": "W. Raymond"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 1996,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "82",
+    "issue": "1",
+    "pages": "65–82",
+    "doi": "10.1177/030751339608200112",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl2",
+    "projectId": "prldemo",
+    "type": "other",
+    "title": "Akhenaten (Amenhotep IV)",
+    "authors": [
+     {
+      "family": "Dodson",
+      "given": "Aidan"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "The Encyclopedia of Ancient History",
+    "publisher": "Wiley",
+    "isbn": "9781405179355",
+    "doi": "10.1002/9781444338386.wbeah15023",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl10",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Urbanism and Temple Religion in Egypt: A Comment on Hierakonpolis *",
+    "authors": [
+     {
+      "family": "Bussmann",
+      "given": "Richard"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2014,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "100",
+    "issue": "1",
+    "pages": "311–337",
+    "doi": "10.1177/030751331410000117",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl5",
+    "projectId": "prldemo",
+    "type": "other",
+    "title": "Ancient Egyptian Religion",
+    "authors": [
+     {
+      "family": "Dosoo",
+      "given": "Korshi"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2018,
+    "containerTitle": "Oxford Research Encyclopedia of Religion",
+    "publisher": "Oxford University PressNew York, NY",
+    "isbn": "9780197851524",
+    "doi": "10.1093/acrefore/9780199340378.013.246",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl6",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "The Ancient Egyptian Conception of God: From the Predynastic Through the Old Kingdom (ca. 3800–2135 B.C.E.)",
+    "authors": [
+     {
+      "family": "Richards",
+      "given": "Leival"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2020,
+    "containerTitle": "Journal for Semitics",
+    "publisher": "UNISA Press",
+    "volume": "29",
+    "issue": "2",
+    "doi": "10.25159/2663-6573/7244",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl8",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Límites del culto estatal y alcances del culto popular en el-Amarna (Egipto)",
+    "authors": [
+     {
+      "family": "Iamarino",
+      "given": "Maria Laura"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2020,
+    "containerTitle": "Revista del Museo de Antropología",
+    "publisher": "Universidad Nacional de Córdoba",
+    "volume": "13",
+    "issue": "3",
+    "pages": "7–20",
+    "doi": "10.31048/1852.4826.v13.n3.26296",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl3",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Towards the Origins of the Pyramid Texts",
+    "authors": [
+     {
+      "family": "Peterková Hlouchová",
+      "given": "Marie"
+     },
+     {
+      "family": "Krejčí",
+      "given": "Jaromír"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2025,
+    "containerTitle": "Journal of Ancient Near Eastern Religions",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "24",
+    "issue": "2",
+    "pages": "206–235",
+    "doi": "10.1163/15692124-12341347",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlprl4",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Pyramid Texts and Social Logics in Ancient Egypt",
+    "authors": [
+     {
+      "family": "Campagno",
+      "given": "Marcelo"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2026,
+    "containerTitle": "Religions",
+    "publisher": "MDPI AG",
+    "volume": "17",
+    "issue": "12",
+    "pages": "1416",
+    "doi": "10.3390/rel17121416",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "rlsreligion",
+    "projectId": "prldemo",
+    "publicationId": "rlpreligion",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 761,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/29010/pg29010-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "rlsgods",
+    "projectId": "prldemo",
+    "publicationId": "rlpgods",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 1057,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/godsofegyptianso00budg. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "rlssayce",
+    "projectId": "prldemo",
+    "publicationId": "rlpsayce",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 4,
+    "charCount": 2135,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/35856/pg35856-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "rlsdevelopment",
+    "projectId": "prldemo",
+    "publicationId": "rlpdevelopment",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 4,
+    "charCount": 1798,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/developmentofrel00brea. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "rlswiedemann",
+    "projectId": "prldemo",
+    "publicationId": "rlpwiedemann",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 338,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/48875/pg48875-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "rlsrl1",
+    "projectId": "prldemo",
+    "publicationId": "rlprl1",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 219,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl2",
+    "projectId": "prldemo",
+    "publicationId": "rlprl2",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 168,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl8",
+    "projectId": "prldemo",
+    "publicationId": "rlprl8",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 193,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl5",
+    "projectId": "prldemo",
+    "publicationId": "rlprl5",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 282,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl6",
+    "projectId": "prldemo",
+    "publicationId": "rlprl6",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 168,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl4",
+    "projectId": "prldemo",
+    "publicationId": "rlprl4",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 185,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl3",
+    "projectId": "prldemo",
+    "publicationId": "rlprl3",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 96,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsrl10",
+    "projectId": "prldemo",
+    "publicationId": "rlprl10",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 118,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "rlsakhnaton",
+    "projectId": "prldemo",
+    "publicationId": "rlpakhnaton",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 672,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/62434/pg62434-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "rlc01",
+    "projectId": "prldemo",
+    "publicationId": "rlpreligion",
+    "quotation": "monotheism is the first stage traceable in theology",
+    "anchor": {
+     "sourceId": "rlsreligion",
+     "start": 252,
+     "end": 303
+    },
+    "normalized": "Religions begin with one god; many gods come from the merging of tribes.",
+    "normalizedOrigin": "demo",
+    "page": "4",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "rlvc010",
+      "stance": "for",
+      "text": "Osiris, Isis and Horus were first separate gods of separate places.",
+      "publicationId": "rlpreligion",
+      "locator": "p. 4",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc02",
+    "projectId": "prldemo",
+    "publicationId": "rlpgods",
+    "quotation": "ideas of monotheism which are not far removed from those of modern nations",
+    "anchor": {
+     "sourceId": "rlsgods",
+     "start": 681,
+     "end": 755
+    },
+    "normalized": "Educated Egyptians had ideas of one God close to modern ones, beside the worship of many gods.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 71",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc03",
+    "projectId": "prldemo",
+    "publicationId": "rlpsayce",
+    "quotation": "have their origin in a confusion between the aspirations of individual thinkers and the actual religion of their time",
+    "anchor": {
+     "sourceId": "rlssayce",
+     "start": 261,
+     "end": 378
+    },
+    "normalized": "To call Egyptian religion a sublime monotheism mistakes a few thinkers for the whole people.",
+    "normalizedOrigin": "demo",
+    "page": "11",
+    "type": "methodological",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc04",
+    "projectId": "prldemo",
+    "publicationId": "rlpdevelopment",
+    "quotation": "for the first time in history monotheism dawned",
+    "anchor": {
+     "sourceId": "rlsdevelopment",
+     "start": 101,
+     "end": 148
+    },
+    "normalized": "Monotheism first appeared in history under Akhenaten, imposed from above.",
+    "normalizedOrigin": "demo",
+    "page": "6",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": -1353,
+    "periodEnd": -1336,
+    "periodLabel": "Reign of Akhenaten",
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rloatenhymn"
+     }
+    ],
+    "nameIds": [
+     "rlnakhenaten",
+     "rlnaten"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc05",
+    "projectId": "prldemo",
+    "publicationId": "rlpdevelopment",
+    "quotation": "By what process Set became the enemy of Osiris we do not know.",
+    "anchor": {
+     "sourceId": "rlsdevelopment",
+     "start": 490,
+     "end": 552
+    },
+    "normalized": "Set was once the equal of Horus among the gods of the sun; how he became the enemy of Osiris is unknown.",
+    "normalizedOrigin": "demo",
+    "page": "41",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlopyramid"
+     }
+    ],
+    "nameIds": [
+     "rlnseth",
+     "rlnhorus"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc06",
+    "projectId": "prldemo",
+    "publicationId": "rlpreligion",
+    "quotation": "In the early formulae for the dead he is honoured equally with Horus.",
+    "anchor": {
+     "sourceId": "rlsreligion",
+     "start": 555,
+     "end": 624
+    },
+    "normalized": "Set was honoured as much as Horus in early texts, was later suppressed, and came back into favour.",
+    "normalizedOrigin": "demo",
+    "page": "35",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnseth",
+     "rlnhorus"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc07",
+    "projectId": "prldemo",
+    "publicationId": "rlpsayce",
+    "quotation": "Osiris was primarily the god of Busiris in the Delta",
+    "anchor": {
+     "sourceId": "rlssayce",
+     "start": 1362,
+     "end": 1414
+    },
+    "normalized": "Osiris began as the god of Busiris.",
+    "normalizedOrigin": "demo",
+    "page": "156",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnosiris"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Sayce gives this as Maspero’s view and agrees with it.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc08",
+    "projectId": "prldemo",
+    "publicationId": "rlpdevelopment",
+    "quotation": "it so readily caught the popular imagination as to spread rapidly among all classes",
+    "anchor": {
+     "sourceId": "rlsdevelopment",
+     "start": 1096,
+     "end": 1179
+    },
+    "normalized": "The faith of Osiris spread among all classes and entered into competition with the sun religion of court and priests.",
+    "normalizedOrigin": "demo",
+    "locator": "Lecture V, opening",
+    "type": "causal",
+    "discipline": "History of religion",
+    "periodStart": -2613,
+    "periodEnd": -2181,
+    "periodLabel": "Old Kingdom",
+    "conceptIds": [
+     "rlkrole",
+     "rlkafterlife"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlopyramid"
+     }
+    ],
+    "nameIds": [
+     "rlnosiris",
+     "rlnre"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc09",
+    "projectId": "prldemo",
+    "publicationId": "rlpwiedemann",
+    "quotation": "Even in Pyramid times Osiris had already attained pre-eminence; he maintained this position throughout the whole duration of Egyptian national life",
+    "anchor": {
+     "sourceId": "rlswiedemann",
+     "start": 0,
+     "end": 147
+    },
+    "normalized": "Osiris was already pre-eminent in the age of the pyramids and stayed so to the end.",
+    "normalizedOrigin": "demo",
+    "page": "viii",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkrole",
+     "rlkafterlife"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnosiris"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc10",
+    "projectId": "prldemo",
+    "publicationId": "rlpsayce",
+    "quotation": "glosses have been added to it to explain passages which had become obscure through the lapse of time",
+    "anchor": {
+     "sourceId": "rlssayce",
+     "start": 1829,
+     "end": 1929
+    },
+    "normalized": "The Book of the Dead grew by explanations that became part of the text.",
+    "normalizedOrigin": "demo",
+    "page": "183",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkjoining",
+     "rlkafterlife"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlobd17",
+      "passageId": "rlgbd17yesterday"
+     },
+     {
+      "sourceId": "rlobd17",
+      "passageId": "rlgbd17atum"
+     }
+    ],
+    "nameIds": [
+     "rlnosiris",
+     "rlnre"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc11",
+    "projectId": "prldemo",
+    "publicationId": "rlprl1",
+    "quotation": "the senior king was the original focus of his son's Aten cult",
+    "anchor": {
+     "sourceId": "rlsrl1",
+     "start": 157,
+     "end": 218
+    },
+    "normalized": "The Aten cult was at first directed to Amenhotep III, who had been identified with the sun’s disk.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkkinggod",
+     "rlkrole"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rloatenhymn"
+     }
+    ],
+    "nameIds": [
+     "rlnamenhotep3",
+     "rlnakhenaten",
+     "rlnaten"
+    ],
+    "evidence": [
+     {
+      "id": "rlvc110",
+      "stance": "for",
+      "text": "Statues of Amenhotep III made after his year 30 show unusual solar images.",
+      "publicationId": "rlprl1",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc12",
+    "projectId": "prldemo",
+    "publicationId": "rlprl2",
+    "quotation": "whether the two kings ruled as co‐regents for up to a dozen years",
+    "anchor": {
+     "sourceId": "rlsrl2",
+     "start": 102,
+     "end": 167
+    },
+    "normalized": "Whether Amenhotep III and Akhenaten reigned together is debated; the evidence rather favours succession at the father’s death.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkkinggod"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnamenhotep3",
+     "rlnakhenaten"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc13",
+    "projectId": "prldemo",
+    "publicationId": "rlprl8",
+    "quotation": "to determine the scope of the diversity of cults that coexisted in the Amarna areas",
+    "anchor": {
+     "sourceId": "rlsrl8",
+     "start": 109,
+     "end": 192
+    },
+    "normalized": "Different cults existed side by side at Amarna, and their extent can be measured from the finds.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": -1353,
+    "periodEnd": -1336,
+    "periodLabel": "Reign of Akhenaten",
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rloamarnafinds"
+     }
+    ],
+    "nameIds": [
+     "rlnamarna",
+     "rlnaten"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc14",
+    "projectId": "prldemo",
+    "publicationId": "rlprl5",
+    "quotation": "in which the ruling king seems to have briefly instituted a form of monotheism",
+    "anchor": {
+     "sourceId": "rlsrl5",
+     "start": 203,
+     "end": 281
+    },
+    "normalized": "The Amarna period was a brief break in an otherwise continuous religion, and seems to have been a form of monotheism.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": -1353,
+    "periodEnd": -1336,
+    "periodLabel": "Reign of Akhenaten",
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rloatenhymn"
+     }
+    ],
+    "nameIds": [
+     "rlnakhenaten",
+     "rlnaten"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc15",
+    "projectId": "prldemo",
+    "publicationId": "rlprl6",
+    "quotation": "The ancient Egyptians had a monistic idea for god that was internalised by every individual",
+    "anchor": {
+     "sourceId": "rlsrl6",
+     "start": 0,
+     "end": 91
+    },
+    "normalized": "Behind the many gods stood a single idea of the divine that each Egyptian shared.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Philosophy of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc16",
+    "projectId": "prldemo",
+    "publicationId": "rlprl4",
+    "quotation": "representations of the otherworld derived symbolic resources from the actual social world",
+    "anchor": {
+     "sourceId": "rlsrl4",
+     "start": 95,
+     "end": 184
+    },
+    "normalized": "The world of the gods in the Pyramid Texts is built from kinship and from the state.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Historical anthropology",
+    "periodStart": -2613,
+    "periodEnd": -2181,
+    "periodLabel": "Old Kingdom",
+    "conceptIds": [
+     "rlkafterlife",
+     "rlkkinggod"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlopyramid"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc17",
+    "projectId": "prldemo",
+    "publicationId": "rlprl3",
+    "quotation": "These may represent the earliest clear evidence of the so-called Pyramid Texts in ancient Egypt.",
+    "anchor": {
+     "sourceId": "rlsrl3",
+     "start": 0,
+     "end": 96
+    },
+    "normalized": "Fifth Dynasty fragments from Abusir may be the oldest Pyramid Texts, older than the pyramid of Unas.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": -2494,
+    "periodEnd": -2345,
+    "periodLabel": "Fifth Dynasty",
+    "conceptIds": [
+     "rlkafterlife"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlopyramid"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc18",
+    "projectId": "prldemo",
+    "publicationId": "rlprl10",
+    "quotation": "it accounts less for the integration of different local gods in the Egyptian pantheon",
+    "anchor": {
+     "sourceId": "rlsrl10",
+     "start": 32,
+     "end": 117
+    },
+    "normalized": "The growth of towns explains the life of local temples better than it explains how local gods joined one pantheon.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "causal",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkjoining",
+     "rlkrole"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc19",
+    "projectId": "prldemo",
+    "publicationId": "rlpsayce",
+    "quotation": "But the impulse to the reform came from Asia.",
+    "anchor": {
+     "sourceId": "rlssayce",
+     "start": 924,
+     "end": 969
+    },
+    "normalized": "Akhenaten’s reform was an Asiatic faith brought in through his foreign mother.",
+    "normalizedOrigin": "demo",
+    "page": "35",
+    "type": "causal",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnakhenaten"
+    ],
+    "evidence": [
+     {
+      "id": "rlvc190",
+      "stance": "against",
+      "text": "The hymn at Amarna names the god Re-Harakhty, an Egyptian god.",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Tiye’s parents, Yuya and Tjuyu, were buried in the Valley of the Kings in a tomb found in 1905, after Sayce wrote.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc20",
+    "projectId": "prldemo",
+    "publicationId": "rlpakhnaton",
+    "quotation": "he had evolved a religion so pure that one must compare it with Christianity in order to discover its faults",
+    "anchor": {
+     "sourceId": "rlsakhnaton",
+     "start": 316,
+     "end": 424
+    },
+    "normalized": "Akhenaten’s religion was so pure that only Christianity surpasses it.",
+    "normalizedOrigin": "demo",
+    "page": "62",
+    "type": "evaluative",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkmonotheism"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnakhenaten"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "rlt1",
+    "projectId": "prldemo",
+    "from": "rlc01",
+    "to": "rlc03",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Petrie puts one god at the beginning for everyone; Sayce allows such thoughts only to a few.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt2",
+    "projectId": "prldemo",
+    "from": "rlc02",
+    "to": "rlc03",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Budge names educated Egyptians as monotheists. Sayce had warned that these were not the religion of the time.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt3",
+    "projectId": "prldemo",
+    "from": "rlc04",
+    "to": "rlc01",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "A first dawn in the Eighteenth Dynasty excludes a first stage in prehistory.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt4",
+    "projectId": "prldemo",
+    "from": "rlc04",
+    "to": "rlc19",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Breasted derives the new faith from the older Egyptian worship of the sun and from the experience of empire. In his History he allows the king’s mother and his wife much influence, but not an imported religion.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt5",
+    "projectId": "prldemo",
+    "from": "rlc04",
+    "to": "rlc20",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both books praise the king as a religious genius. Whether either author drew on the other has not been checked.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt6",
+    "projectId": "prldemo",
+    "from": "rlc05",
+    "to": "rlc06",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both start from texts in which Set and Horus stand level.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt7",
+    "projectId": "prldemo",
+    "from": "rlc08",
+    "to": "rlc09",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "Wiedemann has Osiris pre-eminent from the start; Breasted sees a struggle that Osiris won slowly.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt8",
+    "projectId": "prldemo",
+    "from": "rlc08",
+    "to": "rlc07",
+    "type": "extends",
+    "basis": "documented",
+    "rationale": "Breasted also thinks of a home in the Delta, and adds the route up the Nile to Abydos.",
+    "evidenceQuote": "The prehistoric Osiris faith, probably local to the Delta",
+    "evidencePublicationId": "rlpdevelopment",
+    "evidenceLocator": "Lecture V",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt9",
+    "projectId": "prldemo",
+    "from": "rlc12",
+    "to": "rlc11",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Johnson’s proposal needs the two kings to rule together. Dodson finds succession more likely.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt10",
+    "projectId": "prldemo",
+    "from": "rlc13",
+    "to": "rlc04",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "If other cults went on in the king’s own city, the religion of the people was not that of the decree.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt11",
+    "projectId": "prldemo",
+    "from": "rlc14",
+    "to": "rlc04",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "The claim of a first monotheism becomes “seems to have” and “a form of”.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt12",
+    "projectId": "prldemo",
+    "from": "rlc13",
+    "to": "rlc14",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both reduce the reach of the reform, one in space, the other in time.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt13",
+    "projectId": "prldemo",
+    "from": "rlc15",
+    "to": "rlc02",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "A single idea behind many gods returns, now argued from philosophy of religion and given to everyone.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt14",
+    "projectId": "prldemo",
+    "from": "rlc16",
+    "to": "rlc08",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both look for social forces behind the texts: Breasted for court and people, Campagno for kinship and state. The abstract does not discuss Breasted’s two faiths.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt15",
+    "projectId": "prldemo",
+    "from": "rlc17",
+    "to": "rlc09",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both concern beliefs about the dead in the Fifth Dynasty. The abstract does not say whether the fragments name Osiris, so they do not yet bear on his standing.",
+    "promptedBy": {
+     "sourceId": "rlopyramid",
+     "eventId": "rlepyramidabusir"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt16",
+    "projectId": "prldemo",
+    "from": "rlc18",
+    "to": "rlc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both ask how local gods came to form one pantheon. Petrie answers with the merging of tribes; Bussmann finds towns a weak explanation and does not discuss tribes in the abstract.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "rlkmonotheism",
+    "projectId": "prldemo",
+    "name": "Monotheism",
+    "scopeNote": "Used by different authors for the first stage of religion, for an idea of a few priests, and for a decree of one king.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "rlamonotheismfirst",
+      "term": "monotheism",
+      "language": "English",
+      "tradition": "Petrie",
+      "periodLabel": "1906",
+      "periodStart": 1906,
+      "periodEnd": 1906,
+      "meaning": "Each tribe had one god; many gods arose when tribes combined.",
+      "publicationId": "rlpreligion",
+      "locator": "p. 4",
+      "claimIds": [
+       "rlc01"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlamonotheismpriests",
+      "term": "monotheism",
+      "language": "English",
+      "tradition": "Budge",
+      "periodLabel": "1904",
+      "periodStart": 1904,
+      "periodEnd": 1904,
+      "meaning": "A high idea among educated Egyptians, side by side with many gods.",
+      "publicationId": "rlpgods",
+      "locator": "p. 71",
+      "claimIds": [
+       "rlc02"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlamonotheismaten",
+      "term": "monotheism",
+      "language": "English",
+      "tradition": "Breasted",
+      "periodLabel": "1912",
+      "periodStart": 1912,
+      "periodEnd": 1912,
+      "meaning": "The exclusive worship ordered by Akhenaten, the first in history.",
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 6",
+      "claimIds": [
+       "rlc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlamonotheismform",
+      "term": "a form of monotheism",
+      "language": "English",
+      "tradition": "Dosoo",
+      "periodLabel": "2018",
+      "periodStart": 2018,
+      "periodEnd": 2018,
+      "meaning": "A short break in a religion of remarkable consistency.",
+      "publicationId": "rlprl5",
+      "locator": "abstract",
+      "claimIds": [
+       "rlc14"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "rlqmonotheism0",
+      "a": "rlamonotheismfirst",
+      "b": "rlamonotheismaten",
+      "judgement": "distinct",
+      "reasoning": "If Petrie were right, Akhenaten could not have been the first.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlqmonotheism1",
+      "a": "rlamonotheismpriests",
+      "b": "rlamonotheismaten",
+      "judgement": "distinct",
+      "reasoning": "An idea held by a few is not the same as a cult imposed on all.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlqmonotheism2",
+      "a": "rlamonotheismaten",
+      "b": "rlamonotheismform",
+      "judgement": "partial",
+      "reasoning": "The later wording is more cautious: “seems to have”, “briefly”, “a form of”.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "rlkrole",
+    "projectId": "prldemo",
+    "name": "Change of role",
+    "scopeNote": "A god may keep a name and take on new places, functions, enemies and images.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "rlkjoining",
+    "projectId": "prldemo",
+    "name": "Joining of gods",
+    "scopeNote": "Two gods addressed as one, or one explained as another. The Book of the Dead contains such explanations in its own text.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "rlkafterlife",
+    "projectId": "prldemo",
+    "name": "Life after death",
+    "scopeNote": "First with the stars and the sun, later under Osiris; the texts mix the two.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "rlkkinggod",
+    "projectId": "prldemo",
+    "name": "The king as god",
+    "scopeNote": "The king as son, as image and, in some cases, as a deity with a cult in his own lifetime.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "rlw1",
+    "projectId": "prldemo",
+    "title": "Monotheism in Egypt",
+    "centralQuestion": "Did Egypt know one god, and when?",
+    "methodological": [
+     "Is monotheism a matter of belief, of cult or of official decree?",
+     "Whose religion do hymns in the tombs of courtiers show?"
+    ],
+    "unresolved": [
+     "The Great Hymn itself is quoted here only through Breasted."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "rlw1p0",
+      "label": "At the beginning",
+      "summary": "One god for each tribe came first.",
+      "claimIds": [
+       "rlc01"
+      ]
+     },
+     {
+      "id": "rlw1p1",
+      "label": "Always, among the few",
+      "summary": "A high idea of God accompanied the many gods.",
+      "claimIds": [
+       "rlc02"
+      ]
+     },
+     {
+      "id": "rlw1p2",
+      "label": "Always, for everyone",
+      "summary": "One idea of the divine lay behind the many gods.",
+      "claimIds": [
+       "rlc15"
+      ]
+     },
+     {
+      "id": "rlw1p3",
+      "label": "Once, by decree",
+      "summary": "Only the reign of Akhenaten can be called monotheist.",
+      "claimIds": [
+       "rlc04",
+       "rlc14"
+      ]
+     },
+     {
+      "id": "rlw1p4",
+      "label": "Hardly at all",
+      "summary": "The word misdescribes the religion that people practised.",
+      "claimIds": [
+       "rlc03",
+       "rlc13"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rlw2",
+    "projectId": "prldemo",
+    "title": "The father of the Aten",
+    "centralQuestion": "Was the Aten cult at first a cult of Amenhotep III?",
+    "methodological": [
+     "Can images show a theological relation that no text states?"
+    ],
+    "unresolved": [
+     "Could the father have been the focus of the cult without a joint reign?"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "rlw2p0",
+      "label": "Yes",
+      "summary": "The son worshipped his deified father in the disk.",
+      "claimIds": [
+       "rlc11"
+      ]
+     },
+     {
+      "id": "rlw2p1",
+      "label": "The premise is doubtful",
+      "summary": "The kings probably did not reign together.",
+      "claimIds": [
+       "rlc12"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "rlu1",
+    "projectId": "prldemo",
+    "key": "demo-rl-1",
+    "kind": "custom",
+    "title": "Set seen only through his enemies",
+    "reasoning": "The older books quoted here ask when Set became evil. The tale of Horus and Set, written long after the myth, still gives him a claim to the throne.",
+    "limitations": "No recent study of Set was quoted. Herman te Velde’s Seth, God of Confusion (1967) was not consulted.",
+    "nextStep": "Collect dated personal names formed with Set and titles of his priests, and compare them with the myths, period by period.",
+    "claimIds": [
+     "rlc05",
+     "rlc06"
+    ],
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "rlz1",
+    "projectId": "prldemo",
+    "title": "Reading a commentary written in antiquity",
+    "body": "Chapter 17 of the Book of the Dead asks “who is that?” after its own sentences. In the papyrus of Yuya, yesterday is Osiris and tomorrow is Re.\n\nSayce thought that such glosses showed a text no longer understood [[claim:rlc10]]. They can also be read as a way of joining gods whose worship had been separate.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlz2",
+    "projectId": "prldemo",
+    "title": "Words of praise",
+    "body": "Weigall [[claim:rlc20]] and Breasted [[claim:rlc04]] measured Akhenaten by the Bible. The later works quoted here ask how far his reform reached [[claim:rlc13]] [[claim:rlc14]].",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "rlopyramid",
+    "projectId": "prldemo",
+    "title": "Pyramid Texts",
+    "aliases": [
+     "Pyr."
+    ],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Old Egyptian",
+    "script": "Hieroglyphs",
+    "genre": "Funerary texts",
+    "findspot": "Saqqara",
+    "dynasty": "5",
+    "dateLabel": "From Unas to the end of the Old Kingdom",
+    "dateNotBefore": -2375,
+    "dateNotAfter": -2181,
+    "description": "Spells for the dead king, first inscribed in the pyramid of Unas. They mix a solar and an Osirian hereafter.",
+    "ids": {},
+    "events": [
+     {
+      "id": "rlepyramidabusir",
+      "kind": "found",
+      "year": 2025,
+      "label": "Fifth Dynasty wooden fragments from Abusir published as possible earlier evidence",
+      "note": "The year is that of the article, not of the find.",
+      "publicationId": "rlprl3",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from Breasted (1912) and from the abstracts of Peterková Hlouchová and Krejčí (2025) and Campagno (2026).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlobd17",
+    "projectId": "prldemo",
+    "title": "Book of the Dead, Chapter 17, papyrus of Yuya",
+    "aliases": [
+     "Book of the Dead 17",
+     "pCairo CG 51189"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pCairo CG 51189",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "genre": "Funerary text with commentary",
+    "findspot": "Valley of the Kings",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "18",
+    "reign": "Amenhotep III",
+    "dateLabel": "Reign of Amenhotep III",
+    "dateNotBefore": -1390,
+    "dateNotAfter": -1353,
+    "description": "A creation text that carries its own commentary. After each statement comes the question “Who is that?” and one or more answers.",
+    "ids": {
+     "oraec": "oraec114",
+     "tla": "DWYODSTBUVFYLA5IJZOVR7ED5Q"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgbd17atum",
+      "label": "Lines 30–32",
+      "versions": [
+       {
+        "id": "rlvbd17atumli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jnk Jtm,w m wnn=j wꜥi̯.k(w) m Nw,w jnk Rꜥ,w m ḫꜥ,w=f m šꜣꜥ ḥqꜣ,t jri̯.tn=f ptr rf sw Rꜥ,w pw m šꜣꜥ ḥqꜣ,t jri̯.tn=f",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbd17atumla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich bin Atum, als ich im Nun alleine war. Ich bin Re bei seinem Aufgang, am Beginn der Herrschaft über das, was er erschaffen hatte. Wer ist denn das? Das ist Re am Beginn der Herrschaft, die er ausführte (sic).",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbd17atumen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I am Atum, when I was alone in Nun. I am Re at his rising, at the beginning of his rule over what he had created. Who then is that? It is Re at the beginning of the rule that he exercised (sic).",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmbd17atum0",
+        "text": "The question ptr rf sw, “who then is that?”, introduces an explanation. Different explanations are set side by side with ky-ḏd, “variant”.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmbd17atum1",
+        "text": "Sayce describes how such glosses entered the text and then became the subject of new glosses.",
+        "kind": "interpretation",
+        "publicationId": "rlpsayce",
+        "locator": "p. 183",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "rlgbd17yesterday",
+      "label": "Lines 36–38",
+      "versions": [
+       {
+        "id": "rlvbd17yesterdayli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jnk sf jw=j rḫ.kw dwꜣ,w ptr rf sw jr sf Wsjr pw jr dwꜣ Rꜥ,w pw hrw pf n ḥtm ḫft(,j.pl) n.w nb-r-ḏr jm=f ḥnꜥ sḥqꜣ=tw zꜣ=f Ḥr,w",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbd17yesterdayla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich bin das Gestern. Ich kenne das Morgen. Wer ist denn das? Das Gestern, das ist Osiris. Das Morgen, das ist Re, an jenem Tag des Vernichtens der Feind(e) des Allherrn an ihm (dem Tag), und man setzt seinen Sohn Horus zur Herrschaft ein.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbd17yesterdayen",
+        "kind": "translation",
+        "language": "English",
+        "text": "I am Yesterday. I know Tomorrow. Who then is that? Yesterday, that is Osiris. Tomorrow, that is Re, on that day of destroying the enemies of the Lord of All, and his son Horus is made ruler.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmbd17yesterday0",
+        "text": "Two gods who once ruled different hereafters are here fitted into one sentence as yesterday and tomorrow.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "rlxbd17yesterday0",
+        "kind": "interpretation",
+        "at": "yesterday and tomorrow",
+        "question": "Is the explanation part of the meaning of the text or a later reading of it?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxbd17yesterday0o0",
+          "text": "A later comment that has entered the text",
+          "proposedBy": "Sayce, on the glosses in general",
+          "publicationId": "rlpsayce",
+          "locator": "p. 183",
+          "claimId": "rlc10"
+         },
+         {
+          "id": "rlxbd17yesterday0o1",
+          "text": "Part of the text as the papyrus of Yuya presents it",
+          "proposedBy": "Editorial alternative",
+          "argument": "Nothing in this copy separates comment from statement except the question itself."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloyuyaatum",
+    "projectId": "prldemo",
+    "title": "Book of the Dead, Chapter 17, the great god in his disk",
+    "aliases": [
+     "Atum in his disk"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pCairo CG 51189",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "findspot": "Valley of the Kings",
+    "dynasty": "18",
+    "reign": "Amenhotep III",
+    "dateLabel": "Reign of Amenhotep III",
+    "dateNotBefore": -1390,
+    "dateNotAfter": -1353,
+    "description": "Written under Akhenaten’s father, it uses the word for the sun’s disk of the place where Atum is. The phrase is older than this copy.",
+    "ids": {
+     "oraec": "oraec114",
+     "tla": "DWYODSTBUVFYLA5IJZOVR7ED5Q"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgyuyaatumdisk",
+      "label": "Line 36",
+      "versions": [
+       {
+        "id": "rlvyuyaatumdiskli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ptr rf sw Jtm,w pw jm,j-jtn≡f ky-ḏd Rꜥ,w pw wbn=f m ꜣḫ,t jꜣb,t(j).t n.t p,t",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvyuyaatumdiskla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Wer ist denn das? Das ist Atum, Der in seiner Sonnenscheibe. Variante: Das ist Re, wie er aus dem östlichen Horizont des Himmels aufgeht.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvyuyaatumdisken",
+        "kind": "translation",
+        "language": "English",
+        "text": "Who then is that? It is Atum, he who is in his sun disk. Variant: It is Re when he rises from the eastern horizon of the sky.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmyuyaatumdisk0",
+        "text": "Under the next king the same word, jtn, names the god of the state. The phrase is no sign of a coming reform: the papyrus of Nu has it under Amenhotep II (ORAEC 67), and the spell goes back to the Coffin Texts, spell 335 (the last point is added in review from general knowledge).",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloatenhymn",
+    "projectId": "prldemo",
+    "title": "Hymn to the Aten in a tomb at Amarna",
+    "aliases": [
+     "Hymn to Aton"
+    ],
+    "category": "tomb",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Egyptian",
+    "script": "Hieroglyphs",
+    "genre": "Hymn",
+    "findspot": "Tell el-Amarna",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten",
+    "dateNotBefore": -1353,
+    "dateNotAfter": -1336,
+    "description": "The god is addressed by a long name that still contains Re-Harakhty.",
+    "ids": {
+     "oraec": "oraec8338",
+     "tla": "IZS6YZFIIFH3NPD2VGZU4CQBYE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgatenhymnopening",
+      "label": "Lines 1–2",
+      "signs": "𓇼𓀢 𓋹𓅊𓈌𓈌𓎛𓂝𓏭𓐛𓈌 𓐛𓂋𓈖𓆑𓐛𓆄𓅱𓇳𓈖𓏏𓏭𓐛𓇋𓏏𓈖𓇳 𓏙 𓋹 𓆓𓏏𓇾 𓎛𓇳𓎛 𓇓𓏏𓆤 𓇳𓄤𓆣𓇳𓏥𓌡𓈖 𓅭𓇳 𓇋𓏏𓈖𓇳𓅜𓐍𓈖 𓉻𓐛𓊢𓂝𓇳𓏤𓆑 𓇓𓈞𓏏𓅨𓏏 [⯑] 𓋹𓏏 𓆓𓏏𓇾 𓎛𓇳𓎛 𓇋𓀢𓏥 𓈖 𓎡 𓅱𓇳𓃀 𓎡 𓐛 𓈌𓏏𓉐 𓅮 𓇋𓏏𓈖𓇳 𓋹 𓎟𓎛𓇳𓎛",
+      "versions": [
+       {
+        "id": "rlvatenhymnopeningli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "dwꜣ Rꜥw-Ḥr,w-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t M-rn≡f-m-šw-n,tj-m-Jtn ḏi̯ ꜥnḫ ḏ,t nḥḥ nzw-bjt Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw zꜣ-Rꜥw Ꜣḫ-n-Jtn ꜥꜣ-m-ꜥḥꜥ(,w)≡f ḥm,t-nzw-wr.t Nfr-nfr.pl-Jtn-Nfr.t-jy.tj ꜥnḫ.t ḏ,t nḥḥ jꜣ,w n=k wbn=k m ꜣḫ,t pꜣ Jtn ꜥnḫ nb-nḥḥ",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec8338)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvatenhymnopeningla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Preisen des \"Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonnenscheibe ist\" (=Aton), der Leben für immer und ewig gibt, durch den König von Ober- und Unterägypten Nefer-cheperu-Re-wa-en-Re, den Sohn des Re Echnaton und die große königliche Gemahlin Nofretete, sie lebe für immer und ewig. Lobpreis dir, wenn du im Horizont aufgehst, o lebender Aton, Herr der Ewigkeit.",
+        "credit": "Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec8338)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvatenhymnopeningen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Praise of “Re-Harakhty who rejoices in the horizon in his name of sunlight which is in the sun disk” (= Aten), who gives life for ever and eternally, by the King of Upper and Lower Egypt Neferkheperure Waenre, the Son of Re Akhenaten, and the great royal wife Nefertiti, may she live for ever and eternally. Praise to you when you rise in the horizon, O living Aten, lord of eternity.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmatenhymnopening0",
+        "text": "The full name calls the god Re-Harakhty “in his name of light which is in the disk”. The new god is thus introduced by the name of an older one.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmatenhymnopening1",
+        "text": "Breasted translates a longer hymn from the same city in which the god is called “sole God, whose powers no other possesseth”.",
+        "kind": "interpretation",
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 326",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "rlxatenhymnopening0",
+        "kind": "translation",
+        "at": "šw",
+        "question": "Is the word in the god’s name “light” or the name of the god Shu?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxatenhymnopening0o0",
+          "text": "Sunlight",
+          "proposedBy": "Gunnar Sperveslage, translated from the German of the corpus"
+         },
+         {
+          "id": "rlxatenhymnopening0o1",
+          "text": "Shu",
+          "proposedBy": "Editorial alternative",
+          "argument": "The two words are written with the same consonants. Johnson stresses that Akhenaten’s images show him as Shu, the first-born of Atum.",
+          "publicationId": "rlprl1",
+          "locator": "abstract"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "The corpus cites N. de G. Davies, The Rock Tombs of El Amarna VI, plates 24–27: east wall. This is the tomb of Ay, whose west wall has the Great Hymn (the owner is added in review from general knowledge).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlocontendings",
+    "projectId": "prldemo",
+    "title": "The Contendings of Horus and Seth",
+    "aliases": [
+     "Horus and Seth",
+     "pChester Beatty I"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pChester Beatty I",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Tale",
+    "findspot": "Deir el-Medina",
+    "holding": "Chester Beatty Library, Dublin",
+    "dynasty": "20",
+    "reign": "Ramesses V",
+    "dateLabel": "Reign of Ramesses V",
+    "dateNotBefore": -1149,
+    "dateNotAfter": -1146,
+    "description": "The gods sit as a court over the office of Osiris. Set is strong and rude, but he has supporters, and the sun god is one of them.",
+    "ids": {
+     "oraec": "oraec40",
+     "tla": "W25WDE27ZVAFXBDULVGJH7CHUQ"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgcontendingsoffice",
+      "label": "Column 1, lines 11–12",
+      "signs": "𓇋𓋴𓏏𓅱 𓇋𓀁𓁹𓂋 𓅱 𓂞𓏏 𓏏𓄿 𓇋𓄿𓅱𓏏𓊑𓏛𓏥 𓈖 𓊨𓇳𓅆 𓈖 𓁣𓅆 𓇋𓅱 𓅭𓏤𓅆 𓅃𓅆 [⯑] […] 𓇋𓋴𓏏𓅱 𓄣𓏤 𓈖 𓅯𓄿𓇳𓅆 𓂋 𓂞𓏏 𓏏𓄿 𓇋𓄿𓅱𓏏𓊑𓏛𓏥 𓈖 𓃫𓅆 𓉻𓏛𓄖𓏏𓏭𓀗𓀗𓂡𓏏𓅱𓅆 𓅭𓏤𓅆𓏌𓏌𓏌𓇯𓈗𓏏𓆇𓆗",
+      "versions": [
+       {
+        "id": "rlvcontendingsofficeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jstw j:jri̯=⟨t⟩w ḏi̯.t tꜣ jꜣw,t n Ws-jr n Stẖ jw zꜣ=[f] Ḥr,w ꜥḥ[ꜥ] […] jstw jb n Pꜣ-Rꜥ⟨-Ḥr,w-ꜣḫ,tj.du⟩ r ḏi̯.t tꜣ jꜣw,t n Stẖ ꜥꜣ-pḥ,tj{.ṱ} zꜣ-Nw,t",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec40)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvcontendingsofficela",
+        "kind": "translation",
+        "language": "German",
+        "text": "(Soll) man, während [dessen] Sohn Horus (daneben) steht, das Amt des Osiris dem Seth geben?\" […] Es war nämlich der Wunsch des Re⟨-Harachte⟩, das Amt dem Seth, dem mit großer Kraft, dem Sohn der Nut zu geben.",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec40)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvcontendingsofficeen",
+        "kind": "translation",
+        "language": "English",
+        "text": "“Is the office of Osiris to be given to Seth while his son Horus stands by?” […] For it was the wish of Re-Harakhty to give the office to Seth, great of strength, the son of Nut.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmcontendingsoffice0",
+        "text": "The question is put by Thoth.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmcontendingsoffice1",
+        "text": "Re-Harakhty wants to give the office to Set, “great of strength”. This is not how one treats an embodiment of evil.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloamarnafinds",
+    "projectId": "prldemo",
+    "title": "Cult objects from planned and unplanned areas of Amarna",
+    "aliases": [],
+    "category": "object",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Tell el-Amarna",
+    "dynasty": "18",
+    "reign": "Akhenaten",
+    "dateLabel": "Reign of Akhenaten",
+    "dateNotBefore": -1353,
+    "dateNotAfter": -1336,
+    "description": "Objects linked with the Aten and with traditional religion, whose distribution Iamarino tests statistically.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstract of Iamarino (2020).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "rlnosiris",
+    "projectId": "prldemo",
+    "kind": "deity",
+    "name": "Osiris",
+    "transliteration": "Wsjr",
+    "signs": "𓊨𓁹𓀭",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Murdered king, ruler of the dead, father of Horus.",
+    "ids": {
+     "tla": "49460"
+    },
+    "sourceIds": [
+     "rlobd17",
+     "rlocontendings",
+     "rlopyramid"
+    ],
+    "roles": [
+     {
+      "id": "rlrosiris0",
+      "periodLabel": "Before the Pyramid Texts, as reconstructed",
+      "start": -3000,
+      "end": -2500,
+      "role": "Local god of Busiris in the Delta",
+      "basis": "interpretation",
+      "publicationId": "rlpsayce",
+      "locator": "p. 156",
+      "claimIds": [
+       "rlc07"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrosiris1",
+      "periodLabel": "Fifth Dynasty",
+      "start": -2494,
+      "end": -2345,
+      "role": "Named in inscriptions of private tombs, the oldest dated texts of the corpus used here that have his name (for example ORAEC 10795 and 11904)",
+      "basis": "textual",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrosiris2",
+      "periodLabel": "Old Kingdom",
+      "start": -2613,
+      "end": -2181,
+      "role": "Power of the Nile flood and of growth",
+      "basis": "textual",
+      "sourceId": "rlopyramid",
+      "publicationId": "rlpdevelopment",
+      "locator": "pp. 19, 23",
+      "claimIds": [
+       "rlc08"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrosiris3",
+      "periodLabel": "Late Old Kingdom",
+      "start": -2375,
+      "end": -2181,
+      "role": "Ruler of the dead with whom the dead king is identified",
+      "basis": "textual",
+      "sourceId": "rlopyramid",
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 146",
+      "claimIds": [
+       "rlc08"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrosiris4",
+      "periodLabel": "Papyrus of Yuya",
+      "start": -1390,
+      "end": -1353,
+      "role": "Explained as “yesterday”, with Re as “tomorrow”",
+      "basis": "textual",
+      "sourceId": "rlobd17",
+      "claimIds": [
+       "rlc10"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrosiris5",
+      "periodLabel": "Greek and Roman periods",
+      "start": -400,
+      "end": 200,
+      "role": "God worshipped far beyond Egypt",
+      "basis": "textual",
+      "publicationId": "rlpwiedemann",
+      "locator": "p. viii",
+      "claimIds": [
+       "rlc09"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [
+     {
+      "id": "rllosiris0",
+      "to": "rlnhorus",
+      "label": "father of",
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 42",
+      "origin": "demo"
+     },
+     {
+      "id": "rllosiris1",
+      "to": "rlnseth",
+      "label": "killed by",
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 25",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnseth",
+    "projectId": "prldemo",
+    "kind": "deity",
+    "name": "Set",
+    "transliteration": "Stẖ",
+    "signs": "𓁣𓅆",
+    "variants": [
+     "Seth",
+     "Sutekh",
+     "Typhon"
+    ],
+    "start": null,
+    "end": null,
+    "description": "God with the head of an unidentified animal. His standing changed more than that of any other god treated here. The spelling shown is that of the tale of Horus and Seth; late ritual texts write his name with the sign of a dying enemy.",
+    "ids": {
+     "tla": "148520"
+    },
+    "sourceIds": [
+     "rlocontendings",
+     "rlopyramid"
+    ],
+    "roles": [
+     {
+      "id": "rlrseth0",
+      "periodLabel": "Early dynasties",
+      "start": -3350,
+      "end": -2650,
+      "role": "God of the older inhabitants, honoured equally with Horus",
+      "basis": "interpretation",
+      "publicationId": "rlpreligion",
+      "locator": "pp. 34–35",
+      "claimIds": [
+       "rlc06"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrseth1",
+      "periodLabel": "Second Dynasty, reign of Peribsen",
+      "start": -2780,
+      "end": -2706,
+      "role": "God over the second royal name of King Peribsen, where other kings have Horus",
+      "basis": "archaeological",
+      "publicationId": "rlpkinghall",
+      "locator": "Chapter II",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrseth2",
+      "periodLabel": "Old Kingdom",
+      "start": -2613,
+      "end": -2181,
+      "role": "Partner of Horus in the solar group, and already the enemy of Osiris",
+      "basis": "textual",
+      "sourceId": "rlopyramid",
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 41",
+      "claimIds": [
+       "rlc05"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrseth3",
+      "periodLabel": "Fifteenth (Hyksos) Dynasty",
+      "start": -1689,
+      "end": -1519,
+      "role": "As Sutekh, chief god of the Hyksos in the eastern Delta",
+      "basis": "textual",
+      "publicationId": "rlphandbook",
+      "locator": "pp. 73–74",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrseth4",
+      "periodLabel": "Nineteenth and Twentieth Dynasties",
+      "start": -1292,
+      "end": -1077,
+      "role": "God after whom kings are named, and claimant to the throne of Osiris in the tale",
+      "basis": "textual",
+      "sourceId": "rlocontendings",
+      "publicationId": "rlpreligion",
+      "locator": "p. 35",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrseth5",
+      "periodLabel": "c. 450 BCE",
+      "start": -450,
+      "end": -450,
+      "role": "Equated by Herodotus with the monster Typhon",
+      "basis": "textual",
+      "publicationId": "rlphandbook",
+      "locator": "Chapter on the late period",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnhorus",
+    "projectId": "prldemo",
+    "kind": "deity",
+    "name": "Horus",
+    "transliteration": "Ḥr.w",
+    "signs": "𓅃𓅆",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Falcon god of kingship, son of Osiris in the myth.",
+    "ids": {},
+    "sourceIds": [
+     "rlocontendings",
+     "rlobd17"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnre",
+    "projectId": "prldemo",
+    "kind": "deity",
+    "name": "Re",
+    "transliteration": "Rꜥ.w",
+    "signs": "𓇳𓅆",
+    "variants": [
+     "Ra",
+     "Pre"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Sun god of Heliopolis.",
+    "ids": {
+     "tla": "400015"
+    },
+    "sourceIds": [
+     "rlobd17",
+     "rloatenhymn"
+    ],
+    "roles": [
+     {
+      "id": "rlrre0",
+      "periodLabel": "Old Kingdom",
+      "start": -2613,
+      "end": -2181,
+      "role": "Lord of the hereafter in the sky",
+      "basis": "textual",
+      "sourceId": "rlopyramid",
+      "publicationId": "rlpdevelopment",
+      "locator": "pp. 102, 122",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlrre1",
+      "periodLabel": "Papyrus of Yuya",
+      "start": -1390,
+      "end": -1353,
+      "role": "Explained as “tomorrow”",
+      "basis": "textual",
+      "sourceId": "rlobd17",
+      "claimIds": [
+       "rlc10"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnaten",
+    "projectId": "prldemo",
+    "kind": "deity",
+    "name": "Aten",
+    "transliteration": "Jtn",
+    "signs": "𓇋𓏏𓈖𓇳",
+    "variants": [
+     "Aton"
+    ],
+    "start": null,
+    "end": null,
+    "description": "The disk of the sun, worshipped as a living god in the reign of Akhenaten.",
+    "ids": {
+     "tla": "850317"
+    },
+    "sourceIds": [
+     "rloatenhymn",
+     "rloyuyaatum"
+    ],
+    "roles": [
+     {
+      "id": "rlraten0",
+      "periodLabel": "Papyrus of Yuya",
+      "start": -1390,
+      "end": -1353,
+      "role": "The disk in which Atum is, in a phrase that the papyrus of Nu already has two reigns earlier. This passage does not treat the disk as a god of its own; other texts before Akhenaten do (the last point is added in review from general knowledge)",
+      "basis": "textual",
+      "sourceId": "rlobd17",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "rlraten1",
+      "periodLabel": "Reign of Akhenaten",
+      "start": -1353,
+      "end": -1336,
+      "role": "“Living Aten, lord of eternity”, object of the state cult",
+      "basis": "textual",
+      "sourceId": "rloatenhymn",
+      "claimIds": [
+       "rlc04"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnakhenaten",
+    "projectId": "prldemo",
+    "kind": "ruler",
+    "name": "Akhenaten",
+    "transliteration": "Ꜣḫ-n-Jtn",
+    "signs": "𓇋𓏏𓈖𓇳𓅜𓐍𓈖",
+    "variants": [
+     "Amenhotep IV",
+     "Ikhnaton",
+     "Akhnaton",
+     "Khu-n-Aten"
+    ],
+    "start": -1353,
+    "end": -1336,
+    "dateLabel": "Eighteenth Dynasty",
+    "description": "King who made the Aten the god of the state. The spelling of his name in modern books changes with the author.",
+    "ids": {},
+    "sourceIds": [
+     "rloatenhymn"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnamenhotep3",
+    "projectId": "prldemo",
+    "kind": "ruler",
+    "name": "Amenhotep III",
+    "variants": [],
+    "start": -1390,
+    "end": -1353,
+    "dateLabel": "Eighteenth Dynasty",
+    "description": "Father of Akhenaten.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "rlramenhotep30",
+      "periodLabel": "After year 30, according to Johnson",
+      "start": -1361,
+      "end": -1353,
+      "role": "Identified with the sun’s disk and with Atum-Re",
+      "basis": "interpretation",
+      "publicationId": "rlprl1",
+      "locator": "abstract",
+      "claimIds": [
+       "rlc11"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlnamarna",
+    "projectId": "prldemo",
+    "kind": "place",
+    "name": "Amarna",
+    "variants": [
+     "Akhetaten",
+     "Tell el-Amarna"
+    ],
+    "start": null,
+    "end": null,
+    "description": "City founded by Akhenaten.",
+    "ids": {},
+    "sourceIds": [
+     "rloatenhymn",
+     "rloamarnafinds"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "rlsreligion",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "4",
+     "text": "Were the conception of a god only an evolution from such spirit worship we should find the worship of many gods preceding the worship of one god, polytheism would precede monotheism in each tribe or race. What we actually find is the contrary of this, monotheism is the first stage traceable in theology. Hence we must rather look on the theologic conception of the Aryan and Semitic races as quite apart from the demon-worship of the Turanians."
+    },
+    {
+     "label": "35",
+     "text": "Then he appears strongly in the second dynasty, the last king of which united the worship of Set and Horus. In the early formulae for the dead he is honoured equally with Horus. After suppression he appears in favour in the early eighteenth dynasty; and even gave the name to Sety I and II of the nineteenth dynasty."
+    }
+   ]
+  },
+  {
+   "id": "rlsgods",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "p. 71",
+     "text": "In other words, it has the meaning of god, but it teaches us nothing as to the primitive value of this word. We must be careful, he says, not to let it suggest the modern religious or philosophical definitions of god which are current to-day, for an Egyptian god is a being who is born and dies, like man, and is finite, imperfect, and corporeal, and is endowed with passions, and virtues, and vices. ^ This statement is, of course, true as regards the gods of the Egyptians at several periods of their history, but it must be distinctly understood, and it cannot be too plainly stated, that side by side with such conceptions there existed, at least among the educated Egyptians, ideas of monotheism which are not far removed from those of modern nations. From what has been said above we see that some scholars take the view that the word neter may mean \"renewal,\" or \"strength,\" or \" strong,\" or \" to become,\" or some idea which suggests \"renewal,\" and that others think its original meaning is not only unknown, but that it is impossible to find it out."
+    }
+   ]
+  },
+  {
+   "id": "rlssayce",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "11",
+     "text": "in the last century from a few tattered pages of Hume or Burns, of Dugald Stewart or Sir Walter Scott. The attempts to show that ancient Egyptian religion was a sublime monotheism, or an enlightened pantheism which disguised itself in allegories and metaphors, have their origin in a confusion between the aspirations of individual thinkers and the actual religion of their time. There are indeed literary monuments rescued from the wreck of ancient Egyptian culture which embody the highest and most spiritual conceptions of the Godhead, and use the language of the purest monotheism."
+    },
+    {
+     "label": "35",
+     "text": "The Pharaoh Khu-n-Aten, towards the close of the Eighteenth Dynasty, appears suddenly on the scene as a royal reformer, determined to give life and meaning to the language which had described the supreme deity as “the sole and only god,” the absolute ruler of the universe, who was from all eternity, and whose form was hidden from men. But the impulse to the reform came from Asia. Khu-n-Aten's mother was a foreigner, and his attempt to engraft Asiatic ideas upon Egyptian religion, or rather to substitute an Asiatic form of faith for that of his fathers, proved a failure."
+    },
+    {
+     "label": "156",
+     "text": "But when Osiris first became lord of the dead, the land to which they followed him was still within the confines of Egypt. It would seem, therefore, that Professor Maspero is right in holding that Osiris was primarily the god of Busiris in the Delta. It is the only nome of which he was formally the presiding deity, under the title of Ânz, “the king,” and it bordered on Hermopolis, which was dedicated to the ibis-god Thoth, who is so closely connected with the story of Osiris."
+    },
+    {
+     "label": "183",
+     "text": "Not only are the religious conceptions embodied in it composite and sometimes self-contradictory, on the literary side it is composite also. It was, moreover, a work of slow growth; glosses have been added to it to explain passages which had become obscure through the lapse of time; the glosses have then made their way into the text, and themselves become the subject of fresh commentary and explanation. Chapters have been inserted, paragraphs interpolated, and the later commentary combined"
+    }
+   ]
+  },
+  {
+   "id": "rlsdevelopment",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "6",
+     "text": "of the empire. The national religion was forcibly supplanted by a non-national, universal faith, and for the first time in history monotheism dawned. Unlike the social developments of the Feudal Age, this movement was exclusively political, artificial, and imposed upon the people by official pressure from above."
+    },
+    {
+     "label": "41",
+     "text": "It is not our purpose, nor have we the space here, to study the question of Set, further than to demonstrate that he belonged to the Solar group, on full equality with Horus. By what process Set became the enemy of Osiris we do not know. The sources do not disclose it."
+    },
+    {
+     "label": "Lecture V, opening",
+     "text": "It will be the purpose of the next lecture to disengage as far as may be the nucleus of the Osirian teaching of the after life, and to trace the still undetermined course of its struggle with the imposing celestial theology whose doctrine of the royal dead we have been following. LECTURE V THE OSIRIANIZATION OF THE HEREAFTER Probably nothing in the life of the ancient Niledwellers commends them more appealingly to our sympathetic consideration than the fact that when the Osirian faith had once developed, it so readily caught the popular imagination as to spread rapidly among all classes. It thus came into active competition with the Solar faith of the court and state priesthoods."
+    },
+    {
+     "label": "Lecture V",
+     "text": "not given him to Osiris.\" l It is perhaps due to an effort to overcome this difficulty that Horus, the son of Osiris, is represented as one \"who puts not this Pepi over the dead, he puts him among the gods, he being divine.\" 2 The prehistoric Osiris faith, probably local to the Delta, thus involved a forbidding hereafter which was dreaded and at the same time was opposed to celestial blessedness beyond. To be sure, the Heliopolitan group of gods, the Divine Ennead of that city, makes Osiris a child of Nut, the Sky-goddess."
+    }
+   ]
+  },
+  {
+   "id": "rlswiedemann",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "viii",
+     "text": "Even in Pyramid times Osiris had already attained pre-eminence; he maintained this position throughout the whole duration of Egyptian national life, and even survived its fall. From the fourth century B.C. he, together with his companion deities, entered into the religious life of the Greeks; and homage was paid to him by imperial Rome."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl1",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It is suggested that the two kings ruled together in the ritual roles of Atum and Shu as an integral part of Amenhotep III's deification programme, and that the senior king was the original focus of his son's Aten cult."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl2",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "There has been considerable debate as to whether the succession occurred on Amenhotep III's death, or whether the two kings ruled as co‐regents for up to a dozen years."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl8",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Thus, we will use statistical testing to analyze the distribution of objects related to the religious sphere to determine the scope of the diversity of cults that coexisted in the Amarna areas."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl5",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Alongside these rituals centered on temple, royal, and funerary cults, a number of personal religious practices have been reconstructed as well as one major break in continuity, the “Amarna Revolution,” in which the ruling king seems to have briefly instituted a form of monotheism."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl6",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The ancient Egyptians had a monistic idea for god that was internalised by every individual thus creating a system of internal equality despite the external inequality."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl4",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "By applying a historical–anthropological lens to these sacred texts, the analysis reveals that representations of the otherworld derived symbolic resources from the actual social world."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl3",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "These may represent the earliest clear evidence of the so-called Pyramid Texts in ancient Egypt."
+    }
+   ]
+  },
+  {
+   "id": "rlsrl10",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Unlike in Mesopotamia, however, it accounts less for the integration of different local gods in the Egyptian pantheon."
+    }
+   ]
+  },
+  {
+   "id": "rlsakhnaton",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "62",
+     "text": "The beautiful doctrines of the religion with which this Pharaoh’s name is identified were productions of his later days; and until he was at least seventeen years of age neither his exalted monotheism nor any of his future principles were really apparent. Some time after the eighth year of his reign one finds that he had evolved a religion so pure that one must compare it with Christianity in order to discover its faults; and the reader will presently see that this superb theology was not derived from his education. One of the first acts of the king’s reign, undertaken at the desire of Queen Tiy or of the royal advisers, was the erection of a temple to Ra-Horakhti"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+# Sources of the Egyptology projects
+
+Written by `scripts/build-projects.mjs`. Do not edit by hand.
+
+| Project | Claims | Publications | of them read in abstract only | Relations | of them documented | Primary sources | Names |
+|---|---|---|---|---|---|---|---|
+| Which year was it? Competing chronologies of ancient Egypt | 16 | 14 | 9 | 16 | 1 | 8 | 10 |
+| The workmen of Deir el-Medina | 16 | 12 | 9 | 18 | 1 | 8 | 11 |
+| Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean | 18 | 17 | 10 | 15 | 0 | 8 | 13 |
+| What did the Greeks learn in Egypt? | 22 | 14 | 4 | 20 | 4 | 8 | 7 |
+| Who made Egyptology? Rival schools, methods and aims | 16 | 15 | 7 | 15 | 1 | 4 | 10 |
+| Maat: truth, justice and the balance | 18 | 10 | 3 | 17 | 2 | 4 | 5 |
+| Was Egyptian mathematics only practical? | 25 | 8 | 4 | 19 | 4 | 4 | 4 |
+| One god or many? Gods whose roles changed | 20 | 16 | 8 | 16 | 1 | 6 | 8 |
+| How did hieroglyphic writing begin? | 19 | 15 | 7 | 16 | 1 | 6 | 6 |
+
+## Books quoted from the text
+
+Quotations were matched word for word against the transcription or scan. "Year" is when the argument was made.
+
+| Year | Author | Work | Text used | Claims |
+|---|---|---|---|---|
+| c. 430 BCE | Herodotus | *An Account of Egypt (Histories, Book II)* (1890) | [Project Gutenberg](https://www.gutenberg.org/ebooks/2131) | 1 |
+| c. 370 BCE | Plato | *Phaedrus* (1892) | [Project Gutenberg](https://www.gutenberg.org/ebooks/1636) | 1 |
+| c. 360 BCE | Plato | *Timaeus* (1892) | [Project Gutenberg](https://www.gutenberg.org/ebooks/1572) | 1 |
+| c. 20 CE | Strabo | *The Geography of Strabo, vol. III* (1857) | [Project Gutenberg](https://www.gutenberg.org/ebooks/44886) | 2 |
+| c. 95 CE | Josephus | *Against Apion* (1737) | [Project Gutenberg](https://www.gutenberg.org/ebooks/2849) | 1 |
+| 3rd century CE | Diogenes Laertius | *The Lives and Opinions of Eminent Philosophers* (1853) | [Project Gutenberg](https://www.gutenberg.org/ebooks/57342) | 2 |
+| 1823 | Young | *An Account of Some Recent Discoveries in Hieroglyphical Literature, and Egyptian Antiquities* | [Project Gutenberg](https://www.gutenberg.org/ebooks/74347) | 3 |
+| 1824 | Champollion | *Précis du système hiéroglyphique des anciens Égyptiens* | [Internet Archive](https://archive.org/details/prcisdusystm00cham) | 3 |
+| 1885 | Erman | *Life in Ancient Egypt* (1894) | [Internet Archive](https://archive.org/details/lifeinancientegy00ermauoft) | 7 |
+| 1892 | Petrie | *Ten Years’ Digging in Egypt, 1881–1891* | [Project Gutenberg](https://www.gutenberg.org/ebooks/52570) | 2 |
+| 1895 | Wiedemann | *The Ancient Egyptian Doctrine of the Immortality of the Soul* | [Project Gutenberg](https://www.gutenberg.org/ebooks/48875) | 1 |
+| 1898 | Griffith | *A Collection of Hieroglyphs: A Contribution to the History of Egyptian Writing* | [Internet Archive](https://archive.org/details/collectionofhier06grif) | 1 |
+| 1898 | Petrie | *Syria and Egypt from the Tell el Amarna Letters* | [Internet Archive](https://archive.org/details/syriaandegyptfr00petrgoog) | 1 |
+| 1903 | Sayce | *The Religions of Ancient Egypt and Babylonia* | [Project Gutenberg](https://www.gutenberg.org/ebooks/35856) | 6 |
+| 1904 | Petrie | *Methods & Aims in Archaeology* | [Internet Archive](https://archive.org/details/methodsaimsinarc00petruoft) | 2 |
+| 1904 | Budge | *The Gods of the Egyptians, or Studies in Egyptian Mythology* | [Internet Archive](https://archive.org/details/godsofegyptianso00budg) | 2 |
+| 1905 | Erman | *A Handbook of Egyptian Religion* (1907) | [Internet Archive](https://archive.org/details/handbookofegypti00erma) | 2 |
+| 1905 | Breasted | *A History of Egypt from the Earliest Times to the Persian Conquest* (1909) | [Internet Archive](https://archive.org/details/historyofegyptfr00brea) | 8 |
+| 1906 | King, Hall | *History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery* | [Project Gutenberg](https://www.gutenberg.org/ebooks/17321) | 2 |
+| 1906 | Petrie | *Researches in Sinai* | [Internet Archive](https://archive.org/details/researchesinsina00petruoft) | 2 |
+| 1906 | Gunn | *The Instruction of Ptah-hotep and the Instruction of Ke’gemni* | [Project Gutenberg](https://www.gutenberg.org/ebooks/30508) | 2 |
+| 1906 | Petrie | *The Religion of Ancient Egypt* | [Project Gutenberg](https://www.gutenberg.org/ebooks/29010) | 3 |
+| 1908 | Burnet | *Early Greek Philosophy* | [Project Gutenberg](https://www.gutenberg.org/ebooks/67097) | 5 |
+| 1909 | British Museum | *A Guide to the Egyptian Collections in the British Museum* | [Project Gutenberg](https://www.gutenberg.org/ebooks/76000) | 1 |
+| 1910 | Weigall | *The Life and Times of Akhnaton, Pharaoh of Egypt* | [Project Gutenberg](https://www.gutenberg.org/ebooks/62434) | 1 |
+| 1911 | Weigall | *The Treasury of Ancient Egypt* | [Project Gutenberg](https://www.gutenberg.org/ebooks/16160) | 1 |
+| 1912 | Breasted | *Development of Religion and Thought in Ancient Egypt* | [Internet Archive](https://archive.org/details/developmentofrel00brea) | 9 |
+| 1912 | Petrie | *The Formation of the Alphabet* | [Internet Archive](https://archive.org/details/formationofalpha00petr) | 2 |
+| 1913 | Budge | *The Rosetta Stone* | [Project Gutenberg](https://www.gutenberg.org/ebooks/48649) | 1 |
+| 1915 | Smith | *The Migrations of Early Culture* | [Project Gutenberg](https://www.gutenberg.org/ebooks/62164) | 1 |
+| 1915 | Du Bois | *The Negro* | [Project Gutenberg](https://www.gutenberg.org/ebooks/15359) | 2 |
+| 1921 | Heath | *A History of Greek Mathematics* | [Internet Archive](https://archive.org/details/historyofgreekm01heat) | 2 |
+| 1923 | Peet | *The Rhind Mathematical Papyrus, British Museum 10057 and 10058* (1970) | [Internet Archive](https://archive.org/details/Peet_1923) | 16 |
+| 1927 | Chace | *The Rhind Mathematical Papyrus* | [Internet Archive](https://archive.org/details/TheRhindPapyrusVolume1) | 5 |
+
+## Recent works quoted from their abstracts only
+
+The bibliographic records come from Crossref. The works themselves were not read, so no page is given and no claim goes beyond the abstract.
+
+| Year | Author | Work | DOI | Claims |
+|---|---|---|---|---|
+| 1992 | Mcdowell | Agricultural Activity by the Workmen of Deir El-Medina | [10.1177/030751339207800111](https://doi.org/10.1177/030751339207800111) | 2 |
+| 1994 | Meskell | Deir el Medina in Hyperreality | [10.1558/jmea.v7i2.193](https://doi.org/10.1558/jmea.v7i2.193) | 2 |
+| 1996 | Johnson | Amenhotep III and Amarna: Some New Considerations | [10.1177/030751339608200112](https://doi.org/10.1177/030751339608200112) | 1 |
+| 1998 | Sweeney | Friendship and Frustration: A Study in Papyri Deir El-Medina IV-VI | [10.1177/030751339808400109](https://doi.org/10.1177/030751339808400109) | 1 |
+| 1998 | Cline | Rich beyond the dreams of Avaris: Tell el-Dab c A and the Aegean world – a guide for the perplexed | [10.1017/s0068245400003439](https://doi.org/10.1017/s0068245400003439) | 1 |
+| 2001 | Crubézy | Cognitive capacities, visual representations of a message and the invention of writing in Egypt | [10.3406/arnil.2001.1259](https://doi.org/10.3406/arnil.2001.1259) | 1 |
+| 2001 | Bonani, Haas, Hawass, Lehner, Nakhla, Nolan, Wenke, Wölfli | Radiocarbon Dates of Old and Middle Kingdom Monuments in Egypt | [10.1017/s0033822200038558](https://doi.org/10.1017/s0033822200038558) | 1 |
+| 2003 | Haring | From Oral Practice to Written Record in Ramesside Deir el-Medina | [10.1163/156852003322316643](https://doi.org/10.1163/156852003322316643) | 1 |
+| 2004 | David | William Flinders Petrie and the Egyptology Collection at the Manchester Museum, England | [10.62614/37rr6c84](https://doi.org/10.62614/37rr6c84) | 1 |
+| 2007 | Baines | Writing and society in early Egypt | [10.1093/oso/9780198152507.003.0005](https://doi.org/10.1093/oso/9780198152507.003.0005) | 2 |
+| 2009 | Weiss | Personal Religious Practice: House Altars at Deir El-Medina * | [10.1177/030751330909500111](https://doi.org/10.1177/030751330909500111) | 2 |
+| 2010 | Cole | The Wall Paintings of Tell el-Dab’a: Potential Aegean Connections | [10.7290/pur1kgnx](https://doi.org/10.7290/pur1kgnx) | 1 |
+| 2012 | Dodson | Akhenaten (Amenhotep IV) | [10.1002/9781444338386.wbeah15023](https://doi.org/10.1002/9781444338386.wbeah15023) | 1 |
+| 2012 | Bednarski | Egyptology | [10.1002/9781444338386.wbeah15139](https://doi.org/10.1002/9781444338386.wbeah15139) | 1 |
+| 2012 | Ikram | Maat | [10.1002/9781444338386.wbeah15249](https://doi.org/10.1002/9781444338386.wbeah15249) | 1 |
+| 2012 | Meyrat | Punt | [10.1002/9781444338386.wbeah15336](https://doi.org/10.1002/9781444338386.wbeah15336) | 1 |
+| 2012 | Kutschera, Bietak, Wild, Ramsey, Dee, Golser, Kopetzky, Stadler, Steier, Thanheiser, Weninger | The Chronology of Tell El-Daba: A Crucial Meeting Point of 14 C Dating, Archaeology, and Egyptology in the 2nd Millennium BC | [10.1017/s0033822200047172](https://doi.org/10.1017/s0033822200047172) | 1 |
+| 2014 | Spencer | Creating and Re-Shaping Egypt in Kush: Responses at Amara West | [10.2458/azu_jaei_v06i1_spencer](https://doi.org/10.2458/azu_jaei_v06i1_spencer) | 1 |
+| 2014 | Manning, Höflmayer, Moeller, Dee, Ramsey, Fleitmann, Higham, Kutschera, Wild | Dating the Thera (Santorini) eruption: archaeological and scientific evidence supporting a high chronology | [10.1017/s0003598x00115388](https://doi.org/10.1017/s0003598x00115388) | 1 |
+| 2014 | Katz, Parshall | Egypt and Mesopotamia | [10.23943/princeton/9780691149059.003.0002](https://doi.org/10.23943/princeton/9780691149059.003.0002) | 1 |
+| 2014 | Bietak | Radiocarbon and the date of the Thera eruption | [10.1017/s0003598x00050389](https://doi.org/10.1017/s0003598x00050389) | 1 |
+| 2014 | Bussmann | Urbanism and Temple Religion in Egypt: A Comment on Hierakonpolis * | [10.1177/030751331410000117](https://doi.org/10.1177/030751331410000117) | 1 |
+| 2015 | Gobeil | The IFAO Excavations at Deir el-Medina | [10.1093/oxfordhb/9780199935413.013.32](https://doi.org/10.1093/oxfordhb/9780199935413.013.32) | 0 |
+| 2015 | Bednarski | The nature and history of Egyptology | [10.1093/oxfordhb/9780199271870.013.2](https://doi.org/10.1093/oxfordhb/9780199271870.013.2) | 1 |
+| 2016 | Imhausen | Conclusion: Egyptian Mathematics in Historical Perspective | [10.23943/princeton/9780691117133.003.0019](https://doi.org/10.23943/princeton/9780691117133.003.0019) | 1 |
+| 2016 | Imhausen | Mathematics in Ancient Egypt | [10.23943/princeton/9780691117133.001.0001](https://doi.org/10.23943/princeton/9780691117133.001.0001) | 2 |
+| 2016 | Donker van Heel | Mrs. Naunakhte & Family | [10.5743/cairo/9789774167737.001.0001](https://doi.org/10.5743/cairo/9789774167737.001.0001) | 1 |
+| 2016 | Imhausen | The Invention of Writing and Number Notation | [10.23943/princeton/9780691117133.003.0002](https://doi.org/10.23943/princeton/9780691117133.003.0002) | 1 |
+| 2016 | Manzo | Weapons, Ideology and Identity at Kerma (Upper Nubia, 2500–1500 bc) | [10.1163/24685631-12340001](https://doi.org/10.1163/24685631-12340001) | 1 |
+| 2017 | Austin, Gobeil | Embodying the Divine: A Tattooed Female Mummy from Deir el-Medina | [10.4000/bifao.296](https://doi.org/10.4000/bifao.296) | 1 |
+| 2018 | Dosoo | Ancient Egyptian Religion | [10.1093/acrefore/9780199340378.013.246](https://doi.org/10.1093/acrefore/9780199340378.013.246) | 1 |
+| 2018 | Stauder | On System-Internal and Differential Iconicity in Egyptian Hieroglyphic Writing | [10.4000/signata.1927](https://doi.org/10.4000/signata.1927) | 1 |
+| 2018 | Anakwue | The African Origins of Greek Philosophy: Ancient Egypt in Retrospect | [10.25159/2413-3086/2361](https://doi.org/10.25159/2413-3086/2361) | 1 |
+| 2018 | Aissaoui | The Amarna Diplomacy in IR Perspective – A System of States in the Making | [10.5752/p.2317-773x.2018v6n2p9](https://doi.org/10.5752/p.2317-773x.2018v6n2p9) | 1 |
+| 2019 | van Haarlem | ‘But He Has Broken Every Jar in the Place, as He Said He Would …’: Letters of Petrie to von Bissing: A Short Contribution to the History of Egyptology | [10.1177/0307513319885096](https://doi.org/10.1177/0307513319885096) | 1 |
+| 2020 | Wengrow | Egyptology and cognate disciplines | [10.1093/oxfordhb/9780199271870.013.3](https://doi.org/10.1093/oxfordhb/9780199271870.013.3) | 1 |
+| 2020 | Vernus | Form, Layout, and Specific Potentialities of the Ancient Egyptian Hieroglyphic Script | [10.1093/oxfordhb/9780190604653.013.1](https://doi.org/10.1093/oxfordhb/9780190604653.013.1) | 2 |
+| 2020 | Iamarino | Límites del culto estatal y alcances del culto popular en el-Amarna (Egipto) | [10.31048/1852.4826.v13.n3.26296](https://doi.org/10.31048/1852.4826.v13.n3.26296) | 1 |
+| 2020 | Richards | The Ancient Egyptian Conception of God: From the Predynastic Through the Old Kingdom (ca. 3800–2135 B.C.E.) | [10.25159/2663-6573/7244](https://doi.org/10.25159/2663-6573/7244) | 1 |
+| 2021 | Shaw | 4. Writing | [10.1093/actrade/9780198845461.003.0004](https://doi.org/10.1093/actrade/9780198845461.003.0004) | 1 |
+| 2021 | edited volume | A History of World Egyptology | [10.1017/9781107477360](https://doi.org/10.1017/9781107477360) | 1 |
+| 2021 | Shaw | Diplomacy, Pharaonic Egypt | [10.1002/9781444338386.wbeah15110.pub2](https://doi.org/10.1002/9781444338386.wbeah15110.pub2) | 1 |
+| 2021 | Williams | Kush in the Wider World During the Kerma Period | [10.1093/oxfordhb/9780190496272.013.62](https://doi.org/10.1093/oxfordhb/9780190496272.013.62) | 1 |
+| 2021 | Moreno García, Pines | Maat and Tianxia: Building World Orders in Ancient Egypt and China | [10.1163/18741665-12340067](https://doi.org/10.1163/18741665-12340067) | 1 |
+| 2021 | Bonnet | The Cities of Kerma and Pnubs-Dokki Gel | [10.1093/oxfordhb/9780190496272.013.11](https://doi.org/10.1093/oxfordhb/9780190496272.013.11) | 1 |
+| 2022 | Manning | Second Intermediate Period date for the Thera (Santorini) eruption and historical implications | [10.1371/journal.pone.0274835](https://doi.org/10.1371/journal.pone.0274835) | 1 |
+| 2023 | Quiles, Sowada, Kanawati | DATING THE END OF THE EGYPTIAN OLD KINGDOM: NEW CONTEXTUALIZED DATES FROM THE REIGN OF KING PEPY II | [10.1017/rdc.2023.94](https://doi.org/10.1017/rdc.2023.94) | 1 |
+| 2023 | Moreno García | Egyptology and African History | [10.1093/acrefore/9780190277734.013.1280](https://doi.org/10.1093/acrefore/9780190277734.013.1280) | 1 |
+| 2023 | Quiles, Tristant | RADIOCARBON-BASED MODELING OF THE REIGN OF KING DEN (1ST DYNASTY, EGYPT) AND THE START OF THE OLD KINGDOM | [10.1017/rdc.2023.15](https://doi.org/10.1017/rdc.2023.15) | 1 |
+| 2024 | Quiles, Vymazalová, Bárta, Megahed | Dating the Egyptian Old Kingdom: The reign of Djedkare (5th dynasty) | [10.1017/rdc.2024.100](https://doi.org/10.1017/rdc.2024.100) | 1 |
+| 2024 | Lazaridis | Ethics | [10.5070/g9.4323](https://doi.org/10.5070/g9.4323) | 2 |
+| 2024 | Smith | Foodways and cultural entanglements in New Kingdom Nubia | [10.13173/9783447121378.173](https://doi.org/10.13173/9783447121378.173) | 1 |
+| 2024 | Imhausen | mathematics, Egyptian (relations to Greek) | [10.1093/acrefore/9780199381135.013.8586](https://doi.org/10.1093/acrefore/9780199381135.013.8586) | 2 |
+| 2024 | Reggiani | The Rational Roots of Medical Science Between Greece and Egypt | [10.30687/978-88-6969-776-0/007](https://doi.org/10.30687/978-88-6969-776-0/007) | 1 |
+| 2025 | Bruins, van der Plicht | The Minoan Thera eruption predates Pharaoh Ahmose: Radiocarbon dating of Egyptian 17th to early 18th Dynasty museum objects | [10.1371/journal.pone.0330702](https://doi.org/10.1371/journal.pone.0330702) | 1 |
+| 2025 | Thijs | The Strength of the Deir el Medina Workforce in the Years Following the Ramesside Renaissance | [10.1515/zaes-2024-0008](https://doi.org/10.1515/zaes-2024-0008) | 1 |
+| 2025 | Peterková Hlouchová, Krejčí | Towards the Origins of the Pyramid Texts | [10.1163/15692124-12341347](https://doi.org/10.1163/15692124-12341347) | 1 |
+| 2026 | Imhausen | Calculation | [10.5070/g9.3928](https://doi.org/10.5070/g9.3928) | 1 |
+| 2026 | Campagno | Pyramid Texts and Social Logics in Ancient Egypt | [10.3390/rel17121416](https://doi.org/10.3390/rel17121416) | 1 |
+| 2026 | Farout, Madrigal | Young et les frères Champollion | [10.54641/journals/bseg.2026.e2767](https://doi.org/10.54641/journals/bseg.2026.e2767) | 1 |
+| not in the record | Lefkowitz | Egyptian philosophy: influence on ancient Greek thought | [10.4324/9780415249126-z015-1](https://doi.org/10.4324/9780415249126-z015-1) | 2 |
+
+## Egyptian texts
+
+Transliterations, hieroglyphs and German translations, CC BY-SA 4.0. The English renderings were made for the projects from the German and are not published translations.
+
+| Text | Number | Credit |
+|---|---|---|
+| Letter announcing the rising of Sothis | [oraec2349](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2349.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2349) |
+| Calendar on the verso of Papyrus Ebers | [oraec439](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec439.json) | Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439) |
+| Letter of the scribe Neferhotep to the vizier To | [oraec852](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec852.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec852) |
+| Letter of the vizier Khay to the foreman Nebnefer | [oraec2815](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2815.json) | Ingelore Hafemann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2815) |
+| Boundary stela of Senwosret III from Semna | [oraec1091](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec1091.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1091) |
+| Second stela of Kamose | [oraec126](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec126.json) | Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec126) |
+| The story of Wenamun | [oraec47](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec47.json) | Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec47) |
+| Instruction of Ptahhotep | [oraec36](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec36.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec36) |
+| The Eloquent Peasant | [oraec19](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec19.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19) |
+| Book of the Dead, Chapter 125, papyrus of Nu | [oraec76](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec76.json) | Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec76) |
+| Book of the Dead, Chapter 17, papyrus of Yuya | [oraec114](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec114.json) | Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114) |
+| Book of the Dead, Chapter 17, the great god in his disk | [oraec114](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec114.json) | Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec114) |
+| Hymn to the Aten in a tomb at Amarna | [oraec8338](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec8338.json) | Gunnar Sperveslage, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec8338) |
+| The Contendings of Horus and Seth | [oraec40](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec40.json) | Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec40) |
+| Papyrus Anastasi V, prayer of a pupil to Thoth | [oraec2099](https://raw.githubusercontent.com/oraec/corpus_raw_data/main/oraec2099.json) | Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2099) |

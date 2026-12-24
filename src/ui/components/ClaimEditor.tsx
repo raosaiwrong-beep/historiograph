@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Claim, EvidenceItem, Origin, SourceAnchor, SourceText } from '../../domain/types';
-import { CLAIM_TYPES, CONFIDENCES } from '../../domain/vocab';
+import { CLAIM_TYPES, CONFIDENCES, EVIDENCE_KINDS } from '../../domain/vocab';
 import { formatYear, parseYear } from '../../domain/dates';
 import { shortCitation } from '../../domain/citation';
 import { newId, now } from '../../domain/util';
@@ -9,6 +9,7 @@ import { MATCH_LABEL } from '../../analysis/quoteMatch';
 import type { Change } from '../../storage/store';
 import { resolveConcepts, textsOf, useAct, useData, useIndex, useStore } from '../state';
 import { Button, Dialog, Field, OriginTag, Select, TagInput } from './basics';
+import { LinkList, passageLabel } from './ancient';
 
 export interface ClaimSeed {
   publicationId?: string; quotation?: string; anchor?: SourceAnchor; normalized?: string; normalizedOrigin?: Origin; origin?: Origin;
@@ -29,6 +30,7 @@ export function ClaimEditor({ claim, seed, onClose, onSaved }: { claim?: Claim; 
     discipline: claim?.discipline ?? pubs.get(from.publicationId ?? '')?.discipline ?? data.project.discipline,
     concepts: claim ? claim.conceptIds.map((i) => concepts.get(i)?.name).filter((n): n is string => !!n) : seed?.concepts ?? [],
     start: claim?.periodStart != null ? formatYear(claim.periodStart) : '', end: claim?.periodEnd != null ? formatYear(claim.periodEnd) : '', periodLabel: claim?.periodLabel ?? '',
+    sourceRefs: claim?.sourceRefs ?? [], nameIds: claim?.nameIds ?? [],
     evidence: claim?.evidence ?? ([] as EvidenceItem[]), notes: claim?.notes ?? '',
   }));
   const [tried, setTried] = useState(false);
@@ -66,7 +68,7 @@ export function ClaimEditor({ claim, seed, onClose, onSaved }: { claim?: Claim; 
       publicationId: f.publicationId, quotation: f.quotation.trim(), anchor: claim?.anchor ?? seed?.anchor,
       normalized: f.normalized.trim(), attributedTo: f.attributedTo.trim() || undefined, page: f.page.trim().replace(/^pp?\.\s*/i, '') || undefined, locator: f.locator.trim() || undefined,
       type: f.type, discipline: f.discipline.trim() || undefined, periodStart: start, periodEnd: end, periodLabel: f.periodLabel.trim() || undefined,
-      conceptIds: k.ids, evidence: f.evidence.filter((e) => e.text.trim()), confidence: f.confidence, notes: f.notes.trim() || undefined,
+      conceptIds: k.ids, sourceRefs: f.sourceRefs.length ? f.sourceRefs : undefined, nameIds: f.nameIds.length ? f.nameIds : undefined, evidence: f.evidence.filter((e) => e.text.trim()), confidence: f.confidence, notes: f.notes.trim() || undefined,
     };
     const value = applyEdit(base, claim, texts);
     const ok = await act(() => store.commit([...k.changes, { op: 'put', in: 'claims', value } as Change]), claim ? 'Claim updated.' : 'Claim recorded.');
@@ -94,6 +96,10 @@ export function ClaimEditor({ claim, seed, onClose, onSaved }: { claim?: Claim; 
         <Field label="Held by, if not the author" hint="For a view that the author reports.">{(p) => <input {...p} value={f.attributedTo} onChange={(e) => set('attributedTo', e.target.value)} />}</Field>
         <Field label="Type of claim" hint={CLAIM_TYPES.find((t) => t.value === f.type)?.description}>{(p) => <Select {...p} value={f.type} onChange={(v) => set('type', v)} options={CLAIM_TYPES} />}</Field>
         <Field label="Concepts" wide hint="Press Enter after each one.">{(p) => <TagInput {...p} value={f.concepts} onChange={(v) => set('concepts', v)} suggestions={data.concepts.map((c) => c.name)} />}</Field>
+        {data.ancientSources.length > 0 && <Field label="Primary sources it discusses" wide>{() => <LinkList label="Link a primary source" items={f.sourceRefs.map((r) => ({ key: `${r.sourceId}/${r.passageId ?? ''}`, text: passageLabel(data.ancientSources, r) }))}
+          options={data.ancientSources.flatMap((s) => [{ value: `${s.id}/`, label: s.title }, ...s.passages.slice(0, 200).map((p) => ({ value: `${s.id}/${p.id}`, label: `${s.title}, ${p.label}` }))])}
+          onAdd={(v) => { const [sourceId, passageId] = v.split('/'); set('sourceRefs', [...f.sourceRefs, { sourceId: sourceId!, ...(passageId ? { passageId } : {}) }]); }} onRemove={(v) => set('sourceRefs', f.sourceRefs.filter((r) => `${r.sourceId}/${r.passageId ?? ''}` !== v))} />}</Field>}
+        {data.names.length > 0 && <Field label="Names it concerns" wide>{() => <LinkList label="Link a name" items={f.nameIds.map((id) => ({ key: id, text: data.names.find((n) => n.id === id)?.name ?? '' }))} options={data.names.map((n) => ({ value: n.id, label: n.name }))} onAdd={(v) => set('nameIds', [...f.nameIds, v])} onRemove={(v) => set('nameIds', f.nameIds.filter((x) => x !== v))} />}</Field>}
         <Field label="Confidence in the reading" hint={CONFIDENCES.find((t) => t.value === f.confidence)?.description}>{(p) => <Select {...p} value={f.confidence} onChange={(v) => set('confidence', v)} options={CONFIDENCES} />}</Field>
         <Field label="Discipline">{(p) => <input {...p} value={f.discipline} onChange={(e) => set('discipline', e.target.value)} />}</Field>
         <fieldset className="field-wide">
@@ -110,6 +116,7 @@ export function ClaimEditor({ claim, seed, onClose, onSaved }: { claim?: Claim; 
           {f.evidence.map((e, i) => (
             <div className="evidence-edit" key={e.id}>
               <Select aria-label={`Evidence ${i + 1}: direction`} value={e.stance} onChange={(v) => evidence(e.id, { stance: v })} options={[{ value: 'for', label: 'Supports' }, { value: 'against', label: 'Counts against' }]} />
+              <select aria-label={`Evidence ${i + 1}: kind`} value={e.kind ?? ''} onChange={(x) => evidence(e.id, { kind: (x.target.value || undefined) as EvidenceItem['kind'] })}><option value="">Kind not stated</option>{EVIDENCE_KINDS.map((k) => <option key={k.value} value={k.value}>{k.label}</option>)}</select>
               <textarea rows={2} aria-label={`Evidence ${i + 1}: description`} value={e.text} onChange={(x) => evidence(e.id, { text: x.target.value, origin: 'researcher' })} />
               <input aria-label={`Evidence ${i + 1}: locator`} placeholder="Where it is stated" value={e.locator ?? ''} onChange={(x) => evidence(e.id, { locator: x.target.value || undefined })} />
               <Button kind="quiet" onClick={() => set('evidence', f.evidence.filter((x) => x.id !== e.id))} aria-label={`Remove evidence ${i + 1}`}>Remove</Button>

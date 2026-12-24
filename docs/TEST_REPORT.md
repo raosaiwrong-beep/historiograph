@@ -1,18 +1,22 @@
 # Test report
 
-Release 1.0.1, 22 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (development branch, not released), 24 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Unit tests | `npm test` | 79 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 43 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6, three rounds each |
-| Demonstration sources | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
+| Unit tests | `npm test` | 209 passed, 0 failed |
+| Browser tests | `npm run test:e2e` | 60 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
+| General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
+| Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word |
+| Breasted's and Petrie's dates | `npm run verify:projects` | Every date matches the scanned books |
 | Type check | `npm run typecheck` | No errors |
 | Known vulnerabilities in shipped packages | `npm audit --omit=dev` | None reported |
 
 The browser tests need Playwright installed globally with its browsers, and a build (`npm run build:all`) first. Set `BROWSER=firefox` or `BROWSER=webkit` to change the browser. `.github/workflows/browser-tests.yml` runs all three on every push.
+
+`npm run verify:projects` downloads about 35 books, 60 bibliographic records and 14 Egyptian texts on its first run and keeps them in `.sources/`.
 
 ## What the browser tests cover
 
@@ -26,12 +30,24 @@ The browser tests need Playwright installed globally with its browsers, and a bu
 - No sideways scrolling, empty projects, refused storage, two open tabs, and a project with 1,500 claims.
 - Any page error or unexpected network request fails a test.
 
+## What was added for the Egyptology module
+
+- All nine projects open from the first screen and stay separate.
+- Every quotation, page or section, documented relation, reference and classification in the nine projects; no record number occurs twice.
+- Recording a source, a passage, a disputed reading, a discovery, a name and a role; filters; comparison of two translations; chronologies; sign search; ORAEC import from a file and from a simulated server.
+- Deleting a source, name, claim or publication leaves no broken link, and *Undo* restores everything.
+- WCAG 2.2 A and AA rules in 12 more views and 5 forms, in light and dark, on desktop and phone sizes, and no sideways scrolling down to a width of 340 pixels.
+
+**Upgrade from 1.0.1.** The released version was used to create two projects in Chromium. The new version then opened the same database: every record was identical. Going back to 1.0.1 gave its warning about temporary storage, and the new version afterwards still had everything.
+
 ## Outside services
 
 | Service | Tested live | Tested with simulated answers |
 |---|---|---|
 | Crossref | Yes: an article, a book and a chapter, plus DOIs that do not exist | Yes |
 | OpenAlex | **No** (blocked in the test environment) | Yes |
+| ORAEC | Yes, in Chromium: searched for *Sinuhe*, read and imported a text of 355 sentences | Yes |
+| Links to the TLA website, Trismegistos, Digital Egypt | **No** ([why](EGYPTOLOGY_RESOURCES.md)) | – |
 | Anthropic | **No** (no API key was used) | Yes, including an invented quotation, which was discarded, and a rejected key |
 | Local or OpenAI-format server | **No** | Yes |
 
@@ -39,6 +55,7 @@ The live test found that Crossref sometimes returns an error that a browser cann
 
 ## Not tested
 
+- The content of the Egyptology projects by an Egyptologist. The program checks that words are where they are said to be, not that a restatement is fair or a selection balanced. An AI assistant compared the projects with their sources; [its report](EGYPTOLOGICAL_REVIEW.md) lists the corrections and the open points.
 - Safari itself and real phones. WebKit on Linux shares Safari's engine but is not the same product, and phone results come from emulation. Firefox offers no phone emulation, so there only the screen size and touch were tested.
 - Screen readers. Automated accessibility rules do not replace a test with people who use them.
 - Use by working scholars. The reviews from a researcher's and a designer's point of view were made by the developer, an AI assistant.
@@ -46,6 +63,16 @@ The live test found that Crossref sometimes returns an error that a browser cann
 
 ## Defects found in review and repaired
 
+In the Egyptology module:
+- Links from project notes to claims were written in a form the program did not read.
+- One relation asserted that one author influenced another without a document. It is now recorded as a resemblance, and the build refuses such relations.
+- Two passages set unrelated sentences by two translators side by side for comparison.
+- Some records used categories the program does not know. The build now refuses them.
+- Small buttons were too small to touch, letter and sign buttons had mismatched names for screen readers, and two views scrolled sideways on narrow phones. The first runs in WebKit and an older Chromium found several of these.
+- Nine passages from the corpus joined sentences that do not follow each other, without marking the gap. All now have […], and the build refuses an English version without the marks.
+- Editorial brackets of the corpus were not converted, because they use a different Unicode character. The live import found this.
+
+In version 1.0:
 - PDF import stopped when the single HTML file was opened from disk.
 - Genealogy lines ran behind claims they did not concern, and two relations between the same claims hid each other.
 - Claim text overflowed its box in exported graph images.

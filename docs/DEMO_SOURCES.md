@@ -1,5 +1,7 @@
 # Sources of the demonstration
 
+This page is about the general demonstration. The nine Egyptology projects have [their own list](EGYPTOLOGY_SOURCES.md).
+
 The demonstration asks whether Greek philosophy and science were imported from Egypt and Babylonia, and follows the argument from Herodotus to 1921.
 
 ## What is genuine

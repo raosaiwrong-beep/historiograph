@@ -38,11 +38,15 @@ export function truncate(text: string, max: number): string {
 /** Case- and diacritic-insensitive folding for search. */
 export const fold = (s: string): string => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
+/** Letters of Egyptological transliteration that have no plain equivalent in Unicode's own tables. */
+const plainLetters = (s: string): string => s.replace(/[ꜣꜢꜥꜤ]/g, 'a').replace(/[ꞽꞼ]/g, 'i');
+
+/** "maat" also finds "mꜣꜥt"; a query typed with the special letters still finds itself. */
 export function matchesQuery(query: string, ...fields: (string | undefined)[]): boolean {
   const words = fold(query).split(/\s+/).filter(Boolean);
   if (!words.length) return true;
-  const hay = fold(fields.filter(Boolean).join(' \n '));
-  return words.every((w) => hay.includes(w));
+  const hay = fold(fields.filter(Boolean).join(' \n ')), loose = plainLetters(hay);
+  return words.every((w) => hay.includes(w) || loose.includes(plainLetters(w)));
 }
 
 export const slugify = (s: string): string =>

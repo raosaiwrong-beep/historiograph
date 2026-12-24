@@ -29,3 +29,21 @@ Each item was checked against the original brief. **Done** means it works in the
 | Demo | Real public-domain sources, illustrative work labelled | Done | See [DEMO_SOURCES.md](DEMO_SOURCES.md) |
 | Commercial | No registration or payment | Done | No payment code exists |
 | Commercial | Later use by groups and libraries | Partial | The storage interface allows it. Nothing is built yet |
+
+## Egyptology and ancient history
+
+| Requirement | State | Notes |
+|---|---|---|
+| Hieroglyphic Unicode and Gardiner numbers | Done | 1,072 signs of the basic block. Signs are shown in a line, not in quadrats |
+| Transliteration with special characters | Done | Keyboard input, conversion both ways, four choices of house style |
+| Original, transliteration, translations and commentary in parallel | Done | |
+| Comparing editions of one text | Done | Word by word within one language |
+| Personal names, titles, deities, places, institutions | Done | With roles by period and ties to other names |
+| Chronology by dynasty and reign, competing schemes | Done | Three schemes included; own schemes can be added |
+| Classes of primary source | Done | Thirteen, with several kinds of evidence for each |
+| Archaeological, textual and scientific evidence apart from interpretation | Done | On sources, evidence, comments and roles |
+| Disputed readings, alternative translations, uncertain restorations | Done | |
+| Comparing publications on the same source, object, event or concept | Done | *Interpretations*, and *Publications that argue from it* on each source |
+| Tracing how an interpretation arose, was adopted or challenged, and what discoveries changed | Done | From the relations and events recorded in the project |
+| Integrations with databases | Partial | Texts from ORAEC and dates from the TLA. Trismegistos, Digital Egypt and the Griffith Institute are links only. [Reasons](EGYPTOLOGY_RESOURCES.md) |
+| Nine demonstration projects | Done | 170 claims. Recent works through their abstracts only. Checked against their sources by an AI assistant ([report](EGYPTOLOGICAL_REVIEW.md)), not reviewed by an Egyptologist |

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Project, ResearchQuestion } from '../../domain/types';
 import { newId, plural } from '../../domain/util';
-import { STATUSES } from '../../domain/vocab';
+import { MODULES, STATUSES } from '../../domain/vocab';
 import { reviewQueue } from '../../domain/rules';
 import { useAct, useData, useIndex, useStore } from '../state';
 import { href } from '../router';
@@ -89,19 +89,20 @@ function Questions({ project }: { project: Project }) {
 export function ProjectEditor({ project, onClose, onCreated }: { project?: Project; onClose: () => void; onCreated?: () => void }) {
   const store = useStore();
   const act = useAct();
-  const [f, setF] = useState({ title: project?.title ?? '', question: project?.question ?? '', description: project?.description ?? '', discipline: project?.discipline ?? '' });
+  const [f, setF] = useState({ title: project?.title ?? '', question: project?.question ?? '', description: project?.description ?? '', discipline: project?.discipline ?? '', modules: project?.modules ?? [] });
   const [error, setError] = useState('');
   const save = async () => {
     if (!f.title.trim()) { setError('Give the project a title.'); return; }
-    const value = { title: f.title.trim(), question: f.question.trim(), description: f.description.trim(), discipline: f.discipline.trim() };
+    const value = { title: f.title.trim(), question: f.question.trim(), description: f.description.trim(), discipline: f.discipline.trim(), modules: f.modules.length ? f.modules : undefined };
     const ok = await act(async () => { if (project) await store.updateProject(value); else await store.createProject(value); }, project ? 'Project updated.' : undefined);
     if (ok) { onClose(); onCreated?.(); }
   };
-  const list = ['Ancient history', 'Archaeology', 'Classics', 'History of science', 'Intellectual history', 'Philosophy', 'Religious studies', 'Social sciences'];
+  const list = ['Ancient history', 'Archaeology', 'Classics', 'Egyptology', 'History of science', 'Intellectual history', 'Philosophy', 'Religious studies', 'Social sciences'];
   return <Dialog title={project ? 'Edit project' : 'New project'} onClose={onClose} onSubmit={() => void save()} footer={<><Button onClick={onClose}>Cancel</Button><Button type="submit" kind="primary">{project ? 'Save changes' : 'Create project'}</Button></>}>
     <Field label="Title" error={error}>{(p) => <input {...p} value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} />}</Field>
     <Field label="Central question" hint="The question your sources disagree about. You can refine it later.">{(p) => <textarea {...p} rows={2} value={f.question} onChange={(e) => setF({ ...f, question: e.target.value })} />}</Field>
-    <Field label="Discipline">{(p) => <><input {...p} list="disciplines" value={f.discipline} onChange={(e) => setF({ ...f, discipline: e.target.value })} /><datalist id="disciplines">{list.map((d) => <option key={d} value={d} />)}</datalist></>}</Field>
+    <Field label="Discipline">{(p) => <><input {...p} list="disciplines" value={f.discipline} onChange={(e) => { const discipline = e.target.value; setF({ ...f, discipline, modules: [...new Set([...f.modules, ...(project ? [] : MODULES.filter((m) => m.discipline.test(discipline)).map((m) => m.value))])] }); }} /><datalist id="disciplines">{list.map((d) => <option key={d} value={d} />)}</datalist></>}</Field>
+    <fieldset className="checks"><legend>Specialised tools</legend>{MODULES.map((m) => <label key={m.value} className="check"><input type="checkbox" checked={f.modules.includes(m.value)} onChange={(e) => setF({ ...f, modules: e.target.checked ? [...f.modules, m.value] : f.modules.filter((x) => x !== m.value) })} /> <span>{m.label}. <span className="dim">{m.description}</span></span></label>)}</fieldset>
     <Field label="Description">{(p) => <textarea {...p} rows={3} value={f.description} onChange={(e) => setF({ ...f, description: e.target.value })} />}</Field>
   </Dialog>;
 }

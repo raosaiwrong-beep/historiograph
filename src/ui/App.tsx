@@ -1,4 +1,5 @@
 import { Component, useEffect, useRef, useState, type ReactNode } from 'react';
+import type { ProjectData } from '../domain/types';
 import { useApp, useMessages, useNarrow } from './state';
 import { href, useRoute, type View } from './router';
 import { Button, Dialog } from './components/basics';
@@ -12,17 +13,27 @@ import { Timeline } from './views/Timeline';
 import { Controversies } from './views/Controversies';
 import { Concepts } from './views/Concepts';
 import { Gaps } from './views/Gaps';
+import { Interpretations } from './views/Interpretations';
+import { Sources } from './views/Sources';
+import { Names } from './views/Names';
+import { Reigns } from './views/Reigns';
+import { Signs } from './views/Signs';
 import { Notebook } from './views/Notebook';
 import { Export } from './views/Export';
 import { Preferences } from './views/Preferences';
 import { Projects, Welcome } from './views/Projects';
 
-const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
-const GROUPS: { label: string; views: View[] }[] = [
-  { label: 'Sources', views: ['library', 'claims', 'verification'] },
-  { label: 'Analysis', views: ['genealogy', 'timeline', 'controversies', 'concepts', 'gaps'] },
-  { label: 'Writing', views: ['notebook', 'export'] },
-];
+const TITLE: Record<View, string> = { overview: 'Overview', library: 'Library', claims: 'Claims', verification: 'Verification', genealogy: 'Genealogy', timeline: 'Timeline', controversies: 'Controversies', concepts: 'Concepts', interpretations: 'Interpretations', sources: 'Primary sources', names: 'Names', reigns: 'Chronology', signs: 'Signs and transliteration', gaps: 'Research gaps', notebook: 'Notebook', export: 'Export', preferences: 'Preferences', projects: 'Projects' };
+/** Names and the Egyptological tools appear only in projects that use them. */
+function groupsFor(data: ProjectData): { label: string; views: View[] }[] {
+  const egypt = !!data.project.modules?.includes('egyptology');
+  return [
+    { label: 'Sources', views: ['library', 'claims', 'verification', 'sources', ...(egypt || data.names.length ? ['names' as const] : [])] },
+    { label: 'Analysis', views: ['genealogy', 'timeline', 'interpretations', 'controversies', 'concepts', 'gaps'] },
+    ...(egypt ? [{ label: 'Egyptology', views: ['reigns' as const, 'signs' as const] }] : []),
+    { label: 'Writing', views: ['notebook', 'export'] },
+  ];
+}
 const TABS: View[] = ['overview', 'library', 'claims', 'genealogy'];
 
 export function App() {
@@ -71,7 +82,12 @@ function render(view: View, id?: string): ReactNode {
     case 'timeline': return <Timeline />;
     case 'controversies': return <Controversies id={id} />;
     case 'concepts': return <Concepts id={id} />;
+    case 'interpretations': return <Interpretations id={id} />;
     case 'gaps': return <Gaps />;
+    case 'sources': return <Sources id={id} />;
+    case 'names': return <Names id={id} />;
+    case 'reigns': return <Reigns id={id} />;
+    case 'signs': return <Signs />;
     case 'notebook': return <Notebook id={id} />;
     case 'export': return <Export />;
     case 'preferences': return <Preferences />;
@@ -86,7 +102,7 @@ function Nav({ view, onSearch, hasProject }: { view: View; onSearch: () => void;
   const link = (v: View, close?: () => void) => <li key={v}><a href={href(v)} aria-current={view === v ? 'page' : undefined} onClick={close}>{TITLE[v]}</a></li>;
   const groups = (close?: () => void) => <>
     {hasProject && <ul>{link('overview', close)}</ul>}
-    {hasProject && GROUPS.map((g) => <div key={g.label} className="nav-group"><p>{g.label}</p><ul>{g.views.map((v) => link(v, close))}</ul></div>)}
+    {data && groupsFor(data).map((g) => <div key={g.label} className="nav-group"><p>{g.label}</p><ul>{g.views.map((v) => link(v, close))}</ul></div>)}
     <div className="nav-group nav-end"><ul>{link('projects', close)}{link('preferences', close)}</ul></div>
   </>;
   if (narrow) return <>

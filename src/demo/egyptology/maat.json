@@ -1,0 +1,2585 @@
+{
+ "data": {
+  "project": {
+   "id": "pmmdemo",
+   "title": "Maat: truth, justice and the balance",
+   "question": "Is the balance a figure of speech for justice in Egyptian texts, or does the idea of Maat rest on the practice of measuring?",
+   "description": "Reads three Egyptian texts, the Instruction of Ptahhotep, the Eloquent Peasant and Chapter 125 of the Book of the Dead, beside the ways in which Maat has been translated since 1895. It separates what the texts say from the larger claims made about them: that Maat was a pure abstraction, a law of the universe, or an instrument of royal power.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "mmh1",
+     "text": "Do the words for the balance and for Maat occur together before the Middle Kingdom?",
+     "status": "open",
+     "note": "The project quotes no Old Kingdom passage that joins them."
+    },
+    {
+     "id": "mmh2",
+     "text": "Is tp-ḥsb a measuring term used of conduct, or a term for correctness used of both?",
+     "status": "partial",
+     "note": "Peet collected the main passages. Two of them are entered here with their contexts."
+    },
+    {
+     "id": "mmh3",
+     "text": "Can one word render Maat in every context?",
+     "status": "partial",
+     "note": "Breasted said that the meanings cannot be separated in some passages. Compare the translations of Ptahhotep."
+    },
+    {
+     "id": "mmh4",
+     "text": "Did Maat serve the poor man’s complaint or the king’s authority?",
+     "status": "open"
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "mmpsayce",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Sayce",
+      "given": "Archibald Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Religions of Ancient Egypt and Babylonia",
+    "year": 1903,
+    "publisher": "T. & T. Clark",
+    "place": "Edinburgh",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/35856",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpgods",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Gods of the Egyptians, or Studies in Egyptian Mythology",
+    "year": 1904,
+    "volume": "I",
+    "publisher": "Methuen & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/godsofegyptianso00budg",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmphandbook",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Handbook of Egyptian Religion",
+    "translators": [
+     {
+      "family": "Griffith",
+      "given": "A. S."
+     }
+    ],
+    "year": 1905,
+    "editionYear": 1907,
+    "edition": "English translation of 1907; first published in German in 1905",
+    "publisher": "Archibald Constable & Co.",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/handbookofegypti00erma",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpgunn",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Gunn",
+      "given": "Battiscombe G."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Instruction of Ptah-hotep and the Instruction of Ke’gemni",
+    "year": 1906,
+    "publisher": "John Murray",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/30508",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpreligion",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Religion of Ancient Egypt",
+    "year": 1906,
+    "publisher": "Archibald Constable & Co.",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/29010",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpdevelopment",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Development of Religion and Thought in Ancient Egypt",
+    "year": 1912,
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/developmentofrel00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmppeet",
+    "projectId": "pmmdemo",
+    "authors": [
+     {
+      "family": "Peet",
+      "given": "T. Eric"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rhind Mathematical Papyrus, British Museum 10057 and 10058",
+    "year": 1923,
+    "editionYear": 1970,
+    "edition": "Kraus reprint of 1970",
+    "publisher": "University Press of Liverpool",
+    "place": "Liverpool",
+    "language": "English",
+    "url": "https://archive.org/details/Peet_1923",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpikram",
+    "projectId": "pmmdemo",
+    "type": "other",
+    "title": "Maat",
+    "authors": [
+     {
+      "family": "Ikram",
+      "given": "Salima"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "The Encyclopedia of Ancient History",
+    "publisher": "Wiley",
+    "isbn": "9781405179355",
+    "doi": "10.1002/9781444338386.wbeah15249",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmptianxia",
+    "projectId": "pmmdemo",
+    "type": "article",
+    "title": "Maat and Tianxia: Building World Orders in Ancient Egypt and China",
+    "authors": [
+     {
+      "family": "Moreno García",
+      "given": "Juan Carlos"
+     },
+     {
+      "family": "Pines",
+      "given": "Yuri"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "Journal of Egyptian History",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "13",
+    "issue": "1-2",
+    "pages": "227–270",
+    "doi": "10.1163/18741665-12340067",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmpethics",
+    "projectId": "pmmdemo",
+    "type": "chapter",
+    "title": "Ethics",
+    "authors": [
+     {
+      "family": "Lazaridis",
+      "given": "Nikolaos"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "UCLA Encyclopedia of Egyptology",
+    "publisher": "eScholarship Publishing",
+    "doi": "10.5070/g9.4323",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "mmsgunn",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpgunn",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 614,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/30508/pg30508-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "mmsdevelopment",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 5,
+    "charCount": 3432,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/developmentofrel00brea. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "mmshandbook",
+    "projectId": "pmmdemo",
+    "publicationId": "mmphandbook",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 357,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/handbookofegypti00erma. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "mmssayce",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpsayce",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1163,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/35856/pg35856-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "mmsreligion",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpreligion",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 203,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/29010/pg29010-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "mmspeet",
+    "projectId": "pmmdemo",
+    "publicationId": "mmppeet",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 527,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/Peet_1923. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "mmsgods",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpgods",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 988,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/godsofegyptianso00budg. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+   },
+   {
+    "id": "mmsikram",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpikram",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 101,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mmstianxia",
+    "projectId": "pmmdemo",
+    "publicationId": "mmptianxia",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 229,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mmsethics",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpethics",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 486,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "mmc01",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpgunn",
+    "quotation": "Great is Truth, appointing a straight path; never hath it been overthrown since the",
+    "anchor": {
+     "sourceId": "mmsgunn",
+     "start": 143,
+     "end": 226
+    },
+    "normalized": "Truth is great and has stood unshaken since Osiris reigned.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "Ptahhotep, in Gunn’s translation",
+    "locator": "p. 43",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": -1939,
+    "periodEnd": -1760,
+    "periodLabel": "Twelfth Dynasty",
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmoptahhotep",
+      "passageId": "mmgptahhotepgreat"
+     }
+    ],
+    "nameIds": [
+     "mmnosiris",
+     "mmnptahhotep"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc02",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpgunn",
+    "quotation": "the limits of justice are steadfast",
+    "anchor": {
+     "sourceId": "mmsgunn",
+     "start": 462,
+     "end": 497
+    },
+    "normalized": "Wealth gained by wrong does not last, but the bounds of justice do.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "Ptahhotep, in Gunn’s translation",
+    "page": "44",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": -1939,
+    "periodEnd": -1760,
+    "periodLabel": "Twelfth Dynasty",
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmoptahhotep"
+     }
+    ],
+    "nameIds": [
+     "mmnptahhotep"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc03",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "It is the breath of the nostrils to do justice",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 1592,
+     "end": 1638
+    },
+    "normalized": "Doing justice is as necessary as breathing.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "The peasant, in Breasted’s translation",
+    "page": "221",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": -1939,
+    "periodEnd": -1760,
+    "periodLabel": "Twelfth Dynasty",
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantbalance"
+     }
+    ],
+    "nameIds": [
+     "mmnrensi"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc04",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "Do the balances err?",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 2523,
+     "end": 2543
+    },
+    "normalized": "A judge should be as reliable as a pair of scales.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "The peasant, in Breasted’s translation",
+    "locator": "p. 221",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": -1939,
+    "periodEnd": -1760,
+    "periodLabel": "Twelfth Dynasty",
+    "conceptIds": [
+     "mmkbalance",
+     "mmknorm"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantbalance"
+     },
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantnorm"
+     }
+    ],
+    "nameIds": [
+     "mmnrensi"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc05",
+    "projectId": "pmmdemo",
+    "publicationId": "mmphandbook",
+    "quotation": "is thus a pure abstraction",
+    "anchor": {
+     "sourceId": "mmshandbook",
+     "start": 168,
+     "end": 194
+    },
+    "normalized": "Maat stands for no natural phenomenon; she is an idea made into a goddess.",
+    "normalizedOrigin": "demo",
+    "page": "21",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mmngoddess"
+    ],
+    "evidence": [
+     {
+      "id": "mmvc050",
+      "stance": "for",
+      "text": "The supreme judges were her priests.",
+      "publicationId": "mmphandbook",
+      "locator": "p. 21",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc051",
+      "stance": "against",
+      "text": "She already ranks among the goddesses in the Old Kingdom, as Erman himself says.",
+      "locator": "p. 21",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc06",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "the emergence, in this age, of the earliest abstract term",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 1153,
+     "end": 1210
+    },
+    "normalized": "The word for truth and justice is the oldest abstract term known from the ancient world.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 166",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": -2686,
+    "periodEnd": -2181,
+    "periodLabel": "Old Kingdom, Breasted’s “Pyramid Age”",
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "A claim of 1912. It would have to be tested against Sumerian texts published since.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc07",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "is always the same word which the Egyptian employs for",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 2971,
+     "end": 3025
+    },
+    "normalized": "Truth, right, righteousness and justice are one word in Egyptian, and some passages allow no choice between them.",
+    "normalizedOrigin": "demo",
+    "page": "225",
+    "type": "definitional",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasanteternity"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc08",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpsayce",
+    "quotation": "it not only represented the order of the universe, against which there was no appeal, but it also represented an order which was in accordance with justice and truth",
+    "anchor": {
+     "sourceId": "mmssayce",
+     "start": 757,
+     "end": 922
+    },
+    "normalized": "Maat was a law of the universe that was also just.",
+    "normalizedOrigin": "demo",
+    "page": "247",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat",
+     "mmkkingship"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mmngoddess"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc09",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpreligion",
+    "quotation": "She was never worshipped, and had no temples or shrines",
+    "anchor": {
+     "sourceId": "mmsreligion",
+     "start": 97,
+     "end": 152
+    },
+    "normalized": "Maat had no cult of her own.",
+    "normalizedOrigin": "demo",
+    "page": "60",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mmngoddess"
+    ],
+    "evidence": [
+     {
+      "id": "mmvc090",
+      "stance": "against",
+      "text": "High judges of the Old Kingdom were called priests of the goddess of truth.",
+      "publicationId": "mmphandbook",
+      "locator": "p. 21",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc091",
+      "stance": "against",
+      "text": "The title “priest of Maat” (ḥm-nṯr Mꜣꜥ.t) stands in 62 texts of the corpus used here, most of them tomb inscriptions of the Fifth and Sixth Dynasties, for example ORAEC 1218 and 11602.",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc092",
+      "stance": "against",
+      "text": "A temple of Maat stood at Karnak, in the precinct of Montu (added in review from general knowledge; no source was checked)",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Petrie’s sentence cannot stand as a statement of fact. It is kept because it shows how the goddess was seen in 1906.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc10",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "They form a symbol which became widely current in Egyptian",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 2242,
+     "end": 2300
+    },
+    "normalized": "The balance became a widespread symbol of justice, and the Eloquent Peasant shows why.",
+    "normalizedOrigin": "demo",
+    "page": "221",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkbalance",
+     "mmkjudgment"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantbalance"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mmvc100",
+      "stance": "for",
+      "text": "The comparison is repeated through the peasant’s speeches and is used by nobles on their stelae.",
+      "publicationId": "mmpdevelopment",
+      "locator": "p. 221 and note 1",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc11",
+    "projectId": "pmmdemo",
+    "publicationId": "mmppeet",
+    "quotation": "not only in actual reckoning but also in conduct, that is to say moral as well as intellectual",
+    "anchor": {
+     "sourceId": "mmspeet",
+     "start": 349,
+     "end": 443
+    },
+    "normalized": "The word for correct reckoning also meant correct conduct.",
+    "normalizedOrigin": "demo",
+    "page": "33",
+    "type": "definitional",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmknorm",
+     "mmkbalance"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmopeasant",
+      "passageId": "mmgpeasantnorm"
+     },
+     {
+      "sourceId": "mmorhindtitle"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "mmvc110",
+      "stance": "for",
+      "text": "Seven passages of the Eloquent Peasant use the phrase.",
+      "publicationId": "mmppeet",
+      "locator": "p. 33",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "mmvc111",
+      "stance": "for",
+      "text": "The title “excellent scribe of correct reckoning” uses it in the concrete sense.",
+      "publicationId": "mmppeet",
+      "locator": "p. 33",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc12",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpdevelopment",
+    "quotation": "I did not diminish the land measure. I did not load the weight of the balances.",
+    "anchor": {
+     "sourceId": "mmsdevelopment",
+     "start": 3318,
+     "end": 3397
+    },
+    "normalized": "Falsifying a measure is an offence for which the dead must answer.",
+    "normalizedOrigin": "demo",
+    "attributedTo": "The dead person, in Breasted’s translation",
+    "page": "300",
+    "type": "evaluative",
+    "discipline": "Egyptology",
+    "periodStart": -1539,
+    "periodEnd": -1292,
+    "periodLabel": "Eighteenth Dynasty",
+    "conceptIds": [
+     "mmkbalance",
+     "mmkjudgment"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmobd125",
+      "passageId": "mmgbd125measures"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc13",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpgods",
+    "quotation": "The Egyptian hoped that his heart would exactly counterbalance the feather",
+    "anchor": {
+     "sourceId": "mmsgods",
+     "start": 372,
+     "end": 446
+    },
+    "normalized": "The weighing asked for exact balance, not for more virtue than was due.",
+    "normalizedOrigin": "demo",
+    "page": "20",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkbalance",
+     "mmkjudgment"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmobd125"
+     }
+    ],
+    "nameIds": [
+     "mmngoddess",
+     "mmnanubis"
+    ],
+    "evidence": [
+     {
+      "id": "mmvc130",
+      "stance": "against",
+      "text": "Erman describes the test as whether the heart is lighter than truth.",
+      "publicationId": "mmphandbook",
+      "locator": "Chapter on the dead, judgment scene",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc14",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpikram",
+    "quotation": "She was the foundation of Egyptian religion",
+    "anchor": {
+     "sourceId": "mmsikram",
+     "start": 0,
+     "end": 43
+    },
+    "normalized": "Religion, society and worldview in Egypt all rested on Maat.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "mmngoddess"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc15",
+    "projectId": "pmmdemo",
+    "publicationId": "mmptianxia",
+    "quotation": "They provided an indispensable ideological tool to legitimize royal authority",
+    "anchor": {
+     "sourceId": "mmstianxia",
+     "start": 0,
+     "end": 77
+    },
+    "normalized": "Ideas such as Maat gave rulers a means of justifying their power.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Comparative history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkkingship",
+     "mmkmaat"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc16",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpethics",
+    "quotation": "there are no traces of a standard moral code surviving from ancient Egypt",
+    "anchor": {
+     "sourceId": "mmsethics",
+     "start": 9,
+     "end": 82
+    },
+    "normalized": "No standard moral code is known; moral principles have to be read out of literature.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkmaat"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmoptahhotep"
+     },
+     {
+      "sourceId": "mmobd125"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc17",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpethics",
+    "quotation": "when piety and religiosity became significant criteria for the judgment of the individual",
+    "anchor": {
+     "sourceId": "mmsethics",
+     "start": 396,
+     "end": 485
+    },
+    "normalized": "In the New Kingdom, piety became a measure by which a person was judged.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": -1539,
+    "periodEnd": -1077,
+    "periodLabel": "New Kingdom",
+    "conceptIds": [
+     "mmkmaat",
+     "mmkjudgment"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmc18",
+    "projectId": "pmmdemo",
+    "publicationId": "mmpsayce",
+    "quotation": "what the gods require is mercy and righteousness rather than orthodoxy of belief",
+    "anchor": {
+     "sourceId": "mmssayce",
+     "start": 377,
+     "end": 457
+    },
+    "normalized": "The judgment before Osiris first taught that the gods ask for right conduct, not correct belief.",
+    "normalizedOrigin": "demo",
+    "page": "178",
+    "type": "historical",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mmkjudgment"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mmobd125"
+     }
+    ],
+    "nameIds": [
+     "mmnosiris"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "mmt1",
+    "projectId": "pmmdemo",
+    "from": "mmc07",
+    "to": "mmc01",
+    "type": "reinterprets",
+    "basis": "inferred",
+    "rationale": "Breasted’s note would make Gunn’s “Truth” one choice among several that the word leaves open.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt2",
+    "projectId": "pmmdemo",
+    "from": "mmc05",
+    "to": "mmc08",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both make Maat an idea more than a person. Erman stops at the abstraction; Sayce turns it into the law of the world.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt3",
+    "projectId": "pmmdemo",
+    "from": "mmc09",
+    "to": "mmc05",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both see an idea more than a goddess. Petrie goes further than Erman, who gives her priests, and further than the inscriptions allow.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt4",
+    "projectId": "pmmdemo",
+    "from": "mmc10",
+    "to": "mmc04",
+    "type": "extends",
+    "basis": "documented",
+    "rationale": "Breasted takes the peasant’s image as the beginning of a general symbol.",
+    "evidenceQuote": "These comparisons of the grand steward’s character and functions with the balances appear repeatedly in the speeches of the peasant.",
+    "evidencePublicationId": "mmpdevelopment",
+    "evidenceLocator": "p. 221",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt5",
+    "projectId": "pmmdemo",
+    "from": "mmc11",
+    "to": "mmc04",
+    "type": "supports",
+    "basis": "documented",
+    "rationale": "Peet’s evidence for a moral sense of tp-ḥsb is drawn from the same speeches.",
+    "evidenceQuote": "The best known examples of the phrase occur in the Eloquent Peasant",
+    "evidencePublicationId": "mmppeet",
+    "evidenceLocator": "p. 33",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt6",
+    "projectId": "pmmdemo",
+    "from": "mmc11",
+    "to": "mmc07",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Two words, one for right and one for accuracy, are each found to join what English separates.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt7",
+    "projectId": "pmmdemo",
+    "from": "mmc10",
+    "to": "mmc12",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "The scales are an image in one text and an object in the other. Neither author quoted here says which came first.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt8",
+    "projectId": "pmmdemo",
+    "from": "mmc18",
+    "to": "mmc08",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "For Sayce the judgment of the dead is where the moral law of the world becomes visible.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt9",
+    "projectId": "pmmdemo",
+    "from": "mmc14",
+    "to": "mmc08",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "The encyclopedia entry keeps the cosmic reading and adds society.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt10",
+    "projectId": "pmmdemo",
+    "from": "mmc14",
+    "to": "mmc09",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "A goddess who is called the foundation of religion is not easily described as “never worshipped”. The entry is known by its abstract, which says nothing of temples.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt11",
+    "projectId": "pmmdemo",
+    "from": "mmc15",
+    "to": "mmc08",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Where Sayce saw a just law above kings, this article asks what the idea did for those who ruled.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt12",
+    "projectId": "pmmdemo",
+    "from": "mmc16",
+    "to": "mmc18",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Without a standard code, one funerary text cannot stand for Egyptian morality as a whole.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt13",
+    "projectId": "pmmdemo",
+    "from": "mmc17",
+    "to": "mmc18",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Sayce set right conduct against belief. Lazaridis finds that piety itself became a criterion in the New Kingdom, the period of the chapter that Sayce discusses.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt14",
+    "projectId": "pmmdemo",
+    "from": "mmc03",
+    "to": "mmc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Tale and instruction both present right conduct as something that must be done as well as praised.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt15",
+    "projectId": "pmmdemo",
+    "from": "mmc07",
+    "to": "mmc06",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "The undivided word is what Breasted takes to be the first abstract term.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt16",
+    "projectId": "pmmdemo",
+    "from": "mmc12",
+    "to": "mmc13",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "In the vignette and in the declaration alike, the scales have to stand level.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmt17",
+    "projectId": "pmmdemo",
+    "from": "mmc02",
+    "to": "mmc01",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "The next lines of the maxim draw the consequence for the greedy man.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "mmkmaat",
+    "projectId": "pmmdemo",
+    "name": "Maat",
+    "scopeNote": "One Egyptian word for which modern scholars have used truth, right, justice, righteousness, law, wisdom and order.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "mmamaateg",
+      "term": "mꜣꜥ.t",
+      "language": "Egyptian",
+      "tradition": "Middle Egyptian texts",
+      "periodLabel": "Twelfth Dynasty",
+      "periodStart": -1939,
+      "periodEnd": -1760,
+      "meaning": "What is done and spoken by a just official; it lasts when wealth does not.",
+      "context": "Eloquent Peasant and Ptahhotep.",
+      "claimIds": [
+       "mmc01",
+       "mmc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmamaatright",
+      "term": "righteousness (truth, right, justice)",
+      "language": "English",
+      "tradition": "Breasted",
+      "periodLabel": "1912",
+      "periodStart": 1912,
+      "periodEnd": 1912,
+      "meaning": "A single early abstract term in which these ideas are not yet divided.",
+      "publicationId": "mmpdevelopment",
+      "locator": "p. 166",
+      "claimIds": [
+       "mmc06",
+       "mmc07"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmamaatlaw",
+      "term": "law of the universe",
+      "language": "English",
+      "tradition": "Sayce",
+      "periodLabel": "Lectures of 1900–1902",
+      "periodStart": 1902,
+      "periodEnd": 1902,
+      "meaning": "A fixed order, at once divine and moral, that even the gods obey.",
+      "publicationId": "mmpsayce",
+      "locator": "p. 247",
+      "claimIds": [
+       "mmc08"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmamaatorder",
+      "term": "cosmic order or balance",
+      "language": "English",
+      "tradition": "Recent reference works",
+      "periodLabel": "2012–2024",
+      "periodStart": 2012,
+      "periodEnd": 2024,
+      "meaning": "The foundation of religion, society and worldview.",
+      "publicationId": "mmpikram",
+      "locator": "abstract",
+      "claimIds": [
+       "mmc14",
+       "mmc16"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "mmqmaat0",
+      "a": "mmamaateg",
+      "b": "mmamaatright",
+      "judgement": "partial",
+      "reasoning": "Breasted keeps to what the word covers in the texts and warns against choosing one English sense.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmqmaat1",
+      "a": "mmamaateg",
+      "b": "mmamaatlaw",
+      "judgement": "partial",
+      "reasoning": "The passages quoted here speak of conduct and of the fate of wrongdoers. A law that rules the universe is Sayce’s inference.",
+      "origin": "demo"
+     },
+     {
+      "id": "mmqmaat2",
+      "a": "mmamaatlaw",
+      "b": "mmamaatorder",
+      "judgement": "partial",
+      "reasoning": "The later phrase drops the word “law” but keeps the claim about the cosmos.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "mmknorm",
+    "projectId": "pmmdemo",
+    "name": "Correct reckoning",
+    "scopeNote": "Words for accuracy that are used of accounts and of behaviour.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "mmanormtphsb",
+      "term": "tp-ḥsb",
+      "language": "Egyptian",
+      "tradition": "Eloquent Peasant; Rhind Papyrus",
+      "periodLabel": "Middle Kingdom to Second Intermediate Period",
+      "periodStart": -1939,
+      "periodEnd": -1530,
+      "meaning": "Accuracy in reckoning and in conduct.",
+      "publicationId": "mmppeet",
+      "locator": "p. 33",
+      "claimIds": [
+       "mmc11"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmanormsum",
+      "term": "a correct sum",
+      "language": "English",
+      "tradition": "Breasted’s translation",
+      "periodLabel": "1912",
+      "periodStart": 1912,
+      "periodEnd": 1912,
+      "meaning": "The official himself is the standard by which others are measured.",
+      "publicationId": "mmpdevelopment",
+      "locator": "p. 221",
+      "claimIds": [
+       "mmc10"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "mmqnorm0",
+      "a": "mmanormtphsb",
+      "b": "mmanormsum",
+      "judgement": "partial",
+      "reasoning": "Breasted’s wording keeps the arithmetic; the German translation in the corpus has “die Norm”.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "mmkbalance",
+    "projectId": "pmmdemo",
+    "name": "The balance",
+    "scopeNote": "It appears in three settings: a tool of trade that can be tampered with, an image for a just official, and the scales on which the heart is weighed.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "mmkjudgment",
+    "projectId": "pmmdemo",
+    "name": "Judgment of the dead",
+    "scopeNote": "The hearing before Osiris in the hall of the Two Maats.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "mmkkingship",
+    "projectId": "pmmdemo",
+    "name": "Order and royal authority",
+    "scopeNote": "Maat as something the king upholds, and as something that legitimises him.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "mmw1",
+    "projectId": "pmmdemo",
+    "title": "What kind of thing is Maat?",
+    "centralQuestion": "Is Maat a moral quality, a cosmic law, a goddess or a tool of government?",
+    "methodological": [
+     "May a law of the universe be inferred from sayings about officials?",
+     "Do temple scenes and tales use the word in the same way?"
+    ],
+    "unresolved": [
+     "No royal text about Maat has been entered in this project."
+    ],
+    "consensusNote": "The positions are not all exclusive. The dispute is mostly about which texts are taken as the starting point.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "mmw1p0",
+      "label": "A quality of conduct",
+      "summary": "The texts speak of doing and saying what is right.",
+      "claimIds": [
+       "mmc07",
+       "mmc03",
+       "mmc01"
+      ]
+     },
+     {
+      "id": "mmw1p1",
+      "label": "The order of the world",
+      "summary": "Maat is the law on which universe and society rest.",
+      "claimIds": [
+       "mmc08",
+       "mmc14"
+      ]
+     },
+     {
+      "id": "mmw1p2",
+      "label": "An abstraction made divine",
+      "summary": "An idea was given the figure of a goddess. That she had no cult, as Petrie added, is refuted by the title of her priests.",
+      "claimIds": [
+       "mmc05",
+       "mmc09"
+      ]
+     },
+     {
+      "id": "mmw1p3",
+      "label": "An instrument of authority",
+      "summary": "Order is what the ruler claims to provide.",
+      "claimIds": [
+       "mmc15"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mmw2",
+    "projectId": "pmmdemo",
+    "title": "Metaphor or practice?",
+    "centralQuestion": "Did the balance lend its exactness to the idea of justice?",
+    "methodological": [
+     "Does the use of one word prove one concept?"
+    ],
+    "unresolved": [
+     "No author quoted here argues that Maat derives from measurement. That claim would need its own evidence."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "mmw2p0",
+      "label": "An image chosen for officials",
+      "summary": "The peasant compares the steward with the scales because both must not err.",
+      "claimIds": [
+       "mmc04",
+       "mmc10"
+      ]
+     },
+     {
+      "id": "mmw2p1",
+      "label": "One idea of correctness",
+      "summary": "Accuracy in reckoning and in conduct had one name.",
+      "claimIds": [
+       "mmc11"
+      ]
+     },
+     {
+      "id": "mmw2p2",
+      "label": "A real duty",
+      "summary": "False measures were themselves an offence.",
+      "claimIds": [
+       "mmc12"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "mmu1",
+    "projectId": "pmmdemo",
+    "key": "demo-mm-1",
+    "kind": "custom",
+    "title": "Accounts and Maat are seldom read together",
+    "reasoning": "The words for correct reckoning link the mathematical papyri with moral literature, but among the works quoted here only Peet’s one paragraph of 1923 follows the link.",
+    "limitations": "Only ten works are quoted, and recent studies of Maat are known here only by abstract. The books of Jan Assmann (Ma’at), Emily Teeter (The Presentation of Maat) and Maulana Karenga (Maat, the Moral Ideal in Ancient Egypt) were not read. The connection may well have been studied elsewhere.",
+    "nextStep": "Collect every occurrence of tp-ḥsb and mꜣꜥ.t in the same document from the Thesaurus Linguae Aegyptiae and sort them by genre.",
+    "claimIds": [
+     "mmc11",
+     "mmc10"
+    ],
+    "conceptIds": [
+     "mmknorm",
+     "mmkbalance"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "mmz1",
+    "projectId": "pmmdemo",
+    "title": "What this project does and does not show",
+    "body": "The texts join justice with scales in two ways. The peasant uses the balance as an image [[claim:mmc04]]; the dead person denies having tampered with real scales [[claim:mmc12]].\n\nPeet showed that one word covers accuracy in both fields [[claim:mmc11]]. None of this proves that the idea of Maat arose from measurement, and no scholar quoted here says that it did.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmz2",
+    "projectId": "pmmdemo",
+    "title": "Translations in the corpus",
+    "body": "The transliterations come from the ORAEC edition of the corpus of the Thesaurus Linguae Aegyptiae, with German translations by Peter Dils and Burkhard Backes. Where their wording is given in English here, it was translated for this project and is marked so.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "mmoptahhotep",
+    "projectId": "pmmdemo",
+    "title": "Instruction of Ptahhotep",
+    "aliases": [
+     "Papyrus Prisse",
+     "Maxim on the leader"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBN 186–194",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Wisdom text",
+    "holding": "Bibliothèque nationale de France, Paris",
+    "dynasty": "12",
+    "dateLabel": "Twelfth Dynasty",
+    "dateNotBefore": -1939,
+    "dateNotAfter": -1760,
+    "description": "Advice to an official on conduct. The copy is of the Middle Kingdom. The text is set under King Isesi of the Fifth Dynasty; whether any of it is that old is disputed (added in review from general knowledge).",
+    "ids": {
+     "oraec": "oraec36",
+     "tla": "DKAFDVSXYFADJDS3Z3AOISAP4U"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgptahhotepgreat",
+      "label": "Column 6, lines 3–5",
+      "signs": "𓇋𓂋 𓃹𓈖𓈖 𓎡 𓅓 𓋴𓌫𓅓𓇋𓇋𓂻 𓁷𓏤 𓎗𓅱𓏛 𓊃𓐍𓂋𓏛 𓈖 𓆈𓄿𓏏𓀀𓁐𓏥 𓎛𓎛𓂻 𓈖 𓎡 𓊃𓊪𓊗 𓎟 𓏠𓈖𓐍𓍊𓏛 𓂋 𓃹𓈖𓏏 𓊃𓐍𓂋𓏛 𓎡 𓂜𓈖 𓃛𓅱𓅪 𓇋𓅓 𓆑 𓅨𓂋 𓌳𓐙𓂝𓏏𓀗𓏛 𓎝𓎛𓏛 𓇮𓏏𓏛 𓂜 𓂙𓈖𓈖𓏏𓃫 𓋴 𓇥𓂋 𓂋𓎡 𓇳𓁹𓊨𓅆",
+      "versions": [
+       {
+        "id": "mmvptahhotepgreatli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jr wnn=k m sšm,y ḥr wḏ sḫr n ꜥšꜣ,t ḥḥ n=k sp nb mnḫ r wn.t sḫr=k nn jw jm=f wr mꜣꜥ,t wꜣḥ spd,t n ẖnn.t(w)=s ḏr rk Wsjr",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec36)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvptahhotepgreatla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Wenn du ein Mann in leitender Stellung bist, der dabei ist, eine Richtlinie/Verhaltensregel für das Volk anzuordnen, dann suche für dich alles Wohltuende, bis deine Richtlinie gänzlich fehlerfrei sein wird. Groß ist die Maat. (Und) beständig ist (ihre) Wirkung. Sie ist nicht gestört worden seit der Zeit des Osiris.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec36)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvptahhotepgreat0",
+        "kind": "translation",
+        "language": "English",
+        "text": "Great is Truth, appointing a straight path; never hath it been overthrown since the",
+        "credit": "Battiscombe Gunn, 1906",
+        "publicationId": "mmpgunn",
+        "locator": "p. 43",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvptahhotepgreat1",
+        "kind": "translation",
+        "language": "English",
+        "text": "Great is righteousness (truth, right, justice), enduring...; it has not been disturbed since the time of Osiris",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 232",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmptahhotepgreat0",
+        "text": "Breasted puts four English words for one Egyptian word. Gunn chooses Truth and gives it a capital letter.",
+        "kind": "interpretation",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 232",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mmxptahhotepgreat0",
+        "kind": "translation",
+        "at": "mꜣꜥ.t",
+        "question": "Which modern word fits here?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mmxptahhotepgreat0o0",
+          "text": "Truth",
+          "proposedBy": "Gunn",
+          "publicationId": "mmpgunn",
+          "locator": "p. 43",
+          "claimId": "mmc01"
+         },
+         {
+          "id": "mmxptahhotepgreat0o1",
+          "text": "Righteousness, truth, right, justice",
+          "proposedBy": "Breasted",
+          "argument": "The senses cannot be told apart in such a saying.",
+          "publicationId": "mmpdevelopment",
+          "locator": "pp. 225, 232",
+          "claimId": "mmc07"
+         },
+         {
+          "id": "mmxptahhotepgreat0o2",
+          "text": "Left as Maat",
+          "proposedBy": "Peter Dils, in the German translation of the corpus",
+          "argument": "The word is kept untranslated."
+         }
+        ]
+       },
+       {
+        "id": "mmxptahhotepgreat1",
+        "kind": "translation",
+        "at": "wꜣḥ spd.t",
+        "question": "What does the second clause say of Maat?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mmxptahhotepgreat1o0",
+          "text": "It appoints a straight path",
+          "proposedBy": "Gunn",
+          "publicationId": "mmpgunn",
+          "locator": "p. 43"
+         },
+         {
+          "id": "mmxptahhotepgreat1o1",
+          "text": "It endures; the rest is left untranslated",
+          "proposedBy": "Breasted",
+          "publicationId": "mmpdevelopment",
+          "locator": "p. 232"
+         },
+         {
+          "id": "mmxptahhotepgreat1o2",
+          "text": "Its effectiveness is lasting",
+          "proposedBy": "Peter Dils, translated from the German of the corpus"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmopeasant",
+    "projectId": "pmmdemo",
+    "title": "The Eloquent Peasant",
+    "aliases": [
+     "Tale of the Eloquent Peasant",
+     "pBerlin P 3023"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "B1",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Tale with speeches",
+    "dynasty": "12",
+    "dateLabel": "Twelfth Dynasty",
+    "dateNotBefore": -1939,
+    "dateNotAfter": -1760,
+    "description": "A man robbed on the road pleads nine times before a high official. His speeches return again and again to the balance.",
+    "ids": {
+     "oraec": "oraec19",
+     "tla": "PVLMEE7Y45FPXBSMF47T6PNPEE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgpeasantbalance",
+      "label": "B1, 177–179 (old 146–148)",
+      "signs": "𓌸𓂋𓀁 𓎝𓎛𓏛 𓏇𓇋 𓆓𓂧 𓊡𓅱 𓊪𓅱 𓈖 𓆑𓈖𓂧𓂉 𓁹𓏏 𓌳𓐙𓂝𓏏𓀗𓏛 […] 𓇋𓈖 𓇋𓅱 𓅓𓂝𓆼𓄿𓏏𓍸𓆱 𓁷𓏤 𓂋𓂝𓏏 𓁷𓏤 𓐞",
+      "versions": [
+       {
+        "id": "mmvpeasantbalanceli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "mri̯ wꜣḥ mj ḏd ṯꜣw pw n fnd jri̯.t mꜣꜥ,t […] jn jw mḫꜣ,t ḥr rḏi̯.t ḥr gs",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasantbalancela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Strebe danach (wörtl.: wünsche), zu überdauern, wie (die Redewendung) lautet: \"Maat zu tun, ist die Atemluft für die (wörtl.: der) Nase\". […] Neigt die (Stand)waage (normalerweise) zur (einen) Seite?",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasantbalance0",
+        "kind": "translation",
+        "language": "English",
+        "text": "Do the balances err? Does the scale-beam swerve to one side?",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 221",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmpeasantbalance0",
+        "text": "Breasted sees here the source of a symbol that spread through Egyptian life: the ruling class is expected to be as exact as the scales.",
+        "kind": "interpretation",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 221",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "mmgpeasantnorm",
+      "label": "B1, 192 and 196 (old 161 and 165)",
+      "signs": "𓈖𓏏𓎡 𓁶𓏤𓐎𓏛 […] 𓏏𓐍𓍠 𓊪𓅱 𓈖𓄓𓋴𓄹 𓎡",
+      "versions": [
+       {
+        "id": "mmvpeasantnormli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ntk tp-ḥsb […] tḫ pw ns=k",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasantnormla",
+        "kind": "translation",
+        "language": "German",
+        "text": "(Denn) du bist die Norm. […] Deine Zunge ist das Lot.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasantnorm0",
+        "kind": "translation",
+        "language": "English",
+        "text": "Swerve not, for thou art a correct sum.",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 221",
+        "licence": "Public domain",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasantnorm1",
+        "kind": "translation",
+        "language": "English",
+        "text": "Thy tongue is the index (of the balances), thy heart is the weight, thy two lips are the beam thereof",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 221",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmpeasantnorm0",
+        "text": "Peet lists this line among the best examples of tp-ḥsb and concludes that the word covers moral as well as intellectual accuracy.",
+        "kind": "textual",
+        "publicationId": "mmppeet",
+        "locator": "p. 33",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mmxpeasantnorm0",
+        "kind": "translation",
+        "at": "tp-ḥsb",
+        "question": "Is the official called a sum, a norm or accuracy itself?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mmxpeasantnorm0o0",
+          "text": "A correct sum",
+          "proposedBy": "Breasted",
+          "publicationId": "mmpdevelopment",
+          "locator": "p. 221"
+         },
+         {
+          "id": "mmxpeasantnorm0o1",
+          "text": "Accuracy, moral as well as intellectual",
+          "proposedBy": "Peet",
+          "publicationId": "mmppeet",
+          "locator": "p. 33",
+          "claimId": "mmc11"
+         },
+         {
+          "id": "mmxpeasantnorm0o2",
+          "text": "The norm",
+          "proposedBy": "Peter Dils, translated from the German of the corpus"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mmgpeasanteternity",
+      "label": "B1, 338 and 351 (old 307 and 320)",
+      "signs": "𓇋𓅱 𓇓𓅱𓏏 𓌳𓐙𓂝𓏏𓀗𓏛 𓂋 𓈖𓅘𓎛𓎛𓇳 […] 𓁹 𓌳𓐙𓂝𓏏𓀗𓏛 𓇥𓂋𓈖𓏏𓏏 𓅨𓂋 𓋴 𓉻𓂝𓄿𓏛 𓋴 𓎛𓎝𓏛 𓋴",
+      "versions": [
+       {
+        "id": "mmvpeasanteternityli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw swt mꜣꜥ,t r nḥḥ […] jri̯ mꜣꜥ,t ḏr-n,tt wr s(j) ꜥꜣ s(j) wꜣḥ s(j)",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasanteternityla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Aber Maat ist für die Ewigkeit. […] (Und) tue die Maat, weil sie groß ist und gewaltig und dauerhaft.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec19)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvpeasanteternity0",
+        "kind": "translation",
+        "language": "English",
+        "text": "For it is great, it is mighty, it is enduring.",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 225",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmpeasanteternity0",
+        "text": "Breasted’s note on this passage says that “truth” here is the same word as right, righteousness and justice, and that no single sense can be singled out.",
+        "kind": "textual",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 225",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmobd125",
+    "projectId": "pmmdemo",
+    "title": "Book of the Dead, Chapter 125, papyrus of Nu",
+    "aliases": [
+     "Declaration of innocence",
+     "Negative Confession",
+     "Book of the Dead 125"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10477",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "genre": "Funerary text",
+    "findspot": "Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "18",
+    "reign": "Amenhotep II",
+    "dateLabel": "Reign of Amenhotep II",
+    "dateNotBefore": -1425,
+    "dateNotAfter": -1400,
+    "description": "What the dead person says on entering the hall of the Two Maats. Among the offences denied are frauds with measures and scales.",
+    "ids": {
+     "oraec": "oraec76",
+     "tla": "FGGZPRDYGBHV3AFOH5EXBPKDQY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mmgbd125measures",
+      "label": "Lines 12–13",
+      "versions": [
+       {
+        "id": "mmvbd125measuresli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "n ḫbi̯=j dbḥ n ḫbi̯=j sṯꜣ,t […] n wꜣḥ=j ḥr mw,t.pl n.t jwsw n nmḥ=j m tḫ n mḫꜣ,t",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec76)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvbd125measuresla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich habe das Maß nicht vermindert. Ich habe das Ackermaß nicht vermindert. […] Ich habe nichts auf die Gewichte der Handwaage (hinzu)gelegt. Ich habe nichts vom Lot der Standwaage weggenommen.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec76)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mmvbd125measures0",
+        "kind": "translation",
+        "language": "English",
+        "text": "I did not diminish the land measure. I did not load the weight of the balances. I did not deflect the index of the scales.",
+        "credit": "James Henry Breasted, 1912",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 300",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mmmbd125measures0",
+        "text": "The offences are practical ones: the grain measure, the land measure, the weights and the plummet of the scales. They stand in the same list as murder and theft from temples.",
+        "kind": "interpretation",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 300",
+        "origin": "demo"
+       },
+       {
+        "id": "mmmbd125measures1",
+        "text": "Breasted translated from other manuscripts, so his wording need not follow the papyrus of Nu word for word.",
+        "kind": "textual",
+        "publicationId": "mmpdevelopment",
+        "locator": "p. 300",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmorhindtitle",
+    "projectId": "pmmdemo",
+    "title": "Rhind Mathematical Papyrus, title",
+    "aliases": [
+     "pBM EA 10058, title"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Mathematical text",
+    "holding": "British Museum, London",
+    "dynasty": "15",
+    "dateLabel": "Year 33 of Apophis",
+    "dateNotBefore": -1570,
+    "dateNotAfter": -1530,
+    "description": "Uses tp-ḥsb of correct mathematical method. The text is given in the project on Egyptian mathematics.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Peet’s edition of 1923, p. 33.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "mmngoddess",
+    "projectId": "pmmdemo",
+    "kind": "deity",
+    "name": "Maat",
+    "transliteration": "Mꜣꜥ.t",
+    "signs": "𓆄𓏏𓆇𓅆",
+    "variants": [
+     "Mât",
+     "Ma’t",
+     "Maāt"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Goddess shown as a woman with an ostrich feather, or as the feather alone.",
+    "ids": {
+     "tla": "66630"
+    },
+    "sourceIds": [
+     "mmobd125"
+    ],
+    "roles": [
+     {
+      "id": "mmrgoddess0",
+      "periodLabel": "Old Kingdom",
+      "start": -2613,
+      "end": -2181,
+      "role": "Goddess served by the high judges as priests",
+      "basis": "textual",
+      "publicationId": "mmphandbook",
+      "locator": "p. 21",
+      "claimIds": [
+       "mmc05"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmrgoddess1",
+      "periodLabel": "Eighteenth Dynasty",
+      "start": -1539,
+      "end": -1292,
+      "role": "Present at the weighing of the heart; the hall is named after the Two Maats",
+      "basis": "textual",
+      "sourceId": "mmobd125",
+      "publicationId": "mmpgods",
+      "locator": "p. 418",
+      "claimIds": [
+       "mmc13"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mmrgoddess2",
+      "periodLabel": "New Kingdom and later",
+      "start": -1539,
+      "end": -332,
+      "role": "Figure offered by the king in the daily temple service",
+      "basis": "textual",
+      "publicationId": "mmpreligion",
+      "locator": "pp. 60, 71",
+      "claimIds": [
+       "mmc09"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmnosiris",
+    "projectId": "pmmdemo",
+    "kind": "deity",
+    "name": "Osiris",
+    "transliteration": "Wsjr",
+    "signs": "𓊨𓁹𓀭",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Judge of the dead. Ptahhotep dates Maat from his time.",
+    "ids": {
+     "tla": "49460"
+    },
+    "sourceIds": [
+     "mmobd125",
+     "mmoptahhotep"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmnanubis",
+    "projectId": "pmmdemo",
+    "kind": "deity",
+    "name": "Anubis",
+    "transliteration": "Jnp.w",
+    "signs": "𓇋𓈖𓊪𓅆",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "God of the cemetery, who watches the weighing. The peasant threatens to take his complaint to him.",
+    "ids": {
+     "tla": "27360"
+    },
+    "sourceIds": [
+     "mmopeasant",
+     "mmobd125"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmnrensi",
+    "projectId": "pmmdemo",
+    "kind": "person",
+    "name": "Rensi",
+    "transliteration": "Rnsj",
+    "signs": "𓂋𓈖𓋴𓇋𓀀",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "The high steward to whom the peasant appeals. He appears in the tale as an official who listens and says nothing.",
+    "ids": {
+     "tla": "704225"
+    },
+    "sourceIds": [
+     "mmopeasant"
+    ],
+    "roles": [
+     {
+      "id": "mmrrensi0",
+      "periodLabel": "Twelfth Dynasty",
+      "start": -1939,
+      "end": -1760,
+      "role": "High steward and judge in the tale",
+      "basis": "textual",
+      "sourceId": "mmopeasant",
+      "publicationId": "mmpdevelopment",
+      "locator": "pp. 221, 225",
+      "claimIds": [
+       "mmc10"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mmnptahhotep",
+    "projectId": "pmmdemo",
+    "kind": "person",
+    "name": "Ptahhotep",
+    "transliteration": "Ptḥ-ḥtp.w",
+    "signs": "𓊪𓏏𓎛𓊵𓏏𓊪",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Vizier to whom the instruction is ascribed. The name was common; whether he wrote the text is a separate question.",
+    "ids": {
+     "tla": "450038"
+    },
+    "sourceIds": [
+     "mmoptahhotep"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "mmsgunn",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "p. 43",
+     "text": "If thou be a leader, as one directing the conduct of the multitude, endeavour always to be gracious, that thine own conduct be without defect. Great is Truth, appointing a straight path; never hath it been overthrown since the"
+    },
+    {
+     "label": "44",
+     "text": "Overstepping is by the covetous man; but degradations (?) bear off his riches, for the season of his evil-doing ceaseth not. For he saith, 'I will obtain by myself for myself,' and saith not, 'I will obtain because I am allowed.' But the limits of justice are steadfast; it is that which a man repeateth from his father. 6. Cause not fear among men; for [this] the God punisheth likewise."
+    }
+   ]
+  },
+  {
+   "id": "mmsdevelopment",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "p. 166",
+     "text": "They are, indeed, sufficiently numerous, and so unequivocal as to demonstrate the existence nearly three thousand years before Christ of a keen moral discernment, already so far developed that we must conclude it had begun far back in the fourth millennium B. C. Indeed the Egyptian of the Pyramid Age had already begun to look back upon a time when sin and strife did not exist, to \"that first body\" of \"the company of the just,\" \"born before arose,\" \"strife,\" \"voice,\" \"blasphemy,\" \"conflict,\" or the frightful mutilations inflicted upon each other by Horus and Set.1 With this age of innocence, or at least of righteousness and peace, we must associate also the time of which they spoke, \"before death came forth.\" 2 The development of moral discernment had indeed gone so far in the Pyramid Age that the thought of the age was dealing with the origin of good and evil, the source of human traits. We recall that our Memphite philosopher and theologian attributed all these things to the creative word of his god, \" which made that which is loved and that which is hated,\" \"which gave life to the peaceful and death to the guilty.\" 3 Akin to this is the emergence, in this age, of the earliest abstract term dis- / cernible in the ancient world, the word for \" truth, right, righteousness, justice,\" all of which are connoted by one word. Furthermore, in the daily secular life of this remote age, even in administration, moral ideals already had great 1 Pyr. § 1463. 2 Pyr. § 1466 d. 3 See above, p. 45."
+    },
+    {
+     "label": "221",
+     "text": "Take heed, (for) eternity draws near. Prefer acting as it is (proverbially) said, 'It is the breath of the nostrils to do justice' (or 'right, righteousness, truth'). Execute punishment on him to whom punishment is due, and none shall be like thy correctness. […] Thy tongue is the index (of the balances), thy heart is the weight, thy two lips are the beam thereof\" (11. 140-167). These comparisons of the grand steward's character and functions with the balances appear repeatedly in the speeches of the peasant.1 Their lesson is evident. The norm of just procedure is in the hands of the ruling class. […] It is expected that they shall weigh right and wrong and reach a just decision with the infallibility of accurate balances. They form a symbol which became widely current in Egyptian 1 It is a comparison which the great nobles of the Feudal Age were fond of using on their tomb stelae; e. g., BAR, I, 745, 531."
+    },
+    {
+     "label": "p. 221",
+     "text": "Execute punishment on him to whom punishment is due, and none shall be like thy correctness. Do the balances err? Does the scale-beam swerve to one side?..."
+    },
+    {
+     "label": "225",
+     "text": "It is supposably a copy of this roll which has descended to us; but, unfortunately, the conclusion has been torn off. We can only discern that the roll prepared by Rensi's secretaries is taken by him to the king, who found \"it more pleasant to (his) heart than anything in this whole land.\" 3 The king commands 1 In such an utterance as this it is important to remember that \"truth\" is always the same word which the Egyptian employs for \"right, righteousness, justice,\" according to the connection in which it is used. In such an injunction as this we cannot distinguish any particular one of these concepts to the exclusion of the rest. 2 Ibid., 11. 307-322."
+    },
+    {
+     "label": "300",
+     "text": "I did not diminish the grain measure. I did not diminish the span.1 I did not diminish the land measure. I did not load the weight of the balances. I did not deflect the index of the scales."
+    }
+   ]
+  },
+  {
+   "id": "mmshandbook",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "21",
+     "text": "Another goddess must be mentioned of whom we may safely affirm that she owes her existence to no phenomenon of nature. She is entirely a product of human invention and is thus a pure abstraction. This is Maat, goddess of truth, whose priests were the supreme judges, and who was regarded as wife of the divine judge Thoth and daughter of the supreme god Re."
+    }
+   ]
+  },
+  {
+   "id": "mmssayce",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "178",
+     "text": "the cemetery in the presence of (Osiris) Un-nefer (the Good Being); let him be as one of those favourites who follow thee; let his soul abide where it will in the necropolis of his city, he whose voice is true before the great Ennead.” In the judgment-hall of Osiris we find the first expression of the doctrine which was echoed so many ages later by the Hebrew prophets, that what the gods require is mercy and righteousness rather than orthodoxy of belief. And the righteousness and mercy are far-reaching."
+    },
+    {
+     "label": "247",
+     "text": "The world was ordered and controlled, not by chance or caprice, but by a fixed law, which was, characteristically enough, impersonated in the goddess Mât. And this law, unlike the blind destiny of the Greek or Roman, was at once divine and moral; it not only represented the order of the universe, against which there was no appeal, but it also represented an order which was in accordance with justice and truth. The law which all must obey under penalty of being cast into outer darkness, was an intelligent and moral law; it commended itself necessarily and instinctively to all intelligent beings whose thoughts, words, and deeds were alike righteous."
+    }
+   ]
+  },
+  {
+   "id": "mmsreligion",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "60",
+     "text": "She is always of human form, and shown as seated holding the ankh, emblem of life, in her hands. She was never worshipped, and had no temples or shrines, but was represented as being offered by the kings"
+    }
+   ]
+  },
+  {
+   "id": "mmspeet",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "33",
+     "text": "It now remains for us to fix the meaning of tp hsb. The best known examples of the phrase occur in the Eloquent Peasant, B 1, 11. 98, 148, 161, 274, 311, 325, and B 2, 1. 94. Vogelsang’s notes to these passages should be consulted. 1 From a comparison of the various uses of the phrase in this text it is clear that it means in general “ accuracy,” not only in actual reckoning but also in conduct, that is to say moral as well as intellectual. It also occurs in a rather difficult sentence - in Prisse 5, 7, and again in 8, 5."
+    }
+   ]
+  },
+  {
+   "id": "mmsgods",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "20",
+     "text": "In the pap3rri of the XVIIIth Dynasty we have representations of the weighing of the heart of the deceased in the Great Balance, which takes place in the presence of the Great Company of the gods, who act as judges, and who pass the sentence of doom, that must be ratified by Osiris, according to the report of the god Thoth, who acts as scribe and secretary to the gods. The Egyptian hoped that his heart would exactly counterbalance the feather, symbolic of Maat or the Law, and neither wished nor expected it to outweigh it, for he detested performing works of supererogation. The act of weighing was carefully watched by Anubis the god of the dead, whose duty was to cast to the Eater of the Dead the hearts which failed to balance the feather exactly; and by the guardian angel of the deceased, on behalf of the deceased; and by a dog-headed ape, who was seated on the top of the pillar, and who supported himself upon the bracket on Avhich was balanced the beam of the Great Scales."
+    }
+   ]
+  },
+  {
+   "id": "mmsikram",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "She was the foundation of Egyptian religion ( see Religion, Pharaonic Egypt), society, and worldview."
+    }
+   ]
+  },
+  {
+   "id": "mmstianxia",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "They provided an indispensable ideological tool to legitimize royal authority as well as a world view that helped define Egyptian and Chinese values when compared to neighboring areas and peoples, usually regarded as the “Other.”"
+    }
+   ]
+  },
+  {
+   "id": "mmsethics",
+   "projectId": "pmmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Although there are no traces of a standard moral code surviving from ancient Egypt, moral principles were often reflected in the literature—especially works of wisdom literature, funerary books and songs, tomb biographies, and literary narratives. […] Through the study of these sources one can observe the occurrence of a major change in ancient Egyptian ethical thought during the New Kingdom, when piety and religiosity became significant criteria for the judgment of the individual."
+    }
+   ]
+  }
+ ]
+}

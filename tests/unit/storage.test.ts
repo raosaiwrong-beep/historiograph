@@ -1,9 +1,12 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { MemoryAdapter, openStorage } from '../../src/storage/adapter';
+import { BASE_STORES, MemoryAdapter, openStorage } from '../../src/storage/adapter';
 import { Store } from '../../src/storage/store';
 import { cloneWithNewIds, makeBackup, parseBackup } from '../../src/storage/backup';
 import { buildDemo } from '../../src/demo/dataset';
+import { openDB } from 'idb';
+import type { ProjectData } from '../../src/domain/types';
+import { loadEgyptologyProject } from '../../src/demo/egyptology';
 
 const { data, texts } = buildDemo();
 let n = 0;
@@ -74,5 +77,45 @@ describe('project files', () => {
     expect(() => parseBackup('{"a":1}')).toThrow(/not a Historiograph/);
     expect(() => parseBackup(JSON.stringify({ ...JSON.parse(json), version: 99 }))).toThrow(/newer version/);
     expect(() => parseBackup(JSON.stringify({ ...JSON.parse(json), data: { ...data, claims: [null] } }))).toThrow(/damaged/);
+  });
+});
+
+describe('data from version 1.0', () => {
+  it('a database of version 1 gains the new collections and keeps every record', async () => {
+    const old = await openDB('v1', 1, { upgrade(db) {
+      for (const s of ['projects', ...BASE_STORES, 'sourceTexts', 'files', 'settings']) { const o = db.createObjectStore(s, { keyPath: 'id' }); if (s !== 'projects' && s !== 'settings') o.createIndex('projectId', 'projectId'); }
+    } });
+    await old.put('projects', data.project);
+    for (const s of BASE_STORES) for (const r of data[s]) await old.put(s, r);
+    old.close();
+    const store = new Store(await openStorage('v1'));
+    await store.init();
+    await store.openProject(data.project.id);
+    const d = store.getState().data!;
+    for (const s of BASE_STORES) expect(d[s]).toHaveLength(data[s].length);
+    expect([d.ancientSources, d.names]).toEqual([[], []]);
+  });
+  it('a project without new material is still written as version 1, without the new sections', () => {
+    const b = JSON.parse(JSON.stringify(makeBackup({ ...data, ancientSources: [], names: [] }, texts)));
+    expect(b.version).toBe(1);
+    expect(Object.keys(b.data)).not.toEqual(expect.arrayContaining(['ancientSources']));
+    expect(parseBackup(JSON.stringify(b)).data.names).toEqual([]);
+  });
+});
+
+describe('primary sources and names in the store', async () => {
+  const { data: rl, texts: rlTexts } = await loadEgyptologyProject('religion');
+  const open = async () => { const s = new Store(new MemoryAdapter()); await s.init(); await s.installProject(structuredClone(rl), structuredClone(rlTexts)); return s; };
+  const sorted = (d: ProjectData) => Object.fromEntries((['claims', 'relations', 'names', 'ancientSources', 'concepts'] as const).map((k) => [k, [...d[k]].sort((a, b) => a.id.localeCompare(b.id))]));
+  it('deleting a source, a name, a claim or a publication leaves no dangling link, and undo restores all', async () => {
+    const store = await open(), d = () => store.getState().data!, before = sorted(structuredClone(d()));
+    const source = rl.claims.flatMap((c) => c.sourceRefs ?? [])[0]!.sourceId, name = rl.names.find((n) => n.links.length)!.links[0]!.to;
+    const c = rl.ancientSources.flatMap((s) => s.passages.flatMap((p) => p.cruxes.flatMap((x) => x.options))).find((o) => o.claimId)!;
+    for (const [id, remove] of [[source, () => store.removeAncientSource(source)], [name, () => store.removeName(name)], [c.claimId!, () => store.removeClaims([c.claimId!])], [c.publicationId!, () => store.removePublications([c.publicationId!])]] as const) {
+      const undo = await remove();
+      expect([id, JSON.stringify(sorted(d())).includes(`"${id}"`)]).toEqual([id, false]);
+      await undo();
+      expect(sorted(structuredClone(d()))).toEqual(before);
+    }
   });
 });

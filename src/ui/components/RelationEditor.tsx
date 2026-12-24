@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Origin, Relation, RelationBasis, RelationType } from '../../domain/types';
 import { RELATIONS, relationTerm } from '../../domain/vocab';
+import { formatYear } from '../../domain/dates';
 import { shortCitation } from '../../domain/citation';
 import { newId, now } from '../../domain/util';
 import { relationProblems } from '../../domain/rules';
@@ -18,7 +19,7 @@ export function RelationEditor({ relation, seed, onClose }: { relation?: Relatio
   const init = relation ?? seed ?? {};
   const [f, setF] = useState({
     from: init.from ?? '', to: init.to ?? '', type: init.type ?? ('supports' as RelationType), basis: init.basis ?? ('inferred' as RelationBasis), rationale: init.rationale ?? '',
-    evidenceQuote: relation?.evidenceQuote ?? '', evidencePublicationId: relation?.evidencePublicationId ?? '', evidenceLocator: relation?.evidenceLocator ?? '',
+    evidenceQuote: relation?.evidenceQuote ?? '', evidencePublicationId: relation?.evidencePublicationId ?? '', evidenceLocator: relation?.evidenceLocator ?? '', promptedBy: relation?.promptedBy,
   });
   const [problems, setProblems] = useState<string[]>([]);
   const [check, setCheck] = useState('');
@@ -35,6 +36,7 @@ export function RelationEditor({ relation, seed, onClose }: { relation?: Relatio
     const value: Relation = {
       id: relation?.id ?? newId('r'), projectId: data.project.id, from: f.from, to: f.to, type: f.type, basis: f.basis, rationale: f.rationale.trim(),
       evidenceQuote: documented ? f.evidenceQuote.trim() : undefined, evidencePublicationId: documented ? f.evidencePublicationId : undefined, evidenceLocator: documented ? f.evidenceLocator.trim() || undefined : undefined,
+      promptedBy: f.promptedBy,
       origin: f.rationale.trim() !== (init.rationale ?? '') ? 'researcher' : origin, createdAt: relation?.createdAt ?? now(),
     };
     if (await act(() => store.put('relations', value), relation ? 'Relation updated.' : 'Relation recorded.')) onClose();
@@ -65,6 +67,7 @@ export function RelationEditor({ relation, seed, onClose }: { relation?: Relatio
           <Field label="Page or locator">{(p) => <input {...p} value={f.evidenceLocator} onChange={(e) => set({ evidenceLocator: e.target.value })} />}</Field>
           <p className="field-wide"><Button small disabled={!f.evidenceQuote.trim() || !f.evidencePublicationId} onClick={() => void verify()}>Check against the attached text</Button> <span role="status" className="hint">{check}</span></p>
         </>}
+        {data.ancientSources.some((s) => s.events.length) && <Field label="Prompted by a discovery" wide hint="Choose one only if the later author responds to it.">{(p) => <select {...p} value={f.promptedBy ? `${f.promptedBy.sourceId}/${f.promptedBy.eventId}` : ''} onChange={(e) => { const [sourceId, eventId] = e.target.value.split('/'); set({ promptedBy: sourceId && eventId ? { sourceId, eventId } : undefined }); }}><option value="">Not recorded</option>{data.ancientSources.flatMap((s) => s.events.map((x) => <option key={x.id} value={`${s.id}/${x.id}`}>{formatYear(x.year)}: {x.label}</option>))}</select>}</Field>}
         <Field label="Why do you relate them?" wide>{(p) => <textarea {...p} rows={3} value={f.rationale} onChange={(e) => set({ rationale: e.target.value })} />}</Field>
       </div>
       {problems.length > 0 && <div className="notice notice-error" role="alert">{problems.map((p) => <p key={p}>{p}</p>)}</div>}

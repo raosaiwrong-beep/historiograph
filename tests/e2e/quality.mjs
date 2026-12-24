@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { equal, newProject, ok, openDemo, root, test, visit } from './harness.mjs';
+import { openEgyptology } from './egyptology.mjs';
 
 const VIEWS = ['overview', 'library', 'library-dbbenn', 'claims', 'claims-dc11', 'verification', 'verification-dc25', 'genealogy', 'timeline', 'controversies', 'controversies-dvphilosophy', 'concepts', 'concepts-dkwater', 'gaps', 'notebook', 'notebook-dn01', 'export', 'preferences', 'projects'];
 const axe = await readFile(path.join(root, 'node_modules/axe-core/axe.min.js'), 'utf8');
@@ -28,6 +29,32 @@ for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark
     await page.getByRole('button', { name: 'Record a claim' }).click();
     await audit(page, 'claim editor');
     ok(await page.evaluate(() => { const d = document.querySelector('dialog').getBoundingClientRect(); return d.left >= 0 && d.right <= innerWidth && d.bottom <= innerHeight + 1; }), 'dialog fits');
+  });
+
+const ANCIENT = ['overview', 'sources', 'sources-exowenamun', 'names', 'names-exnkush', 'interpretations', 'interpretations-exowenamun', 'reigns', 'reigns-18', 'signs', 'claims-exc06', 'projects'];
+for (const [label, options] of [['desktop, light', {}], ['desktop, dark', { dark: true }], ['phone, light', { phone: true }], ['phone, dark', { phone: true, dark: true }]])
+  test(`accessibility and overflow in the Egyptology views [${label}]`, options, async ({ page, url }) => {
+    await page.addInitScript(axe);
+    await openEgyptology(page, url, 'Egypt and its neighbours: Nubia, Mesopotamia and the Mediterranean');
+    for (const v of ANCIENT) {
+      await visit(page, v);
+      await page.waitForTimeout(150);
+      await audit(page, v);
+      equal(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), 0, `${v} sideways overflow`);
+    }
+    if (options.phone) for (const v of ANCIENT) {
+      await page.setViewportSize({ width: 340, height: 700 });
+      await visit(page, v);
+      equal(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), 0, `${v} sideways overflow on a narrow phone`);
+    }
+    await visit(page, 'sources-exowenamun');
+    for (const name of ['Edit', 'Add passage', 'Add event', 'Record a disputed place in Column 2, lines 19–22', 'Edit passage Column 2, lines 19–22']) {
+      await page.getByRole('button', { name, exact: true }).first().click();
+      await page.locator('dialog').waitFor();
+      await audit(page, `dialog: ${name}`);
+      await page.keyboard.press('Escape');
+      await page.locator('dialog').waitFor({ state: 'detached' });
+    }
   });
 
 test('keyboard: search opens, finds and goes to a claim; Escape closes', async ({ page, url }) => {

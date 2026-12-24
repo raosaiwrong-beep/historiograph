@@ -1,0 +1,2308 @@
+{
+ "data": {
+  "project": {
+   "id": "phgdemo",
+   "title": "Who made Egyptology? Rival schools, methods and aims",
+   "question": "How did competing scholarly traditions shape what Egyptology studies, and what did they leave out?",
+   "description": "Priority disputes, philology in Berlin, excavation under British rule, the claims of museums, and the late admission of Africa to the picture. The scholars themselves are the sources here. Their books are read as evidence of how the subject was made.",
+   "discipline": "History of scholarship",
+   "questions": [
+    {
+     "id": "hgh1",
+     "text": "Is there one history of Egyptology or many?",
+     "status": "partial",
+     "note": "Compare Bednarski’s “result of European enquiry” with the global history that he later edited."
+    },
+    {
+     "id": "hgh2",
+     "text": "Where do the Egyptian workmen and scholars appear in these books?",
+     "status": "open",
+     "note": "In the passages quoted here they are nameless. Elsewhere in the same book Petrie names one helper, Ali Gabri (p. 13)."
+    },
+    {
+     "id": "hgh3",
+     "text": "When did the excavated object become as important as the text?",
+     "status": "partial",
+     "note": "Petrie (1904) and Breasted (1905) wrote within a year of each other and asked for different reforms."
+    },
+    {
+     "id": "hgh4",
+     "text": "How did African history come to be left out?",
+     "status": "partial",
+     "note": "Moreno García traces it to exceptionalism. Du Bois had objected in 1915."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "hgpyoung",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Young",
+      "given": "Thomas"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "An Account of Some Recent Discoveries in Hieroglyphical Literature, and Egyptian Antiquities",
+    "year": 1823,
+    "publisher": "John Murray",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/74347",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpchampollion",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Champollion",
+      "given": "Jean-François"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Précis du système hiéroglyphique des anciens Égyptiens",
+    "year": 1824,
+    "publisher": "Treuttel et Würtz",
+    "place": "Paris",
+    "language": "French",
+    "url": "https://archive.org/details/prcisdusystm00cham",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgplife",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Erman",
+      "given": "Adolf"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Life in Ancient Egypt",
+    "translators": [
+     {
+      "family": "Tirard",
+      "given": "H. M."
+     }
+    ],
+    "year": 1885,
+    "editionYear": 1894,
+    "edition": "English translation of 1894; first published in German in 1885",
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "originalLanguage": "German",
+    "url": "https://archive.org/details/lifeinancientegy00ermauoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgptenyears",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Ten Years’ Digging in Egypt, 1881–1891",
+    "year": 1892,
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/52570",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpmethods",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Methods & Aims in Archaeology",
+    "year": 1904,
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/methodsaimsinarc00petruoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgphistory",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Egypt from the Earliest Times to the Persian Conquest",
+    "year": 1905,
+    "editionYear": 1909,
+    "edition": "Second edition, fully revised",
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/historyofegyptfr00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgptreasury",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Weigall",
+      "given": "Arthur E. P."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Treasury of Ancient Egypt",
+    "year": 1911,
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/16160",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpdubois",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Du Bois",
+      "given": "W. E. B."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Negro",
+    "year": 1915,
+    "publisher": "Holt",
+    "place": "New York",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/15359",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpdavid",
+    "projectId": "phgdemo",
+    "type": "article",
+    "title": "William Flinders Petrie and the Egyptology Collection at the Manchester Museum, England",
+    "authors": [
+     {
+      "family": "David",
+      "given": "A. Rosalie"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2004,
+    "containerTitle": "Buried History: The Journal of the Australian Institute of Archaeology",
+    "publisher": "Australian Institute of Archaeology",
+    "volume": "39",
+    "pages": "3–10",
+    "doi": "10.62614/37rr6c84",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgphg4",
+    "projectId": "phgdemo",
+    "type": "other",
+    "title": "Egyptology",
+    "authors": [
+     {
+      "family": "Bednarski",
+      "given": "Andrew"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2012,
+    "containerTitle": "The Encyclopedia of Ancient History",
+    "publisher": "Wiley",
+    "isbn": "9781405179355",
+    "doi": "10.1002/9781444338386.wbeah15139",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpbednarski",
+    "projectId": "phgdemo",
+    "type": "other",
+    "title": "The nature and history of Egyptology",
+    "authors": [
+     {
+      "family": "Bednarski",
+      "given": "Andrew"
+     }
+    ],
+    "editors": [
+     {
+      "family": "Shaw",
+      "given": "Ian"
+     },
+     {
+      "family": "Bloxam",
+      "given": "Elizabeth"
+     }
+    ],
+    "translators": [],
+    "year": 2015,
+    "containerTitle": "The Oxford Handbook of Egyptology",
+    "publisher": "Oxford University Press",
+    "pages": "31–47",
+    "isbn": "9780199271870",
+    "doi": "10.1093/oxfordhb/9780199271870.013.2",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpvanhaarlem",
+    "projectId": "phgdemo",
+    "type": "article",
+    "title": "‘But He Has Broken Every Jar in the Place, as He Said He Would …’: Letters of Petrie to von Bissing: A Short Contribution to the History of Egyptology",
+    "authors": [
+     {
+      "family": "van Haarlem",
+      "given": "Willem"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2019,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "publisher": "SAGE Publications",
+    "volume": "105",
+    "issue": "1",
+    "pages": "143–147",
+    "doi": "10.1177/0307513319885096",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpwengrow",
+    "projectId": "phgdemo",
+    "type": "other",
+    "title": "Egyptology and cognate disciplines",
+    "authors": [
+     {
+      "family": "Wengrow",
+      "given": "David"
+     }
+    ],
+    "editors": [
+     {
+      "family": "Shaw",
+      "given": "Ian"
+     },
+     {
+      "family": "Bloxam",
+      "given": "Elizabeth"
+     }
+    ],
+    "translators": [],
+    "year": 2020,
+    "containerTitle": "The Oxford Handbook of Egyptology",
+    "publisher": "Oxford University Press",
+    "pages": "47–64",
+    "isbn": "9780199271870",
+    "doi": "10.1093/oxfordhb/9780199271870.013.3",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgphg5",
+    "projectId": "phgdemo",
+    "type": "book",
+    "title": "A History of World Egyptology",
+    "authors": [],
+    "editors": [
+     {
+      "family": "Bednarski",
+      "given": "Andrew"
+     },
+     {
+      "family": "Dodson",
+      "given": "Aidan"
+     },
+     {
+      "family": "Ikram",
+      "given": "Salima"
+     }
+    ],
+    "translators": [],
+    "year": 2021,
+    "publisher": "Cambridge University Press",
+    "isbn": "9781107477360",
+    "doi": "10.1017/9781107477360",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpmoreno",
+    "projectId": "phgdemo",
+    "type": "other",
+    "title": "Egyptology and African History",
+    "authors": [
+     {
+      "family": "Moreno García",
+      "given": "Juan C"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "containerTitle": "Oxford Research Encyclopedia of African History",
+    "publisher": "Oxford University PressNew York, NY",
+    "isbn": "9780197851722",
+    "doi": "10.1093/acrefore/9780190277734.013.1280",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "hgsyoung",
+    "projectId": "phgdemo",
+    "publicationId": "hgpyoung",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 779,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/74347/pg74347-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "hgschampollion",
+    "projectId": "phgdemo",
+    "publicationId": "hgpchampollion",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 2622,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/prcisdusystm00cham. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "hgslife",
+    "projectId": "phgdemo",
+    "publicationId": "hgplife",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 500,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/lifeinancientegy00ermauoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "hgshistory",
+    "projectId": "phgdemo",
+    "publicationId": "hgphistory",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 894,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofegyptfr00brea. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "hgsmethods",
+    "projectId": "phgdemo",
+    "publicationId": "hgpmethods",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1214,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/methodsaimsinarc00petruoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "hgstenyears",
+    "projectId": "phgdemo",
+    "publicationId": "hgptenyears",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 386,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/52570/pg52570-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "hgsvanhaarlem",
+    "projectId": "phgdemo",
+    "publicationId": "hgpvanhaarlem",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 179,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgstreasury",
+    "projectId": "phgdemo",
+    "publicationId": "hgptreasury",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 353,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/16160/pg16160-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "hgsdubois",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdubois",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 456,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/15359/pg15359-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "hgswengrow",
+    "projectId": "phgdemo",
+    "publicationId": "hgpwengrow",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 211,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgshg4",
+    "projectId": "phgdemo",
+    "publicationId": "hgphg4",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 163,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgsbednarski",
+    "projectId": "phgdemo",
+    "publicationId": "hgpbednarski",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 160,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgshg5",
+    "projectId": "phgdemo",
+    "publicationId": "hgphg5",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 224,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgsmoreno",
+    "projectId": "phgdemo",
+    "publicationId": "hgpmoreno",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 172,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgsdavid",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdavid",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 89,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "hgc01",
+    "projectId": "phgdemo",
+    "publicationId": "hgpyoung",
+    "quotation": "the only single step, which leads at once to an extensive result, should have been made by a Foreigner",
+    "anchor": {
+     "sourceId": "hgsyoung",
+     "start": 574,
+     "end": 676
+    },
+    "normalized": "A foreigner took the decisive step on ground that an Englishman had prepared.",
+    "normalizedOrigin": "demo",
+    "page": "xi",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgknational"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorosetta"
+     }
+    ],
+    "nameIds": [
+     "hgnyoungp",
+     "hgnchampollionp"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc02",
+    "projectId": "phgdemo",
+    "publicationId": "hgpchampollion",
+    "quotation": "celles de huit d'entre eux sont inexactes",
+    "anchor": {
+     "sourceId": "hgschampollion",
+     "start": 744,
+     "end": 785
+    },
+    "normalized": "Most of the sign values proposed by Young were wrong; the discovery is Champollion’s own.",
+    "normalizedOrigin": "demo",
+    "locator": "Introduction",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgknational"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgorosetta"
+     }
+    ],
+    "nameIds": [
+     "hgnchampollionp",
+     "hgnyoungp"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc03",
+    "projectId": "phgdemo",
+    "publicationId": "hgplife",
+    "quotation": "he would almost regard the present work as a commentary on those great publications",
+    "anchor": {
+     "sourceId": "hgslife",
+     "start": 341,
+     "end": 424
+    },
+    "normalized": "A history of Egyptian life can be written from published texts and pictures.",
+    "normalizedOrigin": "demo",
+    "locator": "Preface",
+    "type": "methodological",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkevidence",
+     "hgknational"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "hgnermanp"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Said of Erman by the translator, H. M. Tirard. The two publications are Lepsius’s Denkmäler and the Select Papyri of the British Museum.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc04",
+    "projectId": "phgdemo",
+    "publicationId": "hgphistory",
+    "quotation": "exhibit a degree of incompleteness and inaccuracy not, in the author's judgment, to be found in any other branch of epigraphic science",
+    "anchor": {
+     "sourceId": "hgshistory",
+     "start": 602,
+     "end": 736
+    },
+    "normalized": "Most published copies of Egyptian documents are so faulty that history must go back to the originals.",
+    "normalizedOrigin": "demo",
+    "locator": "Preface",
+    "type": "methodological",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkevidence"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "hgnbreastedp"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc05",
+    "projectId": "phgdemo",
+    "publicationId": "hgpmethods",
+    "quotation": "The unpardonable crime in archaeology is destroying evidence which can never be recovered; and every discovery does destroy evidence unless it is intelligently recorded.",
+    "anchor": {
+     "sourceId": "hgsmethods",
+     "start": 261,
+     "end": 430
+    },
+    "normalized": "An unrecorded find is a loss. Recording matters more than possessing.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter V",
+    "type": "methodological",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkevidence",
+     "hgkownership"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgotanis"
+     }
+    ],
+    "nameIds": [
+     "hgnpetriep"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc06",
+    "projectId": "phgdemo",
+    "publicationId": "hgptenyears",
+    "quotation": "under the usual system of leaving Arab overseers to manage excavations, all such discoveries are utterly destroyed",
+    "anchor": {
+     "sourceId": "hgstenyears",
+     "start": 271,
+     "end": 385
+    },
+    "normalized": "Finds are lost when the excavator leaves the work to local overseers.",
+    "normalizedOrigin": "demo",
+    "page": "35",
+    "type": "evaluative",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkinvisible",
+     "hgkevidence"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgotanis",
+      "passageId": "hggtanisblack"
+     }
+    ],
+    "nameIds": [
+     "hgnpetriep"
+    ],
+    "evidence": [
+     {
+      "id": "hgvc060",
+      "stance": "against",
+      "text": "Petrie blames overseers as a class, names none, and offers no comparison.",
+      "kind": "interpretation",
+      "origin": "demo"
+     },
+     {
+      "id": "hgvc061",
+      "stance": "against",
+      "text": "The same book praises an Egyptian helper by name: Ali Gabri, “one of the most intelligent men of the place”.",
+      "publicationId": "hgptenyears",
+      "locator": "p. 13",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc07",
+    "projectId": "phgdemo",
+    "publicationId": "hgpvanhaarlem",
+    "quotation": "asking von Bissing to keep an eye on him",
+    "anchor": {
+     "sourceId": "hgsvanhaarlem",
+     "start": 138,
+     "end": 178
+    },
+    "normalized": "Petrie’s letters show that competition for sites divided excavators of different nations.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgknational"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgoletters"
+     }
+    ],
+    "nameIds": [
+     "hgnpetriep",
+     "hgnabydosp"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc08",
+    "projectId": "phgdemo",
+    "publicationId": "hgptreasury",
+    "quotation": "Egypt itself is the true museum for Egyptian antiquities",
+    "anchor": {
+     "sourceId": "hgstreasury",
+     "start": 193,
+     "end": 249
+    },
+    "normalized": "Antiquities belong in Egypt and not in museums abroad.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 295",
+    "type": "evaluative",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkownership"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "hgnservice"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Weigall wrote as an inspector of the Department of Antiquities.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc09",
+    "projectId": "phgdemo",
+    "publicationId": "hgpmethods",
+    "quotation": "there continues the plundering of sites in the interest of show museums",
+    "anchor": {
+     "sourceId": "hgsmethods",
+     "start": 864,
+     "end": 935
+    },
+    "normalized": "Museums that want attractive pieces cause the wrecking of sites.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter XIII, p. 171",
+    "type": "causal",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkownership",
+     "hgkevidence"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "hgnpetriep"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc10",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdubois",
+    "quotation": "With mulatto Egypt black Africa was always in closest touch",
+    "anchor": {
+     "sourceId": "hgsdubois",
+     "start": 146,
+     "end": 205
+    },
+    "normalized": "Egypt belongs to the history of Africa.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter III",
+    "type": "historiographical",
+    "discipline": "History",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkexceptional"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The racial term is that of the author’s time.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc11",
+    "projectId": "phgdemo",
+    "publicationId": "hgpwengrow",
+    "quotation": "its theoretical concerns often derive from fields such as literary studies and art history, which assume certain categories of knowledge that are often lacking, or only obliquely attested, for ancient Egypt",
+    "anchor": {
+     "sourceId": "hgswengrow",
+     "start": 4,
+     "end": 210
+    },
+    "normalized": "Egyptology digs like archaeology but thinks with ideas borrowed from literature and art history, which do not always fit.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "methodological",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkdiscipline",
+     "hgkevidence"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc12",
+    "projectId": "phgdemo",
+    "publicationId": "hgphg4",
+    "quotation": "regarded largely as the result of European enquiry spanning more than two thousand years of contact and cultural exchange",
+    "anchor": {
+     "sourceId": "hgshg4",
+     "start": 41,
+     "end": 162
+    },
+    "normalized": "Egyptology is usually seen as a European achievement.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkdiscipline",
+     "hgknational"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc13",
+    "projectId": "phgdemo",
+    "publicationId": "hgpbednarski",
+    "quotation": "what it means to ‘do’ Egyptology remains poorly defined, despite the continued abundance and popularity of Egyptological work",
+    "anchor": {
+     "sourceId": "hgsbednarski",
+     "start": 34,
+     "end": 159
+    },
+    "normalized": "The discipline has never defined itself clearly, and its history is needed for that.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkdiscipline"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc14",
+    "projectId": "phgdemo",
+    "publicationId": "hgphg5",
+    "quotation": "the volume investigates how territories around the world have engaged with, and have been inspired by, ancient Egypt and its study",
+    "anchor": {
+     "sourceId": "hgshg5",
+     "start": 46,
+     "end": 176
+    },
+    "normalized": "The study of Egypt has many regional histories, not one European one.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkdiscipline",
+     "hgknational"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc15",
+    "projectId": "phgdemo",
+    "publicationId": "hgpmoreno",
+    "quotation": "a geographically African but, quite self-contradictorily, culturally non-African society",
+    "anchor": {
+     "sourceId": "hgsmoreno",
+     "start": 83,
+     "end": 171
+    },
+    "normalized": "Egyptology long treated Egypt as an exception in Africa. Archaeology has corrected this only since the late twentieth century.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkexceptional"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "hgvc150",
+      "stance": "for",
+      "text": "Pharaonic texts that stress difference from the neighbours were read too literally.",
+      "publicationId": "hgpmoreno",
+      "locator": "abstract",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "hgvc151",
+      "stance": "for",
+      "text": "Work in regions around Egypt shows achievements that owe little to it.",
+      "publicationId": "hgpmoreno",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc16",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdavid",
+    "quotation": "for many years, he financed his excavations",
+    "anchor": {
+     "sourceId": "hgsdavid",
+     "start": 45,
+     "end": 88
+    },
+    "normalized": "Petrie’s career was saved by a manufacturer’s money, and two museums grew from it.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkownership",
+     "hgknational"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgocollections"
+     }
+    ],
+    "nameIds": [
+     "hgnhaworth",
+     "hgnpetriep",
+     "hgnedwards"
+    ],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "hgt1",
+    "projectId": "phgdemo",
+    "from": "hgc02",
+    "to": "hgc01",
+    "type": "criticizes",
+    "basis": "documented",
+    "rationale": "Champollion’s Précis of 1824 answers Young’s account of 1823. He finds that Young’s studies gave no certain light on the system, while calling them important preparatory work.",
+    "evidenceQuote": "ses travaux ne nous ont fourni aucune lumière certaine",
+    "evidencePublicationId": "hgpchampollion",
+    "evidenceLocator": "Introduction",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt2",
+    "projectId": "phgdemo",
+    "from": "hgc04",
+    "to": "hgc03",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "A commentary on published plates is worth as much as the plates. Breasted trusts few of them.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt3",
+    "projectId": "phgdemo",
+    "from": "hgc04",
+    "to": "hgc05",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Two reformers in two years: one collates inscriptions, the other records what lies around them.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt4",
+    "projectId": "phgdemo",
+    "from": "hgc05",
+    "to": "hgc06",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "From blaming the overseer to a rule for every excavator.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt5",
+    "projectId": "phgdemo",
+    "from": "hgc09",
+    "to": "hgc05",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "The wish to possess is named as the cause of the loss.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt6",
+    "projectId": "phgdemo",
+    "from": "hgc08",
+    "to": "hgc09",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both write against the wishes of museums abroad. Petrie objects to the wrecking of sites, Weigall to the export of what is found.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt7",
+    "projectId": "phgdemo",
+    "from": "hgc16",
+    "to": "hgc09",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Petrie attacked show museums, yet two museum collections in England grew from his own excavations.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt8",
+    "projectId": "phgdemo",
+    "from": "hgc07",
+    "to": "hgc02",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Eighty years after the decipherment, rivalry between nations is about sites and no longer about signs.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt9",
+    "projectId": "phgdemo",
+    "from": "hgc12",
+    "to": "hgc02",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "The story of the decipherment is the best-known part of the European version.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt10",
+    "projectId": "phgdemo",
+    "from": "hgc14",
+    "to": "hgc12",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "The view that the encyclopedia reports is widened in the later book, which has the same editor among others.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt11",
+    "projectId": "phgdemo",
+    "from": "hgc14",
+    "to": "hgc13",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Regional histories are one answer to the call for a history of the discipline.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt12",
+    "projectId": "phgdemo",
+    "from": "hgc11",
+    "to": "hgc13",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both, in the same handbook, find the discipline unsettled. Wengrow points to theory and data that come from different fields.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt13",
+    "projectId": "phgdemo",
+    "from": "hgc11",
+    "to": "hgc04",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Breasted expected better copies to put the subject right. If the categories themselves are borrowed, better copies are not enough. The abstract does not mention Breasted.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt14",
+    "projectId": "phgdemo",
+    "from": "hgc15",
+    "to": "hgc10",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "A century after Du Bois, the place of Egypt in Africa is argued from within the subject. No link between the two authors has been checked.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt15",
+    "projectId": "phgdemo",
+    "from": "hgc15",
+    "to": "hgc12",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "A history told as European enquiry is part of what made Egypt an exception.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "hgkevidence",
+    "projectId": "phgdemo",
+    "name": "What counts as evidence",
+    "scopeNote": "Inscription, beautiful object or everything in the ground.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "hgaevidencetexts",
+      "term": "the original monument itself",
+      "language": "English",
+      "tradition": "Breasted",
+      "periodLabel": "1905",
+      "periodStart": 1905,
+      "periodEnd": 1905,
+      "meaning": "The inscription, copied again and correctly.",
+      "publicationId": "hgphistory",
+      "locator": "Preface",
+      "claimIds": [
+       "hgc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "hgaevidencerecord",
+      "term": "evidence",
+      "language": "English",
+      "tradition": "Petrie",
+      "periodLabel": "1904",
+      "periodStart": 1904,
+      "periodEnd": 1904,
+      "meaning": "Every find with its place, grouping and date; it dies if it is not recorded.",
+      "publicationId": "hgpmethods",
+      "locator": "Chapter V",
+      "claimIds": [
+       "hgc05"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "hgaevidencetheory",
+      "term": "its own source material",
+      "language": "English",
+      "tradition": "Wengrow",
+      "periodLabel": "2020",
+      "periodStart": 2020,
+      "periodEnd": 2020,
+      "meaning": "A burden: the abundance of objects and texts holds back theory.",
+      "publicationId": "hgpwengrow",
+      "locator": "abstract",
+      "claimIds": [
+       "hgc11"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "hgqevidence0",
+      "a": "hgaevidencetexts",
+      "b": "hgaevidencerecord",
+      "judgement": "partial",
+      "reasoning": "Both demand accuracy. Only one of them needs the soil.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgqevidence1",
+      "a": "hgaevidencerecord",
+      "b": "hgaevidencetheory",
+      "judgement": "distinct",
+      "reasoning": "For Petrie more evidence is always better. Wengrow asks what it is evidence for.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "hgknational",
+    "projectId": "phgdemo",
+    "name": "National traditions",
+    "scopeNote": "French, British, German and American schools, with rivalry over priority and concessions.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "hgkownership",
+    "projectId": "phgdemo",
+    "name": "Who owns the finds?",
+    "scopeNote": "Museums abroad, the Department of Antiquities, collectors and dealers.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "hgkexceptional",
+    "projectId": "phgdemo",
+    "name": "Exceptionalism",
+    "scopeNote": "Egypt treated as unlike its neighbours and as a forerunner of Europe.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "hgkinvisible",
+    "projectId": "phgdemo",
+    "name": "Invisible workers",
+    "scopeNote": "Egyptian foremen, diggers, inspectors and scholars whom the published books seldom name.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "hgkdiscipline",
+    "projectId": "phgdemo",
+    "name": "What is Egyptology?",
+    "scopeNote": "A philology, an archaeology, an area study, or a public fascination.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "hgw1",
+    "projectId": "phgdemo",
+    "title": "Text or trench?",
+    "centralQuestion": "What should Egyptology be built on?",
+    "methodological": [
+     "Can one scholar still do both?"
+    ],
+    "unresolved": [
+     "Only one German work is included, and through an English translation."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "hgw1p0",
+      "label": "Published documents",
+      "summary": "Read what has been collected.",
+      "claimIds": [
+       "hgc03"
+      ]
+     },
+     {
+      "id": "hgw1p1",
+      "label": "Originals",
+      "summary": "Copy everything again.",
+      "claimIds": [
+       "hgc04"
+      ]
+     },
+     {
+      "id": "hgw1p2",
+      "label": "The ground",
+      "summary": "Record every find in its place.",
+      "claimIds": [
+       "hgc05",
+       "hgc09"
+      ]
+     },
+     {
+      "id": "hgw1p3",
+      "label": "Neither is enough",
+      "summary": "The questions themselves need examination.",
+      "claimIds": [
+       "hgc11"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hgw2",
+    "projectId": "phgdemo",
+    "title": "Where do the finds belong?",
+    "centralQuestion": "Egypt or the museums of the world?",
+    "methodological": [
+     "Whose opinion is missing from this list?"
+    ],
+    "unresolved": [
+     "No Egyptian author is quoted. See the gap below."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "hgw2p0",
+      "label": "In Egypt",
+      "summary": "Only there are they understood.",
+      "claimIds": [
+       "hgc08"
+      ]
+     },
+     {
+      "id": "hgw2p1",
+      "label": "Wherever the record is kept",
+      "summary": "Knowledge counts, not the place.",
+      "claimIds": [
+       "hgc05",
+       "hgc09"
+      ]
+     },
+     {
+      "id": "hgw2p2",
+      "label": "With those who paid",
+      "summary": "Excavation depended on patrons.",
+      "claimIds": [
+       "hgc16"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "hgu1",
+    "projectId": "phgdemo",
+    "key": "demo-hg-1",
+    "kind": "custom",
+    "title": "Egyptian Egyptologists are missing here",
+    "reasoning": "All older authors in this project are Europeans or Americans. Petrie blames Arab overseers and names a helper, Ali Gabri, but no passage quoted here names an Egyptian colleague.",
+    "limitations": "This is a gap in the project and not a discovery. Histories of Egyptian Egyptology exist and should be read first.",
+    "nextStep": "Begin with the chapter on Egypt in A History of World Egyptology (2021), then add works by Egyptian scholars, such as Ahmad Kamal and Selim Hassan (names added in review from general knowledge), as publications with their own claims.",
+    "claimIds": [
+     "hgc06",
+     "hgc12",
+     "hgc14"
+    ],
+    "conceptIds": [
+     "hgkinvisible",
+     "hgknational"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "hgz1",
+    "projectId": "phgdemo",
+    "title": "Scholars as sources",
+    "body": "In other projects Petrie and Breasted are authorities or opponents. Here they are witnesses.\n\nPetrie calls the destruction of evidence a crime [[claim:hgc05]] and in the same spirit blames unnamed overseers [[claim:hgc06]]. Both sentences belong to the history of his method.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgz2",
+    "projectId": "phgdemo",
+    "title": "Before quoting older terms",
+    "body": "Several authors use racial words that were common in their time. They are kept inside quotations because the wording is evidence [[claim:hgc10]] [[claim:hgc15]]. They are not used in the paraphrases.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "hgoletters",
+    "projectId": "phgdemo",
+    "title": "Letters of Petrie to von Bissing",
+    "aliases": [
+     "Petrie letters Allard Pierson"
+    ],
+    "category": "other",
+    "evidence": [
+     "textual"
+    ],
+    "language": "English",
+    "genre": "Letters",
+    "holding": "Allard Pierson Museum, Amsterdam",
+    "dateLabel": "1899–1911",
+    "dateNotBefore": 1899,
+    "dateNotAfter": 1911,
+    "description": "Reports on work and complaints about a rival and about the antiquities service.",
+    "ids": {},
+    "events": [
+     {
+      "id": "hgelettersed",
+      "kind": "published",
+      "year": 2019,
+      "label": "Presented by Willem van Haarlem",
+      "publicationId": "hgpvanhaarlem",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstract of van Haarlem (2019).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgorosetta",
+    "projectId": "phgdemo",
+    "title": "Rosetta Stone",
+    "aliases": [
+     "Decree of Memphis",
+     "Rosetta inscription"
+    ],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Egyptian and Greek",
+    "script": "Hieroglyphs, Demotic, Greek",
+    "findspot": "Rashid (Rosetta)",
+    "holding": "British Museum, London",
+    "dateLabel": "196 BCE",
+    "dateNotBefore": -196,
+    "dateNotAfter": -196,
+    "description": "A priestly decree in three scripts, here the object of a dispute over credit.",
+    "ids": {},
+    "events": [
+     {
+      "id": "hgerosettafoundstone",
+      "kind": "found",
+      "year": 1799,
+      "label": "Found by French soldiers at Rashid",
+      "note": "The commonly given year, not taken from the works in this project.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgotanis",
+    "projectId": "phgdemo",
+    "title": "Carbonised papyri of Tanis",
+    "aliases": [
+     "Tanis papyri",
+     "Sign papyrus"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual",
+     "archaeological"
+    ],
+    "language": "Egyptian and Greek",
+    "script": "Hieroglyphs, hieratic, Demotic, Greek",
+    "findspot": "Tanis",
+    "dateLabel": "Roman period",
+    "dateNotBefore": -30,
+    "dateNotAfter": 200,
+    "description": "Burnt papyri from a house, among them a list of signs. They survived because the digger watched for them.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "hggtanisblack",
+      "label": "Petrie on reading the burnt papyri",
+      "versions": [
+       {
+        "id": "hgvtanisblack0",
+        "kind": "translation",
+        "language": "English",
+        "text": "being carbonized, the whole mass is black, and it is only by reflected light that it is possible to read anything",
+        "credit": "W. M. F. Petrie, 1892",
+        "publicationId": "hgptenyears",
+        "locator": "p. 35",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmtanisblack0",
+        "text": "The note records how the find was treated, and not only what it said.",
+        "kind": "archaeological",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Described from Petrie, Ten Years’ Digging in Egypt. The date entered is the usual one and is not Petrie’s.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgocollections",
+    "projectId": "phgdemo",
+    "title": "Petrie’s finds in London and Manchester",
+    "aliases": [],
+    "category": "object",
+    "evidence": [
+     "archaeological"
+    ],
+    "holding": "Petrie Museum, London; Manchester Museum",
+    "dateLabel": "Collected from the 1880s",
+    "dateNotBefore": 1886,
+    "dateNotAfter": 1912,
+    "description": "Two museum collections that grew out of privately financed excavations.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstract of David (2004).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "hgnyoungp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Thomas Young",
+    "variants": [],
+    "start": 1773,
+    "end": 1829,
+    "dateLabel": "1773–1829",
+    "description": "British physician and physicist who worked on the Rosetta Stone.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [
+     {
+      "id": "hglyoungp0",
+      "to": "hgnchampollionp",
+      "label": "rival of",
+      "publicationId": "hgpyoung",
+      "locator": "p. 43",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnchampollionp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Jean-François Champollion",
+    "variants": [],
+    "start": 1790,
+    "end": 1832,
+    "dateLabel": "1790–1832",
+    "description": "French scholar who deciphered the hieroglyphs.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnermanp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Adolf Erman",
+    "variants": [],
+    "start": 1854,
+    "end": 1937,
+    "dateLabel": "1854–1937",
+    "description": "Berlin Egyptologist and grammarian.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnpetriep",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "W. M. Flinders Petrie",
+    "variants": [],
+    "start": 1853,
+    "end": 1942,
+    "dateLabel": "1853–1942",
+    "description": "British excavator.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "hgrpetriep0",
+      "periodLabel": "1886",
+      "start": 1886,
+      "end": 1886,
+      "role": "Without support after leaving the Egypt Exploration Fund",
+      "basis": "interpretation",
+      "publicationId": "hgpdavid",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     },
+     {
+      "id": "hgrpetriep1",
+      "periodLabel": "1899–1911",
+      "start": 1899,
+      "end": 1911,
+      "role": "Rival of Amélineau for the concession at Abydos",
+      "basis": "textual",
+      "publicationId": "hgpvanhaarlem",
+      "locator": "abstract",
+      "claimIds": [
+       "hgc07"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnedwards",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Amelia B. Edwards",
+    "variants": [],
+    "start": 1831,
+    "end": 1892,
+    "dateLabel": "1831–1892",
+    "description": "A founder of the Egypt Exploration Fund.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [
+     {
+      "id": "hgledwards0",
+      "to": "hgnpetriep",
+      "label": "introduced to a patron",
+      "publicationId": "hgpdavid",
+      "locator": "abstract",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnhaworth",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "Jesse Haworth",
+    "variants": [],
+    "start": 1835,
+    "end": 1920,
+    "dateLabel": "1835–1920",
+    "description": "Manchester textile manufacturer who paid for excavations.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [
+     {
+      "id": "hglhaworth0",
+      "to": "hgnpetriep",
+      "label": "patron of",
+      "publicationId": "hgpdavid",
+      "locator": "abstract",
+      "origin": "demo"
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnbreastedp",
+    "projectId": "phgdemo",
+    "kind": "person",
+    "name": "James Henry Breasted",
+    "variants": [],
+    "start": 1865,
+    "end": 1935,
+    "dateLabel": "1865–1935",
+    "description": "American Egyptologist and historian.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnfund",
+    "projectId": "phgdemo",
+    "kind": "institution",
+    "name": "Egypt Exploration Fund",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "British society that sponsored excavations.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "hgrfund0",
+      "periodLabel": "Before 1886",
+      "start": 1882,
+      "end": 1886,
+      "role": "Employer of Petrie",
+      "basis": "interpretation",
+      "publicationId": "hgpdavid",
+      "locator": "abstract",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnservice",
+    "projectId": "phgdemo",
+    "kind": "institution",
+    "name": "Department of Antiquities of Egypt",
+    "variants": [
+     "Service des Antiquités"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Egyptian government department, long directed by Frenchmen.",
+    "ids": {},
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "hgrservice0",
+      "periodLabel": "As described in 1911",
+      "start": 1911,
+      "end": 1911,
+      "role": "Guards monuments with inspectors, patrols and iron gates",
+      "basis": "interpretation",
+      "publicationId": "hgptreasury",
+      "locator": "p. 297",
+      "claimIds": [
+       "hgc08"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgnabydosp",
+    "projectId": "phgdemo",
+    "kind": "place",
+    "name": "Abydos",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Site over whose concession Petrie and Amélineau quarrelled.",
+    "ids": {},
+    "sourceIds": [
+     "hgoletters"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "hgsyoung",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "xi",
+     "text": "But the new lights, which Mr. Champollion has obtained, and the marvellous accident of the existence of a Greek manuscript, in perfect preservation, which I found, when Mr. Grey had obligingly left it for my examination, to be the translation of a unique hieroglyphic papyrus, lately purchased by the King of France; these circumstances have so far changed the complexion of my literary adventures, that if I remained any longer in masquerade, I should certainly be compelled to adopt the character of Polycrates or of Aladdin. It would indeed have been a little hard, that the only single step, which leads at once to an extensive result, should have been made by a Foreigner, upon the very ground which I had undergone the drudgery of quietly raising, while he advanced rapidly"
+    }
+   ]
+  },
+  {
+   "id": "hgschampollion",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Introduction",
+     "text": "M. le docteur Young reconnaîtra, de plus, que même la nature phonétique de ces onze signes devait lui sembler d'autant plus douteuse, qu'appliquées à d'au- tres noms propres hiéroglyphiques, les valeurs qu'il supposait à ces signes ne l'ont conduit, je ne dis pas à la (9) lecture d'un seul autre nom, mais pas même à soupçon- ner, avec quelque espèce de raison, la nature phoné- tique d'un seul autre de ces noms; tel, par exemple, que celui de C/eopatre, de l'obélisque de Phil^e trans- porté en Angleterre, et dont il a eu la copie long-temps avant moi, qui ne l'ai connue qu'à Paris par l'obligeance de M. Letronne. Et il devait en être ainsi pour M. le docteur Young, puisque, sur onie des caractères dont il a voulu assigner les valeurs, celles de huit d'entre eux sont inexactes; ce qui explique encore assez claire- ment pourquoi, ni M. le docteur Young, ni aucun au- tre savant, n'a songé, durant trois années, à tirer le moindre parti de la petite série de signes présumés phonétiques, insérée par le savant Anglais dans l'En- clyclopédie britannique dès iSip: mon alphabet seul y a ramené et l'auteur et le public. Je crois également que M. le docteur Young ne peut refuser de reconnaître aussi qu'au moment où je publie ce. Précis du système hiéroglyphique, ses travaux ne nous ont fourni aucune lumière certaine, ni sur la cons- titution intime, ni sur l'ensemble de ce système d'écri- ture; que nous ignorons encore les diverses sortes de ca- ractères qu'elle emploie, sa marche et ses combinaisons; qu'enfin, abstraction faite des signes figuratifs ^ nous n'a- vons aucune notion, précise du mode par lequel les groupes de caractères hiéroglyphiques dont M. Young peut croire avoir fixé la valeur (i), exprimeraient les (i) Ces caractères et ces groupes hiéroglyphiques sont gravés dans ( 10) idées dont ces groupes seraient les signes, selon son opinion. Tout reste donc encore à faire, malgré les împortans travaux préparatoires et les efforts du savant Anglais, pour que nous puissions nous former une idée juste de \\ écriture hiéroglyphique: ce n'est point en effet connaître un système d'écriture, si l'on n'a fait que détermi- ner la signification de quelques caractères ou groupes de caractères pris isolément dans un texte, sans savoir toutefois par quel moyen, par quelle loi de convention, ces caractères ou ces groupes peuvent exprimer \\idée dont on les suppose les signes écrits; quand on ignore si ces caractères, ces groupes, sont idéographiques ou phonétiques y c'est-à-dire, s'ils expriment directement l'objet de l'idée, ou bien le son du mot signe de cette même idée dans la langue parlée."
+    }
+   ]
+  },
+  {
+   "id": "hgslife",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Preface",
+     "text": "With regard to the text, finding little to help him in the work of previous scholars, Herr Erman for several years devoted all the time he could spare from his official duties to original research on the subject. The two works he mentions as having been of special service to him are Lepsius' Denkmaler and The London Select Papyri; in fact he would almost regard the present work as a commentary on those great publications. A list of quotations from these works is given at the end of this edition."
+    }
+   ]
+  },
+  {
+   "id": "hgshistory",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Preface",
+     "text": "In the early days of Egyptology, when a reading knowledge of hieroglyphic was still necessarily elementary, it required a copyist of ex- ceptional ability to produce a copy upon which much reliance can be placed at the present day. Had the science of Egyptology rapidly outgrown this early in- sufficiency, all would now be well; but such methods have continued down to the present day, and although many exhaustively accurate publications of hieroglyphic documents now appear with every year, it is neverthe- less true that the large majority of standard Egyptian documents accessible in publications exhibit a degree of incompleteness and inaccuracy not, in the author's judgment, to be found in any other branch of epigraphic science. Under these circumstances the author's first obliga- tion has been to go behind the publications to the original monument itself in every possible instance."
+    }
+   ]
+  },
+  {
+   "id": "hgsmethods",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Chapter V",
+     "text": "The most blue-blooded dilettante collector who digs to possess fine things, but records no facts about them, is below the level of the dealer who will publish an illustrated priced catalogue, and state what was found together, and the details of the discovery. The unpardonable crime in archaeology is destroying evidence which can never be recovered; and every discovery does destroy evidence unless it is intelligently recorded. Our museums are ghastly charnel-houses of murdered evidence; the dry bones of objects are there, bare of all the facts of grouping, locality, and dating which would give them historical life and value."
+    },
+    {
+     "label": "Chapter XIII, p. 171",
+     "text": "At last a few people are beginning to see that history is far wider than any one of these former aims, and that, if ever we are to understand the past, every fragment from it must be studied and made to tell all it can. But still there continues the plundering of sites in the interest of show museums, where display is thought of before knowledge, as is unhappily the case in many national collections. To secure an attractive specimen, a tomb will be wrecked, a wall destroyed, a temple dragged to pieces and its history lost, a cemetery cleared out with no record of its burials."
+    }
+   ]
+  },
+  {
+   "id": "hgstenyears",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "35",
+     "text": "It is seldom such a treasure as this basketful of knowledge is so narrowly saved from destruction; a little more air in the burning, a little less care in the unearthing, the separation, the packing, or the opening, and these documents would have disappeared. Of course, under the usual system of leaving Arab overseers to manage excavations, all such discoveries are utterly destroyed."
+    }
+   ]
+  },
+  {
+   "id": "hgsvanhaarlem",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Among other subjects, the letters refer to Petrie’s conflict with the French excavator Amélineau, his rival for the concession at Abydos, asking von Bissing to keep an eye on him."
+    }
+   ]
+  },
+  {
+   "id": "hgstreasury",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "p. 295",
+     "text": "Only the person who is familiar with Egypt can know the cost of supplying the stay-at-home scholar with exhibits for his museums. Only one who has resided in Egypt can understand the fact that Egypt itself is the true museum for Egyptian antiquities. He alone can appreciate the work of the Egyptian Government in preserving the remains of ancient days."
+    }
+   ]
+  },
+  {
+   "id": "hgsdubois",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Chapter III",
+     "text": "While these great movements were slowly transforming Africa, she was also receiving influences from beyond her shores and sending influences out. With mulatto Egypt black Africa was always in closest touch, so much so that to some all evidence of Negro uplift seem Egyptian in origin. The truth is, rather, that Egypt was herself always palpably Negroid, and from her vantage ground as almost the only African gateway received and transmitted Negro ideals."
+    }
+   ]
+  },
+  {
+   "id": "hgswengrow",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Yet its theoretical concerns often derive from fields such as literary studies and art history, which assume certain categories of knowledge that are often lacking, or only obliquely attested, for ancient Egypt."
+    }
+   ]
+  },
+  {
+   "id": "hgshg4",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Abstract The discipline of Egyptology is regarded largely as the result of European enquiry spanning more than two thousand years of contact and cultural exchange."
+    }
+   ]
+  },
+  {
+   "id": "hgsbednarski",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Such enquiry is sorely needed, as what it means to ‘do’ Egyptology remains poorly defined, despite the continued abundance and popularity of Egyptological work."
+    }
+   ]
+  },
+  {
+   "id": "hgshg5",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Written by an international team of scholars, the volume investigates how territories around the world have engaged with, and have been inspired by, ancient Egypt and its study, and how that engagement has evolved over time."
+    }
+   ]
+  },
+  {
+   "id": "hgsmoreno",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Ancient Egypt was thus interpreted through the lens of an alleged “exceptionalism”—a geographically African but, quite self-contradictorily, culturally non-African society."
+    }
+   ]
+  },
+  {
+   "id": "hgsdavid",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "He took up the support of Petrie’s work and, for many years, he financed his excavations."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2626 @@
+{
+ "data": {
+  "project": {
+   "id": "pwrdemo",
+   "title": "How did hieroglyphic writing begin?",
+   "question": "Was writing invented in Egypt for administration, for royal display, or out of older signs, and how has the answer changed with new evidence?",
+   "description": "Two histories in one project. The first follows the decipherment from Young and Champollion to a reappraisal of their quarrel published in 2026. The second follows explanations of the origin of the script, from Petrie’s signs older than pictures to the labels of tomb U-j at Abydos, which changed the debate in the 1990s.",
+   "discipline": "Egyptology",
+   "questions": [
+    {
+     "id": "wrh1",
+     "text": "Do the labels from tomb U-j record language, or only quantities and places?",
+     "status": "open",
+     "note": "Imhausen states her conclusion conditionally. Look for the readings proposed by the excavators."
+    },
+    {
+     "id": "wrh2",
+     "text": "Was the Egyptian script inspired by Mesopotamia?",
+     "status": "partial",
+     "note": "The old assumption that cuneiform came much earlier has been weakened, according to Shaw. That does not by itself exclude contact."
+    },
+    {
+     "id": "wrh3",
+     "text": "Did a system of linear marks precede hieroglyphs, as Petrie held?",
+     "status": "open",
+     "note": "His pot marks are real. Whether they were a system of writing is another question."
+    },
+    {
+     "id": "wrh4",
+     "text": "How much did Champollion owe to Young?",
+     "status": "partial",
+     "note": "Both gave their own account in 1823 and 1824. Compare them before reading later national histories."
+    }
+   ],
+   "modules": [
+    "egyptology"
+   ],
+   "isDemo": true,
+   "createdAt": "2026-12-22T09:00:00.000Z",
+   "updatedAt": "2026-12-22T09:00:00.000Z"
+  },
+  "publications": [
+   {
+    "id": "wrpyoung",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Young",
+      "given": "Thomas"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "An Account of Some Recent Discoveries in Hieroglyphical Literature, and Egyptian Antiquities",
+    "year": 1823,
+    "publisher": "John Murray",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/74347",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpchampollion",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Champollion",
+      "given": "Jean-François"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Précis du système hiéroglyphique des anciens Égyptiens",
+    "year": 1824,
+    "publisher": "Treuttel et Würtz",
+    "place": "Paris",
+    "language": "French",
+    "url": "https://archive.org/details/prcisdusystm00cham",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpgriffith",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Griffith",
+      "given": "Francis Llewellyn"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Collection of Hieroglyphs: A Contribution to the History of Egyptian Writing",
+    "year": 1898,
+    "publisher": "Egypt Exploration Fund",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/collectionofhier06grif",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrphistory",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A History of Egypt from the Earliest Times to the Persian Conquest",
+    "year": 1905,
+    "editionYear": 1909,
+    "edition": "Second edition, fully revised",
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/historyofegyptfr00brea",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpkinghall",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "King",
+      "given": "L. W."
+     },
+     {
+      "family": "Hall",
+      "given": "H. R."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery",
+    "year": 1906,
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/17321",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpguide",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "British Museum"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "A Guide to the Egyptian Collections in the British Museum",
+    "year": 1909,
+    "publisher": "British Museum",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/76000",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpalphabet",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Formation of the Alphabet",
+    "year": 1912,
+    "publisher": "Macmillan",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/formationofalpha00petr",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrprosetta",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Budge",
+      "given": "E. A. Wallis"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Rosetta Stone",
+    "year": 1913,
+    "publisher": "British Museum",
+    "place": "London",
+    "language": "English",
+    "url": "https://www.gutenberg.org/ebooks/48649",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrarnil",
+    "projectId": "pwrdemo",
+    "type": "article",
+    "title": "Cognitive capacities, visual representations of a message and the invention of writing in Egypt",
+    "authors": [
+     {
+      "family": "Crubézy",
+      "given": "Eric"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2001,
+    "containerTitle": "Archéo-Nil. Revue de la société pour l'étude des cultures prépharaoniques de la vallée du Nil",
+    "publisher": "PERSEE Program",
+    "volume": "11",
+    "issue": "1",
+    "pages": "13–21",
+    "doi": "10.3406/arnil.2001.1259",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrsigns",
+    "projectId": "pwrdemo",
+    "type": "chapter",
+    "title": "Writing and society in early Egypt",
+    "authors": [
+     {
+      "family": "Baines",
+      "given": "John"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2007,
+    "containerTitle": "Visual and written culture in ancient Egypt",
+    "publisher": "Oxford University PressOxford",
+    "pages": "117–145",
+    "isbn": "9780198152507",
+    "doi": "10.1093/oso/9780198152507.003.0005",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpimhausenwriting",
+    "projectId": "pwrdemo",
+    "type": "chapter",
+    "title": "The Invention of Writing and Number Notation",
+    "authors": [
+     {
+      "family": "Imhausen",
+      "given": "Annette"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2016,
+    "containerTitle": "Mathematics in Ancient Egypt",
+    "publisher": "Princeton University Press",
+    "isbn": "9780691117133",
+    "doi": "10.23943/princeton/9780691117133.003.0002",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrsignata",
+    "projectId": "pwrdemo",
+    "type": "article",
+    "title": "On System-Internal and Differential Iconicity in Egyptian Hieroglyphic Writing",
+    "authors": [
+     {
+      "family": "Stauder",
+      "given": "Andréas"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2018,
+    "containerTitle": "Signata",
+    "publisher": "OpenEdition",
+    "volume": "9",
+    "pages": "365–390",
+    "doi": "10.4000/signata.1927",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrhandbook",
+    "projectId": "pwrdemo",
+    "type": "other",
+    "title": "Form, Layout, and Specific Potentialities of the Ancient Egyptian Hieroglyphic Script",
+    "authors": [
+     {
+      "family": "Vernus",
+      "given": "Pascal"
+     }
+    ],
+    "editors": [
+     {
+      "family": "Davies",
+      "given": "Vanessa"
+     },
+     {
+      "family": "Laboury",
+      "given": "Dimitri"
+     }
+    ],
+    "translators": [],
+    "year": 2020,
+    "containerTitle": "The Oxford Handbook of Egyptian Epigraphy and Paleography",
+    "publisher": "Oxford University Press",
+    "pages": "12–30",
+    "isbn": "9780190604653",
+    "doi": "10.1093/oxfordhb/9780190604653.013.1",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrintro",
+    "projectId": "pwrdemo",
+    "type": "chapter",
+    "title": "4. Writing",
+    "authors": [
+     {
+      "family": "Shaw",
+      "given": "Ian"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "Ancient Egypt: A Very Short Introduction",
+    "publisher": "Oxford University Press",
+    "pages": "62–70",
+    "isbn": "9780198845461",
+    "doi": "10.1093/actrade/9780198845461.003.0004",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwrbseg",
+    "projectId": "pwrdemo",
+    "type": "article",
+    "title": "Young et les frères Champollion",
+    "authors": [
+     {
+      "family": "Farout",
+      "given": "Dominique"
+     },
+     {
+      "family": "Madrigal",
+      "given": "Karine"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2026,
+    "containerTitle": "Bulletin de la Société d'Égyptologie, Genève",
+    "publisher": "Universite de Geneve",
+    "issue": "35",
+    "pages": "75–95",
+    "doi": "10.54641/journals/bseg.2026.e2767",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wrsyoung",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpyoung",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1941,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/74347/pg74347-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "wrschampollion",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpchampollion",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 4030,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/prcisdusystm00cham. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "wrsrosetta",
+    "projectId": "pwrdemo",
+    "publicationId": "wrprosetta",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 581,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/48649/pg48649-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "wrsgriffith",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpgriffith",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 705,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/collectionofhier06grif. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "wrshistory",
+    "projectId": "pwrdemo",
+    "publicationId": "wrphistory",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 705,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/historyofegyptfr00brea. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "wrsalphabet",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpalphabet",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 2,
+    "charCount": 1053,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/formationofalpha00petr. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "wrskinghall",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpkinghall",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 518,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/17321/pg17321-images.html. Lines were reflowed. The edition does not give reliable page numbers for every passage, so sections are named instead."
+   },
+   {
+    "id": "wrswrarnil",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrarnil",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 198,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrswrsigns",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrsigns",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 169,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrsimhausenwriting",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpimhausenwriting",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 539,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrswrintro",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrintro",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 123,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrswrhandbook",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrhandbook",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 277,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrswrsignata",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrsignata",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 203,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrswrbseg",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrbseg",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 182,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   }
+  ],
+  "annotations": [],
+  "claims": [
+   {
+    "id": "wrc01",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpyoung",
+    "quotation": "the only single step, which leads at once to an extensive result, should have been made by a Foreigner, upon the very ground which I had undergone the drudgery of quietly raising",
+    "anchor": {
+     "sourceId": "wrsyoung",
+     "start": 574,
+     "end": 752
+    },
+    "normalized": "Champollion’s decisive step was taken on ground that Young had prepared.",
+    "normalizedOrigin": "demo",
+    "page": "xi",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkpriority",
+     "wrkphonetic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrorosettastone"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc02",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpyoung",
+    "quotation": "no such alphabet would ever be discovered, because it had never been in existence",
+    "anchor": {
+     "sourceId": "wrsyoung",
+     "start": 1227,
+     "end": 1308
+    },
+    "normalized": "The Demotic text of the Rosetta Stone is not written with an alphabet.",
+    "normalizedOrigin": "demo",
+    "page": "13",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkphonetic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrorosettastone"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Young writes here of the “enchorial” (Demotic) text. He did allow an alphabet for foreign names.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc03",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpchampollion",
+    "quotation": "celles de huit d'entre eux sont inexactes",
+    "anchor": {
+     "sourceId": "wrschampollion",
+     "start": 744,
+     "end": 785
+    },
+    "normalized": "Of the eleven signs whose values Young tried to fix, eight were wrong.",
+    "normalizedOrigin": "demo",
+    "locator": "Introduction",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkpriority",
+     "wrkphonetic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrorosettastone",
+      "passageId": "wrgrosettastonecartouche"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "wrvc030",
+      "stance": "for",
+      "text": "With Young’s values no further royal name could be read, not even Cleopatra.",
+      "publicationId": "wrpchampollion",
+      "locator": "Introduction",
+      "kind": "textual",
+      "origin": "demo"
+     },
+     {
+      "id": "wrvc031",
+      "stance": "against",
+      "text": "The British Museum guide says that Young assigned correct values in most cases.",
+      "publicationId": "wrpguide",
+      "locator": "p. 44",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc04",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpchampollion",
+    "quotation": "les anciens Egyptiens employaient dans leurs textes hiéroglyphiques, des caractères phonétiques",
+    "anchor": {
+     "sourceId": "wrschampollion",
+     "start": 3015,
+     "end": 3110
+    },
+    "normalized": "Egyptians wrote sounds with hieroglyphs before the Persian conquest, not only for foreign names.",
+    "normalizedOrigin": "demo",
+    "locator": "Conclusion on the royal titles",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkphonetic"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "wrvc040",
+      "stance": "for",
+      "text": "Royal titles from monuments older than Cambyses can be read with the same values.",
+      "publicationId": "wrpchampollion",
+      "locator": "Conclusion on the royal titles",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc05",
+    "projectId": "pwrdemo",
+    "publicationId": "wrprosetta",
+    "quotation": "his knowledge of Coptic enabled him to deduce the phonetic values of many syllabic signs",
+    "anchor": {
+     "sourceId": "wrsrosetta",
+     "start": 330,
+     "end": 418
+    },
+    "normalized": "Champollion succeeded because he knew Coptic.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 4",
+    "type": "causal",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkphonetic",
+     "wrkpriority"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrorosettastone"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc06",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpgriffith",
+    "quotation": "corresponds simply to these bare consonantal roots of one, two, or three consonants",
+    "anchor": {
+     "sourceId": "wrsgriffith",
+     "start": 430,
+     "end": 513
+    },
+    "normalized": "Almost every hieroglyph with a sound value stands for one, two or three consonants.",
+    "normalizedOrigin": "demo",
+    "locator": "Preliminary note on transliteration",
+    "type": "definitional",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkphonetic"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc07",
+    "projectId": "pwrdemo",
+    "publicationId": "wrphistory",
+    "quotation": "true alphabetic letters having thus been discovered in Egypt two thousand five hundred years before their use by any other people",
+    "anchor": {
+     "sourceId": "wrshistory",
+     "start": 399,
+     "end": 528
+    },
+    "normalized": "The Egyptians had alphabetic signs long before anyone else but kept their syllabic signs beside them.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 45",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkphonetic",
+     "wrkadministration"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "wrvc070",
+      "stance": "for",
+      "text": "The state of the first dynasties used both monumental and cursive writing.",
+      "publicationId": "wrphistory",
+      "locator": "p. 45",
+      "kind": "textual",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc08",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpalphabet",
+    "quotation": "Signs rather than pictures are the primitive system.",
+    "anchor": {
+     "sourceId": "wrsalphabet",
+     "start": 763,
+     "end": 815
+    },
+    "normalized": "Writing grew from arbitrary marks, not from pictures.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter II, “Signs earlier than pictures”",
+    "type": "causal",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript",
+     "wrkiconic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wropotmarks"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "wrvc080",
+      "stance": "for",
+      "text": "Linear signs occur on Egyptian pottery long before hieroglyphs.",
+      "publicationId": "wrpalphabet",
+      "locator": "Chapters I–II",
+      "kind": "archaeological",
+      "origin": "demo"
+     },
+     {
+      "id": "wrvc081",
+      "stance": "for",
+      "text": "Small children draw marks that need not resemble what they mean.",
+      "publicationId": "wrpalphabet",
+      "locator": "Chapter II",
+      "kind": "interpretation",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc09",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpkinghall",
+    "quotation": "As usual in Egyptian writing, the hieroglyph of these buildings takes the form of a plan.",
+    "anchor": {
+     "sourceId": "wrskinghall",
+     "start": 274,
+     "end": 363
+    },
+    "normalized": "On the Narmer Palette, enclosures are already written as plans, in the later Egyptian manner.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter II, on the first dynasties",
+    "type": "interpretive",
+    "discipline": "Archaeology",
+    "periodStart": -3150,
+    "periodEnd": -3106,
+    "periodLabel": "First Dynasty",
+    "conceptIds": [
+     "wrkiconic",
+     "wrkscript"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wropalette"
+     }
+    ],
+    "nameIds": [
+     "wrnnarmer"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc10",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrarnil",
+    "quotation": "The evolution from the portrait to the ideogram seems to have been linear",
+    "anchor": {
+     "sourceId": "wrswrarnil",
+     "start": 0,
+     "end": 73
+    },
+    "normalized": "Signs for ideas developed step by step from ways of portraying the dead; signs for sounds came with royal names.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "causal",
+    "discipline": "Cognitive archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkiconic",
+     "wrkscript"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wroadaima"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [
+     {
+      "id": "wrvc100",
+      "stance": "for",
+      "text": "Grave offerings at Adaïma are arranged by the age, sex and status of the dead.",
+      "publicationId": "wrpwrarnil",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc11",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrsigns",
+    "quotation": "there is no reason to suppose that it was intended from the first to record texts in full syntactic form",
+    "anchor": {
+     "sourceId": "wrswrsigns",
+     "start": 64,
+     "end": 168
+    },
+    "normalized": "Early writing was not meant to record connected language.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": -3350,
+    "periodEnd": -2650,
+    "periodLabel": "Dynasty 0 to Second Dynasty",
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc12",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrsigns",
+    "quotation": "It was used both in administration and in artistic display",
+    "anchor": {
+     "sourceId": "wrswrsigns",
+     "start": 0,
+     "end": 58
+    },
+    "normalized": "From its beginning, writing served accounts and display together.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": -3350,
+    "periodEnd": -2650,
+    "periodLabel": "Dynasty 0 to Second Dynasty",
+    "conceptIds": [
+     "wrkadministration",
+     "wrkdisplay"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc13",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpimhausenwriting",
+    "quotation": "the earliest writing is linked to administrative needs",
+    "anchor": {
+     "sourceId": "wrsimhausenwriting",
+     "start": 363,
+     "end": 417
+    },
+    "normalized": "If the labels from tomb U-j give quantities and origins of goods, writing began with administration.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "causal",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkadministration",
+     "wrkscript"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrotombuj"
+     }
+    ],
+    "nameIds": [
+     "wrnabydos"
+    ],
+    "evidence": [
+     {
+      "id": "wrvc130",
+      "stance": "for",
+      "text": "Almost 200 labels and inscribed jars come from one tomb.",
+      "publicationId": "wrpimhausenwriting",
+      "locator": "abstract",
+      "kind": "archaeological",
+      "origin": "demo"
+     }
+    ],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Imhausen makes the conclusion depend on assumptions about what the signs mean.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc14",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrintro",
+    "quotation": "This assumption was somewhat unravelled by archaeological discoveries made at the excavations at tomb U-j during the 1990s.",
+    "anchor": {
+     "sourceId": "wrswrintro",
+     "start": 0,
+     "end": 123
+    },
+    "normalized": "Finds from tomb U-j weakened the assumption that Mesopotamian writing came much earlier than Egyptian.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrotombuj"
+     }
+    ],
+    "nameIds": [
+     "wrnabydos"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc15",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrhandbook",
+    "quotation": "its signs are images depicting the realia of the pharaonic universe in the same manner as do the figurative arts",
+    "anchor": {
+     "sourceId": "wrswrhandbook",
+     "start": 44,
+     "end": 156
+    },
+    "normalized": "Hieroglyphs are images drawn as in the other arts and then disciplined into script.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "definitional",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkiconic",
+     "wrkdisplay"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc16",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrsignata",
+    "quotation": "la motivation d’un signe peut résider précisément dans les différences avec un ou plusieurs autres signes visuellement apparentés",
+    "anchor": {
+     "sourceId": "wrswrsignata",
+     "start": 73,
+     "end": 202
+    },
+    "normalized": "A sign may take its form from its contrast with similar signs, not only from the thing it shows.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Semiotics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkiconic"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc17",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrhandbook",
+    "quotation": "some hieroglyphs are ultimately the ancestors of European characters",
+    "anchor": {
+     "sourceId": "wrswrhandbook",
+     "start": 208,
+     "end": 276
+    },
+    "normalized": "Through the Proto-Sinaitic script, some hieroglyphs are ancestors of the European alphabet.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc18",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpalphabet",
+    "quotation": "the old simplicity of the Phoenician derivation is felt to be quite inadequate to account for the facts",
+    "anchor": {
+     "sourceId": "wrsalphabet",
+     "start": 282,
+     "end": 385
+    },
+    "normalized": "The western alphabets cannot all be derived from the Phoenician.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter I",
+    "type": "causal",
+    "discipline": "Archaeology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wropotmarks"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc19",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwrbseg",
+    "quotation": "incarnée par une lutte sans merci entre Young et Champollion, est une construction a posteriori",
+    "anchor": {
+     "sourceId": "wrswrbseg",
+     "start": 86,
+     "end": 181
+    },
+    "normalized": "The merciless duel between Young and Champollion was invented afterwards; their letters show esteem and help.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historiographical",
+    "discipline": "History of Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkpriority"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wrorosettastone"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "relations": [
+   {
+    "id": "wrt1",
+    "projectId": "pwrdemo",
+    "from": "wrc03",
+    "to": "wrc01",
+    "type": "criticizes",
+    "basis": "documented",
+    "rationale": "Champollion examines Young’s claims one by one and finds that they gave no certain light on the system as a whole. He does not call the work worthless and speaks of important preparatory studies.",
+    "evidenceQuote": "ses travaux ne nous ont fourni aucune lumière certaine",
+    "evidencePublicationId": "wrpchampollion",
+    "evidenceLocator": "Introduction",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt2",
+    "projectId": "pwrdemo",
+    "from": "wrc04",
+    "to": "wrc02",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "If sound signs were used throughout, the separation of foreign names from the rest of the script falls.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt3",
+    "projectId": "pwrdemo",
+    "from": "wrc05",
+    "to": "wrc03",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both credit Champollion. Budge explains his success by the knowledge of Coptic. His own museum’s guide credits Young more than Champollion had done.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt4",
+    "projectId": "pwrdemo",
+    "from": "wrc06",
+    "to": "wrc04",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "Griffith defines what the sound signs write: consonants only.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt5",
+    "projectId": "pwrdemo",
+    "from": "wrc07",
+    "to": "wrc06",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Griffith counts the signs for one consonant as one class among three. Breasted singles them out and calls them an alphabet.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt6",
+    "projectId": "pwrdemo",
+    "from": "wrc08",
+    "to": "wrc07",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "For Petrie the signs behind the alphabet are older than hieroglyphs and separate from them.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt7",
+    "projectId": "pwrdemo",
+    "from": "wrc10",
+    "to": "wrc08",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Crubézy lets signs grow out of portrayal; Petrie had denied that pictures came first.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt8",
+    "projectId": "pwrdemo",
+    "from": "wrc11",
+    "to": "wrc07",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "A stock of sound signs does not mean that connected language was written from the start.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt9",
+    "projectId": "pwrdemo",
+    "from": "wrc13",
+    "to": "wrc12",
+    "type": "revises",
+    "basis": "inferred",
+    "rationale": "Imhausen puts administration first, where Baines keeps administration and display side by side.",
+    "promptedBy": {
+     "sourceId": "wrotombuj",
+     "eventId": "wretombujexcavated"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt10",
+    "projectId": "pwrdemo",
+    "from": "wrc14",
+    "to": "wrc13",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both rest on the finds from tomb U-j. Shaw is concerned with their date, Imhausen with their purpose.",
+    "promptedBy": {
+     "sourceId": "wrotombuj",
+     "eventId": "wretombujexcavated"
+    },
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt11",
+    "projectId": "pwrdemo",
+    "from": "wrc15",
+    "to": "wrc08",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "Vernus treats the pictorial form as essential to the script; for Petrie it was secondary.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt12",
+    "projectId": "pwrdemo",
+    "from": "wrc15",
+    "to": "wrc16",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Two years after Stauder, Vernus also asks what the figurative form adds, but looks at monuments and layout, not at contrasts between signs.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt13",
+    "projectId": "pwrdemo",
+    "from": "wrc17",
+    "to": "wrc18",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The derivation through Sinai and the Semitic scripts is the line of descent that Petrie rejected.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt14",
+    "projectId": "pwrdemo",
+    "from": "wrc19",
+    "to": "wrc03",
+    "type": "reinterprets",
+    "basis": "inferred",
+    "rationale": "The authors read the sharp words of 1823 and 1824 together with the letters that the two men exchanged.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt15",
+    "projectId": "pwrdemo",
+    "from": "wrc19",
+    "to": "wrc01",
+    "type": "reinterprets",
+    "basis": "inferred",
+    "rationale": "Young’s complaint is one document among many and not the whole relationship.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt16",
+    "projectId": "pwrdemo",
+    "from": "wrc09",
+    "to": "wrc07",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both find the principles of the later script in place at the start of the dynasties.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "wrkscript",
+    "projectId": "pwrdemo",
+    "name": "Writing",
+    "scopeNote": "The answer to “when did it begin?” depends on whether marks, numbers and names count as writing, or only connected language.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "wrascriptsignary",
+      "term": "signary",
+      "language": "English",
+      "tradition": "Petrie",
+      "periodLabel": "1912",
+      "periodStart": 1912,
+      "periodEnd": 1912,
+      "meaning": "A stock of linear signs in use long before pictures were used for writing.",
+      "publicationId": "wrpalphabet",
+      "locator": "Chapter II",
+      "claimIds": [
+       "wrc08"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrascriptlimited",
+      "term": "a very limited instrument",
+      "language": "English",
+      "tradition": "Baines",
+      "periodLabel": "2007",
+      "periodStart": 2007,
+      "periodEnd": 2007,
+      "meaning": "Early writing that served accounts and display but did not record continuous speech.",
+      "publicationId": "wrpwrsigns",
+      "locator": "abstract",
+      "claimIds": [
+       "wrc11",
+       "wrc12"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrascriptmdwntr",
+      "term": "mdw-nṯr",
+      "language": "Egyptian",
+      "tradition": "Egyptian name for the script and for sacred words",
+      "periodLabel": "Pharaonic and Ptolemaic periods",
+      "periodStart": -2613,
+      "periodEnd": -30,
+      "meaning": "“God’s words”.",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "wrqscript0",
+      "a": "wrascriptsignary",
+      "b": "wrascriptlimited",
+      "judgement": "partial",
+      "reasoning": "Both allow a long stage before connected texts, but Petrie’s signs are older than hieroglyphs and separate from them, while Baines describes early hieroglyphs themselves.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "wrkphonetic",
+    "projectId": "pwrdemo",
+    "name": "Signs for sounds",
+    "scopeNote": "The point on which the decipherment turned.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [
+     {
+      "id": "wraphoneticnames",
+      "term": "alphabet for foreign names",
+      "language": "English",
+      "tradition": "Young; the anonymous Quarterly reviewer",
+      "periodLabel": "1819–1823",
+      "periodStart": 1819,
+      "periodEnd": 1823,
+      "meaning": "Sound signs as a device of the Greek and Roman periods.",
+      "publicationId": "wrpchampollion",
+      "locator": "Introduction",
+      "claimIds": [
+       "wrc02"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wraphoneticphon",
+      "term": "caractères phonétiques",
+      "language": "French",
+      "tradition": "Champollion",
+      "periodLabel": "1824",
+      "periodStart": 1824,
+      "periodEnd": 1824,
+      "meaning": "Signs for sounds used in all periods, for verbs and prepositions as well as names.",
+      "publicationId": "wrpchampollion",
+      "locator": "Conclusion on royal titles",
+      "claimIds": [
+       "wrc04"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wraphoneticcons",
+      "term": "bare consonantal roots",
+      "language": "English",
+      "tradition": "Griffith",
+      "periodLabel": "1898",
+      "periodStart": 1898,
+      "periodEnd": 1898,
+      "meaning": "Signs give one, two or three consonants; vowels are not written.",
+      "publicationId": "wrpgriffith",
+      "locator": "Preliminary note",
+      "claimIds": [
+       "wrc06"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "comparisons": [
+     {
+      "id": "wrqphonetic0",
+      "a": "wraphoneticnames",
+      "b": "wraphoneticphon",
+      "judgement": "distinct",
+      "reasoning": "This is the exact point in dispute between 1822 and 1824.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrqphonetic1",
+      "a": "wraphoneticphon",
+      "b": "wraphoneticcons",
+      "judgement": "partial",
+      "reasoning": "Griffith keeps the principle and defines it more narrowly.",
+      "origin": "demo"
+     }
+    ]
+   },
+   {
+    "id": "wrkiconic",
+    "projectId": "pwrdemo",
+    "name": "Pictures as signs",
+    "scopeNote": "Hieroglyphs kept the look of pictures for three thousand years. Faster, less pictorial forms existed beside them from early times, so the pictures were not kept for want of anything else.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "wrkadministration",
+    "projectId": "pwrdemo",
+    "name": "Administration",
+    "scopeNote": "Writing as a tool for goods, dues and deliveries.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "wrkdisplay",
+    "projectId": "pwrdemo",
+    "name": "Display",
+    "scopeNote": "Writing as part of monuments made for gods, kings and a small circle.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   },
+   {
+    "id": "wrkpriority",
+    "projectId": "pwrdemo",
+    "name": "Priority",
+    "scopeNote": "Who first made a discovery, and what exactly was discovered.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "attestations": [],
+    "comparisons": []
+   }
+  ],
+  "controversies": [
+   {
+    "id": "wrw1",
+    "projectId": "pwrdemo",
+    "title": "Why was writing invented?",
+    "centralQuestion": "What need did the first Egyptian writing serve?",
+    "methodological": [
+     "Can purpose be inferred from the objects that happen to survive in one tomb?",
+     "Does writing begin with marks, with names or with sentences?"
+    ],
+    "unresolved": [
+     "The readings of the tomb U-j signs themselves are not entered here, because no source that gives them was available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "wrw1p0",
+      "label": "Administration",
+      "summary": "The oldest labels seem to concern goods.",
+      "claimIds": [
+       "wrc13"
+      ]
+     },
+     {
+      "id": "wrw1p1",
+      "label": "Administration and display together",
+      "summary": "Both uses are present from the start and serve the same small elite.",
+      "claimIds": [
+       "wrc12",
+       "wrc11"
+      ]
+     },
+     {
+      "id": "wrw1p2",
+      "label": "A long preparation",
+      "summary": "Writing developed out of older habits of marking or portraying.",
+      "claimIds": [
+       "wrc08",
+       "wrc10"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wrw2",
+    "projectId": "pwrdemo",
+    "title": "Young and Champollion",
+    "centralQuestion": "Who deciphered the hieroglyphs?",
+    "methodological": [
+     "Is a discovery the first correct value or the first working system?"
+    ],
+    "unresolved": [
+     "The correspondence is known here only through an abstract."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z",
+    "positions": [
+     {
+      "id": "wrw2p0",
+      "label": "Young opened the way",
+      "summary": "He first gave sound values to signs in a royal name.",
+      "claimIds": [
+       "wrc01"
+      ]
+     },
+     {
+      "id": "wrw2p1",
+      "label": "Champollion found the system",
+      "summary": "Most of Young’s values were wrong and led nowhere.",
+      "claimIds": [
+       "wrc03",
+       "wrc04",
+       "wrc05"
+      ]
+     },
+     {
+      "id": "wrw2p2",
+      "label": "The question is badly put",
+      "summary": "The story of a national duel was made up later.",
+      "claimIds": [
+       "wrc19"
+      ]
+     }
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "id": "wru1",
+    "projectId": "pwrdemo",
+    "key": "demo-wr-1",
+    "kind": "custom",
+    "title": "Pot marks between Petrie and tomb U-j",
+    "reasoning": "Petrie built his theory on marks on pottery; the recent works quoted here start from labels. None of their abstracts says how the two kinds of marks are related.",
+    "limitations": "Abstracts leave much out, and there is a separate literature on pot marks that was not searched.",
+    "nextStep": "Look for studies of Predynastic and Early Dynastic pot marks and compare their sign lists with the inscribed jars from tomb U-j.",
+    "claimIds": [
+     "wrc08",
+     "wrc13"
+    ],
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "notes": [
+   {
+    "id": "wrz1",
+    "projectId": "pwrdemo",
+    "title": "What changed after the 1990s",
+    "body": "Breasted [[claim:wrc07]] and Petrie [[claim:wrc08]] wrote in 1905 and 1912, long before tomb U-j was known. Its finds moved the beginning back and gave a context: labels in the tomb of a member of the elite [[claim:wrc13]].\n\nBaines [[claim:wrc12]] and Imhausen [[claim:wrc13]] agree that administration was there from the beginning. They differ on whether it came first.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "ancientSources": [
+   {
+    "id": "wrorosettastone",
+    "projectId": "pwrdemo",
+    "title": "Rosetta Stone",
+    "aliases": [
+     "Memphis decree",
+     "BM EA 24"
+    ],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Egyptian and Greek",
+    "script": "Hieroglyphic, Demotic, Greek",
+    "genre": "Decree",
+    "findspot": "Rosetta (Rashid)",
+    "holding": "British Museum, London",
+    "reign": "Ptolemy V",
+    "dateLabel": "196 BCE",
+    "dateNotBefore": -196,
+    "dateNotAfter": -196,
+    "description": "A decree of priests in two forms of Egyptian and in Greek. Its one royal name, repeated five times, gave the first sound values.",
+    "ids": {},
+    "events": [
+     {
+      "id": "wrerosettastonedemotic",
+      "kind": "reread",
+      "year": 1802,
+      "label": "Silvestre de Sacy and Åkerblad identify names in the Demotic text",
+      "publicationId": "wrprosetta",
+      "locator": "p. 3",
+      "origin": "demo"
+     },
+     {
+      "id": "wrerosettastonestelae",
+      "kind": "reread",
+      "year": 1898,
+      "label": "A stela found at Damanhur supplies missing lines of the hieroglyphic text",
+      "publicationId": "wrprosetta",
+      "locator": "p. 3",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "wrgrosettastonecartouche",
+      "label": "Name of the king, short form",
+      "signs": "𓊪𓏏𓍯𓃭𓐝𓇋𓇋𓋴",
+      "versions": [
+       {
+        "id": "wrvrosettastonecartouche0",
+        "kind": "translation",
+        "language": "English",
+        "text": "ever-living, beloved of Ptah",
+        "credit": "E. A. Wallis Budge, 1913, on the titles that follow the name in the long form",
+        "publicationId": "wrprosetta",
+        "locator": "p. 6",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "wrmrosettastonecartouche0",
+        "text": "The long form of the cartouche misled readers as long as they took all its signs for the name.",
+        "kind": "interpretation",
+        "publicationId": "wrprosetta",
+        "locator": "p. 6",
+        "origin": "demo"
+       },
+       {
+        "id": "wrmrosettastonecartouche1",
+        "text": "Only consonants and weak vowels are written. Reading it as Ptolemy depended on the Greek text.",
+        "kind": "textual",
+        "publicationId": "wrprosetta",
+        "locator": "pp. 4, 6",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "wrxrosettastonecartouche0",
+        "kind": "reading",
+        "at": "the lion sign 𓃭",
+        "question": "Does it write a single sound or a syllable?",
+        "certainty": "secure",
+        "settled": true,
+        "note": "A single l (a sign with the value rw in native words).",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "wrxrosettastonecartouche0o0",
+          "text": "Perhaps a syllable",
+          "proposedBy": "Young",
+          "argument": "He says he suspected that B, L and S were sometimes used syllabically.",
+          "publicationId": "wrpyoung",
+          "locator": "p. 48"
+         },
+         {
+          "id": "wrxrosettastonecartouche0o1",
+          "text": "The letter L",
+          "proposedBy": "Champollion",
+          "argument": "The sign stands in the same place in the name of Cleopatra.",
+          "publicationId": "wrpchampollion",
+          "locator": "Introduction"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Described from Budge, The Rosetta Stone (1913) and the British Museum guide of 1909.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wropalette",
+    "projectId": "pwrdemo",
+    "title": "Narmer Palette",
+    "aliases": [
+     "Slate palette of Narmer"
+    ],
+    "category": "object",
+    "evidence": [
+     "archaeological",
+     "textual"
+    ],
+    "script": "Early hieroglyphs",
+    "findspot": "Hierakonpolis",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "1",
+    "reign": "Narmer",
+    "dateLabel": "Reign of Narmer",
+    "dateNotBefore": -3150,
+    "dateNotAfter": -3106,
+    "description": "Ceremonial slate palette on which picture and writing are still hard to separate.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "wrgpalettename",
+      "label": "Royal name in the palace façade",
+      "signs": "𓆢𓍋",
+      "versions": [],
+      "commentary": [
+       {
+        "id": "wrmpalettename0",
+        "text": "King and Hall date the palette by its style to the very beginning of the First Dynasty, against Naville, who wished to put it in the Second.",
+        "kind": "archaeological",
+        "publicationId": "wrpkinghall",
+        "locator": "Chapter II",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "wrxpalettename0",
+        "kind": "reading",
+        "at": "catfish and chisel",
+        "question": "How is the king’s name to be read?",
+        "certainty": "probable",
+        "settled": true,
+        "note": "The conventional reading takes both signs at their later sound values. Whether they had them then cannot be shown from the palette.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "wrxpalettename0o0",
+          "text": "Narmer",
+          "proposedBy": "Conventional reading",
+          "argument": "Catfish (nꜥr) and chisel (mr)."
+         },
+         {
+          "id": "wrxpalettename0o1",
+          "text": "Betjumer",
+          "proposedBy": "King and Hall, as an alternative",
+          "argument": "A later king list has a name that could be read so. They reject the conclusion Naville drew from it.",
+          "publicationId": "wrpkinghall",
+          "locator": "Chapter II",
+          "claimId": "wrc09"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Described from King and Hall (1906) and Breasted (1905).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrotombuj",
+    "projectId": "pwrdemo",
+    "title": "Labels and vessels from tomb U-j",
+    "aliases": [
+     "Tomb U-j",
+     "Abydos labels"
+    ],
+    "category": "object",
+    "evidence": [
+     "archaeological",
+     "textual"
+    ],
+    "script": "Early signs",
+    "findspot": "Abydos, cemetery U",
+    "dynasty": "0",
+    "dateLabel": "c. 3200 BCE; proposals differ by a century or more",
+    "dateNotBefore": -3350,
+    "dateNotAfter": -3150,
+    "description": "Almost 200 small labels of bone, ivory or stone and inscribed jars, the oldest known group of Egyptian writing.",
+    "ids": {},
+    "events": [
+     {
+      "id": "wretombujexcavated",
+      "kind": "found",
+      "year": 1988,
+      "label": "Excavated by the German Archaeological Institute under Günter Dreyer; the finds undercut the assumed priority of cuneiform",
+      "note": "The year and the excavator are added in review from general knowledge. The abstract places the discoveries “during the 1990s”.",
+      "publicationId": "wrpwrintro",
+      "origin": "demo"
+     },
+     {
+      "id": "wretombujedition",
+      "kind": "published",
+      "year": 1998,
+      "label": "Dreyer publishes the tomb and its inscriptions in Umm el-Qaab I",
+      "note": "The year is added in review from general knowledge. The book was not consulted.",
+      "origin": "demo"
+     }
+    ],
+    "passages": [],
+    "provenance": "Described from the abstracts of Imhausen (2016) and Shaw (2021).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wropotmarks",
+    "projectId": "pwrdemo",
+    "title": "Linear signs on early pottery",
+    "aliases": [
+     "Pot marks"
+    ],
+    "category": "object",
+    "evidence": [
+     "archaeological"
+    ],
+    "dateLabel": "Prehistoric to Twelfth Dynasty",
+    "dateNotBefore": -4000,
+    "dateNotAfter": -1760,
+    "description": "Incised marks collected by Petrie, who saw in them an alphabet in the making.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from Petrie, The Formation of the Alphabet (1912).",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wroanastasi",
+    "projectId": "pwrdemo",
+    "title": "Papyrus Anastasi V, prayer of a pupil to Thoth",
+    "aliases": [
+     "pBM EA 10244",
+     "Miscellanies"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10244",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "School text",
+    "findspot": "Saqqara",
+    "holding": "British Museum, London",
+    "dynasty": "19",
+    "reign": "Sety II",
+    "dateLabel": "Reign of Sety II",
+    "dateNotBefore": -1202,
+    "dateNotAfter": -1198,
+    "description": "A school text that praises the scribe’s office as the way to power.",
+    "ids": {
+     "oraec": "oraec2099",
+     "tla": "VV2RRQXEMNDRRCL4UYSWYGWIAU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "wrganastasioffice",
+      "label": "Column 9, lines 2–4",
+      "versions": [
+       {
+        "id": "wrvanastasiofficeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "mj ((n))=((j)) Ḏḥw,tj pꜣ hꜣbw šps,j pꜣ nṯr ꜣbw Ḫmnw pꜣ zẖꜣ,w-šꜥ,t (n) psḏ,t ꜥꜣ jm,j Wnw mj n=j jri̯.y=k n=j sḫr.w.pl ḏi̯=k sšꜣw=j m jꜣw,ṱ=k nfr jꜣw,ṱ=k r jꜣw,t nb.t […] gmi̯.y=tw pꜣ sšsꜣw jm=st r jri̯.t sr",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2099)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvanastasiofficela",
+        "kind": "translation",
+        "language": "German",
+        "text": "Komme zu mir, oh Thoth, du herrlicher Ibis, du Gott, der sich nach (oder: nach dem sich) Aschmunein/Hermopolis sehnt, du Briefschreiber der Neunheit, (du) Großer, der in Unu/Hermopolis ist. Komme zu mir, damit du für mich Vorkehrungen triffst, damit du mich erfahren in deinem Beruf sein läßt! Dein Beruf ist schöner als alle (anderen) Berufe. […] Man befindet den, der in ihm (dem Beruf) erfahren ist, (für geeignet/würdig,) ein hoher Beamter zu werden.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2099)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "wrvanastasiofficeen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Come to me, O Thoth, splendid ibis, god who longs for Hermopolis (or: for whom Hermopolis longs), letter writer of the Ennead, great one who is in Hermopolis. Come to me, so that you may provide for me and make me skilled in your profession! Your profession is finer than all (other) professions. […] One who is skilled in it is found (fit) to become a high official.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "wrmanastasioffice0",
+        "text": "Two thousand years after tomb U-j the pupil still asks for writing because it leads to office.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wroadaima",
+    "projectId": "pwrdemo",
+    "title": "Predynastic cemetery of Adaïma",
+    "aliases": [],
+    "category": "tomb",
+    "evidence": [
+     "archaeological"
+    ],
+    "findspot": "Adaïma",
+    "dateLabel": "Predynastic Period",
+    "dateNotBefore": -3800,
+    "dateNotAfter": -3100,
+    "description": "Graves whose offerings follow the age, sex and standing of the dead. Crubézy uses them as evidence of thinking in signs before writing.",
+    "ids": {},
+    "events": [],
+    "passages": [],
+    "provenance": "Described from the abstract of Crubézy (2001). The dates entered are approximate and are not taken from the abstract.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ],
+  "names": [
+   {
+    "id": "wrnthoth",
+    "projectId": "pwrdemo",
+    "kind": "deity",
+    "name": "Thoth",
+    "transliteration": "Ḏḥw.tj",
+    "signs": "𓅝𓅆",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "God of scribes, addressed by a pupil in Papyrus Anastasi V.",
+    "ids": {
+     "tla": "185290"
+    },
+    "sourceIds": [
+     "wroanastasi"
+    ],
+    "roles": [
+     {
+      "id": "wrrthoth0",
+      "periodLabel": "Reign of Sety II",
+      "start": -1202,
+      "end": -1198,
+      "role": "Patron who makes a scribe skilled in his office",
+      "basis": "textual",
+      "sourceId": "wroanastasi",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnseshat",
+    "projectId": "pwrdemo",
+    "kind": "deity",
+    "name": "Seshat",
+    "transliteration": "Sšꜣ.t",
+    "signs": "𓋇𓏏𓆇𓁗",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Goddess of writing.",
+    "ids": {
+     "tla": "144620"
+    },
+    "sourceIds": [],
+    "roles": [
+     {
+      "id": "wrrseshat0",
+      "periodLabel": "As described in 1909",
+      "start": -3000,
+      "end": 1909,
+      "role": "“Goddess of literature”",
+      "basis": "interpretation",
+      "publicationId": "wrpguide",
+      "locator": "p. 130",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnptolemy",
+    "projectId": "pwrdemo",
+    "kind": "ruler",
+    "name": "Ptolemy V Epiphanes",
+    "variants": [],
+    "start": -204,
+    "end": -180,
+    "dateLabel": "Ptolemaic Period",
+    "description": "The king named in the only cartouche of the Rosetta Stone, from which the decipherment of names began.",
+    "ids": {},
+    "sourceIds": [
+     "wrorosettastone"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnnarmer",
+    "projectId": "pwrdemo",
+    "kind": "ruler",
+    "name": "Narmer",
+    "variants": [
+     "Betjumer (a reading considered in 1906)"
+    ],
+    "start": -3150,
+    "end": -3106,
+    "dateLabel": "First Dynasty",
+    "description": "King named on the slate palette from Hierakonpolis. His reign opens the First Dynasty in the list of the Thesaurus Linguae Aegyptiae; Petrie put him before it.",
+    "ids": {},
+    "sourceIds": [
+     "wropalette"
+    ],
+    "roles": [
+     {
+      "id": "wrrnarmer0",
+      "periodLabel": "In the reign",
+      "start": -3150,
+      "end": -3106,
+      "role": "Shown striking an enemy, his name written with two signs",
+      "basis": "archaeological",
+      "sourceId": "wropalette",
+      "publicationId": "wrpkinghall",
+      "locator": "Chapter II",
+      "claimIds": [
+       "wrc09"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrrnarmer1",
+      "periodLabel": "In the scholarship of 1906",
+      "start": 1906,
+      "end": 1906,
+      "role": "Either predecessor or successor of Menes",
+      "basis": "interpretation",
+      "publicationId": "wrpkinghall",
+      "locator": "Chapter II",
+      "claimIds": [],
+      "origin": "demo"
+     }
+    ],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnscribe",
+    "projectId": "pwrdemo",
+    "kind": "title",
+    "name": "Scribe",
+    "transliteration": "zẖꜣ.w",
+    "signs": "𓏞𓀀",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "The title is written with the scribe’s palette, water pot and reed.",
+    "ids": {
+     "tla": "550055"
+    },
+    "sourceIds": [
+     "wroanastasi"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnabydos",
+    "projectId": "pwrdemo",
+    "kind": "place",
+    "name": "Abydos",
+    "variants": [
+     "Umm el-Qaab"
+    ],
+    "start": null,
+    "end": null,
+    "description": "Cemetery of the first kings and of the owner of tomb U-j.",
+    "ids": {},
+    "sourceIds": [
+     "wrotombuj"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "wrsyoung",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "xi",
+     "text": "But the new lights, which Mr. Champollion has obtained, and the marvellous accident of the existence of a Greek manuscript, in perfect preservation, which I found, when Mr. Grey had obligingly left it for my examination, to be the translation of a unique hieroglyphic papyrus, lately purchased by the King of France; these circumstances have so far changed the complexion of my literary adventures, that if I remained any longer in masquerade, I should certainly be compelled to adopt the character of Polycrates or of Aladdin. It would indeed have been a little hard, that the only single step, which leads at once to an extensive result, should have been made by a Foreigner, upon the very ground which I had undergone the drudgery of quietly raising, while he advanced rapidly"
+    },
+    {
+     "label": "13",
+     "text": "familiar with the remains of the old Egyptian language, as they are preserved in the Coptic and Thebaic versions of the Scriptures; and I had hoped, with the assistance of this knowledge, to be able to find an alphabet, which would enable me to read the enchorial inscription at least into a kindred dialect. But, in the progress of the investigation, I had gradually been compelled to abandon this expectation, and to admit the conviction, that no such alphabet would ever be discovered, because it had never been in existence. I was led to this conclusion, not only by the untractable nature of the inscription itself, which might have depended on my own want of information or of address, but still more decidedly by the manifest occurrence of a multitude of characters, which were obviously imperfect imitations of the more intelligible pictures, that were observable among the distinct hieroglyphics of the first inscription: such as a Priest, a Statue, and a Mattock or Plough, which were evidently, in their primitive state, delineations of the objects intended to be denoted by them, and which were as evidently introduced among the enchorial characters."
+    }
+   ]
+  },
+  {
+   "id": "wrschampollion",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Introduction",
+     "text": "M. le docteur Young reconnaîtra, de plus, que même la nature phonétique de ces onze signes devait lui sembler d'autant plus douteuse, qu'appliquées à d'au- tres noms propres hiéroglyphiques, les valeurs qu'il supposait à ces signes ne l'ont conduit, je ne dis pas à la (9) lecture d'un seul autre nom, mais pas même à soupçon- ner, avec quelque espèce de raison, la nature phoné- tique d'un seul autre de ces noms; tel, par exemple, que celui de C/eopatre, de l'obélisque de Phil^e trans- porté en Angleterre, et dont il a eu la copie long-temps avant moi, qui ne l'ai connue qu'à Paris par l'obligeance de M. Letronne. Et il devait en être ainsi pour M. le docteur Young, puisque, sur onie des caractères dont il a voulu assigner les valeurs, celles de huit d'entre eux sont inexactes; ce qui explique encore assez claire- ment pourquoi, ni M. le docteur Young, ni aucun au- tre savant, n'a songé, durant trois années, à tirer le moindre parti de la petite série de signes présumés phonétiques, insérée par le savant Anglais dans l'En- clyclopédie britannique dès iSip: mon alphabet seul y a ramené et l'auteur et le public. Je crois également que M. le docteur Young ne peut refuser de reconnaître aussi qu'au moment où je publie ce. Précis du système hiéroglyphique, ses travaux ne nous ont fourni aucune lumière certaine, ni sur la cons- titution intime, ni sur l'ensemble de ce système d'écri- ture; que nous ignorons encore les diverses sortes de ca- ractères qu'elle emploie, sa marche et ses combinaisons; qu'enfin, abstraction faite des signes figuratifs ^ nous n'a- vons aucune notion, précise du mode par lequel les groupes de caractères hiéroglyphiques dont M. Young peut croire avoir fixé la valeur (i), exprimeraient les (i) Ces caractères et ces groupes hiéroglyphiques sont gravés dans ( 10) idées dont ces groupes seraient les signes, selon son opinion. Tout reste donc encore à faire, malgré les împortans travaux préparatoires et les efforts du savant Anglais, pour que nous puissions nous former une idée juste de \\ écriture hiéroglyphique: ce n'est point en effet connaître un système d'écriture, si l'on n'a fait que détermi- ner la signification de quelques caractères ou groupes de caractères pris isolément dans un texte, sans savoir toutefois par quel moyen, par quelle loi de convention, ces caractères ou ces groupes peuvent exprimer \\idée dont on les suppose les signes écrits; quand on ignore si ces caractères, ces groupes, sont idéographiques ou phonétiques y c'est-à-dire, s'ils expriment directement l'objet de l'idée, ou bien le son du mot signe de cette même idée dans la langue parlée."
+    },
+    {
+     "label": "Conclusion on the royal titles",
+     "text": "Ces divers titres royaux, dont le sens et la lecture viennent d'être fixés par le moyen de notre alphabet hiéroglyphique, sont, pour la plupart, extraits d'inscrip- tions gravées sur des constructions qu'on attribue généra- lement à l'époque antérieure à la conquête de l'Egypte par Cambyse. On peut donc déjà regarder comme à-peu-près certain, i.\" que, dans les temps antérieurs a Cambyse, les anciens Egyptiens employaient dans leurs textes hiéroglyphiques, des caractères phonétiques, c'est-à- dire, des signes qui, dans ces textes, représentaient spécia- lement des sons de mots appartenant à la langue égyptienne^ (i) Tableau génJraî, n.°' 4°7 ^t 4^7 bis. ( «y-) tels que des noms propres, des noms communs, des verbes, des adjectifs, des prépositions, &c.; 2.° Que ces mots sont exprimés dans ces textes an- tiques par des signes semhlahles, et dans leur forme et dans leur nature, à ceux qui servirent par la suite a trans- crire des noms propres et des titres de souverains grecs ou romains, sur des nwnumens égyptiens du même genre. Je dis que ces faits peuvent ctre tenus pour à-peu- près certains, parce que ce n'est encore que sur des conjectures, appuyées à la vérité par des considérations de faits très-imposantes, qu'on rapporte aux rois de race égyptienne la construction des monumens et l'érec- tion des obélisques sur lesquels nous venons de lire des titres royaux exprimés phonétiquement."
+    }
+   ]
+  },
+  {
+   "id": "wrsrosetta",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "p. 4",
+     "text": "Champollion, whilst still a youth in the early years of the nineteenth century, realized the great importance of Coptic for the purpose of Egyptian decipherment, and he studied it to such good purpose that he became an authority on the language and literature of the Copts. In his studies of the inscription on the Rosetta Stone, his knowledge of Coptic enabled him to deduce the phonetic values of many syllabic signs, and to assign correct readings to many pictorial characters, the meanings of which were made known to him by the Greek text on the Stone. METHOD OF DECIPHERMENT."
+    }
+   ]
+  },
+  {
+   "id": "wrsgriffith",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Preliminary note on transliteration",
+     "text": "But since our present discussion involves especially the true powers of the sio-ns and the origin of their phonetic values (as far as we can ascertain them), that system, unchecked, would here be misleading. The roots of Egyptian words, like those of Semitic, consist of a certain number of consonants, and— as perhaps will become clearer on perusal of this Memoir— the phonetic value of almost every sign in hieroglyphic writing corresponds simply to these bare consonantal roots of one, two, or three consonants (or semi-vowels). Any person acquainted with a Semitic language, say Hebrew or Arabic, will comprehend at once the force of these statements as regards both the palaeography and the language."
+    }
+   ]
+  },
+  {
+   "id": "wrshistory",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "p. 45",
+     "text": "Such a system of government and administration as this of course could not operate without a method of writing, which we find in use both in elaborate hieroglyphics (Fig. 27) and in the rapid cursive hand of the accounting scribe. It already possessed not only phonetic signs representing a whole syllable or group of consonants but also the alphabetic signs, each of which stood for one consonant; true alphabetic letters having thus been discovered in Egypt two thousand five hundred years before their use by any other people. Had the Egyptian been less a creature of habit, he might have discarded his syllabic signs 3,500 years before Christ, and have written with an alphabet of twenty four letters."
+    }
+   ]
+  },
+  {
+   "id": "wrsalphabet",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Chapter I",
+     "text": "He further refers to Grimm's idea that the Iberian was connected with Runic, which alphabet is said to have extended to Gaul; and again he adds that in a few signs it resembles the Berber of North Africa. Here it is evident that in face of the detail of a more elaborate alphabet, /the old simplicity of the Phoenician derivation is felt to be quite inadequate to account for the facts. ' With the apparently com- pound and remote origins of this Iberian alphabet thus becoming unaccountable, let us turn to the Karian alphabet. At almost the length of the Medi- terranean from Spain we find in Karia a nearly identical variety of signs with the same values as in Spain."
+    },
+    {
+     "label": "Chapter II, “Signs earlier than pictures”",
+     "text": "Even now arbitrary signs for trade marks and for marking cargoes have not been superseded. Signs rather than pictures are the primitive system. It is true that pictographs or hieroglyphs tend to wear down, owing to being used in haste, until they become arbitrary marks or letters; yet that is only a late degradation, and cannot be looked on as the primitive growth of linear signs."
+    }
+   ]
+  },
+  {
+   "id": "wrskinghall",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Chapter II, on the first dynasties",
+     "text": "In connection with the Semitic origin of the Northerners, the form of the fortified enclosures on both sides of this monument (that to whose protection the two Semites on one side fly, and that out of which the kingly bull has dragged the chief on the other) is noticeable. As usual in Egyptian writing, the hieroglyph of these buildings takes the form of a plan. The plan shows a crenelated enclosure, resembling the walls of a great Babylonian palace or temple, such as have been found at Telloh, Warka, or Mukayyar."
+    }
+   ]
+  },
+  {
+   "id": "wrswrarnil",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The evolution from the portrait to the ideogram seems to have been linear ; phonograms are more specific of the transition from the portrait to the proper name defined by royal power and the pharaoh"
+    }
+   ]
+  },
+  {
+   "id": "wrswrsigns",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It was used both in administration and in artistic display, but there is no reason to suppose that it was intended from the first to record texts in full syntactic form."
+    }
+   ]
+  },
+  {
+   "id": "wrsimhausenwriting",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "If we presume that some basic assumptions about the earliest written objects from tomb U-j are correct, that is, if the abstract signs were indeed the representation of numbers or quantities and the labels were attached to some goods about which they held information (e.g., the indication of their quantities or their origin or owner) then, like in Mesopotamia, the earliest writing is linked to administrative needs, and the invention of a quantity/numerical notation along with the invention of script is almost a necessary consequence."
+    }
+   ]
+  },
+  {
+   "id": "wrswrintro",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "This assumption was somewhat unravelled by archaeological discoveries made at the excavations at tomb U-j during the 1990s."
+    }
+   ]
+  },
+  {
+   "id": "wrswrhandbook",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Egyptian hieroglyphic script is figurative; its signs are images depicting the realia of the pharaonic universe in the same manner as do the figurative arts. […] Via this alphabet and its Semitic successors, some hieroglyphs are ultimately the ancestors of European characters."
+    }
+   ]
+  },
+  {
+   "id": "wrswrsignata",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Divers cas d’iconicité différentielle sont présentés, illustrant comment la motivation d’un signe peut résider précisément dans les différences avec un ou plusieurs autres signes visuellement apparentés."
+    }
+   ]
+  },
+  {
+   "id": "wrswrbseg",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "La guerre entre la France et l’Angleterre au sujet du déchiffrement des hiéroglyphes, incarnée par une lutte sans merci entre Young et Champollion, est une construction a posteriori."
+    }
+   ]
+  }
+ ]
+}

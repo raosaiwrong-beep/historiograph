@@ -1,5 +1,5 @@
 import type {
-  ClaimType, Confidence, Equivalence, GapKind, Origin, PublicationType, RelationType, VerificationStatus,
+  Certainty, ClaimType, Confidence, CruxKind, Equivalence, EvidenceKind, GapKind, ModuleId, NameKind, Origin, PublicationType, RelationType, SourceCategory, SourceEvent, TextVersionKind, VerificationStatus,
 } from './types';
 
 export interface Term<T extends string> { value: T; label: string; description: string }
@@ -95,9 +95,81 @@ export const ORIGIN_LABEL: Record<Origin, string> = {
 
 export const isMachine = (o: Origin): boolean => o === 'ai' || o === 'heuristic';
 
+export const EVIDENCE_KINDS: Term<EvidenceKind>[] = [
+  { value: 'textual', label: 'Textual evidence', description: 'Words written at the time or transmitted from it.' },
+  { value: 'archaeological', label: 'Archaeological evidence', description: 'Objects, buildings, images and the contexts in which they were found.' },
+  { value: 'scientific', label: 'Scientific measurement', description: 'Radiocarbon, astronomy, material analysis and similar measurements.' },
+  { value: 'interpretation', label: 'Modern interpretation', description: 'What a scholar infers. Not itself evidence from the past.' },
+];
+
+export const SOURCE_CATEGORIES: Term<SourceCategory>[] = [
+  { value: 'papyrus', label: 'Papyrus', description: '' },
+  { value: 'ostracon', label: 'Ostracon', description: '' },
+  { value: 'stela', label: 'Stela', description: '' },
+  { value: 'tomb', label: 'Tomb inscription or scene', description: '' },
+  { value: 'temple', label: 'Temple or rock inscription', description: '' },
+  { value: 'statue', label: 'Statue', description: '' },
+  { value: 'tablet', label: 'Tablet', description: '' },
+  { value: 'manuscript', label: 'Manuscript', description: '' },
+  { value: 'object', label: 'Archaeological object', description: '' },
+  { value: 'site', label: 'Site or findspot', description: '' },
+  { value: 'composition', label: 'Composition known from several copies', description: '' },
+  { value: 'dataset', label: 'Scientific dataset', description: '' },
+  { value: 'other', label: 'Other', description: '' },
+];
+
+export const NAME_KINDS: Term<NameKind>[] = [
+  { value: 'person', label: 'Person', description: '' },
+  { value: 'ruler', label: 'Ruler', description: '' },
+  { value: 'deity', label: 'Deity', description: '' },
+  { value: 'place', label: 'Place', description: '' },
+  { value: 'title', label: 'Title or office', description: '' },
+  { value: 'institution', label: 'Institution', description: '' },
+];
+
+export const VERSION_KINDS: Term<TextVersionKind>[] = [
+  { value: 'transliteration', label: 'Transliteration', description: '' },
+  { value: 'translation', label: 'Translation', description: '' },
+  { value: 'edition', label: 'Edited text', description: '' },
+];
+
+export const CRUX_KINDS: Term<CruxKind>[] = [
+  { value: 'reading', label: 'Disputed reading', description: 'Which signs or words are there.' },
+  { value: 'translation', label: 'Alternative translation', description: 'What the words mean.' },
+  { value: 'restoration', label: 'Uncertain restoration', description: 'What stood in a gap.' },
+  { value: 'identification', label: 'Disputed identification', description: 'Who or what is meant or shown.' },
+  { value: 'date', label: 'Disputed date', description: 'When it was made.' },
+  { value: 'interpretation', label: 'Disputed interpretation', description: 'What the passage shows, or what kind of statement it is.' },
+];
+
+export const CERTAINTIES: Term<Certainty>[] = [
+  { value: 'secure', label: 'Secure', description: '' },
+  { value: 'probable', label: 'Probable', description: '' },
+  { value: 'uncertain', label: 'Uncertain', description: '' },
+];
+
+export const EVENT_KINDS: Term<SourceEvent['kind']>[] = [
+  { value: 'found', label: 'Found', description: '' },
+  { value: 'published', label: 'Published', description: '' },
+  { value: 'reread', label: 'Reread', description: '' },
+  { value: 'dated', label: 'Dated', description: '' },
+  { value: 'lost', label: 'Lost or damaged', description: '' },
+  { value: 'other', label: 'Other', description: '' },
+];
+
+export const MODULES: (Term<ModuleId> & { discipline: RegExp })[] = [
+  { value: 'egyptology', label: 'Egyptology', description: 'Reigns and competing chronologies, sign list, hieroglyphs and transliteration, and import of texts from ORAEC.', discipline: /egyptolog/i },
+];
+
 const find = <T extends string>(list: Term<T>[], v: T): string => list.find((t) => t.value === v)?.label ?? v;
 export const statusLabel = (v: VerificationStatus): string => find(STATUSES, v);
 export const claimTypeLabel = (v: ClaimType): string => find(CLAIM_TYPES, v);
 export const confidenceLabel = (v: Confidence): string => find(CONFIDENCES, v);
 export const equivalenceLabel = (v: Equivalence): string => find(EQUIVALENCES, v);
 export const publicationTypeLabel = (v: PublicationType): string => find(PUBLICATION_TYPES, v);
+export const evidenceKindLabel = (v: EvidenceKind): string => find(EVIDENCE_KINDS, v);
+export const categoryLabel = (v: SourceCategory): string => find(SOURCE_CATEGORIES, v);
+export const nameKindLabel = (v: NameKind): string => find(NAME_KINDS, v);
+export const versionKindLabel = (v: TextVersionKind): string => find(VERSION_KINDS, v);
+export const cruxKindLabel = (v: CruxKind): string => find(CRUX_KINDS, v);
+export const eventKindLabel = (v: SourceEvent['kind']): string => find(EVENT_KINDS, v);
