@@ -1,6 +1,6 @@
 # Test report
 
-Version 1.1.0-beta.1 (development branch, not released), 24 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (pre-release), 24 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
