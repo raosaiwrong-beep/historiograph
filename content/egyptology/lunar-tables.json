@@ -249,6 +249,102 @@
   ],
   "method": "Lunar day on which the Wag feast of year 18 (pBerlin 10016) fell, for several first years of its king. Same calculation as for the other papyri."
  },
+ "ebersplace": {
+  "columns": [
+   "Year 9, Sun 8.6° below the horizon",
+   "Year 9, Sun 9.4° below",
+   "Year 1 of the king",
+   "Year 9, if the day was 6 and not 9"
+  ],
+  "rows": [
+   {
+    "label": "Memphis",
+    "cells": [
+     "1537–1534",
+     "1541–1538",
+     "1549–1542",
+     "1553–1546"
+    ]
+   },
+   {
+    "label": "Thebes",
+    "cells": [
+     "1519–1516",
+     "1523–1520",
+     "1531–1524",
+     "1535–1528"
+    ]
+   },
+   {
+    "label": "Elephantine",
+    "cells": [
+     "1513–1510",
+     "1517–1514",
+     "1525–1518",
+     "1528–1522"
+    ]
+   }
+  ],
+  "method": "Years BCE in which Sirius rose for the first time on III šmw 9 of the civil calendar, as in year 9 of the Ebers calendar. The depth of the Sun is an assumption, as in the table for the Twelfth Dynasty. Year 1 joins both depths. The last column shows how much a doubtful sign for the day would matter (Sun 8.6° to 9.4°)."
+ },
+ "ebersmoon": {
+  "columns": [
+   "Nearest new month to III šmw 9",
+   "The twelve entries “day 9”, days from the nearest new month"
+  ],
+  "rows": [
+   {
+    "label": "Year 9 = 1542 BCE",
+    "cells": [
+     "−1 days",
+     "−1, −2, −7, −7, −8, −8, −8, −8, −9, −10, −10, −11"
+    ]
+   },
+   {
+    "label": "Year 9 = 1537 BCE",
+    "cells": [
+     "+5 days",
+     "+5, +5, 0, −1, −1, −2, −3, −3, −4, −5, −5, −5"
+    ]
+   },
+   {
+    "label": "Year 9 = 1531 BCE",
+    "cells": [
+     "+1 days",
+     "+1, 0, −6, −6, −7, −7, −8, −8, −8, −9, −9, −9"
+    ]
+   },
+   {
+    "label": "Year 9 = 1523 BCE",
+    "cells": [
+     "+4 days",
+     "+4, +3, −2, −3, −3, −3, −4, −4, −4, −5, −5, −6"
+    ]
+   },
+   {
+    "label": "Year 9 = 1517 BCE",
+    "cells": [
+     "−1 days",
+     "−1, −1, −7, −7, −7, −8, −8, −9, −10, −10, −11, −11"
+    ]
+   },
+   {
+    "label": "Year 9 = 1506 BCE",
+    "cells": [
+     "0 days",
+     "0, −1, −6, −6, −7, −7, −7, −7, −8, −8, −9, −10"
+    ]
+   },
+   {
+    "label": "Any eight years running, 1600–1481",
+    "cells": [
+     "77 of 113 such spans have a year within one day",
+     "–"
+    ]
+   }
+  ],
+  "method": "The first column asks whether a lunar month began on the day of the rising. The second takes the twelve entries of the calendar one after the other. The five days at the end of the civil year fall between the second and the third entry. Seen from Thebes, by the same rule for the last crescent as the tables above."
+ },
  "lunartests": {
   "columns": [
    "A and C from 1878, days off",

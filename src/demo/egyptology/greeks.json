@@ -478,6 +478,31 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "gkpdukes",
+    "projectId": "pgkdemo",
+    "authors": [
+     {
+      "family": "Dukes",
+      "given": "Cuthbert"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "Ancient Egyptian and Cnidian Medicine. Robert O. Steuer and J. B. de C. M. Saunders. London: Cambridge University Press, 1959 (review)",
+    "year": 1960,
+    "containerTitle": "Medical History",
+    "volume": "4",
+    "issue": "1",
+    "pages": "82–83",
+    "doi": "10.1017/s0025727300025138",
+    "language": "English",
+    "url": "https://doi.org/10.1017/s0025727300025138",
+    "notes": "Consulted for the source review of December 2026: the record of the notice only, for the title and the date of the book. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "gkpmiatello",
     "projectId": "pgkdemo",
     "type": "article",
@@ -609,8 +634,8 @@
     "publicationId": "gkpherodotus",
     "name": "Excerpts",
     "kind": "excerpt",
-    "pageCount": 1,
-    "charCount": 1088,
+    "pageCount": 2,
+    "charCount": 2206,
     "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
@@ -769,8 +794,8 @@
     "quotation": "thus the art of geometry was found out and afterwards came into Hellas also",
     "anchor": {
      "sourceId": "gksherodotus",
-     "start": 876,
-     "end": 951
+     "start": 1996,
+     "end": 2071
     },
     "normalized": "Geometry was invented in Egypt to remeasure flooded land and later reached Greece.",
     "normalizedOrigin": "demo",
@@ -1838,6 +1863,49 @@
     "notes": "The restatement follows the abstract as a whole, which speaks of factors of rationality and irrationality on the Greek side as well.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkc23",
+    "projectId": "pgkdemo",
+    "publicationId": "gkpherodotus",
+    "quotation": "For three successive days in each month they purge, hunting after health with emetics and clysters, and they think that all the diseases which exist are produced in men by the food on which they live",
+    "anchor": {
+     "sourceId": "gksherodotus",
+     "start": 325,
+     "end": 524
+    },
+    "normalized": "Egyptians purge every month, because they derive all diseases from food.",
+    "normalizedOrigin": "demo",
+    "locator": "II.77",
+    "type": "historical",
+    "discipline": "History of science",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "gkktransmission",
+     "gkktestimony"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "gkopurging"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The only Greek statement of this theory read here that names the Egyptians. It says nothing of a loan.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -2074,6 +2142,17 @@
     "type": "similar",
     "basis": "inferred",
     "rationale": "Greek writers in both cases give the priests an older knowledge that Greeks lack. In Plato a priest says so; in Strabo they part with some of it “by courtesy” and conceal the rest.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkt21",
+    "projectId": "pgkdemo",
+    "from": "gkc23",
+    "to": "gkc01",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "In both passages Herodotus explains an Egyptian custom by a theory: measuring land by the flood, purging by the harm in food.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2442,6 +2521,28 @@
     "state": "well-established",
     "known": "Burnet’s criticism rests on the Greek sources alone.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gku4",
+    "projectId": "pgkdemo",
+    "key": "demo-gk-4",
+    "kind": "custom",
+    "title": "What the wḫd.w do, text by text",
+    "reasoning": "The corpus renders one word in three ways. A theory of disease has been built on one of them.",
+    "limitations": "Lexica of Egyptian medicine were not available and may contain such a list.",
+    "nextStep": "List every verb of which wḫd.w is the subject or object, separately for recipes, treatises and spells.",
+    "claimIds": [
+     "gkc23"
+    ],
+    "conceptIds": [
+     "gkktransmission"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "The word was treated by Steuer and Saunders (1959, not read). The corpus records each occurrence.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -2465,7 +2566,7 @@
     "id": "gkz3",
     "projectId": "pgkdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Greek authors from Herodotus on say that geometry came from Egypt [[claim:gkc01]] [[claim:gkc03]].\n- Burnet’s statement that no classical writer brings philosophy from Egypt [[claim:gkc19]] has an exception: Isocrates, Busiris 28.\n- Strabo travelled in Egypt with the prefect Aelius Gallus and found the learned priests of Heliopolis gone (Geography 17, Hamilton and Falconer, p. 246).\n- Papyrus Carlsberg VIII looks for the smell of garlic in the woman’s mouth, as Barren Women § 214 does (Littré VIII, pp. 416–417).\n- The verdict “cannot be treated” is found only in Papyrus Edwin Smith (Breasted 1930, p. 47, confirmed by the corpus).\n\n#### Widely accepted interpretation\n\n- The rope-stretchers were surveyors [[claim:gkc13]].\n- Egyptian texts, once they could be read, showed no system of mysteries that trained philosophers [[claim:gkc20]].\n- Greek mathematics developed from Egyptian and Mesopotamian knowledge [[claim:gkc15]].\n\n#### Disputed\n\n- Whether the Egyptians knew the right angle in the triangle of 3, 4 and 5 [[claim:gkc11]] [[claim:gkc12]]. Papyrus Berlin 6619 has the numbers 6, 8 and 10. It was read as a problem about two squares; Miatello (2012) takes it to be about a rectangle.\n- Which king Herodotus meant by Sesostris.\n- How much Thales and Pythagoras learned in Egypt [[claim:gkc05]] [[claim:gkc10]]. The witnesses wrote centuries later.\n- Whether the garlic test reached Greece from Egypt. The likeness is close; no copy fills the gap of more than six centuries.\n\n#### Without sufficient support\n\n- That Pythagoras learned Egyptian [[claim:gkc06]]. No Egyptian document is known here that mentions him.\n- That the priests hid the greater part of their astronomy from Plato and Eudoxus [[claim:gkc04]]. It is a story told to Strabo more than three centuries after the event.\n- That Egyptian silence shows that no Greek studied in Egypt. The surviving texts are not of the kind that would tell.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Greek authors from Herodotus on say that geometry came from Egypt [[claim:gkc01]] [[claim:gkc03]].\n- Burnet’s statement that no classical writer brings philosophy from Egypt [[claim:gkc19]] has an exception: Isocrates, Busiris 28.\n- Strabo travelled in Egypt with the prefect Aelius Gallus and found the learned priests of Heliopolis gone (Geography 17, Hamilton and Falconer, p. 246).\n- Papyrus Carlsberg VIII looks for the smell of garlic in the woman’s mouth, as Barren Women § 214 does (Littré VIII, pp. 416–417).\n- The verdict “cannot be treated” is found only in Papyrus Edwin Smith (Breasted 1930, p. 47, confirmed by the corpus).\n- Egyptian doctors held that faeces could enter the vessels of the body (ORAEC 69, Ebers 100,12).\n\n#### Widely accepted interpretation\n\n- The rope-stretchers were surveyors [[claim:gkc13]].\n- Egyptian texts, once they could be read, showed no system of mysteries that trained philosophers [[claim:gkc20]].\n- Greek mathematics developed from Egyptian and Mesopotamian knowledge [[claim:gkc15]].\n\n#### Disputed\n\n- Whether the Egyptians knew the right angle in the triangle of 3, 4 and 5 [[claim:gkc11]] [[claim:gkc12]]. Papyrus Berlin 6619 has the numbers 6, 8 and 10. It was read as a problem about two squares; Miatello (2012) takes it to be about a rectangle.\n- Which king Herodotus meant by Sesostris.\n- How much Thales and Pythagoras learned in Egypt [[claim:gkc05]] [[claim:gkc10]]. The witnesses wrote centuries later.\n- Whether the garlic test reached Greece from Egypt. The likeness is close; no copy fills the gap of more than six centuries.\n- What the wḫd.w are. The corpus has three renderings.\n\n#### Without sufficient support\n\n- That Pythagoras learned Egyptian [[claim:gkc06]]. No Egyptian document is known here that mentions him.\n- That the priests hid the greater part of their astronomy from Plato and Eudoxus [[claim:gkc04]]. It is a story told to Strabo more than three centuries after the event.\n- That Egyptian silence shows that no Greek studied in Egypt. The surviving texts are not of the kind that would tell.\n- That an Egyptian text derives the wḫd.w from the bowel. No such sentence was found.\n- That the Cnidian theory of residues is an Egyptian loan. The documents read here do not show a way of transmission.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -6120,6 +6221,1395 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkoebersmedical",
+    "projectId": "pgkdemo",
+    "title": "Papyrus Ebers, medical text",
+    "aliases": [
+     "pEbers"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pEbers",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Medical handbook",
+    "findspot": "Thebes",
+    "holding": "University Library, Leipzig",
+    "dynasty": "18",
+    "dateLabel": "About the beginning of the Eighteenth Dynasty",
+    "dateNotBefore": -1550,
+    "dateNotAfter": -1500,
+    "description": "The longest Egyptian medical handbook. A treatise on the vessels of the body stands near its end.",
+    "ids": {
+     "oraec": "oraec69",
+     "tla": "Y4YPWPCQUJAT3GNPZWWNMQJXVA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgebersmedicalvessels",
+      "label": "Vessel treatise, 100,11–12",
+      "signs": "𓇋𓅱 𓂸𓏏𓅱𓀗𓏥 𓏤𓏤𓏤𓏤 𓍏𓃀𓅡𓄿𓏛 𓈖 𓄖𓅱𓇋𓇋𓏏𓄹 […] 𓇋𓅱 𓎼𓂋𓏏 𓄖𓅱𓇋𓇋𓏏𓄹 𓍏𓃀𓅡𓄿𓏛 𓊃 𓂜 𓂸𓏏𓀗 𓎟 𓂜 𓐛𓏤 𓋀𓅓𓏭𓂢 𓐛𓏤 𓋁𓃀𓏭𓂢 𓅓 𓂝𓂝 𓅓 𓂾𓂾 𓇋𓅱 𓇋𓃀𓃙𓎛𓈗𓂡 𓅓 𓎛𓋴𓐎𓏥",
+      "versions": [
+       {
+        "id": "gkvebersmedicalvesselsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw mt.w.pl 4 wbꜣ n pḥ,wyt […] jw gr,t pḥ,wyt wbꜣ=s n mt nb n gs wnm,j gs jꜣb,j m ꜥ.du m rd.du jw jbḥ m ḥs",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec69)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalvesselsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Vier Gefäße sind zum After hin geöffnet. […] Der After, er öffnet sich ferner zu jedem Gefäß zur rechten Seite und linken Seite mit (?) den Armen und mit (?) den Beinen, indem sie mit Kot überflutet sind.",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec69)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalvesselslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "There (are) four vessels, opened to (the) anus. […] Now (the) anus, it opens to every vessel of (the) right side (and the) left side in (the) two arms (and) in (the) two legs, (they) being flooded with faeces.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalvesselsen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Four vessels open to the anus. […] The anus opens to every vessel on the right side and the left side, in (?) the arms and in (?) the legs, and they overflow with faeces.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "mt.w.pl",
+        "form": "mt",
+        "lemma": "77310",
+        "gloss": "Gefäß (des Körpers); Band; Sehne",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "wbꜣ",
+        "form": "wbꜣ",
+        "lemma": "44890",
+        "gloss": "öffnen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "pḥ,wyt",
+        "form": "pḥ.wyt",
+        "lemma": "61520",
+        "gloss": "After; Rektum",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "gr,t",
+        "form": "gr.t",
+        "lemma": "167790",
+        "gloss": "auch; ferner; [enkl.Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "pḥ,wyt",
+        "form": "pḥ.wyt",
+        "lemma": "61520",
+        "gloss": "After; Rektum",
+        "pos": "noun"
+       },
+       {
+        "w": "wbꜣ",
+        "form": "wbꜣ",
+        "lemma": "44890",
+        "gloss": "öffnen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "mt",
+        "form": "mt",
+        "lemma": "77310",
+        "gloss": "Gefäß (des Körpers); Band; Sehne",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "hin zu",
+        "pos": "preposition"
+       },
+       {
+        "w": "gs",
+        "form": "gs",
+        "lemma": "854572",
+        "gloss": "Seite",
+        "pos": "noun"
+       },
+       {
+        "w": "wnm,j",
+        "form": "wnm.j",
+        "lemma": "46770",
+        "gloss": "rechts",
+        "pos": "adjective"
+       },
+       {
+        "w": "gs",
+        "form": "gs",
+        "lemma": "854572",
+        "gloss": "Seite",
+        "pos": "noun"
+       },
+       {
+        "w": "jꜣb,j",
+        "form": "jꜣb.j",
+        "lemma": "20610",
+        "gloss": "links",
+        "pos": "adjective"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "zusammen mit; [komitativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥ.du",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Arm; Hand",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "zusammen mit; [komitativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "rd.du",
+        "form": "rd",
+        "lemma": "96600",
+        "gloss": "(unteres) Bein",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[Umstandskonverter]",
+        "pos": "particle"
+       },
+       {
+        "w": "jbḥ",
+        "form": "jbḥ",
+        "lemma": "23850",
+        "gloss": "überflutet sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels; durch (etwas); [instrumental]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥs",
+        "form": "ḥs",
+        "lemma": "109370",
+        "gloss": "Exkremente, Kot",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiebersmedicalvessels0",
+        "topic": "lexicon",
+        "at": "mt.w.pl",
+        "text": "Vessels, cords or tubes. The word covers blood vessels, tendons and other channels.",
+        "origin": "demo"
+       },
+       {
+        "id": "gkiebersmedicalvessels1",
+        "topic": "lexicon",
+        "at": "jbḥ",
+        "text": "To be flooded or soaked.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmebersmedicalvessels0",
+        "text": "Faeces can get from the bowel into the vessels of the limbs.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "gkgebersmedicalheart",
+      "label": "Vessel treatise, 101,8",
+      "signs": "𓇋𓂋 𓌳𓄿𓋴𓂾𓂽 𓄣𓏤 𓈖 𓅱𓐍𓂧𓅱𓐎𓏥 𓎡𓏏𓏏𓅪 𓄣𓏤 𓆑 𓊪𓅱 𓅓𓄚𓈖𓏌𓅱𓉐 𓄡𓏏𓏤 𓆑 𓐍𓂋𓀒 𓅱𓐍𓂧𓅱𓐎𓏥 𓁷𓏤 𓄂𓏏𓏭𓄣 𓆑",
+      "versions": [
+       {
+        "id": "gkvebersmedicalheartli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jr mꜣs jb n wḫd,w ktt jb=f pw m-ẖnw ẖ,t=f ḫr wḫd,w ḥr ḥꜣ,tj=f",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec69)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalheartla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Was (die Sache) angeht, dass das jb-Herz vor den Krankheitsauslösern (?) niederkniet: Das bedeutet, dass sein jb-Herz im Inneren seines Rumpfes klein wird (und) Krankheitsauslöser auf sein ḥꜣ.tj-Herz fallen.",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec69)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalheartlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "As to kneeling of (the) heart because of wekhedu: it is (that) his heart is small in the inside of his belly, and wekhedu (are) upon his heart.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalhearten",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "As for “the heart kneels because of wekhedu”: it means that his heart is small inside his belly and that wekhedu are upon his heart.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "was anbetrifft (vorangestellt zur Betonung eines Satzgliedes)",
+        "pos": "preposition"
+       },
+       {
+        "w": "mꜣs",
+        "form": "mꜣs",
+        "lemma": "67310",
+        "gloss": "zusammensinken (vom Herzen)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "ktt",
+        "form": "ktt",
+        "lemma": "165880",
+        "gloss": "klein sein",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "jb",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m-ẖnw",
+        "form": "m-ẖnw",
+        "lemma": "65370",
+        "gloss": "im Inneren",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖ,t",
+        "form": "ẖ.t",
+        "lemma": "122080",
+        "gloss": "Leib; Bauch",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫr",
+        "form": "ḫr",
+        "lemma": "119610",
+        "gloss": "fallen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥꜣ,tj",
+        "form": "ḥꜣ.tj",
+        "lemma": "100400",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiebersmedicalheart0",
+        "topic": "grammar",
+        "at": "pw",
+        "text": "Closes the explanation: “it is that …”. The treatise uses the pattern again and again.",
+        "origin": "demo"
+       },
+       {
+        "id": "gkiebersmedicalheart1",
+        "topic": "lexicon",
+        "at": "jb",
+        "text": "The treatise has two words for the heart, jb and ḥꜣ.tj. The editors keep them apart, and one English word hides the difference.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmebersmedicalheart0",
+        "text": "The treatise explains older phrases. The wḫd.w lie on the heart. It is not said that they came from the bowel.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "gkxebersmedicalheart0",
+        "kind": "translation",
+        "at": "wḫd,w",
+        "question": "What are the wḫd.w?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The corpus itself has three German renderings, each chosen by the editor of one papyrus. The word is left in transcription here.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "gkxebersmedicalheart0o0",
+          "text": "Something that sets off disease",
+          "proposedBy": "The corpus, for the papyri Ebers and Berlin 3038 (Krankheitsauslöser, with a question mark)",
+          "argument": "They move in the body, settle, block it and are removed with drugs."
+         },
+         {
+          "id": "gkxebersmedicalheart0o1",
+          "text": "Demons that cause pain",
+          "proposedBy": "The corpus, for the London papyrus (Schmerzdämonen, ORAEC 7)",
+          "argument": "In spells there are male and female ones beside gods and the dead."
+         },
+         {
+          "id": "gkxebersmedicalheart0o2",
+          "text": "Rotting matter from the bowel",
+          "proposedBy": "Steuer and Saunders (1959), whose title compares Egyptian and Cnidian ideas of disease",
+          "argument": "The treatise joins bowel and vessels. This is the option on which the Greek parallel rests, and the book was not read.",
+          "publicationId": "gkpdukes",
+          "locator": "title of the book reviewed"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gkgebersmedicalspell",
+      "label": "Spell against swellings, 30,9",
+      "signs": "𓂜𓈖 𓁹𓏏𓅱 𓐍𓏏𓏛𓏥 𓅓 𓋁𓃀𓈋𓅱𓈉 𓂋 𓂧𓂋𓂡 𓊨𓏏𓂝𓏤𓅪𓏥 𓊹 𓊨𓏏𓂝𓏤𓅪𓏥 𓊹𓂋𓏏𓀗𓅆 𓊨𓏏𓂝𓏤 𓅱𓐍𓂧𓅱𓐎𓏥 𓊨𓏏𓂝𓏤𓅪𓏥 𓅱𓐍𓂧𓏏𓐎𓏥 𓊨𓏏𓂝𓏤𓅪𓏥 𓅓𓏏𓀏 𓊨𓏏𓂝𓏤𓅪𓏥 𓅓𓏏𓏏𓀏 𓍍𓏏𓏤𓏛𓏥𓂋𓏤 𓊨𓏏𓂝𓏤𓅪𓏥 𓐍𓏏𓏛𓏥 𓎟𓏏 𓈉𓅱𓏏𓅪𓏥 𓈖𓏏𓏏 𓅓 𓎛𓂝𓄹𓏥 𓀀 𓊪𓈖 𓅓 𓇋𓅱𓆑𓄹𓏥 𓀀 𓊪𓈖 𓅓 𓂝𓏏𓄹𓏥 𓀀 𓇋𓊪𓏏𓈖",
+      "versions": [
+       {
+        "id": "gkvebersmedicalspellli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "nn jri̯.tw (j)ḫ,t.pl m ꜣbḏ,w r dr s,t-ꜥ nṯr s,t-ꜥ nṯr,t s,t-ꜥ wḫd,w s,t-ꜥ wḫd,t s,t-ꜥ m(w)t s,t-ꜥ m(w)t,t ḥmw,t-rʾ s,t-ꜥ (j)ḫ,t nb.t ḏw.t n,t(j).t m ḥꜥ,pl=j pn m jwf=j pn m ꜥ,t.pl=j jptn",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec54)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalspellla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Nicht soll in Abydos geopfert werden, um zu beseitigen die Einwirkung eines Gottes, die Einwirkung einer Göttin, die Einwirkung eines Krankheitsauslösers (?), die Einwirkung einer Krankheitsauslöserin (?), die Einwirkung eines Toten, die Einwirkung einer Toten usw., die Einwirkung irgendeiner üblen Sache, die in diesem meinem Leib, in diesem meinem Fleisch, in diesen meinen Körperteilen sind.",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec54)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvebersmedicalspellen",
+        "kind": "translation",
+        "language": "English",
+        "text": "No rites shall be performed in Abydos to remove the working of a god, the working of a goddess, the working of a wekhedu, the working of a female wekhedu, the working of a dead man, the working of a dead woman and so on, the working of any evil thing that is in this body of mine, in this flesh of mine, in these limbs of mine.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "jri̯.tw",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "opfern (univerbiert)",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "(j)ḫ,t.pl",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Opfer",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣbḏ,w",
+        "form": "Ꜣbḏ.w",
+        "lemma": "103",
+        "gloss": "Abydos",
+        "pos": "place name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "dr",
+        "form": "dr",
+        "lemma": "180130",
+        "gloss": "entfernen; vertreiben; vertilgen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "nṯr,t",
+        "form": "nṯr.t",
+        "lemma": "90280",
+        "gloss": "Göttin",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser(?)",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "wḫd,t",
+        "form": "wḫd.t",
+        "lemma": "49390",
+        "gloss": "Krankheitsauslöserin (?)",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "m(w)t",
+        "form": "mwt",
+        "lemma": "69320",
+        "gloss": "Toter; Totengeist",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "m(w)t,t",
+        "form": "mwt.t",
+        "lemma": "69330",
+        "gloss": "die Tote; weiblicher Totengeist",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥmw,t-rʾ",
+        "form": "ḥmw.t-rʾ",
+        "lemma": "105450",
+        "gloss": "und so weiter",
+        "pos": "noun"
+       },
+       {
+        "w": "s,t-ꜥ",
+        "form": "s.t-ꜥ",
+        "lemma": "125160",
+        "gloss": "Einwirkung",
+        "pos": "noun"
+       },
+       {
+        "w": "(j)ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "irgendein",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḏw.t",
+        "form": "ḏw",
+        "lemma": "182840",
+        "gloss": "schlecht; böse; unheilvoll",
+        "pos": "adjective"
+       },
+       {
+        "w": "n,t(j).t",
+        "form": "n.tj",
+        "lemma": "89850",
+        "gloss": "der welcher (Relativpronomen)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥꜥ,pl",
+        "form": "ḥꜥ.w",
+        "lemma": "854529",
+        "gloss": "Leib",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "jwf",
+        "form": "jwf",
+        "lemma": "22520",
+        "gloss": "Fleisch",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser [Dem.Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥ,t.pl",
+        "form": "ꜥ.t",
+        "lemma": "854495",
+        "gloss": "Glied; Körperteil",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jptn",
+        "form": "jptn",
+        "lemma": "850009",
+        "gloss": "diese [Dem.Pron. pl.f.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiebersmedicalspell0",
+        "topic": "lexicon",
+        "at": "s,t-ꜥ",
+        "text": "“Place of the arm”, that is influence or working. It is said of gods and of the dead.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmebersmedicalspell0",
+        "text": "Here the same word has a feminine beside it and stands between gods and the dead.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkopurging",
+    "projectId": "pgkdemo",
+    "title": "Herodotus, Histories II.77",
+    "aliases": [
+     "Egyptian purges"
+    ],
+    "category": "manuscript",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Ancient Greek",
+    "script": "Greek",
+    "genre": "History",
+    "dateLabel": "5th century BCE",
+    "dateNotBefore": -450,
+    "dateNotAfter": -420,
+    "description": "Herodotus describes how the Egyptians of the farmland look after their health, and gives their reason.",
+    "ids": {},
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgpurgingdays",
+      "label": "II.77",
+      "versions": [
+       {
+        "id": "gkvpurgingdays0",
+        "kind": "translation",
+        "language": "English",
+        "text": "they think that all the diseases which exist are produced in men by the food on which they live",
+        "credit": "G. C. Macaulay, 1890",
+        "publicationId": "gkpherodotus",
+        "locator": "II.77",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmpurgingdays0",
+        "text": "The reason is given as the opinion of the Egyptians. How Herodotus learned it he does not say here.",
+        "kind": "interpretation",
+        "publicationId": "gkpherodotus",
+        "locator": "II.77",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Read in the English translation quoted here; no Greek edition was consulted.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkoberlinmedical",
+    "projectId": "pgkdemo",
+    "title": "Papyrus Berlin 3038, medical text",
+    "aliases": [
+     "Berlin Medical Papyrus",
+     "Papyrus Brugsch"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBerlin P 3038",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Medical handbook",
+    "findspot": "Saqqara",
+    "holding": "Ägyptisches Museum, Berlin",
+    "dynasty": "19",
+    "reign": "Ramesses II",
+    "dateLabel": "Reign of Ramesses II",
+    "dateNotBefore": -1279,
+    "dateNotAfter": -1213,
+    "description": "It has more on the wḫd.w than any other papyrus of the corpus, and it contains a second copy of the treatise on the vessels.",
+    "ids": {
+     "oraec": "oraec6",
+     "tla": "4UKF544DSNAMHGD2YWHUASHUHU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "gkgberlinmedicalrisen",
+      "label": "Column 13, line 6",
+      "signs": "𓌨𓂋𓏭𓏛𓏥 𓅹𓈇𓏤 𓈖 𓅱𓐍𓂧𓐎𓏥 𓅓 𓄡𓏏𓏤𓄹 𓆑 𓂧𓊪𓏏𓀁 𓆑 𓄂𓏏𓏭𓄣𓏤 𓆑 […] 𓇋𓂋 𓍿𓊃𓍞𓂻𓈖 𓆑 𓇋𓅓 𓆑 𓆣𓂋𓈖 𓆑 𓅓 𓍲𓈖𓂝𓃭𓏥⯑ 𓁹𓐍𓂋 𓎡 𓂋𓆑 𓊃𓊪𓊗𓏥 𓏌𓏤 𓅱𓐍𓂧𓐎𓏥 𓎛𓈖𓂝 𓊃𓊪𓊗𓏥 𓏌𓏤 𓋴𓂧𓏏𓈅𓂡 𓅱𓐍𓂧𓐎𓏥 𓅓 𓄡𓏏𓏤𓄹 𓆑",
+      "versions": [
+       {
+        "id": "gkvberlinmedicalrisenli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ẖr,j zš n(,j) wḫd,w m ẖ,t=f dp=f ḥꜣ,tj=f […] jr ṯsi̯.n=f jm=f ḫpr.n=f m šnꜥ jri̯.ḫr=k rf zp.pl n(,j).w ⟨srwḫ⟩ wḫd,w ḥnꜥ zp.pl n(,j).w sd wḫd,w m ẖ,t=f",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec6)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalrisenla",
+        "kind": "translation",
+        "language": "German",
+        "text": "„Einer, der an einem Nest von Krankheitsauslösern (?) in seinem Bauch leidet, der sein ḥꜣ.tj-Herz schmeckt: […] Wenn es in ihm aufgestiegen (und) zu einer Verstopfung geworden ist, so sollst du Mittel zum Behandeln der Krankheitsauslöser (?) bereiten, und Mittel zum Zerbrechen der Krankheitsauslöser (?) in seinem Bauch:",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec6)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalrisenlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "One under a nest of wekhedu in his belly, he tastes his heart. […] If it has risen in him and has become in him an obstruction, then you make for him cases of ⟨treating⟩ wekhedu and cases of breaking wekhedu in his belly.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalrisenen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "One who has a nest of wekhedu in his belly and who tastes (?) his heart: […] When it has risen in him and has become an obstruction, you shall make for him remedies that treat the wekhedu and remedies that break up the wekhedu in his belly.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ẖr,j",
+        "form": "ẖr.j",
+        "lemma": "124220",
+        "gloss": "befindlich unter",
+        "pos": "adjective"
+       },
+       {
+        "w": "zš",
+        "form": "zš",
+        "lemma": "144360",
+        "gloss": "Nest",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖ,t",
+        "form": "ẖ.t",
+        "lemma": "122080",
+        "gloss": "Bauch",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "dp",
+        "form": "dp",
+        "lemma": "178970",
+        "gloss": "schmecken",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥꜣ,tj",
+        "form": "ḥꜣ.tj",
+        "lemma": "100400",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr",
+        "form": "jr",
+        "lemma": "851427",
+        "gloss": "wenn (konditional)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ṯsi̯.n",
+        "form": "ṯzi̯",
+        "lemma": "854581",
+        "gloss": "emporsteigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jm",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫpr.n",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "werden",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "šnꜥ",
+        "form": "šnꜥ",
+        "lemma": "155750",
+        "gloss": "Verstopfung",
+        "pos": "noun"
+       },
+       {
+        "w": "jri̯.ḫr",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "fertigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, ḫr-form"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rf",
+        "form": "jr",
+        "lemma": "28170",
+        "gloss": "[Partikel (nachgestellt zur Betonung)](unveränderlich seit alter Zeit)",
+        "pos": "particle"
+       },
+       {
+        "w": "zp.pl",
+        "form": "zp",
+        "lemma": "854543",
+        "gloss": "Heilmittel, Mittel",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "⟨srwḫ⟩",
+        "form": "srwḫ",
+        "lemma": "139310",
+        "gloss": "behandeln",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "added"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "sowie (Konjunktion)",
+        "pos": "preposition"
+       },
+       {
+        "w": "zp.pl",
+        "form": "zp",
+        "lemma": "854543",
+        "gloss": "Heilmittel, Mittel",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "sd",
+        "form": "sḏ",
+        "lemma": "150110",
+        "gloss": "zerbrechen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖ,t",
+        "form": "ẖ.t",
+        "lemma": "122080",
+        "gloss": "Bauch",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "gkiberlinmedicalrisen0",
+        "topic": "grammar",
+        "at": "jri̯.ḫr",
+        "text": "The form sḏm.ḫr=f: “then you must make”. Handbooks use it for instructions.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmberlinmedicalrisen0",
+        "text": "The wḫd.w sit in the belly, rise and block.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "gkgberlinmedicalanus",
+      "label": "Column 17, line 1",
+      "signs": "𓄲𓂋𓏏𓈒𓏥 𓈖𓏏 𓂧𓂋𓂡 𓅱𓐍𓂧𓐎𓏥 𓅓 𓄡𓏏𓏤𓄹 𓎛𓂧𓃀𓅱𓏏𓐎𓏥 𓈖 𓅱𓐍𓂧𓐎𓏥 𓍲𓈖𓂝𓅱𓈒𓏥 𓏌𓏤 𓄖𓇋𓇋𓄹",
+      "versions": [
+       {
+        "id": "gkvberlinmedicalanusli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "pẖr,t n(,j).t dr wḫd,w m ẖ,t ḥdb,w.pl n(,j.w) wḫd,w šnꜥw n(,j).w pḥ,y",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec6)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalanusla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Heilmittel zum Beseitigen der Krankheitsauslöser (?) im Bauch, (und gegen) Verhaltungen der Krankheitsauslöser (?) (und) Verstopfungen des Afters:",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec6)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalanuslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Remedy of removing wekhedu in (the) belly, blockages of wekhedu, obstructions of (the) anus.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "gkvberlinmedicalanusen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Remedy to remove wekhedu in the belly, blockages by wekhedu and obstructions of the anus.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "pẖr,t",
+        "form": "pẖr.t",
+        "lemma": "61950",
+        "gloss": "Heilmittel (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "dr",
+        "form": "dr",
+        "lemma": "180130",
+        "gloss": "entfernen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "ẖ,t",
+        "form": "ẖ.t",
+        "lemma": "122080",
+        "gloss": "Bauch",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥdb,w.pl",
+        "form": "ḥdb.w",
+        "lemma": "112220",
+        "gloss": "Verhaltung (vom Harn)",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j.w)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "wḫd,w",
+        "form": "wḫd.w",
+        "lemma": "49410",
+        "gloss": "Krankheitsauslöser",
+        "pos": "noun"
+       },
+       {
+        "w": "šnꜥw",
+        "form": "šnꜥ",
+        "lemma": "155750",
+        "gloss": "Verstopfung",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j).w",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "pḥ,y",
+        "form": "pḥ.wyt",
+        "lemma": "61520",
+        "gloss": "After",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "gkmberlinmedicalanus0",
+        "text": "The closest approach of the two ideas in the corpus: wḫd.w and an obstructed anus in one title.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -7392,6 +8882,451 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkb3",
+    "projectId": "pgkdemo",
+    "title": "Did the Greek theory of residues come from Egypt?",
+    "question": "Greek doctors explained disease from undigested remains of food. Did they take the idea from the Egyptian doctrine of the wḫd.w?",
+    "background": "Egyptian medical papyri speak of wḫd.w that move through the body and cause harm. Some modern scholars understood them as rotting matter from the bowel and compared them with the residues of the doctors of Cnidus. If that is right, a theory travelled to Greece and not only a recipe.",
+    "hypotheses": [
+     {
+      "id": "gkb3h0",
+      "label": "Yes, a loan",
+      "summary": "Cnidian doctors took over the Egyptian explanation of disease.",
+      "heldBy": "The comparison in Steuer and Saunders (1959), known here from its title",
+      "refs": [
+       {
+        "publicationId": "gkpdukes",
+        "locator": "title of the book reviewed"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb3h0s1",
+         "text": "The wḫd.w are waste that rises from the bowel into the vessels.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "gkb3e1",
+          "gkb3e2"
+         ],
+         "restsOn": [
+          "gkjwekheduwaste"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h0s2",
+         "text": "Cnidian doctors explained diseases by residues of food.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb3e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h0s3",
+         "text": "Greeks of the fifth century knew the Egyptian opinion.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "gkb3e0"
+         ],
+         "restsOn": [
+          "gkjherodotusfood"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h0s4",
+         "text": "The Greek theory was taken from Egypt.",
+         "from": [
+          "gkgb3h0s1",
+          "gkgb3h0s2",
+          "gkgb3h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb3h0o0",
+         "text": "No text states it.",
+         "against": "gkgb3h0s1",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "gkfwekhedu"
+         ]
+        },
+        {
+         "id": "gkgb3h0o1",
+         "text": "Likeness in a general idea does not show the way it took.",
+         "against": "gkgb3h0s4",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "gkc22"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Each premise is an inference, and the last step adds another.",
+        "The Greek premise rests on works that were not read here."
+       ]
+      }
+     },
+     {
+      "id": "gkb3h1",
+      "label": "Two similar answers to one experience",
+      "summary": "Purging and the sight of what it brings out suggest such a theory anywhere.",
+      "heldBy": "Considered here",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoebersmedical",
+        "passageId": "gkgebersmedicalvessels"
+       }
+      ],
+      "claimIds": [
+       "gkc23"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb3h1s1",
+         "text": "Egyptians purged regularly and saw a cause of illness in the bowel.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb3e0",
+          "gkb3e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h1s2",
+         "text": "Purging was common among Greek doctors too.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "locator": "no Greek medical text on purging was read"
+          }
+         ]
+        },
+        {
+         "id": "gkgb3h1s3",
+         "text": "The same practice can suggest the same theory twice.",
+         "from": [
+          "gkgb3h1s1",
+          "gkgb3h1s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb3h1o0",
+         "text": "It explains any likeness and so cannot fail.",
+         "against": "gkgb3h1s3",
+         "reply": "It would fail if arbitrary details agreed, as they do in the garlic test.",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "gkfpassagetests"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It is the answer to fall back on when nothing is proved."
+       ]
+      }
+     },
+     {
+      "id": "gkb3h2",
+      "label": "The Egyptian doctrine is a modern construction",
+      "summary": "No Egyptian text says that wḫd.w come from the bowel.",
+      "heldBy": "Considered here, from the search below",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "gkgb3h2s1",
+         "text": "No Egyptian sentence says that wḫd.w come from faeces.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "gkb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h2s2",
+         "text": "Spells treat them as beings.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "gkb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "gkgb3h2s3",
+         "text": "The doctrine of residues was read into the Egyptian texts.",
+         "from": [
+          "gkgb3h2s1",
+          "gkgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "gkgb3h2o0",
+         "text": "A recipe book need not state its theory. The vessel treatise comes very near to it.",
+         "against": "gkgb3h2s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "gkoebersmedical",
+           "passageId": "gkgebersmedicalvessels"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It argues from silence."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "gkb3e0",
+      "text": "Herodotus says that Egyptians purge three days a month because they think all diseases come from food.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkopurging",
+        "passageId": "gkgpurgingdays"
+       }
+      ],
+      "claimIds": [
+       "gkc23"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "gkb3h0": "favours",
+       "gkb3h1": "compatible",
+       "gkb3h2": "against"
+      },
+      "why": "A Greek of the fifth century gives the theory and names its owners. He may have put a Greek theory into Egyptian heads.",
+      "restsOn": [
+       "gkjherodotusfood"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkb3e1",
+      "text": "The vessel treatise says that the vessels of the limbs overflow with faeces.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoebersmedical",
+        "passageId": "gkgebersmedicalvessels"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "gkb3h0": "favours",
+       "gkb3h1": "compatible",
+       "gkb3h2": "compatible"
+      },
+      "why": "The bowel does poison the body here. The passage does not use the word wḫd.w.",
+      "origin": "demo"
+     },
+     {
+      "id": "gkb3e2",
+      "text": "A title in the Berlin papyrus joins wḫd.w in the belly with an obstructed anus.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoberlinmedical",
+        "passageId": "gkgberlinmedicalanus"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "gkfwekhedu"
+      ],
+      "ratings": {
+       "gkb3h0": "favours",
+       "gkb3h1": "compatible",
+       "gkb3h2": "against"
+      },
+      "why": "It is the strongest link found between the two ideas. A list of ailments for one drug is not a theory of their cause.",
+      "restsOn": [
+       "gkjwekheduwaste"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "gkb3e3",
+      "text": "No sentence of the corpus has wḫd.w together with the word for faeces.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "gkfwekhedu"
+      ],
+      "ratings": {
+       "gkb3h0": "against",
+       "gkb3h2": "favours"
+      },
+      "why": "The identification has to be inferred. Silence does not refute it, because the papyri seldom explain anything.",
+      "origin": "demo"
+     },
+     {
+      "id": "gkb3e4",
+      "text": "In spells the wḫd.w are male and female and stand beside gods and the dead.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "gkoebersmedical",
+        "passageId": "gkgebersmedicalspell"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "gkb3h0": "against",
+       "gkb3h1": "against",
+       "gkb3h2": "compatible"
+      },
+      "why": "A residue has no sex. The word covers more than matter, or it had two meanings.",
+      "origin": "demo"
+     },
+     {
+      "id": "gkb3e5",
+      "text": "The Greek account of the theory of residues, the Anonymus Londinensis, is a papyrus of the Roman period.",
+      "kind": "textual",
+      "refs": [
+       {
+        "locator": "Anonymus Londinensis, not read"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "gkb3h0": "compatible"
+      },
+      "why": "It reports doctors who lived centuries before. It was not available, so the Greek side is weakly documented here.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "gkb3s0",
+      "year": 1959,
+      "yearLabel": "1959",
+      "view": "Steuer and Saunders publish Ancient Egyptian and Cnidian Medicine.",
+      "cause": "framing",
+      "why": "Two medical literatures are compared by their theory of cause.",
+      "refs": [
+       {
+        "publicationId": "gkpdukes",
+        "locator": "title of the book reviewed"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "gkb3s1",
+      "year": 2024,
+      "yearLabel": "2024",
+      "view": "Reggiani asks for a framework of interactions in place of single loans.",
+      "cause": "criticism",
+      "why": "Attention turns to the documents of doctors who worked in Egypt.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "gkc22"
+      ]
+     }
+    ],
+    "assessment": "Both peoples thought that what stays in the belly makes the body ill. On the Egyptian side this is certain from the vessel treatise. That the wḫd.w are this matter is a good guess and no statement of any text read here. On the Greek side only Herodotus could be read, and he describes Egyptians. A loan is therefore possible and unproved. The case is weaker than that of the garlic test, where several arbitrary details agree. Here only a general idea agrees, and general ideas can arise twice.",
+    "unresolved": [
+     "Whether the wḫd.w of the recipes and those of the spells are one idea.",
+     "How close the wording of the Cnidian doctors comes to the Egyptian treatise.",
+     "Whether Herodotus had the theory from Egyptians or supplied it himself."
+    ],
+    "steps": [
+     {
+      "id": "gkb3t0",
+      "text": "Read the vessel treatise and mark each cause it gives for an illness."
+     },
+     {
+      "id": "gkb3t1",
+      "text": "Search for wḫd.w and write down what each text lets them do."
+     },
+     {
+      "id": "gkb3t2",
+      "text": "Read the reports on Euryphon and Herodicus of Cnidus in the Anonymus Londinensis and look for details, not for general likeness."
+     }
+    ],
+    "decisive": [
+     "An Egyptian sentence that says from what the wḫd.w arise.",
+     "A Demotic medical text that uses the word beside a Greek term."
+    ],
+    "inaccessible": [
+     "Steuer and Saunders (1959) was not available, nor were its reviews. Only the record of one review was seen.",
+     "The Anonymus Londinensis was not read in any edition or translation.",
+     "Jouanna’s studies of Egyptian and Greek medicine (English edition 2012) were not read."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -7856,6 +9791,201 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkfwekhedu",
+    "projectId": "pgkdemo",
+    "title": "Where the wḫd.w are, and what they do",
+    "question": "Does an Egyptian text say that the wḫd.w arise from the contents of the bowel?",
+    "queries": [
+     {
+      "id": "gkfwekheduq0",
+      "label": "wḫd.w",
+      "all": [
+       [
+        "49410"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       3,
+       0,
+       0,
+       14
+      ]
+     },
+     {
+      "id": "gkfwekheduq1",
+      "label": "wḫd.w and the anus in one sentence",
+      "all": [
+       [
+        "49410"
+       ],
+       [
+        "61520"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      "scope": {
+       "mode": "sentence"
+      },
+      "hits": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       2
+      ]
+     },
+     {
+      "id": "gkfwekheduq2",
+      "label": "wḫd.w and the belly in one sentence",
+      "all": [
+       [
+        "49410"
+       ],
+       [
+        "122080"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       3
+      ],
+      "scope": {
+       "mode": "sentence"
+      },
+      "hits": [
+       0,
+       0,
+       0,
+       0,
+       7,
+       0,
+       0,
+       9
+      ]
+     },
+     {
+      "id": "gkfwekheduq3",
+      "label": "wḫd.w and faeces in one sentence",
+      "all": [
+       [
+        "49410"
+       ],
+       [
+        "109370"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "scope": {
+       "mode": "sentence"
+      },
+      "hits": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "reading": "No sentence says so. The word stands in 17 texts. In 2 of them it shares a sentence with the anus, in 4 with the belly, and in 0 with the word for faeces. The vessel treatise lets faeces flood the vessels, and it puts wḫd.w on the heart. The step from one to the other is made by the modern reader.",
+    "limits": "The verb wḫd, “to suffer”, was left out, and so was the feminine wḫd.t. Other words for waste may exist. Papyri outside the corpus were not searched.",
+    "known": "Steuer and Saunders made the connection in a book of 1959. Whether they name the missing step is not known here.",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "Search the word index of the corpus for the lemma numbers given with each search.",
+      "Count each text once."
+     ],
+     "parameters": [
+      {
+       "label": "wḫd.w",
+       "value": "49410: anywhere in one text, in all texts of the corpus"
+      },
+      {
+       "label": "wḫd.w and the anus in one sentence",
+       "value": "49410; 61520: in one sentence"
+      },
+      {
+       "label": "wḫd.w and the belly in one sentence",
+       "value": "49410; 122080: in one sentence"
+      },
+      {
+       "label": "wḫd.w and faeces in one sentence",
+       "value": "49410; 109370: in one sentence"
+      }
+     ],
+     "coverage": "All 13,026 texts of the corpus. Not found are words that the corpus left without a lemma number, and texts it does not contain.",
+     "script": "Open the search in the Egyptian corpus section"
+    },
+    "examples": [
+     {
+      "oraec": "6",
+      "note": "Papyrus Berlin 3038: a nest in the belly, a blockage, the anus."
+     },
+     {
+      "oraec": "69",
+      "note": "The vessel treatise."
+     },
+     {
+      "oraec": "54",
+      "note": "A spell with male and female wḫd.w."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoebersmedical",
+      "passageId": "gkgebersmedicalvessels"
+     },
+     {
+      "sourceId": "gkoebersmedical",
+      "passageId": "gkgebersmedicalheart"
+     },
+     {
+      "sourceId": "gkoberlinmedical",
+      "passageId": "gkgberlinmedicalanus"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "connections": [
@@ -8045,6 +10175,35 @@
      }
     ],
     "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gky7",
+    "projectId": "pgkdemo",
+    "from": {
+     "kind": "source",
+     "id": "gkoberlinmedical"
+    },
+    "to": {
+     "kind": "source",
+     "id": "gkopurging"
+    },
+    "label": "may name the cause that Greeks called residue, as described by",
+    "standing": "hypothetical",
+    "argument": "Both derive illness from what is in the belly.",
+    "against": "The papyrus speaks of wḫd.w and Herodotus of food. Neither names the other’s word.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoberlinmedical",
+      "passageId": "gkgberlinmedicalanus"
+     }
+    ],
+    "claimIds": [
+     "gkc23"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -8949,6 +11108,77 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjwekheduwaste",
+    "projectId": "pgkdemo",
+    "kind": "reading",
+    "title": "The wḫd.w are matter from the bowel",
+    "statement": "The harmful things of the medical papyri are rotting remains that enter the vessels.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "gkjwekheduwastea0",
+      "text": "They are agents of disease without a stated origin.",
+      "refs": []
+     },
+     {
+      "id": "gkjwekheduwastea1",
+      "text": "They are demons.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The Egyptian half of the parallel disappears.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkoebersmedical",
+      "passageId": "gkgebersmedicalvessels"
+     },
+     {
+      "sourceId": "gkoberlinmedical",
+      "passageId": "gkgberlinmedicalanus"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [
+     "gkfwekhedu"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "gkjherodotusfood",
+    "projectId": "pgkdemo",
+    "kind": "assumption",
+    "title": "Herodotus reports an Egyptian opinion",
+    "statement": "The derivation of diseases from food is what Egyptians told him.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "gkjherodotusfooda0",
+      "text": "He explains an Egyptian custom with a Greek theory of his own day.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The passage proves that the theory was Greek and that a Greek projected it.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gkopurging",
+      "passageId": "gkgpurgingdays"
+     }
+    ],
+    "claimIds": [
+     "gkc23"
+    ],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -8957,6 +11187,10 @@
    "id": "gksherodotus",
    "projectId": "pgkdemo",
    "pages": [
+    {
+     "label": "II.77",
+     "text": "Let so much suffice as has been said now concerning sacred animals. Of the Egyptians themselves, those who dwell in the part of Egypt which is sown for crops practise memory more than any other men and are the most learned in history by far of all those of whom I have had experience: and their manner of life is as follows:—For three successive days in each month they purge, hunting after health with emetics and clysters, and they think that all the diseases which exist are produced in men by the food on which they live: for the Egyptians are from other causes also the most healthy of all men next after the Libyans (in my opinion on account of the seasons, because the seasons do not change, for by the changes of things generally, and especially of the seasons, diseases are most apt to be produced in men), and as to their diet, it is as follows:—they eat bread, making loaves of maize, which they call kyllestis, and they use habitually a wine made out of barley, for vines they have not in their land. Of their fish some they dry in the sun and then eat them without cooking, others they eat cured in brine."
+    },
     {
      "label": "II.109",
      "text": "But the reason why the king cut up the land was this, namely because those of the Egyptians who had their cities not on the river but in the middle of the country, being in want of water when the river went down from them, found their drink brackish because they had it from wells. For this reason Egypt was cut up: and they said that this king distributed the land to all the Egyptians, giving an equal square portion to each man, and from this he made his revenue, having appointed them to pay a certain rent every year: and if the river should take away anything from any man's portion, he would come to the king and declare that which had happened, and the king used to send men to examine and to find out by measurement how much less the piece of land had become, in order that for the future the man might pay less, in proportion to the rent appointed: and I think that thus the art of geometry was found out and afterwards came into Hellas also. For as touching the sun-dial and the gnomon and the twelve divisions of the day, they were learnt by the Hellenes from the Babylonians."

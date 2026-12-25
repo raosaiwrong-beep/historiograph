@@ -422,29 +422,35 @@ ${built.map(([s, { data }]) => {
 `;
 }
 
-/** The research part of a project is kept in content/egyptology/research, the arguments and what they rest on in content/egyptology/arguments. Both are laid over the first one. */
-function extend(spec, ...layers) {
-  if (layers.length > 1) return extend(extend(spec, layers[0]), ...layers.slice(1));
-  const [more] = layers, all = { ...spec };
+/** The research part of a project is kept in content/egyptology/research, the arguments and what they rest on in content/egyptology/arguments, later cases in content/egyptology/cases. Each is laid over the one before. */
+function extend(spec, [more, ...rest], first = true) {
+  if (!more) return spec;
+  const all = { ...spec };
   for (const [part, x] of Object.entries(more)) {
-    if (Array.isArray(x)) { all[part] = part === 'gaps' ? x : [...(spec[part] ?? []), ...x]; continue; }
+    // The research part rewrote the gaps of the first files. Later parts add to them.
+    if (Array.isArray(x)) { all[part] = part === 'gaps' && first ? x : [...(spec[part] ?? []), ...x]; continue; }
     if (typeof x !== 'object') { all[part] = x; continue; }
     all[part] = { ...spec[part] };
     // A record that exists already gains passages, terms, roles and links; nothing in it is replaced.
     for (const [k, y] of Object.entries(x)) {
       const old = spec[part]?.[k];
       if (!old) { all[part][k] = y; continue; }
+      if (Array.isArray(old)) { all[part][k] = [...old, ...y]; continue; }
       const merged = { ...old };
       for (const [field, v] of Object.entries(y)) { if (!Array.isArray(v)) problems.push(`${spec.code} ${part} ${k}: “${field}” would replace what is there`); else merged[field] = [...(old[field] ?? []), ...v]; }
       all[part][k] = merged;
     }
   }
-  return all;
+  return extend(all, rest, false);
 }
 
 const folder = new URL('../content/egyptology/', import.meta.url);
 const specs = [];
-for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && !['library.mjs', 'certainty.mjs'].includes(n)).sort()) { const m = await import(new URL(f, folder)); if (!wanted.length || wanted.includes(m.default.key)) specs.push(extend(m.default, (await import(new URL(`research/${f}`, folder))).default, (await import(new URL(`arguments/${f}`, folder))).default)); }
+const layer = async (part, f) => (existsSync(new URL(`${part}/${f}`, folder)) ? (await import(new URL(`${part}/${f}`, folder))).default : undefined);
+for (const f of readdirSync(folder).filter((n) => n.endsWith('.mjs') && !['library.mjs', 'certainty.mjs'].includes(n)).sort()) {
+  const spec = (await import(new URL(f, folder))).default;
+  if (!wanted.length || wanted.includes(spec.key)) specs.push(extend(spec, [await layer('research', f), await layer('arguments', f), await layer('cases', f)].filter(Boolean)));
+}
 const built = specs.map((s) => [s, build(s, s.code)]);
 if (problems.length) console.error(`\n${problems.length} problems:\n  ${problems.join('\n  ')}`);
 else for (const [s, project] of built) {

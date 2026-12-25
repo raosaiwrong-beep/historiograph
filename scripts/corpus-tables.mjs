@@ -223,6 +223,50 @@ const tables = {};
   tables.verdicts = { columns: ['Edwin Smith, cases 1–27', 'Edwin Smith, cases 28–48', 'Papyrus Ebers', 'pBerlin 3038'], rows: V.map(([label, rx]) => ({ label, cells: [['13'], ['18'], ebers, ['6', '231']].map((l) => String(count(l, rx))) })), method: 'Sentences with the formula, in the transcription of the corpus. One verdict of the Edwin Smith papyrus is too damaged to be counted: Breasted has 52 in all, this table 51.' };
 }
 
+// ---- Set in earlier and later copies of the same spell ----
+{
+  const spell = (x) => /^Tb 0*(\d+)/.exec(x.title)?.[1], SET = '148520', has = (x) => x.s.some((s) => s.t.some((t) => t.lemmaID === SET));
+  const late = all.filter(([, x]) => /pTurin Museo Egizio 1791/.test(x.title) && spell(x)), early = all.filter(([, x]) => spell(x) && x.period === 4);
+  const by = (l) => l.reduce((m, [no, x]) => m.set(spell(x), [...(m.get(spell(x)) ?? []), [no, has(x)]]), new Map()), L = by(late), E = by(early);
+  const groups = { both: [], early: [], late: [], none: 0 };
+  for (const [n, copies] of L) { if (!E.has(n)) continue; const a = E.get(n).some((c) => c[1]), b = copies.some((c) => c[1]); if (a && b) groups.both.push(n); else if (a) groups.early.push(n); else if (b) groups.late.push(n); else groups.none++; }
+  const list = (l) => l.sort((a, b) => a - b).join(', ') || '–';
+  tables.setcopies = { columns: ['Spells', 'Numbers in the Book of the Dead'], rows: [['Set is named in a New Kingdom copy and in the Turin papyrus', groups.both], ['Named in a New Kingdom copy, not in the Turin papyrus', groups.early], ['Named in the Turin papyrus only', groups.late]].map(([label, l]) => ({ label, cells: [String(l.length), list(l)] })).concat({ label: 'Named in neither', cells: [String(groups.none), '–'] }), method: `Spells of the Book of the Dead that the corpus has both from the New Kingdom (${early.length} entries) and from the Ptolemaic papyrus Turin Museo Egizio 1791 (${late.length} entries). A spell counts as naming Set if one of its copies has the name (lemma ${SET}). Spells are matched by number only. The same number can stand for a longer and a shorter version, so an absence has to be read in the text before it is called an omission.` };
+}
+
+// ---- The sound eye and the fractions of the grain measure ----
+{
+  const EYE = '52140', fraction = /(?:^|[+\-_ ])1\/(?:2|4|8|16|32|64)(?:$|[ +\-_])/, measure = /^(ḥqꜣ[.,]t|jp[.,]t|ẖꜣr|hnw)$/, verb = { fill: /^mḥ$/, count: /^(jp|ḥsb|sjp)$/ };
+  const eye = all.flatMap(([no, x]) => x.s.filter((s) => s.t.some((t) => t.lemmaID === EYE)).map((s) => ({ no, s, w: ` ${s.t.map((t) => (t.written_form ?? '').replace(/[[\]⸢⸣⸮?〈〉{}()]/g, '')).join(' ')} ` })));
+  const near = (rx) => eye.filter(({ s }) => s.t.some((t, i) => t.lemmaID === EYE && s.t.slice(Math.max(0, i - 3), i + 3).some((u) => rx.test(u.lemma_form ?? '')))), cell = (l) => [String(l.length), String(new Set(l.map((x) => x.no)).size)];
+  const parts = eye.filter(({ s }) => s.t.some((t) => ['169760'].includes(t.lemmaID)));
+  tables.wedjat = { columns: ['Sentences', 'Texts'], rows: [['All sentences with the sound eye', eye], ['“Fill” (mḥ) within three words', near(verb.fill)], ['“Count” or “check” (jp, ḥsb, sjp) within three words', near(verb.count)], ['With one of the fractions 1/2 to 1/64', eye.filter(({ w }) => fraction.test(w))], ['With a measure of grain (heqat, oipe, khar, hin)', eye.filter(({ s }) => s.t.some((t) => measure.test(t.lemma_form ?? '')))], ['With the word tj.t, “part” or “sign”', parts]].map(([label, l]) => ({ label, cells: cell(l) })), method: 'Sentences with the word wḏꜣ.t, “the sound eye” (lemma 52140), and what stands beside it. Brackets of the editors are ignored. “Fill” also counts places where the verb belongs to another noun close by.' };
+}
+
+// ---- Turns of phrase in the Lament of Ipuwer ----
+{
+  const said_ = all.map(([no, x]) => [no, x.s.map((s) => s.t.map((t) => t.written_form ?? '').join(' '))]);
+  const P = [['tm … n=f … m nb, “he who could not … is owner of …”', /(^| )tm\S* .*n =f.* m nb/], ['jw,tj … m nb, “he who had no … is owner of …”', /jw,tj.* m nb/], ['jw ms at the head of a sentence, “but surely” or “O, yet”', /^jw ms/], ['m =tn at the head of a sentence, “look”', /^m =tn/], ['ḫt tꜣ, “throughout the land”', /ḫt tꜣ/]];
+  tables.reversal = { columns: ['Ipuwer (ORAEC 21)', 'Other texts, sentences', 'Highest number in another text'], rows: P.map(([label, rx]) => { const n = said_.map(([no, l]) => [no, l.filter((w) => rx.test(w)).length]).filter((x) => x[1]), other = n.filter(([no]) => no !== '21').sort((a, b) => b[1] - a[1] || a[0] - b[0]); return { label, cells: [String(n.find(([no]) => no === '21')?.[1] ?? 0), `${other.reduce((a, x) => a + x[1], 0)} in ${other.length} texts`, other.length ? `${other[0][1]} (ORAEC ${other[0][0]})` : '–'] }; }), method: 'Sentences whose transcription matches the words, in the order given. The Lament has 522 sentences. The corpus divides sentences by the judgment of its editors.' };
+}
+
+// ---- Dates on ostraca with literature, western Thebes ----
+{
+  const work = /Lehre|Kemit|Nilhymnus|Satirischer Brief|Hordjedef|Ptahhotep/, REST = [9, 10, 19, 20, 29, 30], rows = [], days = [], SEASON = { 'ꜣḫ,t': 'Akhet', 'pr,t': 'Peret', 'šm,w': 'Shemu', 'šmw': 'Shemu' }, ROMAN = ['', 'I', 'II', 'III', 'IV'], NAME = [['Cheti', 'Khety'], ['Anastasi', 'Satirical letter'], ['Nilhymnus', 'Hymn to the Nile'], ['Amunnacht', 'Teaching of Amunnakht'], ['Mannes', 'Teaching of a Man for his Son']];
+  for (const [no, x] of all) {
+    if (!work.test(x.title) || !/\bo[A-ZÄÖÜ]/.test(x.title) || !/Deir el-Medin|westliches Ufer|Qurna|Ramesseum|Mentuhotep/.test(x.place)) continue;
+    let month = '';
+    const found = x.s.flatMap((s) => { const w = s.t.map((t) => (t.written_form ?? '').replace(/[[\]⸢⸣⸮?〈〉{}()]/g, '')).join(' '), m = /(?:ꜣbd (\d) )?(ꜣḫ,t|pr,t|šm,?w) sw (\d+)(?![\d/_])/.exec(w); if (!m) return []; if (m[1]) month = `${ROMAN[m[1]]} `; return [[`${m[1] ? month : ''}${SEASON[m[2]]} ${m[3]}`, +m[3]]]; });
+    const unique = [...new Map(found)];
+    if (!unique.length) continue;
+    days.push(...unique.map((d) => d[1]));
+    rows.push({ label: `ORAEC ${no}: ${NAME.find(([k]) => x.title.includes(k))?.[1] ?? x.title}${/Deir el-Medin/.test(x.place) ? '' : `, ${{ 'westliches Ufer': 'western Thebes', Qurna: 'Qurna', Ramesseum: 'Ramesseum', 'Mentuhotep-Tempel': 'temple of Mentuhotep' }[x.place] ?? x.place}`}`, cells: [unique.map((d) => d[0]).join('; '), unique.filter((d) => REST.includes(d[1])).map((d) => d[0]).join('; ') || '–'], oraec: no });
+  }
+  const free = days.filter((d) => REST.includes(d)).length;
+  rows.push({ label: 'All dates', cells: [`${days.length}`, `${free} (by chance one would expect ${(days.length / 5).toFixed(1)})`] });
+  tables.ostracadates = { columns: ['Dates between or after the lines', 'On the 9th, 10th, 19th, 20th, 29th or 30th'], rows, method: 'Ostraca from western Thebes whose title in the corpus names a teaching, Kemit, the satirical letter or the Nile hymn. Dates are read from the transcription, without the brackets of the editors, so several readings are uncertain. A date counts once in a text. Year dates that belong to the story of Sinuhe are not counted, because Sinuhe is not in the list. A date whose number is lost is left out.' };
+}
+
 const text = `${JSON.stringify(tables, null, 1)}\n`;
 for (const [k, t] of Object.entries(tables)) { console.log(`\n${k}: ${t.columns.join(' | ')}`); for (const r of t.rows) console.log(`  ${r.label}: ${r.cells.join(' | ')}`); }
 for (const p of problems) console.error(`FAIL  ${p}`);

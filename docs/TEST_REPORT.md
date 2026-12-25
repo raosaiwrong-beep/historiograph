@@ -1,13 +1,13 @@
 # Test report
 
-Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review, the [research content added afterwards](EGYPTOLOGY_EXPANSION.md) and the [arguments, foundations and corpus methods](EGYPTOLOGY_ARGUMENTS.md) of the round after that, 24 December 2026. Tested on Linux, using the built files.
+Version 1.1.0-beta.1 (pre-release) with the corrections of the second Egyptological review, the [research content added afterwards](EGYPTOLOGY_EXPANSION.md) and the [arguments, foundations and corpus methods](EGYPTOLOGY_ARGUMENTS.md) of the round after that, 25 December 2026. Tested on Linux, using the built files.
 
 ## Results
 
 | Check | Command | Result |
 |---|---|---|
-| Unit tests | `npm test` | 355 passed, 0 failed |
-| Browser tests | `npm run test:e2e` | 73 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
+| Unit tests | `npm test` | 361 passed, 0 failed |
+| Browser tests | `npm run test:e2e` | 74 passed, 0 failed in each of Chromium 153, Firefox 155 and WebKit 26.6 |
 | General demonstration | `npm run verify:demo` | 28 excerpts match the files on gutenberg.org; 36 of 37 quotations exact, 1 deliberately different |
 | Egyptology projects | `npm run verify:projects` | All nine give the same result when built again from the downloaded books, abstracts and corpus files. Every quotation is found word for word (406 checks) |
 | Word index and corpus tables | `CORPUS=<folder> node scripts/build-corpus-index.mjs --check` and `… node scripts/corpus-tables.mjs --check` | Built again from the 13,026 corpus files with the same result |
@@ -45,17 +45,18 @@ The browser tests need Playwright installed globally with its browsers, and a bu
 ## What was added for the research content
 
 - The word index: unpacking, search by form, meaning and number, joining of terms, counts by period. The counts stored with the 22 findings are compared with the index.
-- For each of the nine projects: at least two cases with rival answers, evidence that separates them, a history and steps; reasons and counter-reasons for each inferred, disputed or hypothetical connection; references in comparisons; a grade and a statement of what is known for each research opening.
+- For each of the nine projects: three cases with rival answers, evidence that separates them, a history and steps; reasons and counter-reasons for each inferred, disputed or hypothetical connection; references in comparisons; a grade and a statement of what is known for each research opening.
 - The builder refuses unknown sources, dictionary numbers, pages, grades and passages, a sentence not found in the corpus, and links that a reader would see as code.
 - In the browser: weighing evidence without changing the recorded judgement, keeping a search as a finding, filtering connections, comparisons, export of the new tables, and the case table on a phone.
 - Project files: a project without the new records is written exactly as before.
 
 ## What was added for arguments, foundations and corpus methods
 
-- The corpus index: codes of every length are read back; phrases, sentences, distances, periods, places and repeated sentences, on a small corpus made for the test and on the real one. Every count stored with the 35 findings is made again under its own conditions and compared.
+- The corpus index: codes of every length are read back; phrases, sentences, distances, periods, places and repeated sentences, on a small corpus made for the test and on the real one. Every count stored with the 43 findings is made again under its own conditions and compared.
 - Dependencies: foundations that rest on foundations, a circle of them, groups of evidence, and which steps fall when one is set aside.
 - Traces: the same tree in the view, in Markdown and in CSV. Every answer in the nine projects ends in something that can be looked up.
-- For all 58 answers: an argument with an objection and a weakness, no step that leads nowhere, no premise without its ground. For all 53 foundations: something rests on each, and those not attested name an alternative.
+- For all 79 answers: an argument with an objection and a weakness, no step that leads nowhere, no premise without its ground. For all 68 foundations: something rests on each, and those not attested name an alternative.
+- What the seven later cases say about their tables is compared with the tables, and the numbers in the documents with the projects.
 - The analysis of each word agrees with the transliteration shown. Brackets that run over several words are followed.
 - A new moon of January 2026 and an equation of the Egyptian and Julian calendars known from Censorinus.
 - Format 4 is written only where it is needed. A database of version 3 opens with everything it held. Deleting a foundation, finding, source or publication leaves no link behind, and *Undo* restores everything.

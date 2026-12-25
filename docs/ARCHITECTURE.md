@@ -91,7 +91,7 @@ All analysis is deterministic and local.
 - **Another file format**: return `Draft` records or `ParsedText` from a parser and add the extension in `src/importers/index.ts`.
 - **Another model provider**: add a branch to `requestJson` in `src/ai/providers.ts`. Tasks and the quotation gate stay the same.
 
-- **A demonstration project**: write a file in `content/egyptology/` and run `npm run build:projects`. The build stops if a quotation is not found word for word in the scan, transcription, abstract or corpus file it is attributed to, if its page number is uncertain, if influence is asserted without a document, or if an earlier work is made to answer a later one. `npm run verify:projects` repeats the build and compares the results.
+- **A demonstration project**: write a file in `content/egyptology/` and run `npm run build:projects`. Files of the same name in `research/`, `arguments/` and `cases/` are laid over it in this order; a later one adds and does not replace, except that `research/` rewrites the list of research openings. The build stops if a quotation is not found word for word in the scan, transcription, abstract or corpus file it is attributed to, if its page number is uncertain, if influence is asserted without a document, or if an earlier work is made to answer a later one. `npm run verify:projects` repeats the build and compares the results.
 
 ## Security and privacy
 

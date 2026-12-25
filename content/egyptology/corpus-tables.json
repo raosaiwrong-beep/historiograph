@@ -1153,5 +1153,279 @@
    }
   ],
   "method": "Sentences with the formula, in the transcription of the corpus. One verdict of the Edwin Smith papyrus is too damaged to be counted: Breasted has 52 in all, this table 51."
+ },
+ "setcopies": {
+  "columns": [
+   "Spells",
+   "Numbers in the Book of the Dead"
+  ],
+  "rows": [
+   {
+    "label": "Set is named in a New Kingdom copy and in the Turin papyrus",
+    "cells": [
+     "24",
+     "8, 9, 17, 18, 23, 28, 39, 42, 50, 54, 60, 62, 78, 80, 83, 86, 90, 94, 99, 108, 110, 113, 134, 149"
+    ]
+   },
+   {
+    "label": "Named in a New Kingdom copy, not in the Turin papyrus",
+    "cells": [
+     "6",
+     "65, 96, 112, 137, 151, 153"
+    ]
+   },
+   {
+    "label": "Named in the Turin papyrus only",
+    "cells": [
+     "2",
+     "32, 145"
+    ]
+   },
+   {
+    "label": "Named in neither",
+    "cells": [
+     "106",
+     "–"
+    ]
+   }
+  ],
+  "method": "Spells of the Book of the Dead that the corpus has both from the New Kingdom (240 entries) and from the Ptolemaic papyrus Turin Museo Egizio 1791 (181 entries). A spell counts as naming Set if one of its copies has the name (lemma 148520). Spells are matched by number only. The same number can stand for a longer and a shorter version, so an absence has to be read in the text before it is called an omission."
+ },
+ "wedjat": {
+  "columns": [
+   "Sentences",
+   "Texts"
+  ],
+  "rows": [
+   {
+    "label": "All sentences with the sound eye",
+    "cells": [
+     "111",
+     "51"
+    ]
+   },
+   {
+    "label": "“Fill” (mḥ) within three words",
+    "cells": [
+     "14",
+     "9"
+    ]
+   },
+   {
+    "label": "“Count” or “check” (jp, ḥsb, sjp) within three words",
+    "cells": [
+     "6",
+     "6"
+    ]
+   },
+   {
+    "label": "With one of the fractions 1/2 to 1/64",
+    "cells": [
+     "0",
+     "0"
+    ]
+   },
+   {
+    "label": "With a measure of grain (heqat, oipe, khar, hin)",
+    "cells": [
+     "0",
+     "0"
+    ]
+   },
+   {
+    "label": "With the word tj.t, “part” or “sign”",
+    "cells": [
+     "1",
+     "1"
+    ]
+   }
+  ],
+  "method": "Sentences with the word wḏꜣ.t, “the sound eye” (lemma 52140), and what stands beside it. Brackets of the editors are ignored. “Fill” also counts places where the verb belongs to another noun close by."
+ },
+ "reversal": {
+  "columns": [
+   "Ipuwer (ORAEC 21)",
+   "Other texts, sentences",
+   "Highest number in another text"
+  ],
+  "rows": [
+   {
+    "label": "tm … n=f … m nb, “he who could not … is owner of …”",
+    "cells": [
+     "6",
+     "0 in 0 texts",
+     "–"
+    ]
+   },
+   {
+    "label": "jw,tj … m nb, “he who had no … is owner of …”",
+    "cells": [
+     "7",
+     "0 in 0 texts",
+     "–"
+    ]
+   },
+   {
+    "label": "jw ms at the head of a sentence, “but surely” or “O, yet”",
+    "cells": [
+     "53",
+     "19 in 18 texts",
+     "2 (ORAEC 30)"
+    ]
+   },
+   {
+    "label": "m =tn at the head of a sentence, “look”",
+    "cells": [
+     "47",
+     "11 in 9 texts",
+     "3 (ORAEC 58)"
+    ]
+   },
+   {
+    "label": "ḫt tꜣ, “throughout the land”",
+    "cells": [
+     "8",
+     "21 in 13 texts",
+     "7 (ORAEC 51)"
+    ]
+   }
+  ],
+  "method": "Sentences whose transcription matches the words, in the order given. The Lament has 522 sentences. The corpus divides sentences by the judgment of its editors."
+ },
+ "ostracadates": {
+  "columns": [
+   "Dates between or after the lines",
+   "On the 9th, 10th, 19th, 20th, 29th or 30th"
+  ],
+  "rows": [
+   {
+    "label": "ORAEC 117: Hymn to the Nile",
+    "cells": [
+     "III Akhet 10",
+     "III Akhet 10"
+    ],
+    "oraec": "117"
+   },
+   {
+    "label": "ORAEC 1300: Satirical letter, western Thebes",
+    "cells": [
+     "III Peret 29",
+     "III Peret 29"
+    ],
+    "oraec": "1300"
+   },
+   {
+    "label": "ORAEC 1493: Khety, temple of Mentuhotep",
+    "cells": [
+     "I Akhet 5",
+     "–"
+    ],
+    "oraec": "1493"
+   },
+   {
+    "label": "ORAEC 1553: Khety",
+    "cells": [
+     "III Shemu 13",
+     "–"
+    ],
+    "oraec": "1553"
+   },
+   {
+    "label": "ORAEC 1618: Khety, Ramesseum",
+    "cells": [
+     "II Akhet 8",
+     "–"
+    ],
+    "oraec": "1618"
+   },
+   {
+    "label": "ORAEC 1645: Hymn to the Nile, western Thebes",
+    "cells": [
+     "III Shemu 28; IV Shemu 7",
+     "–"
+    ],
+    "oraec": "1645"
+   },
+   {
+    "label": "ORAEC 1698: Satirical letter",
+    "cells": [
+     "III Shemu 23",
+     "–"
+    ],
+    "oraec": "1698"
+   },
+   {
+    "label": "ORAEC 1916: Khety, western Thebes",
+    "cells": [
+     "II Peret 5",
+     "–"
+    ],
+    "oraec": "1916"
+   },
+   {
+    "label": "ORAEC 2414: Khety, Qurna",
+    "cells": [
+     "II Shemu 24",
+     "–"
+    ],
+    "oraec": "2414"
+   },
+   {
+    "label": "ORAEC 2485: Satirical letter",
+    "cells": [
+     "III Peret 22",
+     "–"
+    ],
+    "oraec": "2485"
+   },
+   {
+    "label": "ORAEC 3605: Teaching of a Man for his Son",
+    "cells": [
+     "IV Peret 24",
+     "–"
+    ],
+    "oraec": "3605"
+   },
+   {
+    "label": "ORAEC 3811: Khety",
+    "cells": [
+     "I Shemu 13; I Shemu 19",
+     "I Shemu 19"
+    ],
+    "oraec": "3811"
+   },
+   {
+    "label": "ORAEC 604: Khety",
+    "cells": [
+     "III Akhet 14; III Akhet 21; III Akhet 24; Akhet 4; Akhet 8; IV Akhet 21",
+     "–"
+    ],
+    "oraec": "604"
+   },
+   {
+    "label": "ORAEC 757: Satirical letter",
+    "cells": [
+     "III Shemu 16",
+     "–"
+    ],
+    "oraec": "757"
+   },
+   {
+    "label": "ORAEC 888: Satirical letter",
+    "cells": [
+     "IV Akhet 22; IV Akhet 23; II Peret 27",
+     "–"
+    ],
+    "oraec": "888"
+   },
+   {
+    "label": "All dates",
+    "cells": [
+     "24",
+     "3 (by chance one would expect 4.8)"
+    ]
+   }
+  ],
+  "method": "Ostraca from western Thebes whose title in the corpus names a teaching, Kemit, the satirical letter or the Nile hymn. Dates are read from the transcription, without the brackets of the editors, so several readings are uncertain. A date counts once in a text. Year dates that belong to the story of Sinuhe are not counted, because Sinuhe is not in the list. A date whose number is lost is left out."
  }
 }

@@ -205,7 +205,7 @@
     "place": "Chicago",
     "language": "English",
     "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-26-calendars-ancient-egypt",
-    "notes": "Consulted for the source review of December 2026: §§ 179–187 and 317–340, pp. 35–37 and 63–69. Cited for particular points, not quoted.",
+    "notes": "Consulted for the source review of December 2026: §§ 179–193, 217–219, 228–230 and 317–340, and notes 56 and 85. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -2604,6 +2604,26 @@
     "state": "well-established",
     "known": "Murnane 1977, p. 228; Neale 2024, p. 61.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnu5",
+    "projectId": "pcndemo",
+    "key": "demo-cn-5",
+    "kind": "custom",
+    "title": "Whose place does a Sothic date assume?",
+    "reasoning": "Two Sothic dates of this project, from Lahun and from Papyrus Ebers, name no place. Handbooks print one year for each.",
+    "limitations": "Specialists on chronology know the problem, and Parker states it in one sentence.",
+    "nextStep": "Take five handbooks, note the first year of Amenhotep I in each, and work out from the table which place it presupposes.",
+    "claimIds": [],
+    "conceptIds": [
+     "cnksothic"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "Parker (1976, p. 186) calls it “the one element of uncertainty”. Hornung computed both places.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -2635,7 +2655,7 @@
     "id": "cnz4",
     "projectId": "pcndemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.\n- The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).\n- Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a [[claim:cnc09]].\n- Three stelae of the Twelfth Dynasty give two kings with a year each (Murnane 1977, pp. 2–7; Neale 2024, p. 57). None of them says that the years are the same.\n\n#### Widely accepted interpretation\n\n- The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).\n- The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).\n- The long chronology, with a further cycle of 1,460 years, was an error [[claim:cnc06]].\n- The two years on these stelae are simultaneous (Neale 2024, p. 57, with the dissenting views on p. 58).\n\n#### Disputed\n\n- The year of the Illahun rising: 1872 BCE (Parker 1976, p. 184) or 1830 BCE (Krauss 1985, reported by Erdil and colleagues 2025). Radiocarbon now favours the higher date [[claim:cnc17]].\n- The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).\n- The eruption of Thera: before 1560 BCE [[claim:cnc12]] [[claim:cnc13]] or in the middle of the sixteenth century [[claim:cnc18]]. Bietak rejects the method [[claim:cnc10]].\n- The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).\n- Whether Senwosret III reigned for 19, 30 or 39 years before or beside his son (Neale 2024, pp. 58–59; Haney 2018, pp. 74–83, 132–134).\n\n#### Without sufficient support\n\n- That the calendar was introduced in 4241 BCE [[claim:cnc05]]. The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.\n- That foreign kings ruled Egypt for 511 years [[claim:cnc01]]. The number stands in Josephus and nowhere in an Egyptian text quoted here.\n- That the letter about the rising of Sothis names Senwosret III. It names no king.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Illahun letter announces a rising of Sothis for month 4 of Peret, day 16. It names neither the king nor the year.\n- The Ebers calendar sets a rising of Sothis beside month 3 of Shemu, day 9, in a year 9 (Parker 1976, pp. 185–186).\n- Radiocarbon and archaeology differ by about 120 years at Tell el-Dab‘a [[claim:cnc09]].\n- Three stelae of the Twelfth Dynasty give two kings with a year each (Murnane 1977, pp. 2–7; Neale 2024, p. 57). None of them says that the years are the same.\n- Papyrus Ebers names no place of observation (ORAEC 439).\n\n#### Widely accepted interpretation\n\n- The letter belongs to year 7 of Senwosret III. This rests on the handwriting and on what else was found with it (Parker 1976, pp. 178–179).\n- The king of the Ebers calendar is Amenhotep I, as Erman showed in 1890 (Parker 1976, p. 185).\n- The long chronology, with a further cycle of 1,460 years, was an error [[claim:cnc06]].\n- The two years on these stelae are simultaneous (Neale 2024, p. 57, with the dissenting views on p. 58).\n- The king of the Ebers calendar is Amenhotep I (Parker 1976, pp. 185–186, after Erman and Möller).\n\n#### Disputed\n\n- The year of the Illahun rising: 1872 BCE (Parker 1976, p. 184) or 1830 BCE (Krauss 1985, reported by Erdil and colleagues 2025). Radiocarbon now favours the higher date [[claim:cnc17]].\n- The place of observation: for the Ebers date it makes a difference of about twenty years (Parker 1976, p. 186).\n- The eruption of Thera: before 1560 BCE [[claim:cnc12]] [[claim:cnc13]] or in the middle of the sixteenth century [[claim:cnc18]]. Bietak rejects the method [[claim:cnc10]].\n- The accession of Thutmose III: 1479 BCE by the usual low chronology, 1494–1483 BCE (68%) in the radiocarbon model of 2010 (Aston 2012, pp. 290, 310).\n- Whether Senwosret III reigned for 19, 30 or 39 years before or beside his son (Neale 2024, pp. 58–59; Haney 2018, pp. 74–83, 132–134).\n- Whether year 9 of Amenhotep I is to be counted from a rising at Thebes, about 1520, or in the north, about 1540 (Parker 1976, p. 186).\n\n#### Without sufficient support\n\n- That the calendar was introduced in 4241 BCE [[claim:cnc05]]. The year depends on an assumed cycle. Ingham’s calculation gives 4227 (Parker 1976, p. 182), and no text shows when the calendar began.\n- That foreign kings ruled Egypt for 511 years [[claim:cnc01]]. The number stands in Josephus and nowhere in an Egyptian text quoted here.\n- That the letter about the rising of Sothis names Senwosret III. It names no king.\n- That the moon confirms one of the two dates. A fitting year is found in or beside both ranges.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -3249,6 +3269,230 @@
           "argument": "He thought king and year were not securely read. His article was not consulted.",
           "publicationId": "cnpparker",
           "locator": "p. 185"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "cngeberslist",
+      "label": "Lines 3 and 13",
+      "signs": "𓏏𓐍𓏭 𓇹 𓏤𓏤𓏤𓏤 ⯑ 𓇳 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤 ⯑ […] 𓇋𓊪𓏏𓍛𓏏 𓇹 𓏤𓏤 ⯑ 𓇳 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤 ⯑",
+      "versions": [
+       {
+        "id": "cnveberslistli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "tḫj ꜣbd 4 (šm,w) sw 9 _ […] jp,t-ḥm,t ꜣbd 2 (šm,w) sw 9 _",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnveberslistla",
+        "kind": "translation",
+        "language": "German",
+        "text": "(Monat) „Trunkenheit“ – Monat 4 (der Schemu-Jahreszeit), Tag 9 – Ditto(?). […] (Monat der Göttin) „Ip-Hemetes“ – Monat 2 (der Schemu-Jahreszeit), Tag 9 – Ditto(?).",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec439)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnveberslistlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Drunkenness, month 4 (of) Shemu, day 9, ditto. […] Ipet-hemet, month 2 (of) Shemu, day 9, ditto.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "cnveberslisten",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "“Drunkenness”: month 4 of Shemu, day 9, the same (?). […] “Ipet-hemet”: month 2 of Shemu, day 9, the same (?).",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "tḫj",
+        "form": "Tḫj",
+        "lemma": "853217",
+        "gloss": "Trunkenheit (Monatsname)",
+        "pos": "name of an object"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "(šm,w)",
+        "form": "šm.w",
+        "lemma": "154850",
+        "gloss": "Schemu-Jahreszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "9",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "_"
+       },
+       {
+        "w": "jp,t-ḥm,t",
+        "form": "Jp-ḥm.t=s",
+        "lemma": "24230",
+        "gloss": "[Monatsname]",
+        "pos": "name of an object"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.",
+        "pos": "numeral"
+       },
+       {
+        "w": "(šm,w)",
+        "form": "šm.w",
+        "lemma": "154850",
+        "gloss": "Schemu-Jahreszeit",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "9",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "_"
+       }
+      ],
+      "language": [
+       {
+        "id": "cnieberslist0",
+        "topic": "lexicon",
+        "at": "tḫj",
+        "text": "Name of a feast, “drunkenness”. As the name of a month it is also known from later lists.",
+        "origin": "demo"
+       },
+       {
+        "id": "cnieberslist1",
+        "topic": "grammar",
+        "at": "(šm,w)",
+        "text": "The season is not written. The editors supply it from the first line.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "cnmeberslist0",
+        "text": "The first and the last of the eleven entries that follow the rising. Between them every month has day 9.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "cnmeberslist1",
+        "text": "Four seasons of thirty days a month leave out the five days at the end of the year.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "cnxeberslist0",
+        "kind": "reading",
+        "at": "sw 9",
+        "question": "Is the repeated sign the number nine or an abbreviation for “new-moon day”?",
+        "certainty": "probable",
+        "settled": false,
+        "note": "Borchardt’s reading would make every entry the first day of a lunar month. That is impossible in a calendar with months of equal length, unless the scribe wrote a scheme.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxeberslist0o0",
+          "text": "Day 9",
+          "proposedBy": "Edgerton (1937), followed by Parker",
+          "argument": "The group has the exact form used for “ninth day of the month” at that time, and no parallel for the abbreviation was cited.",
+          "publicationId": "cnpparkercal",
+          "locator": "§ 190"
+         },
+         {
+          "id": "cnxeberslist0o1",
+          "text": "New-moon day (psḏntyw)",
+          "proposedBy": "Borchardt, as reported by Parker",
+          "argument": "The first column seems to name lunar months.",
+          "publicationId": "cnpparkercal",
+          "locator": "§ 189"
+         }
+        ]
+       },
+       {
+        "id": "cnxeberslist1",
+        "kind": "interpretation",
+        "at": "tḫj",
+        "question": "To which year do the names in the first column belong?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "cnxeberslist1o0",
+          "text": "To an old lunar year",
+          "proposedBy": "Parker (1950)",
+          "argument": "The names return as feasts of the moon calendar, and a table is only needed if two calendars differ.",
+          "publicationId": "cnpparkercal",
+          "locator": "§§ 191–193 and 217–219"
+         },
+         {
+          "id": "cnxeberslist1o1",
+          "text": "To a fixed year that began with the rising of Sothis",
+          "proposedBy": "Older chronologers down to Sethe and Weill, as reported by Parker",
+          "argument": "The list begins with “Opener of the year” beside the rising.",
+          "publicationId": "cnpparkercal",
+          "locator": "§ 193"
          }
         ]
        }
@@ -6163,6 +6407,635 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnb3",
+    "projectId": "pcndemo",
+    "title": "What does the Ebers calendar date?",
+    "question": "A table on the back of a medical papyrus puts the rising of Sothis on a day of year 9 of Amenhotep I. Does it fix the beginning of the New Kingdom?",
+    "background": "The calendar is the only document that ties a king of the early Eighteenth Dynasty to the star Sirius. Almost every table of dates for the New Kingdom leans on it. It names a king, a year, a month and a day. It does not say where the star was seen, and the eleven lines below repeat the same day of the month.",
+    "hypotheses": [
+     {
+      "id": "cnb3h0",
+      "label": "Year 9 is about 1520: seen at Thebes",
+      "summary": "The rising was watched where the papyrus was found.",
+      "heldBy": "Hornung, as reported by Parker, who says that this date “has been attracting much support”",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 186"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb3h0s1",
+         "text": "Sothis rose on III Shemu 9 of year 9 of Amenhotep I.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "cnb3e0",
+          "cnb3e1"
+         ],
+         "restsOn": [
+          "cnjebersking",
+          "cnjebersseen"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb3h0s2",
+         "text": "The star was seen at Thebes.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "cnb3e3"
+         ],
+         "restsOn": [
+          "cnjeberswhere"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb3h0s3",
+         "text": "From Thebes this happened only in 1523–1516.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "cnfebersplace"
+         ]
+        },
+        {
+         "id": "cngb3h0s4",
+         "text": "Year 9 fell in 1523–1516, and the reign began in 1531–1524.",
+         "from": [
+          "cngb3h0s1",
+          "cngb3h0s2",
+          "cngb3h0s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb3h0o0",
+         "text": "The place where a papyrus was found is not the place where a star was watched.",
+         "against": "cngb3h0s2",
+         "reply": "True. The rival places have no document either.",
+         "refs": [
+          {
+           "publicationId": "cnpparkercal",
+           "locator": "§ 192"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "cngb3h0o1",
+         "text": "Dust and haze can delay the first sight by days, and each day is worth four years.",
+         "against": "cngb3h0s3",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "cnfebersplace"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The second premise carries the whole difference between the chronologies and has the weakest support."
+       ]
+      }
+     },
+     {
+      "id": "cnb3h1",
+      "label": "Year 9 is about 1540: seen in the north",
+      "summary": "Memphis or Heliopolis was the old place of observation, and its date served the whole country.",
+      "heldBy": "Higher chronologies. Parker’s date in 1950",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 218 and note 85"
+       },
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 186"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb3h1s1",
+         "text": "Sothis rose on III Shemu 9 of year 9 of Amenhotep I.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "cnb3e0",
+          "cnb3e1"
+         ],
+         "restsOn": [
+          "cnjebersking",
+          "cnjebersseen"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb3h1s2",
+         "text": "The day of the rising was set in the north for the whole country.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "cnpparker",
+           "locator": "p. 186"
+          }
+         ]
+        },
+        {
+         "id": "cngb3h1s3",
+         "text": "From Memphis this happened only in 1541–1534.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "cnfebersplace"
+         ]
+        },
+        {
+         "id": "cngb3h1s4",
+         "text": "Year 9 fell in 1541–1534.",
+         "from": [
+          "cngb3h1s1",
+          "cngb3h1s2",
+          "cngb3h1s3"
+         ],
+         "strength": "follows",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb3h1o0",
+         "text": "No text of the New Kingdom that was found here says so.",
+         "against": "cngb3h1s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "cnoebers",
+           "passageId": "cngebersyear9"
+          }
+         ]
+        },
+        {
+         "id": "cngb3h1o1",
+         "text": "With the usual length for Ahmose it falls just outside the radiocarbon range.",
+         "against": "cngb3h1s4",
+         "reply": "The range is a statement of probability and not a wall.",
+         "refs": [
+          {
+           "publicationId": "cnpaston",
+           "locator": "p. 291"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It needs a national calendar office, for which the papyrus gives no sign."
+       ]
+      }
+     },
+     {
+      "id": "cnb3h2",
+      "label": "It gives no year at all",
+      "summary": "The day belongs to a scheme and was never observed in year 9.",
+      "heldBy": "Considered here, from the doubt of Edgerton that Parker reports",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "pp. 185–186"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "cngb3h2s1",
+         "text": "Twelve months have the same day, and five days are missing.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "cnb3e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb3h2s2",
+         "text": "The entries do not follow the real moon.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [],
+         "findingIds": [
+          "cnfebersmoon"
+         ]
+        },
+        {
+         "id": "cngb3h2s3",
+         "text": "The list is a scheme.",
+         "from": [
+          "cngb3h2s1",
+          "cngb3h2s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "cngb3h2s4",
+         "text": "The first line is a part of the scheme and no observation.",
+         "from": [
+          "cngb3h2s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "cngb3h2o0",
+         "text": "Only the first line has the words “going forth of Sothis”. A scheme needs a starting point, and this is it.",
+         "against": "cngb3h2s4",
+         "refs": [
+          {
+           "publicationId": "cnpparkercal",
+           "locator": "§ 218"
+          }
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "cnoebers",
+           "passageId": "cngebersyear9"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It proves that eleven lines are schematic and says nothing about the first."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "cnb3e0",
+      "text": "Beside “Opener of the year” stands “III Shemu 9, going forth of Sothis”, under a heading with year 9.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "cnoebers",
+        "passageId": "cngebersyear9"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb3h0": "favours",
+       "cnb3h1": "favours",
+       "cnb3h2": "compatible"
+      },
+      "why": "It reads as a date. Whether it was seen, foretold or copied is not said.",
+      "restsOn": [
+       "cnjebersseen"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e1",
+      "text": "The king’s name is read Djeserkare, the throne name of Amenhotep I.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "pp. 185–186"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "cnoebers",
+        "passageId": "cngebersyear9"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb3h0": "favours",
+       "cnb3h1": "favours",
+       "cnb3h2": "compatible"
+      },
+      "why": "Erman compared the sign with other hieratic hands in 1890, and Möller confirmed the name and the number nine. A dissent of 1974 is known here through Parker’s reply.",
+      "restsOn": [
+       "cnjebersking"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e2",
+      "text": "All twelve months have day 9, and the five extra days of the year are passed over.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 218"
+       },
+       {
+        "publicationId": "cnpparker",
+        "locator": "pp. 185–186"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "cnoebers",
+        "passageId": "cngeberslist"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb3h0": "compatible",
+       "cnb3h1": "compatible",
+       "cnb3h2": "favours"
+      },
+      "why": "A list of observations would not look like this. Parker answers that the first line is a date and the rest a scheme projected from it.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e3",
+      "text": "The papyrus was found at Thebes, then the capital.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 186"
+       },
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 192"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "cnb3h0": "favours",
+       "cnb3h1": "against"
+      },
+      "why": "It speaks for Thebes as long as the calendar was made there. Parker notes that the text never names Amun and that its recipes are old, so it may have come from elsewhere.",
+      "restsOn": [
+       "cnjeberswhere"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e4",
+      "text": "From Memphis the date falls in 1541–1534, from Thebes in 1523–1516.",
+      "kind": "scientific",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "cnfebersplace"
+      ],
+      "ratings": {
+       "cnb3h0": "compatible",
+       "cnb3h1": "compatible"
+      },
+      "why": "The calculation gives a year for each place. It cannot choose the place.",
+      "restsOn": [
+       "cnjebersseen"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e5",
+      "text": "A lunar month began within a day of the rising in 1517, and in 1542.",
+      "kind": "scientific",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 218 and note 85"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "cnfebersmoon"
+      ],
+      "ratings": {
+       "cnb3h0": "compatible",
+       "cnb3h1": "compatible",
+       "cnb3h2": "compatible"
+      },
+      "why": "Parker’s reading asks for such a year. Both ranges have one in or beside them, and chance would often provide one.",
+      "origin": "demo"
+     },
+     {
+      "id": "cnb3e6",
+      "text": "A radiocarbon model puts the accession of Ahmose, the king before, in 1564–1528.",
+      "kind": "scientific",
+      "refs": [
+       {
+        "publicationId": "cnpaston",
+        "locator": "p. 291"
+       },
+       {
+        "publicationId": "cnpapion",
+        "locator": "Book I, extract from Manetho"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "cnfebersplace"
+      ],
+      "ratings": {
+       "cnb3h0": "compatible",
+       "cnb3h1": "compatible"
+      },
+      "why": "Manetho, as quoted by Josephus, gives twenty-five years and four months to the king who drove out the shepherds. If that is Ahmose, Amenhotep I would begin in about 1539–1503. Thebes needs 1531–1524, Memphis 1549–1542. The first lies inside and the second just outside, but the number of years comes from a late list and the edge of the range is soft.",
+      "restsOn": [
+       "cnjebersking"
+      ],
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "cnb3s0",
+      "year": 1870,
+      "yearLabel": "1870–1890",
+      "view": "Brugsch publishes the calendar. For twenty years the king’s name is read in different ways.",
+      "cause": "new-evidence",
+      "why": "The cartouche is written in a cursive hand.",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 189"
+       },
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 185"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb3s1",
+      "year": 1890,
+      "yearLabel": "1890",
+      "view": "Erman establishes the name of Amenhotep I.",
+      "cause": "new-method",
+      "why": "He compares the sign with dated hieratic hands.",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 185"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb3s2",
+      "year": 1935,
+      "yearLabel": "Before 1937",
+      "view": "Borchardt reads the sign for the day as “new-moon day”.",
+      "cause": "rereading",
+      "why": "He sees that the first column has names of lunar months.",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 189"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb3s3",
+      "year": 1937,
+      "yearLabel": "1937",
+      "view": "Edgerton shows that the sign is an ordinary nine.",
+      "cause": "criticism",
+      "why": "No parallel for the abbreviation had been given.",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§ 190"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb3s4",
+      "year": 1950,
+      "yearLabel": "1950",
+      "view": "Parker takes the list as a guide to lunar months for the physician.",
+      "cause": "framing",
+      "why": "Some recipes of the papyrus are for certain months only, and so a table was needed.",
+      "refs": [
+       {
+        "publicationId": "cnpparkercal",
+        "locator": "§§ 191 and 217–219"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "cnb3s5",
+      "year": 1976,
+      "yearLabel": "1976",
+      "view": "Parker calls the place of observation the one uncertainty.",
+      "cause": "criticism",
+      "why": "He answers Long, who had doubted name, year and rising.",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "pp. 185–186"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "King, year and day are as well read as a hieratic text allows. The repeated day nine is no argument against the first line, because Parker’s explanation accounts for it and no better one was found. The date therefore holds, but only together with a place, and no line of the papyrus gives one. Thebes is the simpler answer and agrees a little better with radiocarbon. The moon, which seemed to offer a second test, does not decide. Any table of kings that begins the reign of Amenhotep I in one fixed year has chosen a place without saying so.",
+    "unresolved": [
+     "Where the star was watched, and whether there was one official place.",
+     "Whether a rising was recorded after it was seen or computed in advance, as the letter from Lahun suggests.",
+     "For whom the table was made."
+    ],
+    "steps": [
+     {
+      "id": "cnb3t0",
+      "text": "Read ORAEC 439 line by line and mark what is written out and what is a ditto sign."
+     },
+     {
+      "id": "cnb3t1",
+      "text": "Open the two computed tables and change the place."
+     },
+     {
+      "id": "cnb3t2",
+      "text": "Set the ranges beside the reign of Amenhotep I in three handbooks and ask which place each has chosen."
+     }
+    ],
+    "decisive": [
+     "A second rising of the early Eighteenth Dynasty with a king, a year and a place.",
+     "Radiocarbon dates from a sealed context of Amenhotep I with an error below ten years."
+    ],
+    "inaccessible": [
+     "Long’s article (Orientalia 43, 1974), Edgerton’s (1937) and Hornung’s study are known only through Parker.",
+     "More recent work on the calendar, for example by Krauss and by Depuydt, was not available."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -6852,6 +7725,222 @@
      {
       "sourceId": "cnoleidenv4",
       "passageId": "cngleidenv4dates"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfebersplace",
+    "projectId": "pcndemo",
+    "title": "The rising in the Ebers calendar, computed for three places",
+    "question": "In which years did Sirius rise on III Shemu 9, and how much does the place matter?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Year 9, Sun 8.6° below the horizon",
+      "Year 9, Sun 9.4° below",
+      "Year 1 of the king",
+      "Year 9, if the day was 6 and not 9"
+     ],
+     "rows": [
+      {
+       "label": "Memphis",
+       "cells": [
+        "1537–1534",
+        "1541–1538",
+        "1549–1542",
+        "1553–1546"
+       ]
+      },
+      {
+       "label": "Thebes",
+       "cells": [
+        "1519–1516",
+        "1523–1520",
+        "1531–1524",
+        "1535–1528"
+       ]
+      },
+      {
+       "label": "Elephantine",
+       "cells": [
+        "1513–1510",
+        "1517–1514",
+        "1525–1518",
+        "1528–1522"
+       ]
+      }
+     ],
+     "method": "Years BCE in which Sirius rose for the first time on III šmw 9 of the civil calendar, as in year 9 of the Ebers calendar. The depth of the Sun is an assumption, as in the table for the Twelfth Dynasty. Year 1 joins both depths. The last column shows how much a doubtful sign for the day would matter (Sun 8.6° to 9.4°)."
+    },
+    "reading": "Year 9 falls in 1541–1534 from Memphis, in 1523–1516 from Thebes and in 1517–1510 from Elephantine. The king’s first year is eight years earlier. Between Memphis and Thebes lie about eighteen years, more than any doubt about the sky or the sign for the day would bring in.",
+    "limits": "Dust, haze and the eye of the observer are represented by one number. The calculation assumes that the date was seen. If it was foretold or taken from a list, the range means nothing.",
+    "known": "Hornung gives 1544–1537 for Heliopolis and 1525–1517 for Thebes (reported by Parker 1976, p. 186). The figures here were computed independently and lie within three years of his.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Turn III Shemu 9 of each civil year into a Julian day.",
+      "Compute the height of the Sun when Sirius stands on the horizon, for the latitude of each place.",
+      "Keep the years in which the star is seen on that day and not on the day before.",
+      "Repeat with a darker sky, and with day 6 in place of day 9."
+     ],
+     "parameters": [
+      {
+       "label": "Places",
+       "value": "Memphis 29.9° N, Thebes 25.7° N, Elephantine 24.1° N"
+      },
+      {
+       "label": "Sun below the horizon",
+       "value": "8.6° and 9.4°"
+      },
+      {
+       "label": "Years",
+       "value": "1600 to 1481 BCE"
+      }
+     ],
+     "coverage": "One date in one papyrus.",
+     "script": "scripts/lunar-dates.mjs, table “ebersplace”",
+     "sensitivity": "A sky one degree darker moves every range by about four years. Three days in the reading of the sign move it by about twelve."
+    },
+    "examples": [
+     {
+      "oraec": "439",
+      "note": "The calendar, lines 1–13."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 185–186"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoebers",
+      "passageId": "cngebersyear9"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnfebersmoon",
+    "projectId": "pcndemo",
+    "title": "Did a lunar month begin on the day of the rising?",
+    "question": "Parker holds that on III Shemu 9 both Sothis rose and a lunar month began. Can that choose between the years?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Nearest new month to III šmw 9",
+      "The twelve entries “day 9”, days from the nearest new month"
+     ],
+     "rows": [
+      {
+       "label": "Year 9 = 1542 BCE",
+       "cells": [
+        "−1 days",
+        "−1, −2, −7, −7, −8, −8, −8, −8, −9, −10, −10, −11"
+       ]
+      },
+      {
+       "label": "Year 9 = 1537 BCE",
+       "cells": [
+        "+5 days",
+        "+5, +5, 0, −1, −1, −2, −3, −3, −4, −5, −5, −5"
+       ]
+      },
+      {
+       "label": "Year 9 = 1531 BCE",
+       "cells": [
+        "+1 days",
+        "+1, 0, −6, −6, −7, −7, −8, −8, −8, −9, −9, −9"
+       ]
+      },
+      {
+       "label": "Year 9 = 1523 BCE",
+       "cells": [
+        "+4 days",
+        "+4, +3, −2, −3, −3, −3, −4, −4, −4, −5, −5, −6"
+       ]
+      },
+      {
+       "label": "Year 9 = 1517 BCE",
+       "cells": [
+        "−1 days",
+        "−1, −1, −7, −7, −7, −8, −8, −9, −10, −10, −11, −11"
+       ]
+      },
+      {
+       "label": "Year 9 = 1506 BCE",
+       "cells": [
+        "0 days",
+        "0, −1, −6, −6, −7, −7, −7, −7, −8, −8, −9, −10"
+       ]
+      },
+      {
+       "label": "Any eight years running, 1600–1481",
+       "cells": [
+        "77 of 113 such spans have a year within one day",
+        "–"
+       ]
+      }
+     ],
+     "method": "The first column asks whether a lunar month began on the day of the rising. The second takes the twelve entries of the calendar one after the other. The five days at the end of the civil year fall between the second and the third entry. Seen from Thebes, by the same rule for the last crescent as the tables above."
+    },
+    "reading": "Between 1550 and 1500 a lunar month began within a day of III Shemu 9 in 1542, 1531, 1517 and 1506. The year 1517 lies in the range for Thebes, and 1542 one year outside the range for Memphis. That looks like support for Thebes, but it is not: about two spans of eight years in three contain such a year, as the last row shows. The twelve entries drift by up to eleven days from the real moon within one year. They were not observed one by one.",
+    "limits": "The rule for the last visible crescent is modern. A cloudy morning shifts a month by a day.",
+    "known": "Parker named 1542 himself, with a month that began one day earlier (1950, note 85). He took the list as a scheme with months of thirty days (§ 218).",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "Compute the first morning without a visible old moon for each month.",
+      "Count the days from it to III Shemu 9 in each year.",
+      "Do the same for the twelve entries “day 9”.",
+      "Ask how often any eight years running contain such a coincidence."
+     ],
+     "parameters": [
+      {
+       "label": "Place",
+       "value": "Thebes"
+      },
+      {
+       "label": "Tolerance",
+       "value": "one day"
+      },
+      {
+       "label": "Years",
+       "value": "1600 to 1481 BCE"
+      }
+     ],
+     "coverage": "All years in the range.",
+     "script": "scripts/lunar-dates.mjs, table “ebersmoon”",
+     "sensitivity": "With a tolerance of two days, almost every range would contain a fitting year."
+    },
+    "examples": [
+     {
+      "oraec": "439",
+      "note": "Twelve entries, each with day 9."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "cnpparkercal",
+      "locator": "§§ 217–219 and note 85"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoebers",
+      "passageId": "cngebersyear9"
+     },
+     {
+      "sourceId": "cnoebers",
+      "passageId": "cngeberslist"
      }
     ],
     "claimIds": [],
@@ -7644,6 +8733,110 @@
      }
     ],
     "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjebersking",
+    "projectId": "pcndemo",
+    "kind": "reading",
+    "title": "The king of the Ebers calendar is Amenhotep I",
+    "statement": "The cartouche reads Djeserkare, and the year is 9.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "cnjeberskinga0",
+      "text": "The name remains doubtful.",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 185, reporting Long 1974"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The rising would date another king, and the beginning of the Eighteenth Dynasty would lose its Sothic date.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "pp. 185–186"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoebers",
+      "passageId": "cngebersyear9"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjeberswhere",
+    "projectId": "pcndemo",
+    "kind": "assumption",
+    "title": "The place where the star of year 9 was seen",
+    "statement": "A calendar found at Thebes gives the day of the rising at Thebes.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "cnjeberswherea0",
+      "text": "The day was set in the north and used everywhere.",
+      "refs": [
+       {
+        "publicationId": "cnpparker",
+        "locator": "p. 186"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The reign begins about eighteen years earlier.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "cnpparker",
+      "locator": "p. 186"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "cnfebersplace"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "cnjebersseen",
+    "projectId": "pcndemo",
+    "kind": "assumption",
+    "title": "The rising was an event of that year",
+    "statement": "Year 9 is the year in which the star rose on III Shemu 9.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "cnjebersseena0",
+      "text": "The date was copied from an older table under a new king.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "No year can be drawn from the calendar.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "cnoebers",
+      "passageId": "cngebersyear9"
+     }
+    ],
     "claimIds": [],
     "findingIds": [],
     "origin": "demo",

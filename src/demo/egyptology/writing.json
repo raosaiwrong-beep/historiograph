@@ -183,6 +183,27 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "wrpsinai",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Petrie",
+      "given": "W. M. Flinders"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Researches in Sinai",
+    "year": 1906,
+    "publisher": "John Murray",
+    "place": "London",
+    "language": "English",
+    "url": "https://archive.org/details/researchesinsina00petruoft",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "wrpguide",
     "projectId": "pwrdemo",
     "authors": [
@@ -240,6 +261,29 @@
     "place": "London",
     "language": "English",
     "url": "https://www.gutenberg.org/ebooks/48649",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpsinaialphabet",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "The Egyptian Origin of the Semitic Alphabet",
+    "year": 1916,
+    "containerTitle": "The Journal of Egyptian Archaeology",
+    "volume": "3",
+    "pages": "1–16",
+    "language": "English",
+    "url": "https://archive.org/details/in.ernet.dli.2015.70975",
+    "notes": "Consulted for the source review of December 2026: whole article. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -497,6 +541,78 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "wrpharing2023",
+    "projectId": "pwrdemo",
+    "type": "book",
+    "title": "Hieroglyphs, Pseudo-Scripts and Alphabets: Their Use and Reception in Ancient Egypt and Neighbouring Regions",
+    "authors": [
+     {
+      "family": "Haring",
+      "given": "Ben"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2023,
+    "publisher": "Cambridge University Press",
+    "isbn": "9781009400800",
+    "doi": "10.1017/9781009400800",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpwimmer",
+    "projectId": "pwrdemo",
+    "type": "article",
+    "title": "The “Scribal Turn” from Egyptian Hieratic to the Alphabet",
+    "authors": [
+     {
+      "family": "Wimmer",
+      "given": "Stefan"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Jerusalem Journal of Archaeology",
+    "publisher": "Institute of Archaeology, the Hebrew University of Jerusalem",
+    "volume": "7",
+    "pages": "127–139",
+    "doi": "10.52486/01.00007.7",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrpparkersinai",
+    "projectId": "pwrdemo",
+    "authors": [
+     {
+      "family": "Parker",
+      "given": "Hope"
+     }
+    ],
+    "tags": [],
+    "type": "article",
+    "title": "The Proto-Sinaitic Inscriptions at Serabit el-Khadim in Their Archaeological Context. Part II: Arguments for Various Late Chronologies",
+    "year": 2026,
+    "containerTitle": "Ägypten und Levante",
+    "volume": "35",
+    "pages": "271–288",
+    "doi": "10.1553/aeundl35s271",
+    "language": "English",
+    "url": "https://doi.org/10.1553/aeundl35s271",
+    "notes": "Consulted for the source review of December 2026: the abstract only, in OpenAlex. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "wrpwrbseg",
     "projectId": "pwrdemo",
     "type": "article",
@@ -704,6 +820,45 @@
     "kind": "excerpt",
     "pageCount": 1,
     "charCount": 182,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrssinai",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpsinai",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 668,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/researchesinsina00petruoft. Lines were reflowed; misread characters may remain outside the quotations."
+   },
+   {
+    "id": "wrswimmer",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwimmer",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 239,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "wrsharing2023",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpharing2023",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 269,
     "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
@@ -1558,6 +1713,123 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc20",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpsinai",
+    "quotation": "I am disposed to see in this one of the many alphabets which were in use in the Mediterranean lands long before the fixed alphabet selected by the Phoenicians.",
+    "anchor": {
+     "sourceId": "wrssinai",
+     "start": 262,
+     "end": 421
+    },
+    "normalized": "The unknown writing of Serabit el-Khadim is an old Mediterranean alphabet and does not come from hieroglyphs.",
+    "normalizedOrigin": "demo",
+    "locator": "Chapter IX",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript",
+     "wrkphonetic"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wroserabit"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc21",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpwimmer",
+    "quotation": "The cultural contact between Canaanite and Egyptian hieratic scribes in Late Bronze Age southern Canaan promoted the consolidation and refinement of the Early Alphabet, which had hitherto been mainly modeled after hieroglyphic sign shapes.",
+    "anchor": {
+     "sourceId": "wrswimmer",
+     "start": 0,
+     "end": 239
+    },
+    "normalized": "The alphabet began with hieroglyphic shapes. Contact with writers of hieratic changed it later, from the fifteenth century on.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrc22",
+    "projectId": "pwrdemo",
+    "publicationId": "wrpharing2023",
+    "quotation": "in the ancient world hieroglyphs appealed to a wide readership",
+    "anchor": {
+     "sourceId": "wrsharing2023",
+     "start": 62,
+     "end": 124
+    },
+    "normalized": "Not only trained scribes used hieroglyphs. Workmen and speakers of other languages adapted them for their own ends.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "wrkscript",
+     "wrkiconic"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -1745,6 +2017,39 @@
     "type": "similar",
     "basis": "inferred",
     "rationale": "Both find the principles of the later script in place at the start of the dynasties.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt17",
+    "projectId": "pwrdemo",
+    "from": "wrc18",
+    "to": "wrc20",
+    "type": "extends",
+    "basis": "inferred",
+    "rationale": "In 1912 Petrie widens the idea from the find in Sinai to all western alphabets.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt18",
+    "projectId": "pwrdemo",
+    "from": "wrc21",
+    "to": "wrc20",
+    "type": "contradicts",
+    "basis": "inferred",
+    "rationale": "The first shapes cannot be modelled on hieroglyphs and also be independent of them.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrt19",
+    "projectId": "pwrdemo",
+    "from": "wrc21",
+    "to": "wrc22",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both let people outside the Egyptian schools make something new from Egyptian signs.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2131,6 +2436,30 @@
     "state": "well-established",
     "known": "Stauder 2010, p. 145: nearly complete by the early or middle First Dynasty.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wru4",
+    "projectId": "pwrdemo",
+    "key": "demo-wr-4",
+    "kind": "custom",
+    "title": "The unexplained signs of Serabit el-Khadim",
+    "reasoning": "The debate turns on the six signs that fit. Those that do not fit are mentioned and set aside.",
+    "limitations": "Later sign lists were not available.",
+    "nextStep": "Make a table of all signs with every proposed model since 1916, and count how many have only one.",
+    "claimIds": [
+     "wrc20",
+     "wrc21"
+    ],
+    "conceptIds": [
+     "wrkscript",
+     "wrkiconic"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "Gardiner (1916, p. 16) admits a number of such signs. Specialist works by Sass and Hamilton were not read.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -2146,7 +2475,7 @@
     "id": "wrz2",
     "projectId": "pwrdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).\n- Hieroglyphs were used for sounds long before the Greek period [[claim:wrc04]].\n- Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).\n- The labels from tomb U-j were cut apart after they had been inscribed (Stauder 2010, p. 143, after the excavation report).\n- Fewer than three in ten Old Kingdom texts outside the Pyramid Texts contain a verb (count over the corpus).\n\n#### Widely accepted interpretation\n\n- The labels give quantities and places, and at least some signs are used for their sound (MacArthur 2010, p. 120).\n- Early writing did not record connected language [[claim:wrc11]].\n- Some hieroglyphs are ancestors of the European alphabet, by way of the Proto-Sinaitic script [[claim:wrc17]].\n\n#### Disputed\n\n- The age of the tomb: about 3320 BCE by radiocarbon. Hendrickx (2006) doubted the measurements (MacArthur 2010, p. 121, note 4).\n- Whether writing began with administration [[claim:wrc13]] or served accounts and display from the start [[claim:wrc12]].\n- Whether the idea of writing reached Egypt from Mesopotamia [[claim:wrc14]].\n- How the two signs of King Narmer were pronounced in his own time.\n- Whether the first writing served administration or ceremony. Stauder argues for ceremony against the reading of the numerals as accounts.\n\n#### Without sufficient support\n\n- That writing grew from arbitrary marks [[claim:wrc08]] and that alphabets come from an early stock of such signs [[claim:wrc18]]. Petrie’s pot marks are real, but nothing shows that they were a script.\n- That continuous texts are missing because the script could not yet write them. Signs for nearly all consonants existed by the First Dynasty.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Tomb U-j at Abydos contained nearly 200 inscribed labels, 125 ink inscriptions on jars and about 250 fragments with seal impressions (MacArthur 2010, pp. 119–120).\n- Hieroglyphs were used for sounds long before the Greek period [[claim:wrc04]].\n- Two signs on labels from the tomb that Dreyer first read as Abydos are now read as Elephantine (MacArthur 2010, p. 121, note 7).\n- The labels from tomb U-j were cut apart after they had been inscribed (Stauder 2010, p. 143, after the excavation report).\n- Fewer than three in ten Old Kingdom texts outside the Pyramid Texts contain a verb (count over the corpus).\n- Inscriptions in a writing of about thirty signs, not Egyptian, were found at Serabit el-Khadim (Petrie 1906, pp. 129–132; Gardiner 1916, p. 16).\n\n#### Widely accepted interpretation\n\n- The labels give quantities and places, and at least some signs are used for their sound (MacArthur 2010, p. 120).\n- Early writing did not record connected language [[claim:wrc11]].\n- Some hieroglyphs are ancestors of the European alphabet, by way of the Proto-Sinaitic script [[claim:wrc17]].\n- The first alphabet took shapes from Egyptian hieroglyphs (Gardiner 1916; Wimmer 2024, abstract).\n\n#### Disputed\n\n- The age of the tomb: about 3320 BCE by radiocarbon. Hendrickx (2006) doubted the measurements (MacArthur 2010, p. 121, note 4).\n- Whether writing began with administration [[claim:wrc13]] or served accounts and display from the start [[claim:wrc12]].\n- Whether the idea of writing reached Egypt from Mesopotamia [[claim:wrc14]].\n- How the two signs of King Narmer were pronounced in his own time.\n- Whether the first writing served administration or ceremony. Stauder argues for ceremony against the reading of the numerals as accounts.\n- Whether the inscriptions belong to the Middle Kingdom (Gardiner 1916, pp. 13–14; Parker 2026, abstract) or to about 1500 (Petrie 1906, p. 131).\n\n#### Without sufficient support\n\n- That writing grew from arbitrary marks [[claim:wrc08]] and that alphabets come from an early stock of such signs [[claim:wrc18]]. Petrie’s pot marks are real, but nothing shows that they were a script.\n- That continuous texts are missing because the script could not yet write them. Signs for nearly all consonants existed by the First Dynasty.\n- That the alphabet grew out of prehistoric pot marks (Petrie 1912).",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -3752,6 +4081,117 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wroserabit",
+    "projectId": "pwrdemo",
+    "title": "Inscriptions in the unknown writing from Serabit el-Khadim",
+    "aliases": [
+     "Proto-Sinaitic inscriptions",
+     "Early Alphabetic inscriptions from Sinai"
+    ],
+    "category": "object",
+    "evidence": [
+     "textual",
+     "archaeological"
+    ],
+    "script": "Early Alphabetic",
+    "findspot": "Serabit el-Khadim, Sinai",
+    "dateLabel": "Disputed: end of the Twelfth Dynasty or reign of Thutmose III",
+    "dateNotBefore": -1850,
+    "dateNotAfter": -1450,
+    "description": "Tablets cut at a mine, two squatting figures and a small sphinx. In 1916 Gardiner counted eleven inscriptions with about 150 signs of at most 32 kinds.",
+    "ids": {},
+    "events": [
+     {
+      "id": "wreserabitdig",
+      "kind": "found",
+      "year": 1905,
+      "label": "Found by the expedition of the Egypt Exploration Fund under Petrie",
+      "publicationId": "wrpsinaialphabet",
+      "locator": "p. 12",
+      "origin": "demo"
+     },
+     {
+      "id": "wreserabitread",
+      "kind": "reread",
+      "year": 1916,
+      "label": "Gardiner compares the signs with the names of the Semitic letters",
+      "publicationId": "wrpsinaialphabet",
+      "locator": "pp. 13–16",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "wrgserabitsphinx",
+      "label": "The sphinx, no. 345",
+      "versions": [
+       {
+        "id": "wrvserabitsphinx0",
+        "kind": "translation",
+        "language": "English",
+        "text": "On the shoulder is a square containing a dedication to Hathor",
+        "credit": "W. M. Flinders Petrie, 1906",
+        "publicationId": "wrpsinai",
+        "locator": "p. 129",
+        "licence": "Public domain",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "wrmserabitsphinx0",
+        "text": "The sphinx has a line of Egyptian for Hathor and signs of the unknown writing on its base. In those signs Gardiner recognised the word that he read Ba‘alat.",
+        "kind": "textual",
+        "publicationId": "wrpsinaialphabet",
+        "locator": "pp. 12 and 15",
+        "origin": "demo"
+       },
+       {
+        "id": "wrmserabitsphinx1",
+        "text": "A name between the paws was read as Snofru by Petrie. Gardiner calls the original illegible.",
+        "kind": "archaeological",
+        "publicationId": "wrpsinaialphabet",
+        "locator": "p. 13, note 2",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "wrxserabitsphinx0",
+        "kind": "reading",
+        "at": "the repeated word",
+        "question": "Do the four repeated signs spell Ba‘alat, “the Lady”?",
+        "certainty": "probable",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "wrxserabitsphinx0o0",
+          "text": "Yes: b, ‘, l, t",
+          "proposedBy": "Gardiner (1916)",
+          "argument": "House, eye, l and cross give a Semitic title that fits the goddess of the place. It recurs five or six times.",
+          "publicationId": "wrpsinaialphabet",
+          "locator": "pp. 14–15"
+         },
+         {
+          "id": "wrxserabitsphinx0o1",
+          "text": "It cannot be shown",
+          "proposedBy": "Gardiner himself, in the same paragraph",
+          "argument": "No other word could be read, and so nothing checks the values. He calls it an unverifiable hypothesis.",
+          "publicationId": "wrpsinaialphabet",
+          "locator": "p. 15"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Described from Petrie (1906) and Gardiner (1916). The signs themselves are not reproduced.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -3931,6 +4371,25 @@
     "ids": {},
     "sourceIds": [
      "wrotombuj"
+    ],
+    "roles": [],
+    "links": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrnserabitplace",
+    "projectId": "pwrdemo",
+    "kind": "place",
+    "name": "Serabit el-Khadim",
+    "variants": [],
+    "start": null,
+    "end": null,
+    "description": "Turquoise mines in Sinai with a temple of Hathor. Petrie found the first inscriptions in the unknown writing here in 1905.",
+    "ids": {},
+    "sourceIds": [
+     "wroserabit"
     ],
     "roles": [],
     "links": [],
@@ -4871,6 +5330,557 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrb3",
+    "projectId": "pwrdemo",
+    "title": "Did the alphabet come from hieroglyphs?",
+    "question": "At the turquoise mines of Sinai stand short inscriptions in an unknown writing. Are they the step from Egyptian signs to the Semitic alphabet?",
+    "background": "Petrie found them in 1905 and took them for one of many old alphabets of the Mediterranean. Ten years later Gardiner compared the pictures with the names of the Semitic letters: ox, house, water, eye, head, cross. His reading is the base of most later work. Date and authors are still debated.",
+    "hypotheses": [
+     {
+      "id": "wrb3h0",
+      "label": "Yes: Egyptian pictures with Semitic sounds",
+      "summary": "Speakers of a Semitic language took over hieroglyphs as pictures and gave each the first sound of their own word for it.",
+      "heldBy": "Gardiner (1916). Wimmer (2024) for the shapes",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "pp. 14–16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc21"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb3h0s1",
+         "text": "Six signs show what six Semitic letter names mean.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e0"
+         ],
+         "restsOn": [
+          "wrjlettersnames"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h0s2",
+         "text": "The same signs are common hieroglyphs.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "wrpsinaialphabet",
+           "locator": "p. 14"
+          }
+         ]
+        },
+        {
+         "id": "wrgb3h0s3",
+         "text": "Semitic speakers were at the mines with Egyptians.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e5"
+         ],
+         "restsOn": [
+          "wrjserabitdate"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h0s4",
+         "text": "Read with these values, a repeated word gives the title of the goddess.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h0s5",
+         "text": "The signs were taken from hieroglyphs and given Semitic sounds.",
+         "from": [
+          "wrgb3h0s1",
+          "wrgb3h0s2",
+          "wrgb3h0s3",
+          "wrgb3h0s4"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb3h0o0",
+         "text": "One word is a small test, and its discoverer called it unverifiable.",
+         "against": "wrgb3h0s4",
+         "reply": "It fits the place, and the word recurs.",
+         "refs": [
+          {
+           "publicationId": "wrpsinaialphabet",
+           "locator": "p. 15"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "wrgb3h0o1",
+         "text": "An ox head or an eye can be drawn by anyone.",
+         "against": "wrgb3h0s2",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "wrc20"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "A number of signs remain without explanation."
+       ]
+      }
+     },
+     {
+      "id": "wrb3h1",
+      "label": "No: an old linear alphabet that borrowed a few pictures",
+      "summary": "The writing goes back to marks used around the Mediterranean since prehistory.",
+      "heldBy": "Petrie (1906, 1912)",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc20",
+       "wrc18"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb3h1s1",
+         "text": "Marks like letters are much older than the alphabet.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h1s2",
+         "text": "Most signs at Serabit are not hieroglyphs.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "wrpsinai",
+           "locator": "p. 130"
+          },
+          {
+           "publicationId": "wrpsinaialphabet",
+           "locator": "p. 14"
+          }
+         ]
+        },
+        {
+         "id": "wrgb3h1s3",
+         "text": "The alphabet grew from the old marks.",
+         "from": [
+          "wrgb3h1s1",
+          "wrgb3h1s2"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb3h1o0",
+         "text": "No mark on a pot has been shown to stand for a sound.",
+         "against": "wrgb3h1s1",
+         "refs": [
+          {
+           "publicationId": "wrpstauder",
+           "locator": "pp. 142–144"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "wrgb3h1o1",
+         "text": "It leaves the agreement of pictures and letter names to chance.",
+         "against": "wrgb3h1s3",
+         "refs": [
+          {
+           "publicationId": "wrpsinaialphabet",
+           "locator": "p. 16"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "Simple shapes recur in all mark systems, so likeness proves little."
+       ]
+      }
+     },
+     {
+      "id": "wrb3h2",
+      "label": "The idea came from Egypt and the signs were mostly new",
+      "summary": "The authors knew that signs can stand for sounds, and drew what they needed.",
+      "heldBy": "Considered here, from the signs without a parallel",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "p. 16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "wrgb3h2s1",
+         "text": "Several signs have no hieroglyph as a model.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h2s2",
+         "text": "The number of signs is that of an alphabet.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "wrb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "wrgb3h2s3",
+         "text": "The authors borrowed the idea and drew freely.",
+         "from": [
+          "wrgb3h2s1",
+          "wrgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "wrgb3h2o0",
+         "text": "Some signs do have a clear model, and the pictures were not chosen freely.",
+         "against": "wrgb3h2s3",
+         "reply": "Both can be true of different signs.",
+         "refs": [
+          {
+           "publicationId": "wrpsinaialphabet",
+           "locator": "p. 14"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "A borrowed idea leaves no trace that could be tested."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "wrb3e0",
+      "text": "Six pictures match the meaning of a Semitic letter name: ox, house, water, eye, head and cross.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "p. 16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "favours",
+       "wrb3h1": "against",
+       "wrb3h2": "compatible"
+      },
+      "why": "Six of seventeen names that can be understood fit well. Marks without meaning would give no such agreement.",
+      "restsOn": [
+       "wrjlettersnames"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e1",
+      "text": "Four signs that recur five or six times give Ba‘alat, “the Lady”, at a temple of Hathor.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "pp. 14–15"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "wroserabit",
+        "passageId": "wrgserabitsphinx"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "favours",
+       "wrb3h1": "against",
+       "wrb3h2": "favours"
+      },
+      "why": "The values come from the letter names, and the result makes sense at the place. No second word confirmed them in 1916.",
+      "restsOn": [
+       "wrjlettersnames"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e2",
+      "text": "Several signs resemble neither a hieroglyph nor a later letter.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "p. 16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "against",
+       "wrb3h1": "compatible",
+       "wrb3h2": "favours"
+      },
+      "why": "Gardiner enters this on the debit side himself.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e3",
+      "text": "There are at most 32 kinds of signs among about 150.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "p. 16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "favours",
+       "wrb3h1": "favours",
+       "wrb3h2": "favours"
+      },
+      "why": "So few signs point to an alphabet. All three answers accept it.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e4",
+      "text": "Marks like letters occur on Egyptian pottery long before hieroglyphs.",
+      "kind": "archaeological",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "wropotmarks"
+       }
+      ],
+      "claimIds": [
+       "wrc08",
+       "wrc18"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "compatible",
+       "wrb3h1": "favours",
+       "wrb3h2": "compatible"
+      },
+      "why": "They are old enough. That they stood for sounds has not been shown, and simple shapes recur everywhere.",
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e5",
+      "text": "Semites from Retjenu are named in the expeditions of Amenemhat III.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "pp. 13–14"
+       },
+       {
+        "publicationId": "wrpparkersinai",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "favours",
+       "wrb3h1": "against",
+       "wrb3h2": "favours"
+      },
+      "why": "People who spoke a Semitic language and saw hieroglyphs daily were at the place. Petrie’s date about 1500 needs them in the Eighteenth Dynasty, where Parker finds hardly any evidence of them.",
+      "restsOn": [
+       "wrjserabitdate"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "wrb3e6",
+      "text": "At Lachish hieratic and alphabetic writing meet in the fifteenth century.",
+      "kind": "archaeological",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc21"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "wrb3h0": "favours",
+       "wrb3h2": "compatible"
+      },
+      "why": "This contact came after the first shapes. It bears on their later history.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "wrb3s0",
+      "year": 1906,
+      "yearLabel": "1906",
+      "view": "Petrie dates the inscriptions to about 1500 and sees an alphabet independent of hieroglyphs.",
+      "cause": "new-evidence",
+      "why": "The same signs recur in the same order. The date rests on a potsherd, a doorway and the kind of stone.",
+      "refs": [
+       {
+        "publicationId": "wrpsinai",
+        "locator": "pp. 130–131"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc20"
+      ]
+     },
+     {
+      "id": "wrb3s1",
+      "year": 1916,
+      "yearLabel": "1916",
+      "view": "Gardiner derives the signs from hieroglyphs through the names of the letters.",
+      "cause": "rereading",
+      "why": "He thinks the end of the Twelfth Dynasty more probable, and says that the reasons do “not amount to very much”.",
+      "refs": [
+       {
+        "publicationId": "wrpsinaialphabet",
+        "locator": "pp. 13–16"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "wrb3s2",
+      "year": 2024,
+      "yearLabel": "2024",
+      "view": "Wimmer adds hieratic as a later influence.",
+      "cause": "new-evidence",
+      "why": "Two inscriptions from Lachish belong to the fifteenth century.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "wrc21"
+      ]
+     },
+     {
+      "id": "wrb3s3",
+      "year": 2026,
+      "yearLabel": "2026",
+      "view": "Hope Parker rejects the dates in the New Kingdom.",
+      "cause": "criticism",
+      "why": "Two sherds from the mine carried the late date. Evidence for Semitic speakers in New Kingdom expeditions is called “vanishingly thin”.",
+      "refs": [
+       {
+        "publicationId": "wrpparkersinai",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The match of six pictures with six letter names is hard to explain by chance and is not explained at all by Petrie’s old marks. Together with the word for the Lady at a temple of Hathor it makes the Egyptian origin the best answer. It remains an inference: the values were taken from the letter names, and in 1916 no text was long enough to test them. The third answer keeps some truth, because a number of signs have no hieroglyph behind them. As for the date, the arguments for the Middle Kingdom are the better ones among those read here, and the latest study was seen in the abstract only.",
+    "unresolved": [
+     "What the signs without a parallel are.",
+     "Whether the inventors could read Egyptian or only looked at it.",
+     "How the writing got from Sinai to Canaan, or whether it came from there."
+    ],
+    "steps": [
+     {
+      "id": "wrb3t0",
+      "text": "Draw the six pictures and write beside each the Egyptian and the Semitic word for it."
+     },
+     {
+      "id": "wrb3t1",
+      "text": "Read Gardiner’s pages 13 to 16 and mark each place where he limits his own claim."
+     },
+     {
+      "id": "wrb3t2",
+      "text": "Compare Petrie’s three reasons for his date with Gardiner’s three."
+     }
+    ],
+    "decisive": [
+     "A text in the unknown writing long enough to test the values.",
+     "An inscription from a dated layer older than the late Twelfth Dynasty."
+    ],
+    "inaccessible": [
+     "Hope Parker’s articles were read only in an abstract. Works of Sass, Hamilton and Goldwasser were not available.",
+     "Haring (2023) and Wimmer (2024) were read in the abstract.",
+     "The inscriptions were not checked on photographs."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -5199,6 +6209,82 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrfsinaicover",
+    "projectId": "pwrdemo",
+    "title": "What the corpus knows of Sinai",
+    "question": "Can the corpus show who wrote at Serabit el-Khadim?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Entries",
+      "Date"
+     ],
+     "rows": [
+      {
+       "label": "Wadi Maghara",
+       "cells": [
+        "26",
+        "Third to Sixth Dynasty"
+       ]
+      },
+      {
+       "label": "Serabit el-Khadim",
+       "cells": [
+        "2",
+        "Ramesses I (one stela in two parts)"
+       ],
+       "oraec": "2088"
+      },
+      {
+       "label": "Stelae of Amenemhat III that name Semites",
+       "cells": [
+        "0",
+        "–"
+       ]
+      }
+     ],
+     "method": "Entries of the corpus whose find place is in Sinai, sorted by the place and reign that the corpus records. ORAEC 376, 397, 463, 1343, 1424, 1739, 1940, 2018, 2521, 2777, 2930, 3126, 3127, 3136, 4060, 4063, 4064, 4066, 4067, 4103, 5695, 5698, 5702, 5734, 5735 and 5751 come from Wadi Maghara, 2088 and 4117 from Serabit el-Khadim."
+    },
+    "reading": "No. The corpus has one valley in the Old Kingdom and one stela of the Nineteenth Dynasty. The Twelfth and Eighteenth Dynasties, between which the date of the writing is disputed, are missing at this place.",
+    "limits": "The finding describes the corpus. The inscriptions exist and were published by Gardiner and Peet.",
+    "known": "Gardiner (1916, pp. 13–14) cites seven stelae.",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "List all entries with a find place in Sinai.",
+      "Sort them by valley and reign.",
+      "Look for the stelae that Gardiner cites for the Semites in the expeditions."
+     ],
+     "parameters": [
+      {
+       "label": "Places",
+       "value": "Wadi Maghara, Serabit el-Khadim"
+      }
+     ],
+     "coverage": "28 entries."
+    },
+    "examples": [
+     {
+      "oraec": "2088",
+      "note": "The stela of Ramesses I."
+     },
+     {
+      "oraec": "1424",
+      "note": "Djoser in the Wadi Maghara."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "wroserabit"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "connections": [
@@ -5353,6 +6439,65 @@
      }
     ],
     "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry6",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "source",
+     "id": "wroserabit"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "wrkscript"
+    },
+    "label": "took its first signs from",
+    "standing": "inferred",
+    "argument": "Six pictures agree with Semitic letter names and with common hieroglyphs.",
+    "against": "Several other signs have no model, and Petrie saw an independent writing.",
+    "refs": [
+     {
+      "publicationId": "wrpsinaialphabet",
+      "locator": "pp. 14–16"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "wrc20"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wry7",
+    "projectId": "pwrdemo",
+    "from": {
+     "kind": "source",
+     "id": "wroserabit"
+    },
+    "to": {
+     "kind": "source",
+     "id": "wropotmarks"
+    },
+    "label": "descends from the same stock of marks as",
+    "standing": "disputed",
+    "argument": "Petrie compared the shapes.",
+    "against": "Pot marks are not known to stand for sounds.",
+    "refs": [
+     {
+      "publicationId": "wrpstauder",
+      "locator": "pp. 142–144"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [
+     "wrc18",
+     "wrc20"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -5696,6 +6841,73 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjlettersnames",
+    "projectId": "pwrdemo",
+    "kind": "assumption",
+    "title": "The letter names are as old as the letters",
+    "statement": "Names such as “ox” and “house” belonged to the signs when they were invented.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "wrjlettersnamesa0",
+      "text": "The names were given later, after what the letters looked like.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The six matches say nothing about the origin, and the reading Ba‘alat loses its base.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "wrpsinaialphabet",
+      "locator": "pp. 14–16"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "wrjserabitdate",
+    "projectId": "pwrdemo",
+    "kind": "dating",
+    "title": "The date of the Sinai inscriptions",
+    "statement": "They belong to the end of the Twelfth Dynasty.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "wrjserabitdatea0",
+      "text": "They belong to the time of Thutmose III.",
+      "refs": [
+       {
+        "publicationId": "wrpsinai",
+        "locator": "p. 131"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "The Semites on the stelae of Amenemhat III cannot be their authors.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "wrpsinaialphabet",
+      "locator": "pp. 13–14"
+     },
+     {
+      "publicationId": "wrpparkersinai",
+      "locator": "Abstract"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -5849,6 +7061,36 @@
     {
      "label": "Abstract",
      "text": "La guerre entre la France et l’Angleterre au sujet du déchiffrement des hiéroglyphes, incarnée par une lutte sans merci entre Young et Champollion, est une construction a posteriori."
+    }
+   ]
+  },
+  {
+   "id": "wrssinai",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Chapter IX",
+     "text": "The veneration of Sneferu, apparently named on the sphinx, was strong under Tahutmes III, but no trace of it is found later. Each of these facts is not conclusive by itself, but they all agree, and we are bound to accept this writing as being of about 1500 B.C. I am disposed to see in this one of the many alphabets which were in use in the Mediterranean lands long before the fixed alphabet selected by the Phoenicians. A mass of signs was used continuously from 6,000 or 7,000 B.C., until out of it was crystallized the alphabets of the Mediterranean — the Karians and Celtiberians preserving the greatest number of signs, the Semites and Phoenicians keeping fewer."
+    }
+   ]
+  },
+  {
+   "id": "wrswimmer",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "The cultural contact between Canaanite and Egyptian hieratic scribes in Late Bronze Age southern Canaan promoted the consolidation and refinement of the Early Alphabet, which had hitherto been mainly modeled after hieroglyphic sign shapes."
+    }
+   ]
+  },
+  {
+   "id": "wrsharing2023",
+   "projectId": "pwrdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Even the few cases discussed in this Element demonstrate that in the ancient world hieroglyphs appealed to a wide readership, which ranged from highly accomplished scribes, artists and priests, to semi-literate workmen, as well as to speakers of non-Egyptian languages."
     }
    ]
   }

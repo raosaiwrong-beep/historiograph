@@ -7,7 +7,7 @@ export default {
   description: 'Follows Osiris, Set, Re, the Aten and Amenhotep III through changes of role, each tied to a kind of evidence. Beside them stands the modern debate about whether Egyptian religion began with one god, tended towards one god, or met the idea only in the reign of Akhenaten.',
   questions: [
     ['Was Osiris a local god of the Delta before he ruled the dead?', 'partial', 'Sayce and Erman say so. Neither gives a text that shows Osiris without the dead. In the corpus used here his name first appears in private tombs of the Fifth Dynasty, already in prayers for the dead.'],
-    ['When did Set become an enemy?', 'open', 'Breasted wrote in 1912 that the sources do not disclose how it happened.'],
+    ['When did Set become an enemy?', 'partial', 'Breasted wrote in 1912 that the sources do not disclose how it happened. The texts read here show him as enemy and helper in the same collections, from the pyramids to about 300 BCE. See the case “When did Set become an enemy?”.'],
     ['Was the worship of the Aten monotheism?', 'partial', 'The word is a modern one, and the answer depends on its definition. Compare the hymns with the finds of other cults in the city of Akhenaten.'],
     ['Was Amenhotep III himself the first focus of the Aten cult?', 'open', 'Johnson proposed it in 1996. The proposal depends on a joint reign, which Dodson thinks less likely. Lull’s survey of the evidence in 2019 found no support for a long joint reign.'],
   ],

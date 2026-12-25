@@ -214,6 +214,27 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "mtpgardiner",
+    "projectId": "pmtdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Egyptian Grammar",
+    "year": 1927,
+    "publisher": "Clarendon Press",
+    "place": "Oxford",
+    "language": "English",
+    "notes": "Consulted for the source review of December 2026: §§ 265–266 and the sign list, D 10–16. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "mtpgunnpeet",
     "projectId": "pmtdemo",
     "authors": [
@@ -261,6 +282,33 @@
     "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-33-late-ramesside-letters",
     "notes": "Consulted for the source review of December 2026: pp. 1–18 and letters 21, 28 and 37 with the notes, pp. 53–54, 59–62 and 71–74. Cited for particular points, not quoted.",
     "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtppommerening",
+    "projectId": "pmtdemo",
+    "type": "article",
+    "title": "Altägyptische Rezepturen metrologisch neu interpretiert",
+    "authors": [
+     {
+      "family": "Pommerening",
+      "given": "Tanja"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2003,
+    "containerTitle": "Berichte zur Wissenschaftsgeschichte",
+    "publisher": "Wiley",
+    "volume": "26",
+    "issue": "1",
+    "pages": "1–16",
+    "doi": "10.1002/bewi.200390001",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
@@ -450,12 +498,12 @@
     "publicationId": "mtppeet",
     "name": "Excerpts",
     "kind": "excerpt",
-    "pageCount": 10,
-    "charCount": 6670,
-    "labelKind": "printed",
+    "pageCount": 11,
+    "charCount": 7301,
+    "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
-    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/Peet_1923. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/Peet_1923. Lines were reflowed; misread characters may remain outside the quotations."
    },
    {
     "id": "mtschace",
@@ -517,6 +565,19 @@
     "kind": "excerpt",
     "pageCount": 1,
     "charCount": 211,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "mtspommerening",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppommerening",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 938,
     "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
@@ -1072,8 +1133,8 @@
     "quotation": "it would, however, seem more logical to explain the words “ This is its rectangle ” by means of some such graphic solution",
     "anchor": {
      "sourceId": "mtspeet",
-     "start": 5265,
-     "end": 5387
+     "start": 5898,
+     "end": 6020
     },
     "normalized": "The scribe probably found the triangle’s area by drawing it inside a rectangle, which would make the rule correct.",
     "normalizedOrigin": "demo",
@@ -1142,8 +1203,8 @@
     "quotation": "we are hardly justified in arguing that",
     "anchor": {
      "sourceId": "mtspeet",
-     "start": 5818,
-     "end": 5857
+     "start": 6451,
+     "end": 6490
     },
     "normalized": "The rough rule of Ptolemaic tax surveys does not show that Middle Kingdom scribes were ignorant of the correct one.",
     "normalizedOrigin": "demo",
@@ -1254,8 +1315,8 @@
     "quotation": "The object is to provide the mason with a simple practical rule for dressing at the required angle the stones of the outer facing of the pyramid.",
     "anchor": {
      "sourceId": "mtspeet",
-     "start": 6377,
-     "end": 6522
+     "start": 7010,
+     "end": 7155
     },
     "normalized": "The pyramid problems give the mason a rule for cutting facing stones to the right slope.",
     "normalizedOrigin": "demo",
@@ -1297,8 +1358,8 @@
     "quotation": "There can be little doubt that this intellectual sense is to be given to tp hsb in the present passage",
     "anchor": {
      "sourceId": "mtspeet",
-     "start": 4521,
-     "end": 4623
+     "start": 5154,
+     "end": 5256
     },
     "normalized": "tp-ḥsb in the title means accuracy or correct method, a sense the word also has for conduct.",
     "normalizedOrigin": "demo",
@@ -1712,8 +1773,8 @@
     "quotation": "the world was in possession of two separate and highly developed systems of mathematics, the Egyptian and the Babylonian",
     "anchor": {
      "sourceId": "mtspeet",
-     "start": 3874,
-     "end": 3994
+     "start": 4507,
+     "end": 4627
     },
     "normalized": "By about 3000 BCE Egypt and Babylonia each had a developed mathematics.",
     "normalizedOrigin": "demo",
@@ -1741,6 +1802,86 @@
     ],
     "origin": "demo",
     "notes": "Peet writes “it would seem”. No mathematical text of that age is quoted. The oldest mathematical papyri copy texts of the Twelfth Dynasty, about a thousand years later, so the statement is an inference and not a finding.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc26",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppeet",
+    "quotation": "it may have been an ingenious discovery of some scribe that they could be arranged in such a way as to form the sacred eye",
+    "anchor": {
+     "sourceId": "mtspeet",
+     "start": 3866,
+     "end": 3988
+    },
+    "normalized": "The signs for parts of the hekat need not come from the eye. A scribe may have noticed later that they can be fitted together to form it.",
+    "normalizedOrigin": "demo",
+    "locator": "p. 26",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure",
+     "mtkfractions"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "mtorhind"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtc27",
+    "projectId": "pmtdemo",
+    "publicationId": "mtppommerening",
+    "quotation": "the hieratic Horus eye fractions in the medical papyri of the New Kingdom and the Late Period refer to the quadruple and not to the single Heqat",
+    "anchor": {
+     "sourceId": "mtspommerening",
+     "start": 77,
+     "end": 221
+    },
+    "normalized": "In the later medical papyri the parts are parts of a measure four times as large.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "History of mathematics",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "mtkmeasure"
+    ],
+    "sourceRefs": [],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "From the abstract. The author takes the name “Horus eye fractions” as given, and links 64 parts to the complete eye.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1972,6 +2113,17 @@
     "type": "similar",
     "basis": "inferred",
     "rationale": "Peet and Heath describe the same way of writing fractions, one in Egyptian and one in Greek sources.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtt20",
+    "projectId": "pmtdemo",
+    "from": "mtc27",
+    "to": "mtc26",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both connect the signs with medicine. Peet thinks of the healing power of the eye, Pommerening of the measure in the recipes.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2316,6 +2468,29 @@
     "state": "well-established",
     "known": "See Peet, pp. 25–26.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtu4",
+    "projectId": "pmtdemo",
+    "key": "demo-mt-4",
+    "kind": "custom",
+    "title": "From “presumably” to fact",
+    "reasoning": "Gardiner marked the part of Thoth in the missing 1/64 as a guess. The story now circulates without the mark.",
+    "limitations": "The spread was not measured here. It is an impression from general reading.",
+    "nextStep": "Follow the sentence through histories of mathematics from 1927 to the present and record what each one cites.",
+    "claimIds": [
+     "mtc26"
+    ],
+    "conceptIds": [
+     "mtkmeasure",
+     "mtkorigin"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "Peet objected in 1923. A critical article of 2002 is said to exist and was not found.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -2347,7 +2522,7 @@
     "id": "mtz4",
     "projectId": "pmtdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).\n- Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 [[claim:mtc08]] (Gardiner, Egyptian Grammar, § 265).\n- The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).\n- The figures in Henuttawi’s letter are consistent: 150 sacks in an oipe of 40 hin make 146⅓ in one of 41, and she counted 146¾ (pGeneva D 191, recto 5–12).\n- The ration list of Heqanakht’s second letter adds up to 69½, not to the 79½ written, if the transcription of the corpus is right (MMA 22.3.517, recto 7–23).\n\n#### Widely accepted interpretation\n\n- The rule for the triangle is correct, whichever kind of triangle was meant [[claim:mtc12]].\n- mryt in Problem 51 is the height (Gunn 1926, p. 133; Gunn and Peet 1929, pp. 172–173, 176; Hollings and Parkinson 2025, pp. 8, 16–17). Chace read it as the side [[claim:mtc14]].\n- tp-ḥsb means correct reckoning or correct method [[claim:mtc16]].\n- Scribes learned mathematics in order to administer [[claim:mtc19]].\n\n#### Disputed\n\n- Whether some problems were set for their own sake: Chace says yes [[claim:mtc03]], and Katz allows it for some scribes [[claim:mtc21]]; Peet says no [[claim:mtc04]].\n- Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign [[claim:mtc09]] [[claim:mtc10]].\n- Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).\n- Whether the ramp of Papyrus Anastasi I can be calculated. Gardiner (1911, pp. 31*–34*) thought the data complete, but called one of them impossible.\n\n#### Without sufficient support\n\n- That the Egyptians had no interest in any subject for its own sake [[claim:mtc05]] [[claim:mtc18]]. A few school texts cannot show it.\n- That the methods go back to the Old Kingdom [[claim:mtc20]]. It is possible, but no mathematical text of that age is quoted for it.\n- That the boatmen in Henuttawi’s letter were thieves. The figures show a deduction and not whether it was allowed.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rhind Papyrus was copied by a scribe Ahmose in year 33 of Apophis, from a roll of the reign of Amenemhat III (Peet 1923, pp. 3, 33).\n- Fractions were written with the numerator 1, except 2/3 and a rare sign for 3/4 [[claim:mtc08]] (Gardiner, Egyptian Grammar, § 265).\n- The Moscow papyrus is Pushkin Museum E 4676. It was bought about 1892–94 and published by Struve in 1930 (Hollings and Parkinson 2025, pp. 17, 35).\n- The figures in Henuttawi’s letter are consistent: 150 sacks in an oipe of 40 hin make 146⅓ in one of 41, and she counted 146¾ (pGeneva D 191, recto 5–12).\n- The ration list of Heqanakht’s second letter adds up to 69½, not to the 79½ written, if the transcription of the corpus is right (MMA 22.3.517, recto 7–23).\n- The corpus has no sentence that joins the sound eye with a fraction or a measure (111 sentences read by search).\n\n#### Widely accepted interpretation\n\n- The rule for the triangle is correct, whichever kind of triangle was meant [[claim:mtc12]].\n- mryt in Problem 51 is the height (Gunn 1926, p. 133; Gunn and Peet 1929, pp. 172–173, 176; Hollings and Parkinson 2025, pp. 8, 16–17). Chace read it as the side [[claim:mtc14]].\n- tp-ḥsb means correct reckoning or correct method [[claim:mtc16]].\n- Scribes learned mathematics in order to administer [[claim:mtc19]].\n- The six signs name halves, quarters and so on down to 1/64 of a hekat (Peet 1923, p. 25; Chace 1927, p. 31).\n\n#### Disputed\n\n- Whether some problems were set for their own sake: Chace says yes [[claim:mtc03]], and Katz allows it for some scribes [[claim:mtc21]]; Peet says no [[claim:mtc04]].\n- Whether a scribe could think of 5/8 as one number. Peet and Chace draw opposite conclusions from the same missing sign [[claim:mtc09]] [[claim:mtc10]].\n- Whether the word mryt itself means height, or an edge that is used for the height (Hollings and Parkinson 2025, pp. 16–17).\n- Whether the ramp of Papyrus Anastasi I can be calculated. Gardiner (1911, pp. 31*–34*) thought the data complete, but called one of them impossible.\n- Whether the signs come from the eye (Gardiner, Grammar § 266) or were fitted to it later (Peet 1923, p. 26).\n\n#### Without sufficient support\n\n- That the Egyptians had no interest in any subject for its own sake [[claim:mtc05]] [[claim:mtc18]]. A few school texts cannot show it.\n- That the methods go back to the Old Kingdom [[claim:mtc20]]. It is possible, but no mathematical text of that age is quoted for it.\n- That the boatmen in Henuttawi’s letter were thieves. The figures show a deduction and not whether it was allowed.\n- That an Egyptian text lets Thoth supply the missing 1/64. Gardiner writes “presumably”.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -6256,6 +6431,971 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtonueye",
+    "projectId": "pmtdemo",
+    "title": "Book of the Dead of Nu, spells 71 and 125",
+    "aliases": [
+     "pNu, the sound eye"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pLondon BM EA 10477",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "genre": "Funerary texts",
+    "findspot": "Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "18",
+    "reign": "Amenhotep II",
+    "dateLabel": "Reign of Amenhotep II",
+    "dateNotBefore": -1425,
+    "dateNotAfter": -1397,
+    "description": "Two places where the sound eye is filled or counted.",
+    "ids": {
+     "oraec": "oraec76",
+     "tla": "FGGZPRDYGBHV3AFOH5EXBPKDQY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mtgnueyefilling",
+      "label": "Spell 125, line 18",
+      "versions": [
+       {
+        "id": "mtvnueyefillingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥr-n,tt jnk js fnḏ pwy n nb ṯꜣw.pl sꜥnḫ rḫ,yt nb.t hrw pwy n mḥ wḏꜣ,t m Jwn,w m ꜣbd 2 pr,t ꜥrq,y",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec76)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvnueyefillingla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Denn ich bin ja jene Nase des Herrn der Winde, der die alles Volk belebt, an jenem Tage des Füllens des Udjat-Auges in Heliopolis, am letzten Tag des zweiten Wintermonats.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec76)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvnueyefillinglit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Because I (am) indeed that nose of (the) lord of winds, (who) makes live all (the) people, (on) that day of filling (the) sound-eye in Heliopolis, in month 2 of Peret, last day.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvnueyefillingen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "For I am that nose of the lord of the winds who gives life to all people, on that day of filling the sound eye in Heliopolis, on the last day of the second month of Peret.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥr-n,tt",
+        "form": "ḥr-n.tjt",
+        "lemma": "108040",
+        "gloss": "denn, weil",
+        "pos": "particle"
+       },
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich, [pron. abs. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "js",
+        "form": "js",
+        "lemma": "31130",
+        "gloss": "[enkl. Part.]",
+        "pos": "particle"
+       },
+       {
+        "w": "fnḏ",
+        "form": "fnḏ",
+        "lemma": "63920",
+        "gloss": "Nase",
+        "pos": "noun"
+       },
+       {
+        "w": "pwy",
+        "form": "pwy",
+        "lemma": "851522",
+        "gloss": "jener, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Herr, Besitzer von etw.",
+        "pos": "noun"
+       },
+       {
+        "w": "ṯꜣw.pl",
+        "form": "ṯꜣw",
+        "lemma": "174480",
+        "gloss": "Luft, Wind, Atem",
+        "pos": "noun"
+       },
+       {
+        "w": "sꜥnḫ",
+        "form": "sꜥnḫ",
+        "lemma": "128910",
+        "gloss": "leben lassen, lebendig machen",
+        "pos": "verb"
+       },
+       {
+        "w": "rḫ,yt",
+        "form": "rḫ.yt",
+        "lemma": "95820",
+        "gloss": "Volk, Menge",
+        "pos": "noun"
+       },
+       {
+        "w": "nb.t",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "alle",
+        "pos": "adjective"
+       },
+       {
+        "w": "hrw",
+        "form": "hrw",
+        "lemma": "99060",
+        "gloss": "Tag",
+        "pos": "noun"
+       },
+       {
+        "w": "pwy",
+        "form": "pwy",
+        "lemma": "851522",
+        "gloss": "jener, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mḥ",
+        "form": "mḥ",
+        "lemma": "854514",
+        "gloss": "voll machen, füllen",
+        "pos": "verb"
+       },
+       {
+        "w": "wḏꜣ,t",
+        "form": "wḏꜣ.t",
+        "lemma": "52140",
+        "gloss": "[Horusauge]; Auge",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jwn,w",
+        "form": "Jwn.w",
+        "lemma": "22850",
+        "gloss": "Heliopolis",
+        "pos": "place name"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "2",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Q]",
+        "pos": "numeral"
+       },
+       {
+        "w": "pr,t",
+        "form": "pr.t",
+        "lemma": "60300",
+        "gloss": "[Jahreszeit]; Winter",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥrq,y",
+        "form": "ꜥrq.y",
+        "lemma": "39740",
+        "gloss": "[letzter Tag des Monats]",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mtinueyefilling0",
+        "topic": "lexicon",
+        "at": "mḥ",
+        "text": "To fill, to be full, to complete. The same verb is used for a granary, for a measure and for the moon.",
+        "origin": "demo"
+       },
+       {
+        "id": "mtinueyefilling1",
+        "topic": "grammar",
+        "at": "hrw pwy n mḥ",
+        "text": "“That day of filling”: an infinitive after n. It names an event and has no subject.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmnueyefilling0",
+        "text": "The filling has a day in the calendar and a place. It is a feast.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxnueyefilling0",
+        "kind": "interpretation",
+        "at": "mḥ wḏꜣ,t",
+        "question": "What is filled when the eye is filled?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxnueyefilling0o0",
+          "text": "The moon",
+          "argument": "A later ritual says that when the eye is in the fifteenth day, “it is the filling of the month” (ORAEC 16, sentence 73). The feast here falls at the end of a civil month, which does not settle the matter."
+         },
+         {
+          "id": "mtxnueyefilling0o1",
+          "text": "The measure, by adding up its parts",
+          "proposedBy": "Gardiner (Grammar), for the signs of the corn measure",
+          "argument": "The verb mḥ, “fill” or “complete”, suits both an eye and a measure.",
+          "publicationId": "mtpgardiner",
+          "locator": "§ 266, 1"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "mtgnueyecounting",
+      "label": "Spell 71, line 11",
+      "versions": [
+       {
+        "id": "mtvnueyecountingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "j ḏꜣjs,w ⸢7⸣ jpw rmni̯.w mḫꜣ,t grḥ pwy n jp wḏꜣ,t znn!.yw tp.pl jww!.yw nḥb.w,t jṯṯ!.y jb.pl ḫnp.y ḥꜣ,tj.w jrr!.yw šꜥ,t m jw n Nsr,t r[ḫ.n]=[j] ṯn",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1451)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvnueyecountingla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Oh, ihr Sieben Weisen, die die Waage tragen in jener Nacht des Berechnens des Udjat-Auges, die die Köpfe abschneiden und die Nacken abtrennen, die die Herzen rauben und die Herzen wegnehmen, die ein Gemetzel auf der Insel der \"Flammenden\" veranstalten, ich kenne euch!",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1451)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvnueyecountingen",
+        "kind": "translation",
+        "language": "English",
+        "text": "O you seven wise ones who carry the balance on that night of counting the sound eye, who cut off heads and sever necks, who rob hearts and take hearts away, who make a slaughter on the Island of Flames, I know you!",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "j",
+        "form": "j",
+        "lemma": "20030",
+        "gloss": "[Interjektion]; oh!",
+        "pos": "interjection"
+       },
+       {
+        "w": "ḏꜣjs,w",
+        "form": "ḏꜣjs.w",
+        "lemma": "550443",
+        "gloss": "Berater, Weiser",
+        "pos": "noun"
+       },
+       {
+        "w": "⸢7⸣",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral",
+        "state": "damaged"
+       },
+       {
+        "w": "jpw",
+        "form": "jpw",
+        "lemma": "854318",
+        "gloss": "diese, [pron. dem. masc. pl.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rmni̯.w",
+        "form": "rmni̯",
+        "lemma": "94400",
+        "gloss": "tragen, sich stützen auf",
+        "pos": "verb"
+       },
+       {
+        "w": "mḫꜣ,t",
+        "form": "mḫꜣ.t",
+        "lemma": "74300",
+        "gloss": "Waage",
+        "pos": "noun"
+       },
+       {
+        "w": "grḥ",
+        "form": "grḥ",
+        "lemma": "167920",
+        "gloss": "Nacht",
+        "pos": "noun"
+       },
+       {
+        "w": "pwy",
+        "form": "pwy",
+        "lemma": "851522",
+        "gloss": "jener, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "jp",
+        "form": "jp",
+        "lemma": "24070",
+        "gloss": "zählen",
+        "pos": "verb"
+       },
+       {
+        "w": "wḏꜣ,t",
+        "form": "wḏꜣ.t",
+        "lemma": "52140",
+        "gloss": "[Horusauge]",
+        "pos": "noun"
+       },
+       {
+        "w": "znn!.yw",
+        "form": "zni̯",
+        "lemma": "854546",
+        "gloss": "abschneiden (Köpfe)",
+        "pos": "verb"
+       },
+       {
+        "w": "tp.pl",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Kopf, vorderes/oberes Ende",
+        "pos": "noun"
+       },
+       {
+        "w": "jww!.yw",
+        "form": "jw",
+        "lemma": "21960",
+        "gloss": "abtrennen",
+        "pos": "verb"
+       },
+       {
+        "w": "nḥb.w,t",
+        "form": "nḥb.t",
+        "lemma": "86210",
+        "gloss": "Nacken, Hals",
+        "pos": "noun"
+       },
+       {
+        "w": "jṯṯ!.y",
+        "form": "jṯi̯",
+        "lemma": "33560",
+        "gloss": "packen, rauben",
+        "pos": "verb"
+       },
+       {
+        "w": "jb.pl",
+        "form": "jb",
+        "lemma": "23290",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫnp.y",
+        "form": "ḫnp",
+        "lemma": "117850",
+        "gloss": "rauben, auffangen, darbringen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥꜣ,tj.w",
+        "form": "ḥꜣ.tj",
+        "lemma": "100400",
+        "gloss": "Herz",
+        "pos": "noun"
+       },
+       {
+        "w": "jrr!.yw",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb"
+       },
+       {
+        "w": "šꜥ,t",
+        "form": "šꜥ.t",
+        "lemma": "152300",
+        "gloss": "Verwundung, Schrecken, Gemetzel",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21940",
+        "gloss": "Insel",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Nsr,t",
+        "form": "Nzr.t",
+        "lemma": "88240",
+        "gloss": "[Schlangengöttin]",
+        "pos": "god’s name"
+       },
+       {
+        "w": "r[ḫ.n]",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "kennen, wissen",
+        "pos": "verb",
+        "state": "damaged"
+       },
+       {
+        "w": "=[j]",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun",
+        "state": "restored"
+       },
+       {
+        "w": "ṯn",
+        "form": "ṯn",
+        "lemma": "175650",
+        "gloss": "ihr, [pron. enkl. 2. pl.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "mtinueyecounting0",
+        "topic": "lexicon",
+        "at": "jp",
+        "text": "To count, to reckon, to assess. The Turin copy of spell 125 (ORAEC 617) has ḥsb, “to count”, where that of Nu has “fill”.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmnueyecounting0",
+        "text": "The eye is counted, and a balance stands beside it. No number is given.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtoturineyes",
+    "projectId": "pmtdemo",
+    "title": "Book of the Dead of Iufankh, spell 163",
+    "aliases": [
+     "pTurin 1791, spell 163"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pTurin Museo Egizio 1791",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Funerary texts",
+    "findspot": "Thebes",
+    "holding": "Museo Egizio, Turin",
+    "dynasty": "Ptolemaic",
+    "dateLabel": "Ptolemaic Period",
+    "dateNotBefore": -332,
+    "dateNotAfter": -30,
+    "description": "The only sentence of the corpus in which the sound eye stands beside the word tj.t, “part” or “sign”.",
+    "ids": {
+     "oraec": "oraec265",
+     "tla": "N6FN7ZBW5RFJ7OVDEFRJE447E4"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mtgturineyesparts",
+      "label": "Lines 10–11",
+      "versions": [
+       {
+        "id": "mtvturineyespartsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "tj,t.pl n wḏꜣ,t.j=k Šršr{ḫ,t} rn n tꜣ wꜥ.t ⸮Šꜣp,w? ⸮nṯr? ⸮jri̯? ⸮kꜣ? rn n tꜣ k(y).t",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec265)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvturineyespartsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Die Bruchteile deiner Udjat-Augen, \"Šršr\" ist der Name des einen. \"Šꜣp des Gottes, Jrk\" ist der Name des Anderen.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec265)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvturineyespartslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(The) parts (or: images) of your two sound-eyes: Shereshere (is the) name of the one; Shap-god-making-ka (?) (is the) name of the other.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvturineyespartsen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "The parts (?) of your two sound eyes: “Shereshere” is the name of the one, “Shap, the god who makes the ka (?)” is the name of the other.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "tj,t.pl",
+        "form": "tj.t",
+        "lemma": "169760",
+        "gloss": "Bruch",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "wḏꜣ,t.j",
+        "form": "wḏꜣ.t",
+        "lemma": "52140",
+        "gloss": "[Horusauge]; Auge",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du [pron. suff. 2. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Šršr{ḫ,t}",
+        "form": "Šr",
+        "lemma": "156550",
+        "gloss": "hier reduplizierte Form des Namens",
+        "pos": "god’s name"
+       },
+       {
+        "w": "rn",
+        "form": "rn",
+        "lemma": "94700",
+        "gloss": "Name",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "[Art. fem. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wꜥ.t",
+        "form": "wꜥ",
+        "lemma": "600041",
+        "gloss": "Einer (von mehreren)",
+        "pos": "adjective"
+       },
+       {
+        "w": "⸮Šꜣp,w?",
+        "form": "Šꜣp",
+        "lemma": "151750",
+        "gloss": "[Gottheit]",
+        "pos": "god’s name"
+       },
+       {
+        "w": "⸮nṯr?",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       },
+       {
+        "w": "⸮jri̯?",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen; tun; fertigen; fungieren als",
+        "pos": "verb"
+       },
+       {
+        "w": "⸮kꜣ?",
+        "form": "kꜣ",
+        "lemma": "162870",
+        "gloss": "Ka; Lebenskraft",
+        "pos": "noun"
+       },
+       {
+        "w": "rn",
+        "form": "rn",
+        "lemma": "94700",
+        "gloss": "Name",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "851622",
+        "gloss": "[Art. fem. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "k(y).t",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "Anderer",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmturineyesparts0",
+        "text": "The names belong to the two eyes and not to six fragments.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "mtxturineyesparts0",
+        "kind": "translation",
+        "at": "tj,t.pl",
+        "question": "Are the tj.t fractions, or images?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "mtxturineyesparts0o0",
+          "text": "Fractions or parts",
+          "proposedBy": "The corpus (Bruchteile)",
+          "argument": "The word can mean a part."
+         },
+         {
+          "id": "mtxturineyesparts0o1",
+          "text": "Images or signs",
+          "argument": "What follows are two names for two eyes. A list of parts would need more than two. This is the reading preferred here."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtochestereight",
+    "projectId": "pmtdemo",
+    "title": "Papyrus Chester Beatty VIII",
+    "aliases": [
+     "pBM EA 10688"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10688",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Magical texts",
+    "findspot": "Deir el-Medina",
+    "holding": "British Museum, London",
+    "dynasty": "19–20",
+    "dateLabel": "Ramesside Period",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1077,
+    "description": "Spells for protection. The healer speaks as Thoth.",
+    "ids": {
+     "oraec": "oraec280",
+     "tla": "QE5TSPJ6TRGFDGMYPUSFD5XKBU"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "mtgchestereightthoth",
+      "label": "Recto 9,1",
+      "signs": "𓁷𓏤𓈖𓏏𓏭 𓋴𓃂𓈗𓈖 𓏏𓅱 𓇋𓏌𓎡 𓅝 𓏎𓈖𓅱 𓎔𓏛𓍘𓇋 𓋴𓇋𓊪𓏏𓏛𓍘𓇋",
+      "versions": [
+       {
+        "id": "mtvchestereightthothli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥr-n,tj swꜥb.n ⟨=j⟩ tw jnk Ḏḥw,tj jni̯ ⟨Wḏꜣ,t⟩ mḥ.tj sjp.tj",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec280)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvchestereightthothla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Denn ich habe dich gereinigt, (denn) ich bin Thot, der das Udjat-Auge gebracht hat, vollständig und geprüft.",
+        "credit": "Marc Brose, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec280)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvchestereightthothlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Because ⟨I⟩ have purified you, I (am) Thoth, (who) brings ⟨the sound eye⟩, (it) being filled, (it) being checked.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "mtvchestereightthothen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "For ⟨I⟩ have purified you. I am Thoth, who has brought the ⟨sound eye⟩, full and checked.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥr-n,tj",
+        "form": "ḥr-n.tjt",
+        "lemma": "108040",
+        "gloss": "denn",
+        "pos": "particle"
+       },
+       {
+        "w": "swꜥb.n",
+        "form": "swꜥb",
+        "lemma": "130010",
+        "gloss": "reinigen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "⟨=j⟩",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun",
+        "state": "added"
+       },
+       {
+        "w": "tw",
+        "form": "tw",
+        "lemma": "851182",
+        "gloss": "dich [Enkl. Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich [Selbst. Pron. sg.1.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Ḏḥw,tj",
+        "form": "Ḏḥw.tj",
+        "lemma": "185290",
+        "gloss": "Thot",
+        "pos": "god’s name"
+       },
+       {
+        "w": "jni̯",
+        "form": "jni̯",
+        "lemma": "26870",
+        "gloss": "bringen",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "⟨Wḏꜣ,t⟩",
+        "form": "wḏꜣ.t",
+        "lemma": "52140",
+        "gloss": "Udjat-Auge (Horusauge)",
+        "pos": "noun",
+        "state": "added"
+       },
+       {
+        "w": "mḥ.tj",
+        "form": "mḥ",
+        "lemma": "854514",
+        "gloss": "voll sein",
+        "pos": "verb",
+        "verb": "old perfective (stative), feminine"
+       },
+       {
+        "w": "sjp.tj",
+        "form": "sjp",
+        "lemma": "854525",
+        "gloss": "prüfen",
+        "pos": "verb",
+        "verb": "old perfective (stative), feminine"
+       }
+      ],
+      "language": [
+       {
+        "id": "mtichestereightthoth0",
+        "topic": "grammar",
+        "at": "mḥ.tj sjp.tj",
+        "text": "Two statives with a feminine ending. They describe the eye.",
+        "origin": "demo"
+       },
+       {
+        "id": "mtichestereightthoth1",
+        "topic": "lexicon",
+        "at": "sjp",
+        "text": "To check or inspect, said of property and of temple stores.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "mtmchestereightthoth0",
+        "text": "Thoth brings the eye complete. “Checked” is a word from the storehouse.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "mtmchestereightthoth1",
+        "text": "This comes nearest to the story told in Gardiner’s Grammar. It speaks of completeness and names no parts.",
+        "kind": "interpretation",
+        "publicationId": "mtpgardiner",
+        "locator": "§ 266, 1",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -7605,6 +8745,507 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtb3",
+    "projectId": "pmtdemo",
+    "title": "Are the grain fractions parts of the eye of Horus?",
+    "question": "Many handbooks say that the signs for 1/2 to 1/64 of a hekat were taken from the parts of the sacred eye. What supports this?",
+    "background": "Scribes wrote parts of the hekat with six special signs, each half of the one before. In 1911 Georg Möller noticed that their hieroglyphic forms can be put together to make the eye that Set tore out and Thoth healed. The name “Horus eye fractions” comes from this. Whether Egyptians thought so is another matter.",
+    "hypotheses": [
+     {
+      "id": "mtb3h0",
+      "label": "The signs were taken from the myth",
+      "summary": "Each fraction is a fragment of the torn eye. Thoth supplied the missing 1/64.",
+      "heldBy": "Gardiner, after Möller",
+      "refs": [
+       {
+        "publicationId": "mtpgardiner",
+        "locator": "§ 266, 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb3h0s1",
+         "text": "The hieroglyphic signs can be joined to form the eye.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h0s2",
+         "text": "The eye was torn and made complete by Thoth.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb3e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h0s3",
+         "text": "Such a fit is unlikely to be chance.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "mtppeet",
+           "locator": "p. 25"
+          }
+         ]
+        },
+        {
+         "id": "mtgb3h0s4",
+         "text": "The signs were made from the parts of the eye.",
+         "from": [
+          "mtgb3h0s1",
+          "mtgb3h0s2",
+          "mtgb3h0s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb3h0o0",
+         "text": "The older hieratic signs do not look like parts of an eye.",
+         "against": "mtgb3h0s4",
+         "refs": [
+          {
+           "publicationId": "mtppeet",
+           "locator": "p. 26, note 1"
+          }
+         ],
+         "sourceRefs": []
+        },
+        {
+         "id": "mtgb3h0o1",
+         "text": "If the pictures were drawn after the cursive signs with the eye in mind, the fit is intended and still late.",
+         "against": "mtgb3h0s3",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "mtc26"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It explains the pictures and leaves out the cursive forms, which were in use first."
+       ]
+      }
+     },
+     {
+      "id": "mtb3h1",
+      "label": "The signs are older and were fitted to the eye later",
+      "summary": "They were cursive marks. A scribe discovered that they could be read as an eye.",
+      "heldBy": "Peet (1923), as a possibility",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "mtc26"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb3h1s1",
+         "text": "The cursive signs came first.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb3e1"
+         ],
+         "restsOn": [
+          "mtjeyeforms"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h1s2",
+         "text": "The hieroglyphic signs fit the eye.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "mtb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h1s3",
+         "text": "The likeness was brought in when the hieroglyphs were drawn.",
+         "from": [
+          "mtgb3h1s1",
+          "mtgb3h1s2"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb3h1o0",
+         "text": "No Egyptian source says that anyone did this.",
+         "against": "mtgb3h1s3",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mtfwedjat"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The dates of the first forms were not checked against newer finds."
+       ]
+      }
+     },
+     {
+      "id": "mtb3h2",
+      "label": "The link is modern",
+      "summary": "It rests on Möller’s drawing alone.",
+      "heldBy": "Considered here, from the search in the corpus",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "mtgb3h2s1",
+         "text": "None of 111 sentences joins the eye with a fraction or measure.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "mtb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h2s2",
+         "text": "A known link would have left a trace.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [
+          "mtjeyesilence"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "mtgb3h2s3",
+         "text": "The link was first made in 1911.",
+         "from": [
+          "mtgb3h2s1",
+          "mtgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "mtgb3h2o0",
+         "text": "The corpus is thin exactly where priestly word play is thickest.",
+         "against": "mtgb3h2s2",
+         "refs": [],
+         "sourceRefs": [],
+         "findingIds": [
+          "mtfwedjat"
+         ]
+        },
+        {
+         "id": "mtgb3h2o1",
+         "text": "It does not explain why the pictures fit.",
+         "against": "mtgb3h2s3",
+         "refs": [
+          {
+           "publicationId": "mtppeet",
+           "locator": "p. 25"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It argues from silence and leaves the good fit to chance."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "mtb3e0",
+      "text": "Put side by side, the six hieroglyphic signs make up the picture of the eye.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "p. 25"
+       },
+       {
+        "publicationId": "mtpgardiner",
+        "locator": "§ 266, 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb3h0": "favours",
+       "mtb3h1": "favours",
+       "mtb3h2": "compatible"
+      },
+      "why": "The fit is good for the hieroglyphs. It shows that they can be joined and not that this is where they come from.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb3e1",
+      "text": "The hieratic signs are older and hardly look like parts of an eye.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "p. 26, note 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb3h0": "against",
+       "mtb3h1": "favours",
+       "mtb3h2": "favours"
+      },
+      "why": "Peet knew no hieroglyphic form before the Eighteenth Dynasty, and some only from the Twentieth. He wrote in 1923, and older examples may have been found since.",
+      "restsOn": [
+       "mtjeyeforms"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtb3e2",
+      "text": "In the texts the eye is “filled”, “counted” and “checked”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "mtonueye",
+        "passageId": "mtgnueyefilling"
+       },
+       {
+        "sourceId": "mtonueye",
+        "passageId": "mtgnueyecounting"
+       },
+       {
+        "sourceId": "mtochestereight",
+        "passageId": "mtgchestereightthoth"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "mtfwedjat"
+      ],
+      "ratings": {
+       "mtb3h0": "favours",
+       "mtb3h1": "compatible",
+       "mtb3h2": "against"
+      },
+      "why": "These words are at home in the granary too. They suit the idea without stating it.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb3e3",
+      "text": "No sentence with the eye has a fraction or a measure.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [
+       "mtfwedjat"
+      ],
+      "ratings": {
+       "mtb3h0": "against",
+       "mtb3h1": "compatible",
+       "mtb3h2": "favours"
+      },
+      "why": "If the link was common knowledge, a hundred sentences might be expected to show it once. Scribes may not have written it down.",
+      "restsOn": [
+       "mtjeyesilence"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "mtb3e4",
+      "text": "The six fractions add up to 63/64. No text read here says who supplied the rest.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtpgardiner",
+        "locator": "§ 266, 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "mtb3h0": "against",
+       "mtb3h1": "compatible",
+       "mtb3h2": "favours"
+      },
+      "why": "Gardiner writes “presumably” when he lets Thoth do it. The story is often told without the word.",
+      "origin": "demo"
+     },
+     {
+      "id": "mtb3e5",
+      "text": "In the later medical papyri 1/64 of the large hekat is one dja, a dose for a patient.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "mtppommerening",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mtc26",
+       "mtc27"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "mtb3h0": "compatible",
+       "mtb3h1": "compatible"
+      },
+      "why": "Sixty-four doses make the full measure, and doctors healed with it. Pommerening sees sense in this. Peet had pointed to medicine in 1923 as the place where the play could arise.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "mtb3s0",
+      "year": 1911,
+      "yearLabel": "1911",
+      "view": "Möller arranges the signs as an eye.",
+      "cause": "rereading",
+      "why": "He compares hieroglyphic and hieratic forms for his palaeography.",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "p. 25"
+       },
+       {
+        "publicationId": "mtpchace",
+        "locator": "p. 31"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb3s1",
+      "year": 1923,
+      "yearLabel": "1923",
+      "view": "Peet warns that this need not be their origin.",
+      "cause": "criticism",
+      "why": "The hieratic forms are older and look different.",
+      "refs": [
+       {
+        "publicationId": "mtppeet",
+        "locator": "pp. 25–26"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "mtc26"
+      ]
+     },
+     {
+      "id": "mtb3s2",
+      "year": 1927,
+      "yearLabel": "1927",
+      "view": "Gardiner’s Grammar teaches the myth as the source of the signs.",
+      "cause": "framing",
+      "why": "The most used textbook tells the story as a fact, with “presumably” only for the last 1/64.",
+      "refs": [
+       {
+        "publicationId": "mtpgardiner",
+        "locator": "§ 266, 1"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "mtb3s3",
+      "year": 2003,
+      "yearLabel": "2003",
+      "view": "Pommerening shows to which measure the signs in medical papyri refer.",
+      "cause": "new-method",
+      "why": "Recipes are compared with vessels that have marks of volume.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "mtc27"
+      ]
+     }
+    ],
+    "assessment": "Peet’s caution of 1923 has more support than the story that replaced it. The cursive signs are older than the pictures and do not look like an eye, and none of 111 sentences about the eye mentions a fraction. That Egyptians came to see the eye in the signs is possible, since the hieroglyphic forms fit so well and the verbs “fill” and “check” invite the play. That the signs come from it is unproved. The name “Horus eye fractions” should be used as a modern label.",
+    "unresolved": [
+     "Why the hieroglyphic forms fit the eye, if the likeness was not intended.",
+     "Whether a Ptolemaic temple text states the link.",
+     "When the hieroglyphic forms are first found. Peet’s dates are a hundred years old."
+    ],
+    "steps": [
+     {
+      "id": "mtb3t0",
+      "text": "Set the hieratic and the hieroglyphic signs side by side and cover the numbers."
+     },
+     {
+      "id": "mtb3t1",
+      "text": "Read the passages with “filling the eye” and ask each time what is filled."
+     },
+     {
+      "id": "mtb3t2",
+      "text": "Follow the sentence about Thoth and 1/64 through three textbooks and note where “presumably” is lost."
+     }
+    ],
+    "decisive": [
+     "An Egyptian drawing or text that names a part of the eye and gives its fraction.",
+     "Dated hieratic examples of the signs from the Old Kingdom, compared with drawings of the eye of that time."
+    ],
+    "inaccessible": [
+     "Möller’s article of 1911 is known through Peet and Chace.",
+     "The article of Pommerening was read in the abstract only.",
+     "Jim Ritter is said to have rejected the link in an article of 2002. No record of it was found in the databases that could be reached, so it is not used as evidence."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -8071,6 +9712,154 @@
      {
       "sourceId": "mtohenuttawi",
       "passageId": "mtghenuttawifirst"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtfwedjat",
+    "projectId": "pmtdemo",
+    "title": "What stands beside the sound eye",
+    "question": "Does an Egyptian text connect the eye with the fractions of the grain measure?",
+    "queries": [
+     {
+      "id": "mtfwedjatq0",
+      "label": "the sound eye (wḏꜣ.t)",
+      "all": [
+       [
+        "52140"
+       ]
+      ],
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       20,
+       2,
+       26,
+       3
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Sentences",
+      "Texts"
+     ],
+     "rows": [
+      {
+       "label": "All sentences with the sound eye",
+       "cells": [
+        "111",
+        "51"
+       ]
+      },
+      {
+       "label": "“Fill” (mḥ) within three words",
+       "cells": [
+        "14",
+        "9"
+       ]
+      },
+      {
+       "label": "“Count” or “check” (jp, ḥsb, sjp) within three words",
+       "cells": [
+        "6",
+        "6"
+       ]
+      },
+      {
+       "label": "With one of the fractions 1/2 to 1/64",
+       "cells": [
+        "0",
+        "0"
+       ]
+      },
+      {
+       "label": "With a measure of grain (heqat, oipe, khar, hin)",
+       "cells": [
+        "0",
+        "0"
+       ]
+      },
+      {
+       "label": "With the word tj.t, “part” or “sign”",
+       "cells": [
+        "1",
+        "1"
+       ]
+      }
+     ],
+     "method": "Sentences with the word wḏꜣ.t, “the sound eye” (lemma 52140), and what stands beside it. Brackets of the editors are ignored. “Fill” also counts places where the verb belongs to another noun close by."
+    },
+    "reading": "No. The eye is filled, counted and checked, and never divided into fractions or set beside a measure. The one sentence with the word for “part” gives names to the two eyes.",
+    "limits": "The corpus has few temple inscriptions of the Greek and Roman periods, where such a play would be most likely. A drawing that puts the signs together would not be found by a search for words.",
+    "known": "Peet doubted in 1923 that the signs come from the eye. Later criticism exists and could not be read.",
+    "weight": "negative",
+    "procedure": {
+     "steps": [
+      "Collect every sentence with the word for the sound eye.",
+      "Look three words to each side for the verbs “fill”, “count” and “check”.",
+      "Look in the whole sentence for one of the fractions from 1/2 to 1/64 and for a grain measure.",
+      "Read every hit."
+     ],
+     "parameters": [
+      {
+       "label": "Word",
+       "value": "wḏꜣ.t, lemma 52140"
+      },
+      {
+       "label": "Window",
+       "value": "three words"
+      },
+      {
+       "label": "Fractions",
+       "value": "1/2, 1/4, 1/8, 1/16, 1/32, 1/64"
+      }
+     ],
+     "coverage": "111 sentences in 51 texts.",
+     "script": "scripts/corpus-tables.mjs, table “wedjat”",
+     "sensitivity": "With a wider window the verbs are found more often. The two zeros remain, because they count whole sentences."
+    },
+    "examples": [
+     {
+      "oraec": "265",
+      "note": "Spell 163."
+     },
+     {
+      "oraec": "280",
+      "note": "Thoth brings the eye full and checked."
+     },
+     {
+      "oraec": "1451",
+      "note": "The night of counting the eye."
+     },
+     {
+      "oraec": "16",
+      "note": "The eye on the fifteenth day of the month."
+     }
+    ],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "mtonueye",
+      "passageId": "mtgnueyefilling"
+     },
+     {
+      "sourceId": "mtonueye",
+      "passageId": "mtgnueyecounting"
+     },
+     {
+      "sourceId": "mtoturineyes",
+      "passageId": "mtgturineyesparts"
+     },
+     {
+      "sourceId": "mtochestereight",
+      "passageId": "mtgchestereightthoth"
      }
     ],
     "claimIds": [],
@@ -8760,6 +10549,61 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjeyeforms",
+    "projectId": "pmtdemo",
+    "kind": "dating",
+    "title": "The hieratic signs are older than the hieroglyphic ones",
+    "statement": "No hieroglyphic form of the signs for parts of the hekat is older than the Eighteenth Dynasty.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "mtjeyeformsa0",
+      "text": "Older hieroglyphic examples exist and were unknown to Peet.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The likeness to the eye could be original.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "mtppeet",
+      "locator": "p. 26, note 1"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "mtjeyesilence",
+    "projectId": "pmtdemo",
+    "kind": "assumption",
+    "title": "A known link would show in the texts",
+    "statement": "If scribes derived the fractions from the eye, some text would mention both.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "mtjeyesilencea0",
+      "text": "It was a schoolroom joke that nobody wrote down.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The silence of the corpus proves nothing.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "mtfwedjat"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -8807,6 +10651,10 @@
     {
      "label": "16",
      "text": "If this means that the Egyptian had no conception of a fraction whose numerator was greater than unity, and that he would have regarded our fraction § only as 5 divided by 8, and never as 5 eighth-parts of unity, it is too sweeping a statement. It is true that he had no notation for such quantities, but the argument from what he was capable of expressing in symbols to what he was capable of conceiving is a non sequitur, and the suggestion that his notation must surely have kept pace with his conception will fall on deaf ears in the case of those acquainted with the amazing conservatism of the Egyptian mind in every branch of life. What is more, there are at least certain cases in which it is obvious that a fraction with numerator greater than 1 was conceived and that very clearly."
+    },
+    {
+     "label": "p. 26",
+     "text": "this was their origin: these measures were in constant use in Egyptian medicine, and it may have been an ingenious discovery of some scribe that they could be arranged in such a way as to form the sacred eye so closely connected in Egyptian eyes with healing power. 1 * 3 For multiples of the hekat we find a special notation in the papyri of this period. A tall stroke standing in front of the heJcat sign thus I.-,Q stands for 100 hekat, two strokes for 200 and so on. 50 hekat is expressed by the ordinary sign for -l placed after the hekat sign, t —, 25 by the sign for J y 0 x / The two signs together would indicate 75 hekat."
     },
     {
      "label": "27",
@@ -8889,6 +10737,16 @@
     {
      "label": "Abstract",
      "text": "Calculation is a form of professional numeracy that, from the first evidence of writing in Egypt to the period of the New Kingdom, comprised concepts and methods different from those of contemporary Mesopotamia."
+    }
+   ]
+  },
+  {
+   "id": "mtspommerening",
+   "projectId": "pmtdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "Based on new findings and readings, the present study sets out to show that •the hieratic Horus eye fractions in the medical papyri of the New Kingdom and the Late Period refer to the quadruple and not to the single Heqat; •the ‘normal’ fractions refer to the smallest Horus eye fraction 1/64 quadruple Heqat which corresponds from the New Kingdom (at the latest) to 1 Dja; •the units Dja and Henu are in a ratio of 5:8 and not of 2:3, this unusual ratio of 5:8 makes sense in Egyptian thought when expressed as 40:64; 40 Henu (= 1 Oipe = 1 quadruple Heqat) equal 64 Dja and therefore the complete Horus eye, the smallest fraction of the Horus eye, 1/64 is 1 Dja; •hence, the capacity markings of the two complete vessels known to exist with marked volumes of 1 and 1/2 Henu and 1, 1/2, 1/4, 1/8, 1/16, 1/32 and 1/64 Dja, allow all relevant volumes to be measured which are required in the preparations mentioned in extant medical papyri."
     }
    ]
   }

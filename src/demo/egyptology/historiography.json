@@ -195,6 +195,28 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "hgpadmonitions",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Gardiner",
+      "given": "Alan H."
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "The Admonitions of an Egyptian Sage",
+    "year": 1909,
+    "publisher": "J. C. Hinrichs",
+    "place": "Leipzig",
+    "language": "English",
+    "url": "https://archive.org/details/admonitionsofegy00gard",
+    "notes": "Consulted for the source review of December 2026: pp. 17–18 and 110–112. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "hgptreasury",
     "projectId": "phgdemo",
     "authors": [
@@ -209,6 +231,27 @@
     "year": 1911,
     "language": "English",
     "url": "https://www.gutenberg.org/ebooks/16160",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpdevelopment",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Breasted",
+      "given": "James Henry"
+     }
+    ],
+    "tags": [],
+    "type": "book",
+    "title": "Development of Religion and Thought in Ancient Egypt",
+    "year": 1912,
+    "publisher": "Charles Scribner’s Sons",
+    "place": "New York",
+    "language": "English",
+    "url": "https://archive.org/details/developmentofrel00brea",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -443,6 +486,28 @@
     "language": "English",
     "url": "https://doi.org/10.21608/mjthr.2020.139587",
     "notes": "Consulted for the source review of December 2026: abstract only, in OpenAlex. Cited for particular points, not quoted.",
+    "recordSource": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgpmorris",
+    "projectId": "phgdemo",
+    "authors": [
+     {
+      "family": "Morris",
+      "given": "Ellen Fowles"
+     }
+    ],
+    "tags": [],
+    "type": "chapter",
+    "title": "Writing trauma: Ipuwer and the curation of cultural memory",
+    "year": 2020,
+    "pages": "231–252",
+    "doi": "10.7916/d8-yzyw-k218",
+    "language": "English",
+    "url": "https://doi.org/10.7916/d8-yzyw-k218",
+    "notes": "Consulted for the source review of December 2026: the abstract only, in OpenAlex. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -732,6 +797,19 @@
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
     "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "hgsdevelopment",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdevelopment",
+    "name": "Excerpts",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 532,
+    "labelKind": "printed",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Selected passages from the machine-read text of the scan at the Internet Archive, https://archive.org/details/developmentofrel00brea. Lines were reflowed; misread characters may remain outside the quotations. Page numbers were read from the running heads and checked against the pages before and after."
    }
   ],
   "annotations": [],
@@ -1437,6 +1515,48 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgc17",
+    "projectId": "phgdemo",
+    "publicationId": "hgpdevelopment",
+    "quotation": "The unhappy state of Egypt depicted by the sage must have existed in the obscure and little-known period",
+    "anchor": {
+     "sourceId": "hgsdevelopment",
+     "start": 215,
+     "end": 319
+    },
+    "normalized": "The Lament of Ipuwer describes real conditions just before the Middle Kingdom.",
+    "normalizedOrigin": "demo",
+    "page": "210",
+    "type": "historical",
+    "discipline": "Egyptology",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "hgkevidence"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgoipuwer"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "high",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the attached excerpt."
+     }
+    ],
+    "origin": "demo",
+    "notes": "The sentence argues from the text to the period and calls the period little known.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -1605,6 +1725,17 @@
     "type": "challenges-assumption",
     "basis": "inferred",
     "rationale": "A history told as European enquiry is part of what made Egypt an exception.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgt16",
+    "projectId": "phgdemo",
+    "from": "hgc17",
+    "to": "hgc03",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both draw a picture of real life from texts, and neither asks at this point what kind of text it is.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1945,6 +2076,28 @@
     "state": "partly-studied",
     "known": "The subject has its own literature by now.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgu4",
+    "projectId": "phgdemo",
+    "key": "demo-hg-4",
+    "kind": "custom",
+    "title": "From two possible periods to one: how a poem became history",
+    "reasoning": "Gardiner weighed two periods for the calamity in 1909. Breasted’s account of 1912 gives one, with “must have existed”.",
+    "limitations": "Two authors do not make a history of reception. Studies of this reception exist and were not read.",
+    "nextStep": "Compare how general histories from 1912 to the present introduce the text, and record what else each one cites for a social revolution.",
+    "claimIds": [
+     "hgc17"
+    ],
+    "conceptIds": [
+     "hgkevidence"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "well-established",
+    "known": "The use of Ipuwer as history has long been criticised. Only the abstract of Morris (2020) could be read here.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -1968,7 +2121,7 @@
     "id": "hgz3",
     "projectId": "phgdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.\n- Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).\n- Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).\n- In the corpus 1,297 texts from Giza cite Selim Hassan and 1,249 cite Junker, and none cites both (count of this project).\n\n#### Widely accepted interpretation\n\n- Young prepared the ground, and Champollion took the decisive step [[claim:hgc01]] [[claim:hgc02]].\n- The history of the subject has been told mainly as a European one [[claim:hgc12]], and this is now being revised [[claim:hgc14]].\n- A find without a record is lost to knowledge [[claim:hgc05]].\n\n#### Disputed\n\n- Whether Egyptology has treated Egypt as an exception in Africa [[claim:hgc15]].\n- Whether the discipline can say what it is [[claim:hgc13]], and whether its ideas fit its evidence [[claim:hgc11]].\n- Where antiquities belong [[claim:hgc08]]. This is a question of value and not of fact.\n- Whether the stela of Rawer shows that touching the king’s sceptre was thought dangerous.\n\n#### Without sufficient support\n\n- That all finds are lost when local overseers lead the work [[claim:hgc06]]. Petrie offers no comparison.\n- That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.\n- That totals in the corpus show how much was written in a period of Egyptian history.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The Rosetta Stone was found in the summer of 1799. Budge gives August (1913, p. 1); modern reference works give July.\n- Cairo had a school of the ancient Egyptian language from 1865 (Yehia 2017, abstract). Ahmed Kamal was trained there (Mohamed, Yehia and Abd El-Maksoud 2020, abstract).\n- Petrie named and praised an Egyptian helper, Ali Gabri (Ten Years’ Digging in Egypt, p. 13).\n- In the corpus 1,297 texts from Giza cite Selim Hassan and 1,249 cite Junker, and none cites both (count of this project).\n- The only copy of the Lament of Ipuwer is of the Nineteenth Dynasty (ORAEC 21).\n- Hunger in the reign of Intef II is recorded on dated stelae (ORAEC 917, 1694).\n\n#### Widely accepted interpretation\n\n- Young prepared the ground, and Champollion took the decisive step [[claim:hgc01]] [[claim:hgc02]].\n- The history of the subject has been told mainly as a European one [[claim:hgc12]], and this is now being revised [[claim:hgc14]].\n- A find without a record is lost to knowledge [[claim:hgc05]].\n- The Prophecy of Neferti was written after the king whom it foretells.\n\n#### Disputed\n\n- Whether Egyptology has treated Egypt as an exception in Africa [[claim:hgc15]].\n- Whether the discipline can say what it is [[claim:hgc13]], and whether its ideas fit its evidence [[claim:hgc11]].\n- Where antiquities belong [[claim:hgc08]]. This is a question of value and not of fact.\n- Whether the stela of Rawer shows that touching the king’s sceptre was thought dangerous.\n- When the Lament was composed (Gardiner 1909, p. 112, against Sethe).\n\n#### Without sufficient support\n\n- That all finds are lost when local overseers lead the work [[claim:hgc06]]. Petrie offers no comparison.\n- That Egyptians took no interest in ancient Egypt. Yehia (2017, abstract) calls this the prevailing view and rejects it.\n- That totals in the corpus show how much was written in a period of Egyptian history.\n- A social revolution before the Middle Kingdom, as far as it rests on the Lament alone.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -3134,6 +3287,1630 @@
      }
     ],
     "provenance": "Transliteration and German translation from the corpus (Stefan Grunert), after Selim Hassan, Excavations at Gîza 1929–1930 (1932), pp. 18–19. The excavation report was not read.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgoipuwer",
+    "projectId": "phgdemo",
+    "title": "The Lament of Ipuwer",
+    "aliases": [
+     "Admonitions of an Egyptian Sage",
+     "pLeiden I 344 recto"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pLeiden I 344 recto",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Literary lament",
+    "findspot": "Saqqara (reported)",
+    "holding": "Rijksmuseum van Oudheden, Leiden",
+    "dynasty": "19",
+    "dateLabel": "Nineteenth Dynasty (only copy)",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1190,
+    "description": "A sage complains before a king that the world is upside down. Beginning and end are lost. One copy survives, written long after any period to which it has been referred.",
+    "ids": {
+     "oraec": "oraec21",
+     "tla": "GJA5VMSJDFAOPG6TP6ZYY3KCRI"
+    },
+    "events": [
+     {
+      "id": "hgeipuwergardinerbook",
+      "kind": "published",
+      "year": 1909,
+      "label": "Edition by Gardiner, The Admonitions of an Egyptian Sage",
+      "publicationId": "hgpadmonitions",
+      "locator": "title page",
+      "origin": "demo"
+     }
+    ],
+    "passages": [
+     {
+      "id": "hggipuwersandals",
+      "label": "Column 2, line 4",
+      "signs": "𓇋𓅱 𓄟𓋴𓀁 𓈙𓍯𓄿𓅱𓅱𓀢𓅪𓏥 𓆣𓂋 𓅓 𓎟𓅱𓏥 𓀻𓋴𓋴𓏛𓏥 𓏏𓍃𓅓 𓁹𓏏 𓈖 𓆑 𓏏𓃀𓏏𓋸𓋸 𓅓 𓎟 𓊢𓂝𓇤𓏤𓏛𓏥",
+      "versions": [
+       {
+        "id": "hgvipuwersandalsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw ms š⸢wꜣ,w.pl⸣ ⸢ḫpr⸣ m nb.w.pl špss tm jri̯.t n=f tb,t.du m nb ꜥḥꜥ(,w)",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwersandalsla",
+        "kind": "translation",
+        "language": "English",
+        "text": "O, yet the poor have become the owners of riches; he who could not make for himself sandals is the owner of wealth.",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwersandalsen",
+        "kind": "translation",
+        "language": "English",
+        "text": "O, yet the poor have become the owners of riches; he who could not make for himself sandals is the owner of wealth.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "ms",
+        "form": "ms",
+        "lemma": "74800",
+        "gloss": "[enkl. Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "š⸢wꜣ,w.pl⸣",
+        "form": "šwꜣ.w",
+        "lemma": "153020",
+        "gloss": "Armer",
+        "pos": "noun",
+        "state": "damaged"
+       },
+       {
+        "w": "⸢ḫpr⸣",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "werden",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural",
+        "state": "damaged"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[modal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb.w.pl",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Besitzer (von etwas)",
+        "pos": "noun"
+       },
+       {
+        "w": "špss",
+        "form": "špss",
+        "lemma": "153940",
+        "gloss": "Kostbarkeiten",
+        "pos": "noun"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "fertigen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tb,t.du",
+        "form": "ṯbw.t",
+        "lemma": "175160",
+        "gloss": "Sandale",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Besitzer (von etwas)",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥḥꜥ(,w)",
+        "form": "ꜥḥꜥ.w",
+        "lemma": "40280",
+        "gloss": "Reichtum",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "hgiipuwersandals0",
+        "topic": "grammar",
+        "at": "jw ms",
+        "text": "An opening that contradicts: “but surely”, “O, yet”. It begins 53 sentences here.",
+        "origin": "demo"
+       },
+       {
+        "id": "hgiipuwersandals1",
+        "topic": "grammar",
+        "at": "tm jri̯.t",
+        "text": "Negative participle of tm: “he who did not make for himself”. The corpus translates “could not”.",
+        "origin": "demo"
+       },
+       {
+        "id": "hgiipuwersandals2",
+        "topic": "lexicon",
+        "at": "ꜥḥꜥ(,w)",
+        "text": "Heaps, stores, wealth. In 7,12 the similar word for ships is supplied by the editors.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmipuwersandals0",
+        "text": "The first of a long row of sentences with one plan: who had nothing now owns everything.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "hggipuwerking",
+      "label": "Column 7, line 1",
+      "signs": "𓅓𓂝 𓏏𓈖𓏥 𓇋𓋴 𓁹 𓐍𓏏𓏛𓏥 𓂜 𓅮𓄿 𓆣𓂋 𓍯𓄿𓅱𓅱𓈐𓂻 𓄞𓂧𓏛𓂡 𓇓𓏏𓈖𓅆 𓇋𓈖 𓎛𓅨𓂋𓅱𓀔𓅪𓀀𓏥",
+      "versions": [
+       {
+        "id": "hgvipuwerkingli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "m=tn js jri̯ ḫ,t n pꜣu̯ ḫpr wꜣi̯.ww ⟨r⟩ šdi̯(.t) nsw jn ḥwrw.pl",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwerkingla",
+        "kind": "translation",
+        "language": "English",
+        "text": "For look, things have been done which have not been done before, having come ⟨to⟩ the removal of the king by wretches.",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwerkingen",
+        "kind": "translation",
+        "language": "English",
+        "text": "For look, things have been done which have not been done before, having come ⟨to⟩ the removal of the king by wretches.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "=tn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "js",
+        "form": "js",
+        "lemma": "31130",
+        "gloss": "[Partikel (enklitisch)]",
+        "pos": "particle"
+       },
+       {
+        "w": "jri̯",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "tun",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive"
+       },
+       {
+        "w": "ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Sache",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "850806",
+        "gloss": "[Negationswort]",
+        "pos": "particle"
+       },
+       {
+        "w": "pꜣu̯",
+        "form": "pꜣu̯",
+        "lemma": "58790",
+        "gloss": "(etwas) getan haben (mit Infinitiv)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "wꜣi̯.ww",
+        "form": "wꜣi̯",
+        "lemma": "42550",
+        "gloss": "sich anschicken (zu tun) (aux./modal)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "⟨r⟩",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Separation]",
+        "pos": "preposition",
+        "state": "added"
+       },
+       {
+        "w": "šdi̯(.t)",
+        "form": "šdi̯",
+        "lemma": "854561",
+        "gloss": "entfernen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "nsw",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "26660",
+        "gloss": "durch",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥwrw.pl",
+        "form": "ḥwrw",
+        "lemma": "103150",
+        "gloss": "Schwacher; Elendiger",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "hgiipuwerking0",
+        "topic": "lexicon",
+        "at": "ḥwrw",
+        "text": "Wretched or lowly people. The word judges and does not name a class.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmipuwerking0",
+        "text": "The most concrete event in the text. No king is named.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "hgxipuwerking0",
+        "kind": "translation",
+        "at": "šdi̯(.t) nsw",
+        "question": "Was a king deposed, or was a dead king taken from his tomb?",
+        "certainty": "uncertain",
+        "settled": false,
+        "note": "The verb šdi̯ means to take away or to remove.",
+        "origin": "demo",
+        "options": [
+         {
+          "id": "hgxipuwerking0o0",
+          "text": "A living king was removed",
+          "proposedBy": "The translation of the corpus leaves this open and suggests it",
+          "argument": "The lines after that speak of rebels against the royal serpent and of the fall of the Residence."
+         },
+         {
+          "id": "hgxipuwerking0o1",
+          "text": "A royal burial was robbed",
+          "argument": "The next sentences say that he who was buried as a falcon is on a bier (?) and that what the pyramid hid is empty. No later study was read on this point."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "hggipuwerboat",
+      "label": "Columns 7,12 and 8,1",
+      "signs": "𓅓𓂝 𓏏𓈖𓏥 𓏏𓍃𓅓 𓌎𓎛𓅱𓏛𓂡 𓈖 𓆑 𓇋𓐛𓅓𓅱𓊛 𓅓 𓎟 […] 𓅓𓂝 𓏏𓈖𓏥 𓂜𓏏𓏭𓅪 𓐍𓏏𓏛𓏥 𓆑 𓅓 𓎟 𓊢𓂝𓇤𓏤𓏛𓏥",
+      "versions": [
+       {
+        "id": "hgvipuwerboatli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "m=tn tm mḏḥ.w n=f jmw m nb ⟨ꜥḥꜥ.pl⟩ […] m=tn jw,tj ḫ,t=f m nb ꜥḥꜥ.pl",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwerboatla",
+        "kind": "translation",
+        "language": "English",
+        "text": "Look, he who could not hew for himself a boat is the owner of *ships; […] Look, he who had nothing is an owner of wealth;",
+        "credit": "Roland Enmarch, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec21)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvipuwerboaten",
+        "kind": "translation",
+        "language": "English",
+        "text": "Look, he who could not hew for himself a boat is the owner of ships; […] Look, he who had nothing is an owner of wealth;",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "=tn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tm",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "mḏḥ.w",
+        "form": "mḏḥ",
+        "lemma": "854517",
+        "gloss": "(Holz) behauen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jmw",
+        "form": "jmw",
+        "lemma": "25990",
+        "gloss": "Schiff (allg.)",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Besitzer (von etwas)",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨ꜥḥꜥ.pl⟩",
+        "form": "ꜥḥꜥ",
+        "lemma": "40210",
+        "gloss": "Schiff (allg.)",
+        "pos": "noun",
+        "state": "added"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "[Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "=tn",
+        "form": "=ṯn",
+        "lemma": "10130",
+        "gloss": "[Suffix Pron. pl.2.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jw,tj",
+        "form": "jw.tj",
+        "lemma": "22030",
+        "gloss": "welcher nicht (neg. Rel.Pron)",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫ,t",
+        "form": "jḫ.t",
+        "lemma": "30750",
+        "gloss": "Besitz",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Besitzer (von etwas)",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥḥꜥ.pl",
+        "form": "ꜥḥꜥ.w",
+        "lemma": "40280",
+        "gloss": "Reichtum",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmipuwerboat0",
+        "text": "The same plan, now introduced with “look”.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and English translation from the corpus.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgoneferti",
+    "projectId": "phgdemo",
+    "title": "The Prophecy of Neferti",
+    "aliases": [
+     "pPetersburg 1116 B"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pPetersburg 1116 B verso",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Literary prophecy",
+    "findspot": "Saqqara",
+    "holding": "State Hermitage Museum, Saint Petersburg",
+    "dynasty": "18",
+    "reign": "Amenhotep II (this copy)",
+    "dateLabel": "Reign of Amenhotep II (this copy)",
+    "dateNotBefore": -1425,
+    "dateNotAfter": -1397,
+    "description": "A wise man at the court of Snofru foretells chaos and a king Ameny who ends it. The king is usually taken as Amenemhat I.",
+    "ids": {
+     "oraec": "oraec106",
+     "tla": "SSUM6V6CCVGJLB2DIIB5DQ4I6U"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "hggnefertiarm",
+      "label": "Lines 54–56",
+      "signs": "𓋴𓐟𓄿𓐎𓅪𓂝𓏤 𓅓 𓎟 𓂝𓏤 […] 𓇋𓅱 𓎛𓅨𓂋𓅱𓀔𓀀 𓂋 𓁹𓏏 [⯑] 𓅨𓂋𓏏 [⯑] 𓂋 𓆣𓂋 𓇋𓈖 𓈙𓍯𓄿𓅱𓅱𓀢𓅪𓏥 𓏶𓅓𓀁 𓊃𓈖 𓏏𓏐𓏒𓏥",
+      "versions": [
+       {
+        "id": "hgvnefertiarmli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "sꜣ(w)-ꜥ m nb ꜥ […] jw [...] ḥwr,w r jri̯.t ꜥḥꜥ(,w) wr{.t} ⸮⟨r⟩? ⸮[t]r[j]? r ḫpr jn šwꜣ,w.w.pl wnm=sn tʾ",
+        "credit": "Peter &amp; Heinz Dils &amp; Felber, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec106)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiarmla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Der (einst) schwach von Arm war, ist (jetzt) ein Besitzer von Arm(eskraft). […] Der (einst) Elende wird Besitz anhäufen und der (einst) Große wird Respekt erweisen, um zu existieren (oder: um sich zu entwickeln/voranzukommen). Nur die Armen werden Brot essen;",
+        "credit": "Peter &amp; Heinz Dils &amp; Felber, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec106)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiarmlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(The) weak of arm (is) as owner of arm. […] […] wretched (is) to make wealth, (the) great (one) (?) … to become. It is (the) poor (who) will eat bread.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiarmen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "The weak of arm is now lord of an arm. […] The wretched will gather wealth and the great will show respect (?) in order to exist. Only the poor will eat bread.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "sꜣ(w)-ꜥ",
+        "form": "zꜣw-ꜥ",
+        "lemma": "126470",
+        "gloss": "Schwacher",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81650",
+        "gloss": "Besitzer (von etwas)",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥ",
+        "form": "ꜥ",
+        "lemma": "34360",
+        "gloss": "Armeskraft",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "ḥwr,w",
+        "form": "ḥwrw",
+        "lemma": "103150",
+        "gloss": "Schwacher, Elender",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jri̯.t",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "ꜥḥꜥ(,w)",
+        "form": "ꜥḥꜥ.w",
+        "lemma": "40280",
+        "gloss": "Haufen; Fülle; Reichtum",
+        "pos": "noun"
+       },
+       {
+        "w": "wr{.t}",
+        "form": "wr",
+        "lemma": "47280",
+        "gloss": "der Große",
+        "pos": "noun"
+       },
+       {
+        "w": "⸮⟨r⟩?",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "⸮[t]r[j]?",
+        "form": "twr",
+        "lemma": "854576",
+        "gloss": "ehren, achtungsvoll behandeln",
+        "pos": "verb",
+        "verb": "infinitive",
+        "state": "damaged"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "um zu (final)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "existieren; es zu etwas bringen",
+        "pos": "verb"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Hervorhebungspartikel in der jn-Konstruktion (vorangestelltes Subjekt)]",
+        "pos": "particle"
+       },
+       {
+        "w": "šwꜣ,w.w.pl",
+        "form": "šwꜣ.w",
+        "lemma": "153020",
+        "gloss": "Armer",
+        "pos": "noun"
+       },
+       {
+        "w": "wnm",
+        "form": "wnm",
+        "lemma": "46710",
+        "gloss": "essen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tʾ",
+        "form": "tʾ",
+        "lemma": "168810",
+        "gloss": "Brot (allg.)",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmnefertiarm0",
+        "text": "The same reversal, in a text that everyone reads as composed.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "hggnefertiameny",
+      "label": "Lines 57–58",
+      "signs": "𓇓𓏏𓈖𓅆 𓊪𓅱 𓂋 𓇍𓇋𓇋𓏏𓂻 𓇍𓇋𓏏𓂻 𓈖 𓈖 [⯑] 𓇋𓏠𓈖𓇋𓇋⯑ 𓌳𓐙𓂝𓊤𓅱𓀀 𓂋𓈖𓀁 𓆑",
+      "versions": [
+       {
+        "id": "hgvnefertiamenyli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "nsw pw r jy.yt [...] jy.t n(,j) [...] n rsj Jmn,y mꜣꜥ-ḫrw rn=f",
+        "credit": "Peter &amp; Heinz Dils &amp; Felber, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec106)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiamenyla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Es ist so, daß ein König kommen wird, der zum Süden gehört (oder: zum Süden kommen wird); 𓍹Ameni/Verborgener𓍺, der Gerechtfertigte, ist sein Name.",
+        "credit": "Peter &amp; Heinz Dils &amp; Felber, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec106)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiamenylit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "A king it is, (who) will come […], who comes, of […], to (the) South. Ameny, true-of-voice, (is) his name.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvnefertiamenyen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "It is so that a king will come who belongs to the South. Ameny, true of voice, is his name.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "nsw",
+        "form": "nswt",
+        "lemma": "88040",
+        "gloss": "König",
+        "pos": "noun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[mit Infinitiv, im Adverbialsatz]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jy.yt",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "jy.t",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "kommen",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "[Dativ: Richtung]",
+        "pos": "preposition"
+       },
+       {
+        "w": "rsj",
+        "form": "rs.j",
+        "lemma": "96011",
+        "gloss": "Süden",
+        "pos": "noun"
+       },
+       {
+        "w": "Jmn,y",
+        "form": "Jmn.y",
+        "lemma": "855606",
+        "gloss": "[Eigenname Amenemhets I.]",
+        "pos": "king’s name"
+       },
+       {
+        "w": "mꜣꜥ-ḫrw",
+        "form": "mꜣꜥ-ḫrw",
+        "lemma": "66750",
+        "gloss": "Gerechtfertigter (der selige Tote)",
+        "pos": "noun"
+       },
+       {
+        "w": "rn",
+        "form": "rn",
+        "lemma": "94700",
+        "gloss": "Name",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "hginefertiameny0",
+        "topic": "grammar",
+        "at": "nsw pw r jy.yt",
+        "text": "“It is a king who will come”: a sentence with pw, followed by r and the infinitive for the future.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmnefertiameny0",
+        "text": "The chaos is there so that the king can end it. The epithet “true of voice” is that of a dead man, which betrays a writer who looks back.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgokhakheper",
+    "projectId": "phgdemo",
+    "title": "The Words of Khakheperreseneb",
+    "aliases": [
+     "tBM EA 5645"
+    ],
+    "category": "object",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "BM EA 5645",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Literary lament",
+    "findspot": "Western Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "18",
+    "dateLabel": "Eighteenth Dynasty (this copy)",
+    "dateNotBefore": -1539,
+    "dateNotAfter": -1292,
+    "description": "A writing board. A priest named after King Senwosret II wants to complain about the state of the land in words that no one has used before.",
+    "ids": {
+     "oraec": "oraec267",
+     "tla": "ES5N6FKJQFCO5GTR4DVDAAUS6U"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "hggkhakheperwords",
+      "label": "Recto, lines 2–3",
+      "signs": "𓇉𓄿𓀁 𓈖 𓀀 𓐍𓈖𓏌𓅱𓅯𓀁𓏥 𓐍𓅓𓅓𓏭𓏛 𓋭𓊃𓅱𓏛𓀁𓏥 𓐍𓊪𓊪𓇋𓇋𓀁𓏥 𓅓 𓌃𓂧𓏏𓀁 𓌳𓄿𓏏𓏛 𓏏𓍃𓅓𓏏 𓏴𓂻 𓆄𓅱𓏏𓅪𓏥 𓅓 𓄙𓅓𓅓𓇋𓇋𓏏𓀁𓏥 𓂜𓈖 𓋭𓊃𓏛𓀁 𓈖 𓊄𓃀𓏏𓏥 𓂋𓏤𓀁 𓆓𓂧𓏏𓈖 𓁶𓊪𓅱𓂝𓏤𓀻 […] 𓇋𓅱 𓆓𓂧𓂧𓏏𓏥 𓆓𓂧",
+      "versions": [
+       {
+        "id": "hgvkhakheperwordsli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥꜣ n=j ḫnw.pl ḫmmj ṯ(ꜣ)s.w.pl ḫpp.y.pl m md,t⟨.pl⟩ mꜣ(w).t tm.t swꜣ šwi̯.t m wḥmm.yt.pl nn ṯ(ꜣ)s n(,j) zbi̯.t{pl} rʾ ḏd.t.n tp(,j).w-ꜥ⟨.pl⟩ […] jw ḏdd.t.pl ḏd",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperwordsla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Hätte ich doch unbekannte Redewendungen, ungewöhnliche/seltene Sprüche, bestehend aus neuen Wörtern, die (einem) noch nicht untergekommen sind (oder: die nicht (wieder) vergehen), frei von Wiederholungen, ohne einen Spruch von überlieferter Sprache (?) oder etwas, was (schon) die Vorfahr⟨en⟩ gesagt haben. […] Das, was (bereits) gesagt worden ist, ist (längst/ein für allemal) gesagt.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperwordslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Would that to me (were) phrases unknown, sayings strange, in words new that have not passed, empty of repetitions, without (a) saying of passing-on of mouth that (the) ancestors said. […] What has been said (is) said.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperwordsen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Had I but unknown phrases, strange sayings, new words that have not passed by, free of repetition, without a saying of handed-down speech that the ancestors have spoken! […] What has been said is said.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥꜣ",
+        "form": "ḥꜣ",
+        "lemma": "100160",
+        "gloss": "oh dass doch!; [Partikel (d. Wunsches)]",
+        "pos": "particle"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "zu (jmd.) gehörig (poss.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḫnw.pl",
+        "form": "ḫn",
+        "lemma": "117520",
+        "gloss": "Redewendung",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫmmj",
+        "form": "ḫm",
+        "lemma": "116910",
+        "gloss": "nicht wissen",
+        "pos": "verb",
+        "verb": "participle, passive, prefixed, masculine, plural"
+       },
+       {
+        "w": "ṯ(ꜣ)s.w.pl",
+        "form": "ṯꜣz",
+        "lemma": "176860",
+        "gloss": "Spruch",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫpp.y.pl",
+        "form": "ḫpp",
+        "lemma": "116160",
+        "gloss": "fremdartig",
+        "pos": "adjective"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "als (etwas sein)",
+        "pos": "preposition"
+       },
+       {
+        "w": "md,t⟨.pl⟩",
+        "form": "mdw.t",
+        "lemma": "78030",
+        "gloss": "Wort",
+        "pos": "noun"
+       },
+       {
+        "w": "mꜣ(w).t",
+        "form": "mꜣw",
+        "lemma": "66150",
+        "gloss": "neu",
+        "pos": "adjective"
+       },
+       {
+        "w": "tm.t",
+        "form": "tm",
+        "lemma": "854578",
+        "gloss": "[Negationsverb]",
+        "pos": "verb",
+        "verb": "participle, feminine, plural"
+       },
+       {
+        "w": "swꜣ",
+        "form": "swꜣi̯",
+        "lemma": "129740",
+        "gloss": "vorbeigehen",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "šwi̯.t",
+        "form": "šwi̯",
+        "lemma": "152670",
+        "gloss": "leer sein",
+        "pos": "verb",
+        "verb": "participle, feminine, plural"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von (partitiv)",
+        "pos": "preposition"
+       },
+       {
+        "w": "wḥmm.yt.pl",
+        "form": "wḥm.yt",
+        "lemma": "48530",
+        "gloss": "Wiederholung",
+        "pos": "noun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851961",
+        "gloss": "[Negationswort, systematisch unterschieden von n]",
+        "pos": "particle"
+       },
+       {
+        "w": "ṯ(ꜣ)s",
+        "form": "ṯꜣz",
+        "lemma": "176860",
+        "gloss": "Spruch",
+        "pos": "noun"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "zbi̯.t{pl}",
+        "form": "zbi̯",
+        "lemma": "131460",
+        "gloss": "aussenden",
+        "pos": "verb",
+        "verb": "infinitive, t-form"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏd.t.n",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "relative form, feminine"
+       },
+       {
+        "w": "tp(,j).w-ꜥ⟨.pl⟩",
+        "form": "tp.j-ꜥ.wj",
+        "lemma": "171600",
+        "gloss": "Vorfahr",
+        "pos": "noun"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḏdd.t.pl",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "participle, passive, prefixed, feminine"
+       },
+       {
+        "w": "ḏd",
+        "form": "ḏd",
+        "lemma": "185810",
+        "gloss": "sagen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       }
+      ],
+      "language": [
+       {
+        "id": "hgikhakheperwords0",
+        "topic": "lexicon",
+        "at": "ḫnw",
+        "text": "Utterances or phrases, here the material of a writer.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmkhakheperwords0",
+        "text": "The writer knows a tradition of such speeches and suffers from it.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "hggkhakheperland",
+      "label": "Recto, lines 10–11",
+      "signs": "𓏌𓎡𓀀 𓊪𓅱 𓁷𓏤 𓈖𓎡𓄿𓏭𓀁 𓀀 𓅓 𓆣𓂋𓏏𓏥 𓋴𓐍𓂋𓅱𓏛𓏥 𓆣𓂋 𓆱𓐍𓏏𓂻 𓇾𓏤𓈇 […] 𓂋𓂝𓏏𓅱 𓌳𓐙𓂝𓏏𓆄𓏛𓏥 𓂋𓅱𓏏𓏭𓇯 𓇋𓋴𓆑𓏏𓅪𓏥 𓅓𓄚𓈖𓉐 𓉲𓏤𓉐",
+      "versions": [
+       {
+        "id": "hgvkhakheperlandli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jnk pw ḥr nkꜣj={j} m ḫpr.t.pl sḫr.w.pl ḫpr ḫt tꜣ […] rḏi̯.tw mꜣꜥ,t ⟨r-⟩rw,tj jsf,t m-ẖn(w) zḥ",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperlandla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Es ist so, daß ich mir Gedanken mache über das, was geschehen ist, (über) den Zustand, der überall im Lande geschehen ist. […] Die Gerechtigkeit ist vor die Tür gesetzt worden; das Unrecht herrscht (wörtl.: ist) im Innern der Ratshalle.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec267)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperlandlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "It is I, pondering on (the) things that happened, (the) states (that) happened throughout (the) land. […] One puts right outside. Wrong (is) in (the) inside of (the) hall.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvkhakheperlanden",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "I am pondering on what has happened, the state of things that has come about throughout the land. […] Right has been put outside. Wrong is inside the council hall.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich [Selbst. Pron. sg.1.c]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[mit Infinitiv]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nkꜣj",
+        "form": "nkꜣ",
+        "lemma": "89260",
+        "gloss": "denken an (etwas)",
+        "pos": "verb",
+        "verb": "infinitive"
+       },
+       {
+        "w": "={j}",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "[Präposition]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḫpr.t.pl",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "participle, feminine"
+       },
+       {
+        "w": "sḫr.w.pl",
+        "form": "sḫr",
+        "lemma": "142800",
+        "gloss": "Zustand",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "entstehen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine, plural"
+       },
+       {
+        "w": "ḫt",
+        "form": "ḫt",
+        "lemma": "121230",
+        "gloss": "überall in",
+        "pos": "preposition"
+       },
+       {
+        "w": "tꜣ",
+        "form": "tꜣ",
+        "lemma": "854573",
+        "gloss": "Land (geogr.-polit.)",
+        "pos": "noun"
+       },
+       {
+        "w": "rḏi̯.tw",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "setzen",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "mꜣꜥ,t",
+        "form": "mꜣꜥ.t",
+        "lemma": "66620",
+        "gloss": "Rechtes; Wahrheit; Gerechtigkeit",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨r-⟩rw,tj",
+        "form": "r-rw.t",
+        "lemma": "92110",
+        "gloss": "hinaus",
+        "pos": "adverb"
+       },
+       {
+        "w": "jsf,t",
+        "form": "jzf.t",
+        "lemma": "31500",
+        "gloss": "Unrecht",
+        "pos": "noun"
+       },
+       {
+        "w": "m-ẖn(w)",
+        "form": "m-ẖnw",
+        "lemma": "65370",
+        "gloss": "im Inneren",
+        "pos": "preposition"
+       },
+       {
+        "w": "zḥ",
+        "form": "zḥ",
+        "lemma": "140250",
+        "gloss": "Ratshalle",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmkhakheperland0",
+        "text": "Gardiner knew of no trouble in the reign of Senwosret II or soon after and called this pessimism general and literary.",
+        "kind": "interpretation",
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 110–111",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgohetepi",
+    "projectId": "phgdemo",
+    "title": "Stela of Hetepi",
+    "aliases": [],
+    "category": "stela",
+    "evidence": [
+     "textual"
+    ],
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Biography",
+    "findspot": "Elkab",
+    "holding": "Egyptian antiquities magazine, Edfu",
+    "dynasty": "11",
+    "reign": "Intef II",
+    "dateLabel": "Reign of Intef II",
+    "dateNotBefore": -2067,
+    "dateNotAfter": -2019,
+    "description": "An official of the First Intermediate Period speaks of hunger in his district.",
+    "ids": {
+     "oraec": "oraec917",
+     "tla": "QEMKIQ5D6ZA4TELGXHX5RTH5OY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "hgghetepihunger",
+      "label": "Lines 6–7",
+      "signs": "𓇋𓅱 𓎼𓂋𓏏 𓋴𓈖𓃀𓄣𓏤 𓐍𓊪𓆣 𓅓 𓈈𓏏𓏤 𓏏𓈖 𓆳𓏏𓏤𓏥 𓆈𓏏 […] 𓇋𓅱 𓆱𓐍𓏏𓅂𓆷𓈇 𓅱𓃀𓂧⯑ 𓈖 𓍢𓍢𓎆𓎆 𓈖 𓌳𓐍𓅱𓇤",
+      "versions": [
+       {
+        "id": "hgvhetepihungerli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jw gr,t snb-jb ḫpr m spꜣ,t tn rnp,t.pl ꜥšꜣ.t […] jw ḫt,jw wbd(.w) n 220 n(,j) mꜣḫ.w",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec917)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvhetepihungerla",
+        "kind": "translation",
+        "language": "English",
+        "text": "A hunger of many years came to pass in this district, […] The threshing-floor was sere with 220 sheaves.",
+        "credit": "Renata &amp; Peter Landgrafova &amp; Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec917)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "hgvhetepihungeren",
+        "kind": "translation",
+        "language": "English",
+        "text": "A hunger of many years came to pass in this district, […] The threshing-floor was sere with 220 sheaves.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "gr,t",
+        "form": "gr.t",
+        "lemma": "167790",
+        "gloss": "[enkl.Partikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "snb-jb",
+        "form": "snb-jb",
+        "lemma": "859125",
+        "gloss": "Hunger",
+        "pos": "noun"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "geschehen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "spꜣ,t",
+        "form": "spꜣ.t",
+        "lemma": "854544",
+        "gloss": "Gau",
+        "pos": "noun"
+       },
+       {
+        "w": "tn",
+        "form": "tn",
+        "lemma": "172360",
+        "gloss": "dieser [Dem.Pron. sg.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rnp,t.pl",
+        "form": "rnp.t",
+        "lemma": "94920",
+        "gloss": "Jahr",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥšꜣ.t",
+        "form": "ꜥšꜣ",
+        "lemma": "41011",
+        "gloss": "viel",
+        "pos": "adjective"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫt,jw",
+        "form": "ḫt.w",
+        "lemma": "121610",
+        "gloss": "Tenne",
+        "pos": "noun"
+       },
+       {
+        "w": "wbd(.w)",
+        "form": "wbd",
+        "lemma": "45410",
+        "gloss": "erhitzen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "wegen (Grund, Zweck)",
+        "pos": "preposition"
+       },
+       {
+        "w": "220",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Kardinalzahl (ganze Zahlen und Brüche) in Ziffernschreibung]",
+        "pos": "numeral"
+       },
+       {
+        "w": "n(,j)",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective"
+       },
+       {
+        "w": "mꜣḫ.w",
+        "form": "mꜣḫ",
+        "lemma": "67270",
+        "gloss": "Korngarbe",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "hgmhetepihunger0",
+        "text": "A dated witness, with a place and a figure. He reports hunger and says nothing of a world turned over.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration and English translation from the corpus.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -4448,6 +6225,559 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgb3",
+    "projectId": "phgdemo",
+    "title": "Is the Lament of Ipuwer a report of events?",
+    "question": "Histories of Egypt have used one poem as the main witness for a social revolution. What allows this?",
+    "background": "The First Intermediate Period left many modest tombs and few long texts. When Gardiner published the Lament in 1909, it seemed to fill the gap: foreigners in the Delta, a king removed, the poor in the houses of the rich. The only copy was written many centuries after the period it was held to describe.",
+    "hypotheses": [
+     {
+      "id": "hgb3h0",
+      "label": "Yes: it describes a real collapse",
+      "summary": "The sage saw what he complains of, or lived close to it.",
+      "heldBy": "Breasted (1912)",
+      "refs": [
+       {
+        "publicationId": "hgpdevelopment",
+        "locator": "pp. 203–204"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "hgc17"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb3h0s1",
+         "text": "The sage names foreigners, hunger and the removal of a king.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h0s2",
+         "text": "Hunger is attested in the Eleventh Dynasty.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb3e4"
+         ],
+         "restsOn": [
+          "hgjipuwercircle"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h0s3",
+         "text": "He wrote close to the events.",
+         "from": [],
+         "standing": "disputed",
+         "evidenceIds": [],
+         "restsOn": [
+          "hgjipuwerdate"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h0s4",
+         "text": "The Lament describes the collapse before the Middle Kingdom.",
+         "from": [
+          "hggb3h0s1",
+          "hggb3h0s2",
+          "hggb3h0s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb3h0o0",
+         "text": "The one point that is confirmed is the least special. Hunger returned often.",
+         "against": "hggb3h0s4",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "hgohetepi",
+           "passageId": "hgghetepihunger"
+          }
+         ]
+        },
+        {
+         "id": "hggb3h0o1",
+         "text": "Gardiner preferred a date under the Twelfth Dynasty.",
+         "against": "hggb3h0s3",
+         "refs": [
+          {
+           "publicationId": "hgpadmonitions",
+           "locator": "p. 112"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "The period was called little known, and then described from this text."
+       ]
+      }
+     },
+     {
+      "id": "hgb3h1",
+      "label": "No: it is a composed picture of a world without a king",
+      "summary": "The upside-down world shows by contrast what order is. No date follows from it.",
+      "heldBy": "Considered here, from the comparison with Neferti and Khakheperreseneb",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgoneferti",
+        "passageId": "hggnefertiarm"
+       },
+       {
+        "sourceId": "hgokhakheper",
+        "passageId": "hggkhakheperwords"
+       }
+      ],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb3h1s1",
+         "text": "The complaints follow plans found in no other text.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb3e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h1s2",
+         "text": "The same thought serves the praise of a king in Neferti.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "hgb3e2"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h1s3",
+         "text": "Khakheperreseneb wrote such a lament without a known disaster.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "hgb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h1s4",
+         "text": "The Lament is a composed picture, and no event can be dated by it.",
+         "from": [
+          "hggb3h1s1",
+          "hggb3h1s2",
+          "hggb3h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb3h1o0",
+         "text": "Poets also write about what has happened. A composed form does not exclude a true cause.",
+         "against": "hggb3h1s4",
+         "reply": "Agreed. The conclusion concerns the use as evidence and not the truth of every line.",
+         "refs": [
+          {
+           "publicationId": "hgpmorris",
+           "locator": "Abstract"
+          }
+         ],
+         "sourceRefs": []
+        }
+       ],
+       "weaknesses": [
+        "It explains the form and leaves the references to Byblos and Crete without a reason."
+       ]
+      }
+     },
+     {
+      "id": "hgb3h2",
+      "label": "It is literature that keeps a memory",
+      "summary": "The text was written later and gives form to experiences of hunger and disorder.",
+      "heldBy": "Gardiner (1909), with a date in the Twelfth Dynasty. Morris (2020) with the study of trauma",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 110–112"
+       },
+       {
+        "publicationId": "hgpmorris",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "hggb3h2s1",
+         "text": "Hunger and disorder are documented before the Middle Kingdom.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "hgb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h2s2",
+         "text": "The text is later than these events.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "hgb3e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "hggb3h2s3",
+         "text": "Societies give disasters a literary form after they have passed.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": [
+          {
+           "publicationId": "hgpmorris",
+           "locator": "Abstract"
+          }
+         ]
+        },
+        {
+         "id": "hggb3h2s4",
+         "text": "The Lament keeps a memory of the First Intermediate Period.",
+         "from": [
+          "hggb3h2s1",
+          "hggb3h2s2",
+          "hggb3h2s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "hggb3h2o0",
+         "text": "Nothing in the text says which disaster is remembered.",
+         "against": "hggb3h2s4",
+         "refs": [
+          {
+           "publicationId": "hgpadmonitions",
+           "locator": "p. 18"
+          }
+         ],
+         "sourceRefs": [
+          {
+           "sourceId": "hgoipuwer",
+           "passageId": "hggipuwerking"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Memory is hard to tell from invention when there is one witness."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "hgb3e0",
+      "text": "The text names foreigners in Egypt, broken trade with Byblos, an empty treasury and the removal of a king.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgoipuwer",
+        "passageId": "hggipuwerking"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "favours",
+       "hgb3h1": "compatible",
+       "hgb3h2": "compatible"
+      },
+      "why": "These are the points that sound like events. No name and no year is given with any of them.",
+      "restsOn": [
+       "hgjipuwerdate"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e1",
+      "text": "Thirteen sentences repeat one plan: he who had nothing is now an owner.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgoipuwer",
+        "passageId": "hggipuwersandals"
+       },
+       {
+        "sourceId": "hgoipuwer",
+        "passageId": "hggipuwerboat"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "hgfreversal"
+      ],
+      "ratings": {
+       "hgb3h0": "against",
+       "hgb3h1": "favours",
+       "hgb3h2": "favours"
+      },
+      "why": "Such a series is a work of rhetoric. It could dress up a true change, and nothing in it can be checked.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e2",
+      "text": "Neferti describes the same reversal as a prophecy that praises a king.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "hgoneferti",
+        "passageId": "hggnefertiarm"
+       },
+       {
+        "sourceId": "hgoneferti",
+        "passageId": "hggnefertiameny"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "against",
+       "hgb3h1": "favours",
+       "hgb3h2": "favours"
+      },
+      "why": "The motif served a purpose there. It was at hand for any writer who needed chaos.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e3",
+      "text": "Khakheperreseneb complains about the land in the peaceful time of Senwosret II or later.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 110–111"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "hgokhakheper",
+        "passageId": "hggkhakheperwords"
+       },
+       {
+        "sourceId": "hgokhakheper",
+        "passageId": "hggkhakheperland"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "against",
+       "hgb3h1": "favours",
+       "hgb3h2": "compatible"
+      },
+      "why": "Lament could be written without a disaster. The author says himself that all such words have been used before.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e4",
+      "text": "Dated stelae of the Eleventh Dynasty speak of years of hunger.",
+      "kind": "textual",
+      "refs": [
+       {
+        "locator": "ORAEC 1694, stela of Djari, line 3"
+       }
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "hgohetepi",
+        "passageId": "hgghetepihunger"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "favours",
+       "hgb3h1": "compatible",
+       "hgb3h2": "favours"
+      },
+      "why": "Hetepi and Djari confirm hunger in the reign of Intef II. Neither speaks of a removed king or of poor men who became rich.",
+      "restsOn": [
+       "hgjipuwercircle"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e5",
+      "text": "The only copy dates from the Nineteenth Dynasty.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 17–18 and 112"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "against",
+       "hgb3h2": "favours"
+      },
+      "why": "Between the supposed events and the papyrus lie more than seven centuries. The date of composition has to be inferred from language and content.",
+      "origin": "demo"
+     },
+     {
+      "id": "hgb3e6",
+      "text": "Gardiner and Sethe referred it to two different periods.",
+      "kind": "interpretation",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "p. 18"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "hgb3h0": "against",
+       "hgb3h1": "favours",
+       "hgb3h2": "compatible"
+      },
+      "why": "If the First Intermediate Period and the time of the Hyksos both fit, the description is not specific.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "hgb3s0",
+      "year": 1909,
+      "yearLabel": "1909",
+      "view": "Gardiner publishes the text and weighs two dates for its events.",
+      "cause": "new-evidence",
+      "why": "He writes that few will dispute some historical background. Which one, the time before the Middle Kingdom or the Hyksos invasion, he leaves open at first. He thinks that the text itself was written under the Twelfth Dynasty, with no more than “a strong presumptive probability”.",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 17–18 and 110–112"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "hgb3s1",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted states that the conditions “must have existed”.",
+      "cause": "framing",
+      "why": "Of Gardiner’s two periods one is left. Breasted calls it “obscure and little-known” and fills it from the poem.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "hgc17"
+      ]
+     },
+     {
+      "id": "hgb3s2",
+      "year": 2020,
+      "yearLabel": "2020",
+      "view": "Morris reads it beside studies of famine, memory and trauma.",
+      "cause": "new-method",
+      "why": "The text is taken seriously again, as a witness to experience and not as a chronicle.",
+      "refs": [
+       {
+        "publicationId": "hgpmorris",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     }
+    ],
+    "assessment": "The Lament is not a report. Its complaints follow set plans, its closest relatives are fictions, and two very different periods have been found in it. Hunger in the Eleventh Dynasty is documented, but by stelae. Whether the poem keeps a memory of that time or of another cannot be shown from what was read here. The history of its use is clearer. Gardiner took some historical background for granted and weighed two periods for it. Three years later Breasted wrote that it “must have existed” in one of them. A date for the text cannot be taken from the events if the events are known only from the text.",
+    "unresolved": [
+     "When the Lament was composed.",
+     "Whether the “removal of the king” means a deposition or the robbery of a tomb.",
+     "What the lost beginning said about the speaker and the occasion."
+    ],
+    "steps": [
+     {
+      "id": "hgb3t0",
+      "text": "Mark in one column of the papyrus every statement that could be checked against another source."
+     },
+     {
+      "id": "hgb3t1",
+      "text": "Set the reversals beside those of Neferti."
+     },
+     {
+      "id": "hgb3t2",
+      "text": "Follow Gardiner’s two dates for the calamity through three later histories and note which of them still names both."
+     }
+    ],
+    "decisive": [
+     "An older copy with a date.",
+     "An independent record of one event that the text names."
+    ],
+    "inaccessible": [
+     "Enmarch’s edition and commentary (2005 and 2008) were not available. They are the starting point for any further work.",
+     "Morris (2020) was read in the abstract only.",
+     "Of Gardiner’s book the introduction and the conclusion were read, not the commentary."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -5041,6 +7371,122 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgfreversal",
+    "projectId": "phgdemo",
+    "title": "The sentence “he who had nothing is now an owner”",
+    "question": "Are the reversals in Ipuwer a common way of speaking or a device of this text?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Ipuwer (ORAEC 21)",
+      "Other texts, sentences",
+      "Highest number in another text"
+     ],
+     "rows": [
+      {
+       "label": "tm … n=f … m nb, “he who could not … is owner of …”",
+       "cells": [
+        "6",
+        "0 in 0 texts",
+        "–"
+       ]
+      },
+      {
+       "label": "jw,tj … m nb, “he who had no … is owner of …”",
+       "cells": [
+        "7",
+        "0 in 0 texts",
+        "–"
+       ]
+      },
+      {
+       "label": "jw ms at the head of a sentence, “but surely” or “O, yet”",
+       "cells": [
+        "53",
+        "19 in 18 texts",
+        "2 (ORAEC 30)"
+       ]
+      },
+      {
+       "label": "m =tn at the head of a sentence, “look”",
+       "cells": [
+        "47",
+        "11 in 9 texts",
+        "3 (ORAEC 58)"
+       ]
+      },
+      {
+       "label": "ḫt tꜣ, “throughout the land”",
+       "cells": [
+        "8",
+        "21 in 13 texts",
+        "7 (ORAEC 51)"
+       ]
+      }
+     ],
+     "method": "Sentences whose transcription matches the words, in the order given. The Lament has 522 sentences. The corpus divides sentences by the judgment of its editors."
+    },
+    "reading": "Thirteen sentences in Ipuwer follow one of two plans, and no other text of the corpus has either. The complaint is carried by set openings: “O, yet” stands 53 times, and at most twice elsewhere. A reporter does not write like this. The phrase “throughout the land” is no sign of the style, because another text has it nearly as often.",
+    "limits": "The search finds a wording. Reversal as a thought is found in Neferti too. That a text is composed does not prove that it is untrue.",
+    "known": "Breasted noted in 1912 that the strophes begin with the same phrase and that the content has no order.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Take the plan of the sentence and not its words.",
+      "Search all transcriptions of the corpus for the plan.",
+      "Do the same with three short phrases that the Lament repeats.",
+      "Compare with the text that has each phrase most often after Ipuwer."
+     ],
+     "parameters": [
+      {
+       "label": "Plans",
+       "value": "tm … n=f … m nb; jw,tj … m nb"
+      },
+      {
+       "label": "Phrases",
+       "value": "jw ms; m=tn; ḫt tꜣ"
+      }
+     ],
+     "coverage": "All texts of the corpus.",
+     "script": "scripts/corpus-tables.mjs, table “reversal”",
+     "sensitivity": "Neferti expresses the same thought with other words and is not counted by this search."
+    },
+    "examples": [
+     {
+      "oraec": "21",
+      "note": "All thirteen."
+     },
+     {
+      "oraec": "106",
+      "note": "Neferti, with the same thought in other words."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "hgpdevelopment",
+      "locator": "p. 204"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgoipuwer",
+      "passageId": "hggipuwersandals"
+     },
+     {
+      "sourceId": "hgoipuwer",
+      "passageId": "hggipuwerboat"
+     },
+     {
+      "sourceId": "hgoneferti",
+      "passageId": "hggnefertiarm"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "connections": [
@@ -5204,6 +7650,71 @@
      }
     ],
     "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy7",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "source",
+     "id": "hgoipuwer"
+    },
+    "to": {
+     "kind": "source",
+     "id": "hgoneferti"
+    },
+    "label": "uses the same motif as",
+    "standing": "supported",
+    "argument": "Both say that the poor own and the great serve.",
+    "against": "The wording differs, and the direction of any borrowing is unknown.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgoipuwer",
+      "passageId": "hggipuwersandals"
+     },
+     {
+      "sourceId": "hgoneferti",
+      "passageId": "hggnefertiarm"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgy8",
+    "projectId": "phgdemo",
+    "from": {
+     "kind": "source",
+     "id": "hgoipuwer"
+    },
+    "to": {
+     "kind": "source",
+     "id": "hgohetepi"
+    },
+    "label": "describes the time of",
+    "standing": "disputed",
+    "argument": "Both speak of want in the land.",
+    "against": "The stela is dated and reports hunger only. The poem is undated.",
+    "refs": [
+     {
+      "publicationId": "hgpadmonitions",
+      "locator": "p. 112"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "hgohetepi",
+      "passageId": "hgghetepihunger"
+     }
+    ],
+    "claimIds": [
+     "hgc17"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -5548,6 +8059,79 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjipuwerdate",
+    "projectId": "phgdemo",
+    "kind": "dating",
+    "title": "The Lament was composed near the events",
+    "statement": "Author and collapse belong to the same time.",
+    "standing": "disputed",
+    "alternatives": [
+     {
+      "id": "hgjipuwerdatea0",
+      "text": "It was written under the Twelfth Dynasty.",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "p. 112"
+       }
+      ]
+     },
+     {
+      "id": "hgjipuwerdatea1",
+      "text": "It was written at the end of the Hyksos Period.",
+      "refs": [
+       {
+        "publicationId": "hgpadmonitions",
+        "locator": "pp. 18 and 112"
+       }
+      ]
+     }
+    ],
+    "ifWrong": "It is no eyewitness of anything.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "hgpdevelopment",
+      "locator": "pp. 203–204"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "hgjipuwercircle",
+    "projectId": "phgdemo",
+    "kind": "assumption",
+    "title": "The events are known apart from the text",
+    "statement": "The collapse described in the Lament is also attested elsewhere.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "hgjipuwercirclea0",
+      "text": "Only hunger is attested. The revolution is known from the poem alone.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Text and period prove each other in a circle.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "hgohetepi",
+      "passageId": "hgghetepihunger"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -5703,6 +8287,16 @@
     {
      "label": "Abstract",
      "text": "He took up the support of Petrie’s work and, for many years, he financed his excavations."
+    }
+   ]
+  },
+  {
+   "id": "hgsdevelopment",
+   "projectId": "phgdemo",
+   "pages": [
+    {
+     "label": "210",
+     "text": "The close relationship in language, thought, and point of view between this tractate of Ipuwer and the other social pamphlets known to belong to the Feudal Age, leave little question as to the date of our document. The unhappy state of Egypt depicted by the sage must have existed in the obscure and little-known period immediately preceding the Feudal Age (Middle Kingdom). As might be imagined from the intense grief with which Ipuwer views the misery of the time, he is not content to leave his generation in this hopeless state."
     }
    ]
   }

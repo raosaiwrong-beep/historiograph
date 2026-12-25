@@ -4,7 +4,7 @@ December 2026, on the branch `claude/egyptological-review`. This is the record o
 
 **The work was done by an AI assistant and has not been checked by an Egyptologist.** Every statement points to a passage, a page or a count that can be repeated. "Exploratory" means noticed here and not tested on other material. "Not found in the works read" is no claim of novelty, because much specialist literature was not accessible.
 
-Contents: [new results](#new-results) · [corrected interpretations](#corrected-interpretations) · [negative results](#negative-results) · [what rests on what](#what-rests-on-what) · [changes to the research model](#changes-to-the-research-model) · [corpus methods](#corpus-methods) · [repeating a result](#repeating-a-result) · [limits](#limits) · [not read](#not-read) · [for a specialist](#for-a-specialist)
+Contents: [new results](#new-results) · [seven more cases](#seven-more-cases) · [corrected interpretations](#corrected-interpretations) · [negative results](#negative-results) · [what rests on what](#what-rests-on-what) · [changes to the research model](#changes-to-the-research-model) · [corpus methods](#corpus-methods) · [repeating a result](#repeating-a-result) · [limits](#limits) · [not read](#not-read) · [for a specialist](#for-a-specialist)
 
 ## New results
 
@@ -35,6 +35,24 @@ Contents: [new results](#new-results) · [corrected interpretations](#corrected-
 - **Amounts announced and received** (exploratory). Five letters about short grain describe five different troubles. A complaint about missing grain does not by itself show want.
 - **Texts that rest on one edition** (supported). 4,844 of the 13,026 texts (37 per cent) name a single year of publication. At Abusir, Deir el-Gebrawi and Meir it is nearly every text. A statement about such a place is also a statement about its editor.
 
+## Seven more cases
+
+Added after the round described above, to the seven projects that had two cases. Each has rival answers, evidence, a reconstructed argument for every answer, foundations and a list of what was not read.
+
+| Case | Result |
+|---|---|
+| **What does the Ebers calendar date?** | King, year and day are well read. The place where the star was seen is not given, and it moves the reign of Amenhotep I by about eighteen years: year 9 is 1541–1534 from Memphis and 1523–1516 from Thebes. The moon does not decide, because about two spans of eight years in three contain a fitting year |
+| **When did Set become an enemy?** | No date was found. He is helper and enemy in one pyramid of the Sixth Dynasty and in one papyrus of about 300 BCE. A Ptolemaic Book of the Dead has another god in his place in three spells and keeps his name in twenty-four |
+| **Did the Greek theory of residues come from Egypt?** | Not shown. The comparison needs the *wḫd.w* to come from the bowel. No sentence of the corpus says so, and the corpus itself translates the word in three ways |
+| **Are the grain fractions parts of the eye of Horus?** | Unproved. None of 111 sentences about the eye has a fraction or a measure, and the cursive signs are older than the pictures. Peet doubted the story in 1923, and Gardiner's Grammar made it known |
+| **Did the alphabet come from hieroglyphs?** | Probably. Six pictures fit six Semitic letter names. The values rest on those names, and several signs remain without a model |
+| **Is the Lament of Ipuwer a report of events?** | No. Thirteen sentences follow two plans that no other text of the corpus has. Dated stelae confirm hunger and no revolution. Gardiner weighed two periods for the calamity in 1909; in Breasted's account of 1912 it "must have existed" in one of them |
+| **Why were the classics copied in the village?** | Mostly as practice within the trade. The people named are draughtsmen, scribes and assistants. Three of 24 dates fall on free days, where chance would give 4.8 |
+
+**Negative or weak:** the moon and the Ebers date; the *wḫd.w* and the bowel; the eye and the fractions; the dates on ostraca, which are too few to show that writers avoided free days; and the corpus, which cannot show who wrote at Serabit el-Khadim, because it has nothing from there of the Twelfth or Eighteenth Dynasty.
+
+**An error avoided:** a count alone would have said that the Turin papyrus drops Set from six spells. Read side by side, four of the six are shorter or different versions. Two are exchanges, and a third was hidden in a spell that names him elsewhere.
+
 ## Corrected interpretations
 
 - **The garlic test.** The project had treated the idea of an open passage through the body as a mark of Greek medicine, and so as a sign of independent invention. A Berlin papyrus some eight centuries older states the idea. It speaks neither for nor against borrowing, and the piece of evidence was changed.
@@ -54,9 +72,9 @@ An absence in the corpus is never treated as an absence in history. Each finding
 
 ## What rests on what
 
-A *foundation* is something that several arguments take for granted. There are 53 in the nine projects: 16 readings, 10 sources, 10 assumptions, 6 editions, 5 dates, 4 attributions and 2 computations. Each says what else could be the case and what would change if it were wrong.
+A *foundation* is something that several arguments take for granted. There are 68 in the nine projects: 20 assumptions, 18 readings, 10 sources, 8 dates, 6 editions, 4 attributions and 2 computations. Each says what else could be the case and what would change if it were wrong.
 
-The program groups the pieces of evidence that share a foundation or a passage. **The 136 pieces in the twenty cases fall into 81 groups.** In 18 cases at least two pieces are tied.
+The program groups the pieces of evidence that share a foundation or a passage. **The 183 pieces in the 27 cases fall into 123 groups.** In 21 cases at least two pieces are tied.
 
 | Case | Pieces | Groups | What ties them |
 |---|---|---|---|
@@ -77,9 +95,9 @@ Two of these ties are properties of the evidence (Semna, Rawer). Others are prop
 | *How* an answer follows from its evidence | **Arguments.** Premises say how they are known. Each inference says from which steps it is drawn and how firmly: *follows*, *probable*, *possible* or *leap*. Objections name the step they attack and can be answered. Weaknesses are listed. All 58 answers in the 20 cases are reconstructed, in 227 steps with 88 objections |
 | That two pieces of evidence are one | **Foundations**, linked to evidence and to steps, and to each other. *Suppose this were wrong* sets one aside for a moment, and shows which steps are no longer carried and how the table changes |
 | Rival dates and attributions of a source | **Proposals** on the source, each with its author, argument and reference. One can be marked as the one followed |
-| That a translation is literal, or free | A **style** on each translation. Thirteen passages have a literal English version beside the readable one |
-| What the editors of the corpus decided, word by word | **Word tables** for 72 passages (2,661 words): the written form, the dictionary form, the meaning, the verbal form, and whether the word is preserved, damaged, supplied or added. The meanings are the corpus's own, in German |
-| Remarks on grammar, words and writing | **Language notes**, tied to the words concerned. There are 39 |
+| That a translation is literal, or free | A **style** on each translation. Thirty-six passages have a literal English version beside the readable one |
+| What the editors of the corpus decided, word by word | **Word tables** for 104 passages (3,265 words): the written form, the dictionary form, the meaning, the verbal form, and whether the word is preserved, damaged, supplied or added. The meanings are the corpus's own, in German |
+| Remarks on grammar, words and writing | **Language notes**, tied to the words concerned. There are 69 |
 | How much a finding is worth, and how it was made | A **weight** (*established*, *supported*, *exploratory*, *negative*) and a **procedure** with its steps, parameters, coverage and the command that repeats it |
 
 What was tried and left out: a number for the probability of an answer. The pieces of evidence depend on each other, and nobody could defend the figures.
@@ -123,6 +141,10 @@ Each case lists the works that could not be read. The ones that matter most for 
 | Assmann, *Ma'at* (1990); Karenga, *Maat* (2004) | The receiver of maat in the Old Kingdom formula |
 | Hornung, *Der Eine und die Vielen* (1971); Assmann on the Amarna hymns | The phrase "no other except him" |
 | Kloth on the Old Kingdom biographies (2002) | The growth of sentences at tomb entrances |
+| Te Velde, *Seth, God of Confusion* (1967) | The case about Set |
+| Steuer and Saunders (1959); the Anonymus Londinensis | What the *wḫd.w* are, and how close the Greek theory comes |
+| Enmarch's edition and commentary of Ipuwer (2005, 2008) | The date of the Lament and the "removal of the king" |
+| Sass, Hamilton and Goldwasser on the early alphabet | The signs without a model, and the date |
 
 ## For a specialist
 
@@ -130,4 +152,6 @@ Each case lists the works that could not be read. The ones that matter most for 
 2. "Its lord" in the formula of maat, and whether "the god" can mean the king there.
 3. *ꜥḥꜥ* in Papyrus Berlin 3038, verso 1,8, as the reason for the verdict.
 4. The list of captives and the offering list on which the sums fail: are they miscounted, or damaged?
-5. The literal translations and the 39 notes on the language.
+5. The three places in the Turin Book of the Dead where another god stands for Set (spells 96, 112 and 134).
+6. The word *tj.t* in spell 163: parts of the eyes, or images?
+7. The literal translations and the 69 notes on the language.

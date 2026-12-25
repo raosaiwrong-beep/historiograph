@@ -50,9 +50,9 @@ test('a primary source shows signs, transliteration, translations, commentary an
 test('sources are filtered by kind and by the evidence they offer', async ({ page, url }) => {
   await openEgyptology(page, url, RELIGION);
   await visit(page, 'sources');
-  await page.getByText('17 sources').waitFor();
+  await page.getByText('20 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('papyrus');
-  await page.getByText('7 sources').waitFor();
+  await page.getByText('10 sources').waitFor();
   await page.getByLabel('Kind of source').selectOption('');
   await page.getByLabel('Evidence it offers').selectOption('archaeological');
   await page.getByRole('link', { name: /Cult objects/ }).waitFor();
@@ -183,7 +183,7 @@ test('an Egyptology project survives export and restore with its sources and nam
   await page.getByRole('heading', { level: 1, name: `${RELIGION} (copy)` }).waitFor();
   await page.waitForFunction(() => location.hash === '#overview');
   await visit(page, 'sources');
-  await page.getByText('17 sources').waitFor();
+  await page.getByText('20 sources').waitFor();
 });
 
 test('the general demonstration shows no Egyptology tools', async ({ page, url }) => {
@@ -412,4 +412,17 @@ test('foundations and traced conclusions are exported', async ({ page, url }) =>
     const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: `Download ${name} as CSV` }).click()]);
     ok(/\.csv$/.test(file.suggestedFilename()), file.suggestedFilename());
   }
+});
+
+test('two copies of one sentence stand in a case with their words, and the case fits a phone', { phone: true }, async ({ page, url }) => {
+  await openEgyptology(page, url, RELIGION);
+  await visit(page, 'cases-rlb3');
+  await page.getByRole('heading', { level: 1, name: 'When did Set become an enemy?' }).waitFor();
+  equal(await page.locator('.hypotheses > li').count(), 3, 'answers');
+  await page.getByRole('link', { name: /Iufankh/ }).first().click();
+  await page.getByText('See, my eye is like this blow that Anubis gave to my eye.').first().waitFor();
+  await visit(page, 'sources');
+  await page.getByRole('link', { name: /Book of the Dead of Nu/ }).first().click();
+  await page.getByText('See, my eye is like that wound which Set gave to my eye.').first().waitFor();
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scrolling');
 });

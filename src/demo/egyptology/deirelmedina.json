@@ -198,7 +198,7 @@
     "language": "English",
     "doi": "10.5287/ora-9gx7bvqxq",
     "url": "https://doi.org/10.5287/ora-9gx7bvqxq",
-    "notes": "Consulted for the source review of December 2026: pp. 21, 193–210, 229–231, 244–246. Cited for particular points, not quoted.",
+    "notes": "Consulted for the source review of December 2026: pp. 21, 193–210, 229–231, 244–247. Cited for particular points, not quoted.",
     "recordSource": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -469,6 +469,60 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "dmpjurjens",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Dates on Literary Ostraca: A Case Study",
+    "authors": [
+     {
+      "family": "Jurjens",
+      "given": "Judith"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "Zeitschrift für Ägyptische Sprache und Altertumskunde",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "148",
+    "issue": "1",
+    "pages": "83–91",
+    "doi": "10.1515/zaes-2021-0103",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmpmotte",
+    "projectId": "pdmdemo",
+    "type": "article",
+    "title": "Learning Through Practice: On How Kemyt Contributed to Crafting and Transmitting Scribal Knowledge",
+    "authors": [
+     {
+      "family": "Motte",
+      "given": "Aurore"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2024,
+    "containerTitle": "Zeitschrift für Ägyptische Sprache und Altertumskunde",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "151",
+    "issue": "1",
+    "pages": "92–109",
+    "doi": "10.1515/zaes-2022-0005",
+    "language": "en",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "dmpdm6",
     "projectId": "pdmdemo",
     "type": "article",
@@ -634,6 +688,32 @@
     "kind": "excerpt",
     "pageCount": 1,
     "charCount": 139,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsjurjens",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpjurjens",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 154,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
+   },
+   {
+    "id": "dmsmotte",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpmotte",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 238,
     "labelKind": "section",
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
@@ -1378,6 +1458,89 @@
     "notes": "Written against an article by J.-C. Antoine of 2019, which was not consulted.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc17",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpjurjens",
+    "quotation": "From the dates themselves can be deduced that scribes conducted their literary activities all year round, both during the working week and at the weekend.",
+    "anchor": {
+     "sourceId": "dmsjurjens",
+     "start": 0,
+     "end": 154
+    },
+    "normalized": "Copying literature was not limited to free days or to one season.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Social history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkwriting"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmokhetydated"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmc18",
+    "projectId": "pdmdemo",
+    "publicationId": "dmpmotte",
+    "quotation": "from beginning students to senior scribes, through assistant scribes and early career scribes",
+    "anchor": {
+     "sourceId": "dmsmotte",
+     "start": 44,
+     "end": 137
+    },
+    "normalized": "Copies of the Kemit come from writers at every stage and not from children alone.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "historical",
+    "discipline": "Social history",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "dmkwriting",
+     "dmkcrew"
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmokemit"
+     }
+    ],
+    "nameIds": [],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -1579,6 +1742,28 @@
     "type": "similar",
     "basis": "inferred",
     "rationale": "Thijs also counts the crew man by man, from ostraca and graffiti.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt19",
+    "projectId": "pdmdemo",
+    "from": "dmc18",
+    "to": "dmc17",
+    "type": "supports",
+    "basis": "inferred",
+    "rationale": "Copying on working days suits men in the trade better than children in a school.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmt20",
+    "projectId": "pdmdemo",
+    "from": "dmc18",
+    "to": "dmc10",
+    "type": "similar",
+    "basis": "inferred",
+    "rationale": "Both ask who in the village could write, and when. Motte looks at training, Haring at legal records.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -1837,6 +2022,30 @@
     "state": "well-established",
     "known": "See the letters of Henuttawi and others in Wente 1967.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmu4",
+    "projectId": "pdmdemo",
+    "key": "demo-dm-4",
+    "kind": "custom",
+    "title": "Who signs a literary ostracon?",
+    "reasoning": "Two colophons read here name a master and an assistant.",
+    "limitations": "Two cases are examples and no statistics.",
+    "nextStep": "Collect all names and titles on literary ostraca and look for the same people in work journals, so that age and rank at the time of writing can be estimated.",
+    "claimIds": [
+     "dmc17",
+     "dmc18"
+    ],
+    "conceptIds": [
+     "dmkwriting",
+     "dmkcrew"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "Motte (2024) treats colophons of the Kemit, and Jurjens (2021) the dates of Khety. Both were read in the abstract. Older studies of training in the village exist.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -1852,7 +2061,7 @@
     "id": "dmz2",
     "projectId": "pdmdemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).\n- Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) [[claim:dmc11]].\n- Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him [[claim:dmc05]] (Baines and Frood 2011, pp. 1, 11–12).\n- General Piankh ordered the crew to open a tomb “among the places of the ancestors” and to keep its seal (pBM EA 10375, verso 9–11; Wente 1967, p. 61).\n\n#### Widely accepted interpretation\n\n- The number eighteen in the strike papyrus counts days of the month and not days of hunger (Eyre 1980, pp. 193–194, 246). Erman had read it as eighteen days of starving.\n- The letter to the vizier To speaks of one and a half khar of grain, the usual monthly ration of barley (Eyre 1980, p. 203).\n- The letter resembles the model letters with which scribes learned to write to the vizier about grain (Eyre 1980, pp. 209, 244).\n\n#### Disputed\n\n- How much land the workmen farmed, and whether it was theirs [[claim:dmc06]] [[claim:dmc07]].\n- Whether the platforms in the front rooms were altars [[claim:dmc13]] or beds.\n- Whether “we are already dying” reports hunger or belongs to the style of a petition.\n- Whether a tattooed woman held a recognised part in healing and worship [[claim:dmc15]]. The tattoos are certain, the office is inferred.\n- Whether “we are dying” in the letter to the vizier To reports starvation. Eyre (1980, p. 209) calls it a model letter.\n\n#### Without sufficient support\n\n- That the men went hungry because the wealth of the state had passed to the temples [[claim:dmc02]]. The papyri quoted here report late deliveries and do not name this cause.\n- That this order proves a policy of paying for the war with the contents of the royal tombs. The letters give no reason and do not name the tomb.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- The workmen left their work in year 29 of Ramesses III because grain was owed to them (Eyre 1980, pp. 193–194).\n- Naunakhte excluded four of her eight children from her own property, but not from their father’s (Théodoridès 1966, pp. 40–43) [[claim:dmc11]].\n- Neferabu tells on a stela, Turin Cat. 1593, that the Peak of the West punished and then healed him [[claim:dmc05]] (Baines and Frood 2011, pp. 1, 11–12).\n- General Piankh ordered the crew to open a tomb “among the places of the ancestors” and to keep its seal (pBM EA 10375, verso 9–11; Wente 1967, p. 61).\n- Draughtsmen of the village and their assistants copied the Kemit and Khety (ORAEC 1083, 749).\n\n#### Widely accepted interpretation\n\n- The number eighteen in the strike papyrus counts days of the month and not days of hunger (Eyre 1980, pp. 193–194, 246). Erman had read it as eighteen days of starving.\n- The letter to the vizier To speaks of one and a half khar of grain, the usual monthly ration of barley (Eyre 1980, p. 203).\n- The letter resembles the model letters with which scribes learned to write to the vizier about grain (Eyre 1980, pp. 209, 244).\n- Copies were made throughout the year (Jurjens 2021, abstract).\n\n#### Disputed\n\n- How much land the workmen farmed, and whether it was theirs [[claim:dmc06]] [[claim:dmc07]].\n- Whether the platforms in the front rooms were altars [[claim:dmc13]] or beds.\n- Whether “we are already dying” reports hunger or belongs to the style of a petition.\n- Whether a tattooed woman held a recognised part in healing and worship [[claim:dmc15]]. The tattoos are certain, the office is inferred.\n- Whether “we are dying” in the letter to the vizier To reports starvation. Eyre (1980, p. 209) calls it a model letter.\n- Whether “school text” is the right name for the literary ostraca (Motte 2024, abstract).\n\n#### Without sufficient support\n\n- That the men went hungry because the wealth of the state had passed to the temples [[claim:dmc02]]. The papyri quoted here report late deliveries and do not name this cause.\n- That this order proves a policy of paying for the war with the contents of the royal tombs. The letters give no reason and do not name the tomb.\n- That children wrote most of the ostraca. No age is recorded on the pieces read here.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -4965,6 +5174,1170 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmokhetydated",
+    "projectId": "pdmdemo",
+    "title": "Teaching of Khety on two joined ostraca",
+    "aliases": [
+     "oBM EA 29550 + oDeM 1546",
+     "Satire of the Trades"
+    ],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "oBM EA 29550 + oDeM 1546",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Teaching, copied",
+    "findspot": "Deir el-Medina",
+    "dynasty": "19–20",
+    "dateLabel": "Ramesside Period",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1077,
+    "description": "A copy of the text that praises the scribe above all trades. The writer put a date after each portion.",
+    "ids": {
+     "oraec": "oraec604",
+     "tla": "EZXBA2O7EZBMZM4ZQUAC353E4A"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgkhetydateddates",
+      "label": "Recto, lines 3, 5 and 8, and verso, line 7",
+      "signs": "𓂢 𓇹 𓏤𓏤𓏤 𓆷𓏏 𓇳 𓎆𓏤𓏤𓏤𓏤 […] 𓇹 𓏤𓏤𓏤 𓆷𓏏 𓇳 𓎆𓎆𓏤 […] 𓇹 𓏤𓏤𓏤 𓆷𓏏 𓇳 𓎆𓎆𓏤𓏤𓏤𓏤 […] 𓇹 𓏤𓏤𓏤𓏤 𓆷𓏏 𓇳 𓎆𓎆𓏤",
+      "versions": [
+       {
+        "id": "dmvkhetydateddatesli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "grḥ ((ꜣbd)) ((3)) ((ꜣḫ,t)) ((sw)) ((1⸮4?)) […] ꜣbd 3 ꜣḫ,t sw 2⸮1? […] ꜣbd 3 ꜣḫ,t sw 24 […] ꜣbd 4 ꜣḫ,t sw 21",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec604)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetydateddatesla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Pause (d.h. Strophenende). 3. Monat der Überschwemmungsjahreszeit, 14. (?) Tag. […] 3. Monat der Überschwemmungsjahreszeit, 21. (?) Tag. […] 3. Monat der Überschwemmungsjahreszeit, 24. Tag. […] 4. Monat der Überschwemmungsjahreszeit, 21. Tag.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec604)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetydateddateslit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Pause. Month 3 (of) Akhet, day 14 (?). […] Month 3 (of) Akhet, day 21 (?). […] Month 3 (of) Akhet, day 24. […] Month 4 (of) Akhet, day 21.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetydateddatesen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Pause. Month 3 of Akhet, day 14 (?). […] Month 3 of Akhet, day 21 (?). […] Month 3 of Akhet, day 24. […] Month 4 of Akhet, day 21.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "grḥ",
+        "form": "grḥ",
+        "lemma": "167900",
+        "gloss": "Strophenende",
+        "pos": "noun"
+       },
+       {
+        "w": "((ꜣbd))",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "((3))",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "((ꜣḫ,t))",
+        "form": "ꜣḫ.t",
+        "lemma": "216",
+        "gloss": "Achet-Jahreszeit (Überschwemmungszeit)",
+        "pos": "noun"
+       },
+       {
+        "w": "((sw))",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "((1⸮4?))",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣḫ,t",
+        "form": "ꜣḫ.t",
+        "lemma": "216",
+        "gloss": "Achet-Jahreszeit (Überschwemmungszeit)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "2⸮1?",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "3",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣḫ,t",
+        "form": "ꜣḫ.t",
+        "lemma": "216",
+        "gloss": "Achet-Jahreszeit (Überschwemmungszeit)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "24",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣbd",
+        "form": "ꜣbd",
+        "lemma": "93",
+        "gloss": "Monat",
+        "pos": "noun"
+       },
+       {
+        "w": "4",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Mon.]",
+        "pos": "numeral"
+       },
+       {
+        "w": "ꜣḫ,t",
+        "form": "ꜣḫ.t",
+        "lemma": "216",
+        "gloss": "Achet-Jahreszeit (Überschwemmungszeit)",
+        "pos": "noun"
+       },
+       {
+        "w": "sw",
+        "form": "sw",
+        "lemma": "854542",
+        "gloss": "Monatstag",
+        "pos": "noun"
+       },
+       {
+        "w": "21",
+        "form": "1...n",
+        "lemma": "850814",
+        "gloss": "[Zahl/Tag]",
+        "pos": "numeral"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmikhetydateddates0",
+        "topic": "lexicon",
+        "at": "grḥ",
+        "text": "“Pause” or “stop”. It marks the end of a section, usually in red.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmkhetydateddates0",
+        "text": "Six dates in one copy. The work took more than a month, a few sentences at a time.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "dmmkhetydateddates1",
+        "text": "This looks like lessons, or like a man who practised when he had time.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmokemit",
+    "projectId": "pdmdemo",
+    "title": "The Kemit, with a colophon",
+    "aliases": [
+     "oKairo JE 56842 + oDeM 1172"
+    ],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "oKairo JE 56842 + oDeM 1172",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Model letter, copied",
+    "findspot": "Deir el-Medina",
+    "holding": "Egyptian Museum, Cairo",
+    "dynasty": "19",
+    "reign": "Ramesses II",
+    "dateLabel": "Reign of Ramesses II",
+    "dateNotBefore": -1279,
+    "dateNotAfter": -1213,
+    "description": "An old letter-book on which beginners are thought to have learned writing. This copy names its people.",
+    "ids": {
+     "oraec": "oraec1083",
+     "tla": "HADM2NJAMFADJPVBU2EFUIKWHE"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgkemitcolophon",
+      "label": "Line x+20",
+      "versions": [
+       {
+        "id": "dmvkemitcolophonli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jwi̯=s pw nfr m-ḥtp.w jn zẖꜣ,w-qd.w-m-s,t-mꜣꜥ,t.pl Pꜣ-Rꜥ-ḥtp.w ẖr,j-ꜥ mry=f Pꜣ-nḫt,jw jt Nb-nṯr.pl",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1083)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkemitcolophonla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Es ist schön und zufrieden stellend (zu Ende) gekommen für den Vorzeichner am Ort der Wahrheit Pa-Ra-hotep; (sein) Assistent, den er liebt, Pa-nacht, (dessen) Vater Neb-netjeru (ist).",
+        "credit": "Lutz Popko, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1083)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkemitcolophonlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "It has come well, in peace, by (or: for) (the) outline-scribe in (the) Place of Truth, Parahotep. (The) assistant whom he loves, Panakht, (whose) father (is) Nebnetjeru.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkemitcolophonen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "It has come (to its end) well and in peace for the draughtsman in the Place of Truth, Parahotep. His beloved assistant Panakht, whose father is Nebnetjeru.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jwi̯",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "es ist zu Ende gekommen (Schlussformel von Handschriften)",
+        "pos": "verb"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nfr",
+        "form": "nfr",
+        "lemma": "400458",
+        "gloss": "gut; schön; froh",
+        "pos": "adverb"
+       },
+       {
+        "w": "m-ḥtp.w",
+        "gloss": "fröhlich; friedlich"
+       },
+       {
+        "w": "jn",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "zẖꜣ,w-qd.w-m-s,t-mꜣꜥ,t.pl",
+        "form": "zẖꜣ.w-qdw.t-m-s.t-mꜣꜥ.t",
+        "lemma": "853574",
+        "gloss": "Umrißzeichner am Platz der Wahrheit",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Pꜣ-Rꜥ-ḥtp.w",
+        "gloss": "PN/m"
+       },
+       {
+        "w": "ẖr,j-ꜥ",
+        "form": "ẖr.j-ꜥ",
+        "lemma": "124270",
+        "gloss": "Gehilfe",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "mry",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "lieben",
+        "pos": "verb",
+        "verb": "participle, passive, masculine"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Pꜣ-nḫt,jw",
+        "gloss": "PN/m"
+       },
+       {
+        "w": "jt",
+        "form": "jtj",
+        "lemma": "32820",
+        "gloss": "Vater",
+        "pos": "noun"
+       },
+       {
+        "w": "Nb-nṯr.pl",
+        "gloss": "PN/m"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmikemitcolophon0",
+        "topic": "grammar",
+        "at": "nfr m-ḥtp.w",
+        "text": "The usual closing formula: jwi̯=s pw nfr m-ḥtp, “this is its coming, well and in peace”. It says that the copy is complete.",
+        "origin": "demo"
+       },
+       {
+        "id": "dmikemitcolophon1",
+        "topic": "lexicon",
+        "at": "ẖr,j-ꜥ",
+        "text": "Literally “one under the arm”: an assistant or apprentice.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmkemitcolophon0",
+        "text": "A trained draughtsman and an assistant stand in the note. The pair is one of master and helper at work.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "dmxkemitcolophon0",
+        "kind": "interpretation",
+        "at": "jn zẖꜣ,w-qd.w",
+        "question": "Who wrote the copy, and for whom?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "dmxkemitcolophon0o0",
+          "text": "The assistant wrote it for his master",
+          "proposedBy": "The corpus",
+          "argument": "The particle is taken as n, “for”. A gift or an exercise to be shown would explain both names."
+         },
+         {
+          "id": "dmxkemitcolophon0o1",
+          "text": "The draughtsman wrote it",
+          "argument": "The spelling is jn, which marks the person who acts. The assistant’s name would then stand without a role."
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmokhetynames",
+    "projectId": "pdmdemo",
+    "title": "Teaching of Khety, the copy of Neferhotep",
+    "aliases": [
+     "oDeM 1014 + 1478"
+    ],
+    "category": "ostracon",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "oDeM 1014 + 1478",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Teaching, copied",
+    "findspot": "Deir el-Medina",
+    "dynasty": "19–20",
+    "dateLabel": "Ramesside Period",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1077,
+    "description": "A second copy of Khety whose end names two people.",
+    "ids": {
+     "oraec": "oraec749",
+     "tla": "UVOW6GWFSJGYFMGYDFEQ336TGY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgkhetynamescolophon",
+      "label": "Column 2, lines 6–7",
+      "signs": "𓂻𓅱 𓋴 𓊪𓅱 𓄤𓆑𓂋 𓅓𓊵𓏏𓊪 𓆑 𓏞𓀀 𓎟𓄤𓆑𓂋 𓌨𓂋𓏭𓂝𓂡 𓆑 𓄤𓆑𓂋𓊵𓏏𓊪𓅱𓏛𓀀",
+      "versions": [
+       {
+        "id": "dmvkhetynamescolophonli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jwi̯=s pw nfr m-ḥtp [jn] [kꜣ] [n(,j)] [...]=f zẖꜣ,w Nb-nfr ẖr,j-ꜥ=f Nfr-ḥtp.w",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec749)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetynamescolophonla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Dies(er Satz) bedeutet, daß es gut und zufriedenstellend (ans Ende) kommt, [für den Ka des ..., sein ...], den Schreiber Nebnefer. (Geschrieben von) seinem Assistenten Neferhotep.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec749)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetynamescolophonlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "It has come well in peace. [For the ka of …] his […] scribe Nebnefer. His assistant Neferhotep.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvkhetynamescolophonen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "It has come (to its end) well and in peace. [For the ka of …], the scribe Nebnefer. His assistant Neferhotep.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jwi̯",
+        "form": "jwi̯",
+        "lemma": "21930",
+        "gloss": "es ist zu Ende gekommen (Schlussformel von Handschriften)",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=s",
+        "form": "=s",
+        "lemma": "10090",
+        "gloss": "[Suffix Pron.sg.3.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "[Zweitnomen (zweigliedriger NS)]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "nfr",
+        "form": "nfr",
+        "lemma": "400458",
+        "gloss": "gut",
+        "pos": "adverb"
+       },
+       {
+        "w": "m-ḥtp",
+        "gloss": "friedlich"
+       },
+       {
+        "w": "[jn]",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition",
+        "state": "restored"
+       },
+       {
+        "w": "[kꜣ]",
+        "form": "kꜣ",
+        "lemma": "162870",
+        "gloss": "Ka",
+        "pos": "noun",
+        "state": "restored"
+       },
+       {
+        "w": "[n(,j)]",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "von [Genitiv]",
+        "pos": "adjective",
+        "state": "restored"
+       },
+       {
+        "w": "[...]",
+        "state": "restored"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "zẖꜣ,w",
+        "form": "zẖꜣ.w",
+        "lemma": "550055",
+        "gloss": "Schreiber",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "Nb-nfr",
+        "form": "Nb-nfr.w",
+        "lemma": "703075",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       },
+       {
+        "w": "ẖr,j-ꜥ",
+        "form": "ẖr.j-ꜥ",
+        "lemma": "124270",
+        "gloss": "Gehilfe",
+        "pos": "title or epithet"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Nfr-ḥtp.w",
+        "form": "Nfr-ḥtp.w",
+        "lemma": "450077",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmkhetynamescolophon0",
+        "text": "Again a scribe and his assistant.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmoauthors",
+    "projectId": "pdmdemo",
+    "title": "The praise of the old authors",
+    "aliases": [
+     "pChester Beatty IV verso",
+     "pBM EA 10684"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10684 verso",
+    "language": "Late Egyptian",
+    "script": "Hieratic",
+    "genre": "Teaching",
+    "findspot": "Deir el-Medina",
+    "holding": "British Museum, London",
+    "dynasty": "19–20",
+    "dateLabel": "Ramesside Period",
+    "dateNotBefore": -1292,
+    "dateNotAfter": -1077,
+    "description": "A text that sets the fame of writers above tombs and pyramids. It belonged to a library of the village.",
+    "ids": {
+     "oraec": "oraec1016",
+     "tla": "X2NOT5BNYZGHRAPYUO42HD2MRA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "dmgauthorsbook",
+      "label": "Verso 3,3–3,4",
+      "versions": [
+       {
+        "id": "dmvauthorsbookli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jn zẖꜣ,w r:ḏḏ sḫꜣ.tw=f m rʾ n ḏḏ{-n} rʾ ꜣḫ šfd r pr ⟨qd⟩ r ḥw,t{.pl} ḥr jmn,tt",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1016)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvauthorsbookla",
+        "kind": "translation",
+        "language": "German",
+        "text": "(Aber) es ist das Schriftstück, das dafür sorgt, daß ihm erinnert wird im Munde dessen, der einen Spruch abgibt. Nützlicher ist eine Buchrolle als {das Haus eines Maurers} ⟨ein gemauertes Haus⟩, als ein (Grab)haus im Westen.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1016)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvauthorsbooklit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "It is writing (that) causes (that) he be remembered in (the) mouth of one who gives mouth. Useful (is a) book-roll more than (a) house ⟨built⟩, more than (a) tomb-chapel upon (the) West.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvauthorsbooken",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "It is the writing that lets him be remembered in the mouth of one who recites. More useful is a book than a ⟨built⟩ house, than a tomb in the West.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Hervorhebungspartikel in der jn-Konstruktion (vorangestelltes Subjekt)]",
+        "pos": "particle"
+       },
+       {
+        "w": "zẖꜣ,w",
+        "form": "zẖꜣ.w",
+        "lemma": "450097",
+        "gloss": "Schriftstück",
+        "pos": "noun"
+       },
+       {
+        "w": "r:ḏḏ",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "participle, geminated, masculine"
+       },
+       {
+        "w": "sḫꜣ.tw",
+        "form": "sḫꜣ",
+        "lemma": "141620",
+        "gloss": "(etwas) erinnern",
+        "pos": "verb",
+        "verb": "suffix conjugation, passive, tw-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in",
+        "pos": "preposition"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Mund",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḏḏ{-n}",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "sprechen",
+        "pos": "verb",
+        "verb": "participle, prefixed, masculine"
+       },
+       {
+        "w": "rʾ",
+        "form": "rʾ",
+        "lemma": "92560",
+        "gloss": "Spruch",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜣḫ",
+        "form": "ꜣḫ",
+        "lemma": "600475",
+        "gloss": "nützlich",
+        "pos": "adjective"
+       },
+       {
+        "w": "šfd",
+        "form": "šfd.w",
+        "lemma": "154290",
+        "gloss": "Buchrolle",
+        "pos": "noun"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Komparativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pr",
+        "form": "pr",
+        "lemma": "60220",
+        "gloss": "Haus",
+        "pos": "noun"
+       },
+       {
+        "w": "⟨qd⟩",
+        "form": "qd",
+        "lemma": "162420",
+        "gloss": "bauen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "added"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "[Komparativ]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥw,t{.pl}",
+        "form": "ḥw.t",
+        "lemma": "99790",
+        "gloss": "größeres Haus",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jmn,tt",
+        "form": "jmn.tjt",
+        "lemma": "26180",
+        "gloss": "Westen (Totenreich)",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmiauthorsbook0",
+        "topic": "grammar",
+        "at": "jn zẖꜣ,w",
+        "text": "The particle jn puts the weight on the subject: “it is writing that …”.",
+        "origin": "demo"
+       },
+       {
+        "id": "dmiauthorsbook1",
+        "topic": "lexicon",
+        "at": "šfd",
+        "text": "A roll of papyrus. The text says book and means something that can be held.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmauthorsbook0",
+        "text": "The villagers built tombs. Here one of their books says that a book lasts longer.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "dmgauthorsnames",
+      "label": "Verso 3,5–3,6",
+      "versions": [
+       {
+        "id": "dmvauthorsnamesli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jn jw wn dj mj Ḥr-ḏḏ≡f jn jw ky mj Jy-m-ḥtp bw ḫpr m hꜣw=nn mj Nfr,tj H̱{r}ty pꜣy=sn tp,j ḏi̯=j rḫ=k rn n Ptḥ-m-ḏ{ḏ}ḥw,tj Ḫꜥi̯-ḫpr-Rꜥ-snb",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1016)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvauthorsnamesla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ist hier/heute jemand wie Hordjedef (wörtl.: ist ein hier Seiender wie Hordjedef)? Ist ein anderer wie Imhotep? (Es) ist unter unseren Zeitgenossen keiner entstanden wie Neferti oder (wie) Cheti, den Wichtigsten von ihnen (wörtl.: ihr Oberhaupt). Ich möchte dich die Namen von Ptahemdjehuti und Chacheperreseneb wissen lassen.",
+        "credit": "Peter Dils, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1016)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "dmvauthorsnamesen",
+        "kind": "translation",
+        "language": "English",
+        "text": "Is there one here like Hordjedef? Is there another like Imhotep? None has arisen among our people like Neferti or Khety, the first of them. I let you know the names of Ptahemdjehuty and Khakheperreseneb.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Partikel zur Einleitung der Frage]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "wn",
+        "form": "wnn",
+        "lemma": "46050",
+        "gloss": "existieren",
+        "pos": "verb",
+        "verb": "participle, masculine"
+       },
+       {
+        "w": "dj",
+        "form": "dy",
+        "lemma": "177830",
+        "gloss": "hier",
+        "pos": "adverb"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "Ḥr-ḏḏ≡f",
+        "form": "Ḏd=f-Ḥr.w",
+        "lemma": "709870",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       },
+       {
+        "w": "jn",
+        "form": "jn",
+        "lemma": "851426",
+        "gloss": "[Partikel zur Einleitung der Frage]",
+        "pos": "particle"
+       },
+       {
+        "w": "jw",
+        "form": "jw",
+        "lemma": "21881",
+        "gloss": "[zur Satzmarkierung und in komplexen Verbformen]",
+        "pos": "particle"
+       },
+       {
+        "w": "ky",
+        "form": "ky",
+        "lemma": "400645",
+        "gloss": "der Andere",
+        "pos": "noun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "Jy-m-ḥtp",
+        "form": "Jy-m-ḥtp",
+        "lemma": "400243",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       },
+       {
+        "w": "bw",
+        "form": "bw",
+        "lemma": "55130",
+        "gloss": "[Negationspartikel]",
+        "pos": "particle"
+       },
+       {
+        "w": "ḫpr",
+        "form": "ḫpr (m-sꜣ)",
+        "lemma": "858535",
+        "gloss": "entstehen",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "von (partitiv)",
+        "pos": "preposition"
+       },
+       {
+        "w": "hꜣw",
+        "form": "hꜣw",
+        "lemma": "97480",
+        "gloss": "Zeitgenossen",
+        "pos": "noun"
+       },
+       {
+        "w": "=nn",
+        "form": "=n",
+        "lemma": "10070",
+        "gloss": "[Suffix Pron. pl.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "Nfr,tj",
+        "form": "Nfr.tj",
+        "lemma": "703673",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       },
+       {
+        "w": "H̱{r}ty",
+        "form": "H̱.ty",
+        "lemma": "550188",
+        "gloss": "PN/m",
+        "pos": "personal name"
+       },
+       {
+        "w": "pꜣy",
+        "form": "pꜣy=",
+        "lemma": "550021",
+        "gloss": "[Poss.artikel sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "=sn",
+        "form": "=sn",
+        "lemma": "10100",
+        "gloss": "[Suffix Pron. pl.3.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "tp,j",
+        "form": "tp.j",
+        "lemma": "550180",
+        "gloss": "Erster",
+        "pos": "noun"
+       },
+       {
+        "w": "ḏi̯",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "veranlassen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "[Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rḫ",
+        "form": "rḫ",
+        "lemma": "95620",
+        "gloss": "kennen",
+        "pos": "verb",
+        "verb": "suffix conjugation"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "rn",
+        "form": "rn",
+        "lemma": "94700",
+        "gloss": "Name",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Ptḥ-m-ḏ{ḏ}ḥw,tj",
+        "gloss": "PN/m"
+       },
+       {
+        "w": "Ḫꜥi̯-ḫpr-Rꜥ-snb",
+        "gloss": "PN/m"
+       }
+      ],
+      "language": [
+       {
+        "id": "dmiauthorsnames0",
+        "topic": "grammar",
+        "at": "jn jw",
+        "text": "Opens a question. The answer expected is no.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "dmmauthorsnames0",
+        "text": "The authors are named with respect. Khety, whose text is the most copied, is called the first.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -6485,6 +7858,480 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmb3",
+    "projectId": "pdmdemo",
+    "title": "Why were the classics copied in the village?",
+    "question": "Hundreds of ostraca from Deir el-Medina carry pieces of old literature. Are they school exercises, practice for a profession, or books that people wanted?",
+    "background": "The village of tomb builders has given us more copies of Egyptian literature than any other place. They are usually called school texts. The name brings with it a picture of children, a classroom and a teacher. Few of the ostraca say anything about who wrote them.",
+    "hypotheses": [
+     {
+      "id": "dmb3h0",
+      "label": "Lessons",
+      "summary": "Pupils copied set texts in portions, and a teacher checked the work.",
+      "heldBy": "The usual account, as Jurjens (2021) reports and discusses it",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc17"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb3h0s1",
+         "text": "Texts were copied in small dated portions.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h0s2",
+         "text": "The favourite texts praise and teach the work of a scribe.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h0s3",
+         "text": "Portions of a set text point to lessons.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmokhetydated",
+           "passageId": "dmgkhetydateddates"
+          }
+         ],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h0s4",
+         "text": "The ostraca are the work of pupils.",
+         "from": [
+          "dmgb3h0s1",
+          "dmgb3h0s2",
+          "dmgb3h0s3"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb3h0o0",
+         "text": "The writers whose names are known have a trade.",
+         "against": "dmgb3h0s4",
+         "reply": "They may have been the teachers.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmokemit",
+           "passageId": "dmgkemitcolophon"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "No text of the village read here mentions a school."
+       ]
+      }
+     },
+     {
+      "id": "dmb3h1",
+      "label": "Practice of working men",
+      "summary": "Assistants and grown draughtsmen kept and improved their hand beside their trade.",
+      "heldBy": "Motte for the Kemit",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc18"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb3h1s1",
+         "text": "Colophons name draughtsmen, scribes and assistants.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb3e1"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h1s2",
+         "text": "The signed copies are typical.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [
+          "dmjnamedcopies"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h1s3",
+         "text": "Dates run through the working week.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "dmb3e2"
+         ],
+         "restsOn": [
+          "dmjrestdays"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h1s4",
+         "text": "Copying was practice within the trade.",
+         "from": [
+          "dmgb3h1s1",
+          "dmgb3h1s2",
+          "dmgb3h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb3h1o0",
+         "text": "Beginners do not sign.",
+         "against": "dmgb3h1s2",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "dmc18"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It rests on a small part of the material."
+       ]
+      }
+     },
+     {
+      "id": "dmb3h2",
+      "label": "Reading and collecting",
+      "summary": "The texts were valued, and people wanted them.",
+      "heldBy": "Considered here, from Papyrus Chester Beatty IV",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoauthors",
+        "passageId": "dmgauthorsbook"
+       },
+       {
+        "sourceId": "dmoauthors",
+        "passageId": "dmgauthorsnames"
+       }
+      ],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "dmgb3h2s1",
+         "text": "A book from the village praises authors by name.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h2s2",
+         "text": "Love songs and tales were copied too.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "dmb3e5"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "dmgb3h2s3",
+         "text": "People copied what they wanted to have.",
+         "from": [
+          "dmgb3h2s1",
+          "dmgb3h2s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "dmgb3h2o0",
+         "text": "A few sentences on a potsherd are no copy for reading.",
+         "against": "dmgb3h2s3",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "dmokhetydated",
+           "passageId": "dmgkhetydateddates"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "It fits the papyri better than the ostraca."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "dmb3e0",
+      "text": "One copy of Khety has six dates over more than a month.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmokhetydated",
+        "passageId": "dmgkhetydateddates"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb3h0": "favours",
+       "dmb3h1": "favours",
+       "dmb3h2": "against"
+      },
+      "why": "Small portions suit a lesson and suit practice. A reader who wanted the text would have written it faster.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb3e1",
+      "text": "Colophons name a scribe or draughtsman together with his assistant.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmokemit",
+        "passageId": "dmgkemitcolophon"
+       },
+       {
+        "sourceId": "dmokhetynames",
+        "passageId": "dmgkhetynamescolophon"
+       }
+      ],
+      "claimIds": [
+       "dmc18"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "dmb3h0": "compatible",
+       "dmb3h1": "favours",
+       "dmb3h2": "compatible"
+      },
+      "why": "The writers whose names we know belong to a workshop. An assistant was still learning, so the first answer is not excluded.",
+      "restsOn": [
+       "dmjnamedcopies"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "dmb3e2",
+      "text": "Dates fall on working days and on free days.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc17"
+      ],
+      "findingIds": [
+       "dmfostracadates"
+      ],
+      "ratings": {
+       "dmb3h0": "compatible",
+       "dmb3h1": "favours",
+       "dmb3h2": "compatible"
+      },
+      "why": "Copying went along with work through the year.",
+      "restsOn": [
+       "dmjrestdays"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "dmb3e3",
+      "text": "The most copied texts praise the scribe or teach the forms of a letter.",
+      "kind": "textual",
+      "refs": [
+       {
+        "publicationId": "dmpjurjens",
+        "locator": "Abstract"
+       },
+       {
+        "publicationId": "dmpmotte",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb3h0": "favours",
+       "dmb3h1": "favours",
+       "dmb3h2": "against"
+      },
+      "why": "Khety and the Kemit are texts for a career. Jurjens takes the many dated copies of Khety as a sign of training.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb3e4",
+      "text": "A papyrus from the village names eight authors and sets books above tombs.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "dmoauthors",
+        "passageId": "dmgauthorsbook"
+       },
+       {
+        "sourceId": "dmoauthors",
+        "passageId": "dmgauthorsnames"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb3h0": "compatible",
+       "dmb3h2": "favours"
+      },
+      "why": "Someone there admired these writers. The passage stands in a teaching, so admiration was itself a lesson.",
+      "origin": "demo"
+     },
+     {
+      "id": "dmb3e5",
+      "text": "Love songs and tales were copied as well.",
+      "kind": "textual",
+      "refs": [
+       {
+        "locator": "ORAEC 40, sentence 505"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "dmb3h0": "against",
+       "dmb3h1": "compatible",
+       "dmb3h2": "favours"
+      },
+      "why": "The corpus has more than a dozen ostraca with love songs from the village. They train no one to write a letter. The tale of Horus and Set, on papyrus, ends with the note that it was finished “in Thebes, in the Place of Truth”.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "dmb3s0",
+      "year": 1972,
+      "yearLabel": "Twentieth century",
+      "view": "The ostraca are published as a mass and are commonly called school texts.",
+      "cause": "framing",
+      "why": "Mistakes, set texts and dates seemed to speak for pupils. The early publications were not read here.",
+      "refs": [
+       {
+        "publicationId": "dmpjurjens",
+        "locator": "Abstract, on the “presumed educational context”"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "dmb3s1",
+      "year": 2021,
+      "yearLabel": "2021",
+      "view": "Jurjens studies the dates on copies of Khety.",
+      "cause": "new-method",
+      "why": "The dates are examined as a group, with their place and handwriting.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc17"
+      ]
+     },
+     {
+      "id": "dmb3s2",
+      "year": 2024,
+      "yearLabel": "2024",
+      "view": "Motte finds writers of all stages behind the copies of the Kemit.",
+      "cause": "rereading",
+      "why": "Layout, colophons and corrections are read as traces of practice.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "dmc18"
+      ]
+     }
+    ],
+    "assessment": "There is no single reason. The names in the colophons are those of working men and their assistants, and the dates show steady work in small portions. This fits training on the job better than a school for children. The word “school text” should therefore be used with care: it is right about learning and misleading about age and place. That the texts were also loved is said by the village’s own library, and the love songs agree with it. How large each share was cannot be counted from the pieces that carry names or dates, because they are few.",
+    "unresolved": [
+     "How old the writers were.",
+     "Whether a date marks a lesson, a correction or a day of free time.",
+     "Whether copies with names are typical of the hundreds without."
+    ],
+    "steps": [
+     {
+      "id": "dmb3t0",
+      "text": "Read ORAEC 604 and count the sentences between two dates."
+     },
+     {
+      "id": "dmb3t1",
+      "text": "List every person named on a literary ostracon and look for the title."
+     },
+     {
+      "id": "dmb3t2",
+      "text": "Compare the texts found as papyrus with those found on ostraca."
+     }
+    ],
+    "decisive": [
+     "A letter or record that mentions lessons in the village.",
+     "A study of hands that finds one writer in both exercises and accounts."
+    ],
+    "inaccessible": [
+     "The articles of Jurjens and Motte were read in the abstract only.",
+     "McDowell’s and Gasse’s studies of training in the village are known by name and were not read.",
+     "Handwriting could not be judged, because no photographs were used."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -6787,6 +8634,208 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmfostracadates",
+    "projectId": "pdmdemo",
+    "title": "On which days were the ostraca dated?",
+    "question": "Was literature copied on the days when the crew did not work?",
+    "queries": [],
+    "table": {
+     "columns": [
+      "Dates between or after the lines",
+      "On the 9th, 10th, 19th, 20th, 29th or 30th"
+     ],
+     "rows": [
+      {
+       "label": "ORAEC 117: Hymn to the Nile",
+       "cells": [
+        "III Akhet 10",
+        "III Akhet 10"
+       ],
+       "oraec": "117"
+      },
+      {
+       "label": "ORAEC 1300: Satirical letter, western Thebes",
+       "cells": [
+        "III Peret 29",
+        "III Peret 29"
+       ],
+       "oraec": "1300"
+      },
+      {
+       "label": "ORAEC 1493: Khety, temple of Mentuhotep",
+       "cells": [
+        "I Akhet 5",
+        "–"
+       ],
+       "oraec": "1493"
+      },
+      {
+       "label": "ORAEC 1553: Khety",
+       "cells": [
+        "III Shemu 13",
+        "–"
+       ],
+       "oraec": "1553"
+      },
+      {
+       "label": "ORAEC 1618: Khety, Ramesseum",
+       "cells": [
+        "II Akhet 8",
+        "–"
+       ],
+       "oraec": "1618"
+      },
+      {
+       "label": "ORAEC 1645: Hymn to the Nile, western Thebes",
+       "cells": [
+        "III Shemu 28; IV Shemu 7",
+        "–"
+       ],
+       "oraec": "1645"
+      },
+      {
+       "label": "ORAEC 1698: Satirical letter",
+       "cells": [
+        "III Shemu 23",
+        "–"
+       ],
+       "oraec": "1698"
+      },
+      {
+       "label": "ORAEC 1916: Khety, western Thebes",
+       "cells": [
+        "II Peret 5",
+        "–"
+       ],
+       "oraec": "1916"
+      },
+      {
+       "label": "ORAEC 2414: Khety, Qurna",
+       "cells": [
+        "II Shemu 24",
+        "–"
+       ],
+       "oraec": "2414"
+      },
+      {
+       "label": "ORAEC 2485: Satirical letter",
+       "cells": [
+        "III Peret 22",
+        "–"
+       ],
+       "oraec": "2485"
+      },
+      {
+       "label": "ORAEC 3605: Teaching of a Man for his Son",
+       "cells": [
+        "IV Peret 24",
+        "–"
+       ],
+       "oraec": "3605"
+      },
+      {
+       "label": "ORAEC 3811: Khety",
+       "cells": [
+        "I Shemu 13; I Shemu 19",
+        "I Shemu 19"
+       ],
+       "oraec": "3811"
+      },
+      {
+       "label": "ORAEC 604: Khety",
+       "cells": [
+        "III Akhet 14; III Akhet 21; III Akhet 24; Akhet 4; Akhet 8; IV Akhet 21",
+        "–"
+       ],
+       "oraec": "604"
+      },
+      {
+       "label": "ORAEC 757: Satirical letter",
+       "cells": [
+        "III Shemu 16",
+        "–"
+       ],
+       "oraec": "757"
+      },
+      {
+       "label": "ORAEC 888: Satirical letter",
+       "cells": [
+        "IV Akhet 22; IV Akhet 23; II Peret 27",
+        "–"
+       ],
+       "oraec": "888"
+      },
+      {
+       "label": "All dates",
+       "cells": [
+        "24",
+        "3 (by chance one would expect 4.8)"
+       ]
+      }
+     ],
+     "method": "Ostraca from western Thebes whose title in the corpus names a teaching, Kemit, the satirical letter or the Nile hymn. Dates are read from the transcription, without the brackets of the editors, so several readings are uncertain. A date counts once in a text. Year dates that belong to the story of Sinuhe are not counted, because Sinuhe is not in the list. A date whose number is lost is left out."
+    },
+    "reading": "Three of 24 dates fall on free days, where chance would give 4.8. That is too small a difference to show that writers avoided them. It does show that copying was no pastime for free days only. The ostracon with six dates took more than a month.",
+    "limits": "Love songs and tales were not searched for dates. Six dates come from one piece and are not independent. A date may mark the day of a correction. Festivals, on which nobody worked, are not taken into account. Eyre (p. 247) says that the crew “did not normally work” on the ninth and tenth days, so there were exceptions.",
+    "known": "Jurjens (2021) studied the dates on copies of Khety and found that scribes wrote all year round, during the working week and at the weekend. The small count here agrees.",
+    "weight": "exploratory",
+    "procedure": {
+     "steps": [
+      "Take the ostraca from western Thebes with a teaching, the Kemit, the satirical letter or the hymn to the Nile, and keep those that carry a day between or after their lines.",
+      "Leave out dates that belong to the text itself.",
+      "Count the days that fall on the last two of each ten.",
+      "Compare with the number to be expected if all days were alike."
+     ],
+     "parameters": [
+      {
+       "label": "Free days",
+       "value": "9, 10, 19, 20, 29 and 30 of each month"
+      },
+      {
+       "label": "Expected share",
+       "value": "one day in five"
+      }
+     ],
+     "coverage": "15 ostraca with 24 dates.",
+     "script": "scripts/corpus-tables.mjs, table “ostracadates”",
+     "sensitivity": "If only the tenth days count as free, one date falls on them where 2.4 would be expected. That one is uncertain, because the corpus gives day 11 as a second reading (ORAEC 117)."
+    },
+    "examples": [
+     {
+      "oraec": "604",
+      "note": "Khety with six dates."
+     },
+     {
+      "oraec": "117",
+      "note": "Hymn to the Nile, on a tenth day."
+     },
+     {
+      "oraec": "3811",
+      "note": "Khety, begun or read on the 13th and the 19th."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "p. 247"
+     },
+     {
+      "publicationId": "dmpjurjens",
+      "locator": "Abstract"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "dmokhetydated",
+      "passageId": "dmgkhetydateddates"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "connections": [
@@ -6977,6 +9026,62 @@
      }
     ],
     "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy7",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "source",
+     "id": "dmoauthors"
+    },
+    "to": {
+     "kind": "source",
+     "id": "dmokhetydated"
+    },
+    "label": "praises the author of",
+    "standing": "attested",
+    "argument": "Khety is named and called the first of them.",
+    "against": "That Khety wrote this teaching is the belief of the later text. His authorship cannot be checked.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmoauthors",
+      "passageId": "dmgauthorsnames"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmy8",
+    "projectId": "pdmdemo",
+    "from": {
+     "kind": "source",
+     "id": "dmokemit"
+    },
+    "to": {
+     "kind": "concept",
+     "id": "dmkcrew"
+    },
+    "label": "was a means of training for",
+    "standing": "inferred",
+    "argument": "The colophon names a draughtsman of the Place of Truth and his assistant.",
+    "against": "One colophon does not show how most of the crew learned to write.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmokemit",
+      "passageId": "dmgkemitcolophon"
+     }
+    ],
+    "claimIds": [
+     "dmc18"
+    ],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -7352,6 +9457,68 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjrestdays",
+    "projectId": "pdmdemo",
+    "kind": "assumption",
+    "title": "The ninth and tenth days were free",
+    "statement": "The crew did not normally work on the last two days of each ten.",
+    "standing": "supported",
+    "alternatives": [
+     {
+      "id": "dmjrestdaysa0",
+      "text": "Only the tenth was regularly free, or practice changed from reign to reign.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The count of dates on free days has no meaning.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "dmpeyre",
+      "locator": "p. 247"
+     }
+    ],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "dmjnamedcopies",
+    "projectId": "pdmdemo",
+    "kind": "assumption",
+    "title": "Signed copies stand for the rest",
+    "statement": "The people in the colophons are the kind of people who wrote the unsigned pieces.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "dmjnamedcopiesa0",
+      "text": "Only finished and good copies were signed, and beginners remain invisible.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "Children may have written most of the ostraca.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "dmokemit",
+      "passageId": "dmgkemitcolophon"
+     },
+     {
+      "sourceId": "dmokhetynames",
+      "passageId": "dmgkhetynamescolophon"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -7471,6 +9638,26 @@
     {
      "label": "Abstract",
      "text": "It is shown that Antoine’s conclusion that the workforce still functioned under a third reign following the Renaissance is highly unlikely."
+    }
+   ]
+  },
+  {
+   "id": "dmsjurjens",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "From the dates themselves can be deduced that scribes conducted their literary activities all year round, both during the working week and at the weekend."
+    }
+   ]
+  },
+  {
+   "id": "dmsmotte",
+   "projectId": "pdmdemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "These practices revealed a complex network, from beginning students to senior scribes, through assistant scribes and early career scribes, which contributed to the crafting and the transmission of scribal knowledge during the New Kingdom."
     }
    ]
   }

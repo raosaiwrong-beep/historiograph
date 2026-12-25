@@ -16,8 +16,8 @@
     {
      "id": "rlh2",
      "text": "When did Set become an enemy?",
-     "status": "open",
-     "note": "Breasted wrote in 1912 that the sources do not disclose how it happened."
+     "status": "partial",
+     "note": "Breasted wrote in 1912 that the sources do not disclose how it happened. The texts read here show him as enemy and helper in the same collections, from the pyramids to about 300 BCE. See the case “When did Set become an enemy?”."
     },
     {
      "id": "rlh3",
@@ -525,6 +525,32 @@
     "updatedAt": "2026-12-22T09:00:00.000Z"
    },
    {
+    "id": "rlpnegating",
+    "projectId": "prldemo",
+    "type": "article",
+    "title": "Negating Seth: Destruction as Vitality",
+    "authors": [
+     {
+      "family": "Arp-Neumann",
+      "given": "Janne"
+     }
+    ],
+    "editors": [],
+    "translators": [],
+    "year": 2021,
+    "containerTitle": "Numen",
+    "publisher": "Walter de Gruyter GmbH",
+    "volume": "68",
+    "issue": "2-3",
+    "pages": "157–179",
+    "doi": "10.1163/15685276-12341619",
+    "tags": [],
+    "recordSource": "crossref",
+    "notes": "Bibliographic record from Crossref. Quoted from the publisher’s abstract only.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
     "id": "rlprl3",
     "projectId": "prldemo",
     "type": "article",
@@ -763,6 +789,19 @@
     "hasFile": false,
     "addedAt": "2026-12-22T09:00:00.000Z",
     "provenance": "Selected passages from the Project Gutenberg edition, https://www.gutenberg.org/cache/epub/62434/pg62434-images.html. Lines were reflowed. Page numbers are those the edition marks for the printed book."
+   },
+   {
+    "id": "rlsnegating",
+    "projectId": "prldemo",
+    "publicationId": "rlpnegating",
+    "name": "Abstract (quoted sentences only)",
+    "kind": "excerpt",
+    "pageCount": 1,
+    "charCount": 185,
+    "labelKind": "section",
+    "hasFile": false,
+    "addedAt": "2026-12-22T09:00:00.000Z",
+    "provenance": "Sentences quoted from the abstract that the publisher deposited with Crossref. The work itself was not consulted, so nothing here has a page number."
    }
   ],
   "annotations": [],
@@ -1625,6 +1664,46 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlc21",
+    "projectId": "prldemo",
+    "publicationId": "rlpnegating",
+    "quotation": "was not done with malicious intent, but to highlight this god’s role, which was important for the context of the image",
+    "anchor": {
+     "sourceId": "rlsnegating",
+     "start": 66,
+     "end": 184
+    },
+    "normalized": "Damage to images of Set marks his part in the scene. It is no sign that his cult was being abolished.",
+    "normalizedOrigin": "demo",
+    "locator": "Abstract",
+    "type": "interpretive",
+    "discipline": "History of religion",
+    "periodStart": null,
+    "periodEnd": null,
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "sourceRefs": [],
+    "nameIds": [
+     "rlnseth"
+    ],
+    "evidence": [],
+    "confidence": "moderate",
+    "status": "located",
+    "history": [
+     {
+      "status": "located",
+      "at": "2026-12-22T09:00:00.000Z",
+      "by": "system",
+      "note": "The quotation was matched word for word in the publisher’s abstract. The work itself was not consulted."
+     }
+    ],
+    "origin": "demo",
+    "notes": "Only the abstract was read. The examples on which the article rests are not known here.",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "relations": [
@@ -1808,6 +1887,17 @@
     "type": "similar",
     "basis": "inferred",
     "rationale": "Both ask how local gods came to form one pantheon. Petrie answers with the merging of tribes; Bussmann finds towns a weak explanation and does not discuss tribes in the abstract.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlt17",
+    "projectId": "prldemo",
+    "from": "rlc21",
+    "to": "rlc06",
+    "type": "challenges-assumption",
+    "basis": "inferred",
+    "rationale": "Petrie speaks of a time when Set was suppressed. If damage to an image can mark his part in the scene, it is no proof of suppression.",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2113,7 +2203,7 @@
     "kind": "custom",
     "title": "Set seen only through his enemies",
     "reasoning": "The older books quoted here ask when Set became evil. The tale of Horus and Set, written long after the myth, still gives him a claim to the throne.",
-    "limitations": "No recent study of Set was quoted. Herman te Velde’s Seth, God of Confusion (1967) was not consulted.",
+    "limitations": "Of recent studies only the abstract of Arp-Neumann (2021) was read. Herman te Velde’s Seth, God of Confusion (1967) was not consulted.",
     "nextStep": "Collect dated personal names formed with Set and titles of his priests, and compare them with the myths, period by period.",
     "claimIds": [
      "rlc05",
@@ -2150,6 +2240,28 @@
     "state": "well-established",
     "known": "Budge built his argument on such phrases in 1904.",
     "createdAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlu4",
+    "projectId": "prldemo",
+    "key": "demo-rl-4",
+    "kind": "custom",
+    "title": "Where exactly late scribes avoided the name of Set",
+    "reasoning": "Comparison of two copies shows three exchanged names among some thirty spells.",
+    "limitations": "The result depends on one Ptolemaic papyrus.",
+    "nextStep": "Add dated copies from the Twenty-first Dynasty to the Saite Period and record, spell by spell, whether the name is kept, exchanged or damaged.",
+    "claimIds": [
+     "rlc21"
+    ],
+    "conceptIds": [
+     "rlkrole"
+    ],
+    "publicationIds": [],
+    "status": "pursuing",
+    "origin": "demo",
+    "state": "partly-studied",
+    "known": "The proscription is much discussed (Arp-Neumann 2021, abstract). A comparison spell by spell was not found in the works read. The Totenbuch-Projekt may already hold the data.",
+    "createdAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "notes": [
@@ -2173,7 +2285,7 @@
     "id": "rlz3",
     "projectId": "prldemo",
     "title": "How firm is the ground?",
-    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Osiris is named in private tombs of the Fifth Dynasty, for example ORAEC 10795 and 11904, already as a god of the dead.\n- King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).\n- The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).\n- The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).\n- “Sole god” is said of Wepwawet and of Osiris before Akhenaten (BM EA 893, line 13; BM EA 9900, Chapter 173).\n- In year 5 the king still received reports about offerings to all gods of Memphis (pGurob I.1).\n\n#### Widely accepted interpretation\n\n- The cult of the Aten grew out of Egyptian worship of the sun (Hall 1923, p. 257; Gunn 1923, pp. 174–175).\n- Other gods were still worshipped at Amarna [[claim:rlc13]].\n- Amenhotep III and Akhenaten did not reign together for long [[claim:rlc12]]. Lull (2019, pp. 79–80) allows at most about two years, because the docket of the Amarna letter EA 27 is now read as year 2.\n\n#### Disputed\n\n- Whether the religion of Akhenaten should be called monotheism [[claim:rlc04]] [[claim:rlc14]].\n- Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).\n- Whether the first Aten was Amenhotep III [[claim:rlc11]].\n- Whether the fragments from Abusir are the oldest Pyramid Texts [[claim:rlc17]]. The authors say “may”.\n- Whether the denial in the Great Hymn means that no other god exists. The translations of Davies and of the corpus differ.\n\n#### Without sufficient support\n\n- That Egyptian religion began with one god for each tribe [[claim:rlc01]]. There are no texts of that age.\n- That the reform came from Asia through the king’s mother [[claim:rlc19]]. The god’s own name is made of Egyptian gods.\n- That Osiris was a god of Busiris before he ruled the dead [[claim:rlc07]]. The oldest texts connect him with Busiris and with the dead at once.\n- That nobody dared to speak the name of Osiris under Akhenaten (Breasted 1912, p. 340). Three texts dated to the reign do so; their year is not known.",
+    "body": "Main statements of this project, sorted after the source review of December 2026. The review was made by an AI assistant and not by an Egyptologist.\n\n#### Established\n\n- Osiris is named in private tombs of the Fifth Dynasty, for example ORAEC 10795 and 11904, already as a god of the dead.\n- King Peribsen of the Second Dynasty wrote his name under the animal of Set (King and Hall 1906, Chapter II).\n- The phrase “he who is in his disk” is older than the reign of Amenhotep III: it stands in the papyrus of Nu (ORAEC 67), and the spell itself is already Coffin Texts spell 335 (de Buck 1951, p. xiv).\n- The sun’s disk was addressed as a god before Akhenaten, on the stela of Suty and Hor (Hall 1923, p. 257).\n- “Sole god” is said of Wepwawet and of Osiris before Akhenaten (BM EA 893, line 13; BM EA 9900, Chapter 173).\n- In year 5 the king still received reports about offerings to all gods of Memphis (pGurob I.1).\n- Set is both helper and enemy in the pyramid of Pepi I (ORAEC 2156, 2818) and in a papyrus of about 300 BCE (ORAEC 11, 3).\n\n#### Widely accepted interpretation\n\n- The cult of the Aten grew out of Egyptian worship of the sun (Hall 1923, p. 257; Gunn 1923, pp. 174–175).\n- Other gods were still worshipped at Amarna [[claim:rlc13]].\n- Amenhotep III and Akhenaten did not reign together for long [[claim:rlc12]]. Lull (2019, pp. 79–80) allows at most about two years, because the docket of the Amarna letter EA 27 is now read as year 2.\n- Set was honoured by kings of the Nineteenth Dynasty (ORAEC 46, 112).\n\n#### Disputed\n\n- Whether the religion of Akhenaten should be called monotheism [[claim:rlc04]] [[claim:rlc14]].\n- Whether šw in the name of the Aten is “light” or a god Shu (Gunn 1923, pp. 174–175).\n- Whether the first Aten was Amenhotep III [[claim:rlc11]].\n- Whether the fragments from Abusir are the oldest Pyramid Texts [[claim:rlc17]]. The authors say “may”.\n- Whether the denial in the Great Hymn means that no other god exists. The translations of Davies and of the corpus differ.\n- Whether damage to his images shows hostility (against it Arp-Neumann 2021, abstract).\n\n#### Without sufficient support\n\n- That Egyptian religion began with one god for each tribe [[claim:rlc01]]. There are no texts of that age.\n- That the reform came from Asia through the king’s mother [[claim:rlc19]]. The god’s own name is made of Egyptian gods.\n- That Osiris was a god of Busiris before he ruled the dead [[claim:rlc07]]. The oldest texts connect him with Busiris and with the dead at once.\n- That nobody dared to speak the name of Osiris under Akhenaten (Breasted 1912, p. 340). Three texts dated to the reign do so; their year is not known.\n- That Set was removed from the Book of the Dead. The Turin papyrus names him in twenty-four of the spells compared.",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
    }
@@ -2199,7 +2311,10 @@
     "dateNotBefore": -2375,
     "dateNotAfter": -2181,
     "description": "Spells for the dead king, first inscribed in the pyramid of Unas. They mix a solar and an Osirian hereafter.",
-    "ids": {},
+    "ids": {
+     "oraec": "oraec2156",
+     "tla": "6TPCHIUAF5E6RD7APA46BG75Y4"
+    },
     "events": [
      {
       "id": "rlepyramidabusir",
@@ -2211,7 +2326,235 @@
       "origin": "demo"
      }
     ],
-    "passages": [],
+    "passages": [
+     {
+      "id": "rlgpyramidladder",
+      "label": "Spell 478, pyramid of Pepi I",
+      "versions": [
+       {
+        "id": "rlvpyramidladderli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "j:(n)ḏ ḥr=ṯ mꜣq,t Stš […] ꜥḥꜥ mꜣq,t Stš",
+        "credit": "Doris Topmann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2156)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidladderla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Sei gegrüßt, Leiter des Seth! […] Stehe, Leiter des Seth!",
+        "credit": "Doris Topmann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2156)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidladderlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Greeting to you, ladder (of) Set! […] Stand, ladder (of) Set!",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidladderen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Hail to you, ladder of Set! […] Stand, ladder of Set!",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "j:(n)ḏ",
+        "form": "nḏ",
+        "lemma": "854522",
+        "gloss": "begrüßen",
+        "pos": "verb",
+        "verb": "imperative, prefixed"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107510",
+        "gloss": "Gesicht",
+        "pos": "noun"
+       },
+       {
+        "w": "=ṯ",
+        "form": "=ṯ",
+        "lemma": "10120",
+        "gloss": "[Suffix Pron. sg.2.f.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mꜣq,t",
+        "form": "mꜣq.t",
+        "lemma": "67450",
+        "gloss": "Leiter",
+        "pos": "noun"
+       },
+       {
+        "w": "Stš",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜥḥꜥ",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "stehen; aufstehen",
+        "pos": "verb",
+        "verb": "imperative"
+       },
+       {
+        "w": "mꜣq,t",
+        "form": "mꜣq.t",
+        "lemma": "67450",
+        "gloss": "Leiter",
+        "pos": "noun"
+       },
+       {
+        "w": "Stš",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmpyramidladder0",
+        "text": "Set’s ladder takes the dead king to heaven. The same spell names a “ladder of the god” beside it.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "rlgpyramidbound",
+      "label": "Spell 357, pyramid of Pepi I",
+      "versions": [
+       {
+        "id": "rlvpyramidboundli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḥ(w)i̯.n=f n=k Stš qꜣs",
+        "credit": "Doris Topmann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2818)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidboundla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Er hat dir Seth geschlagen, so daß er gebunden ist.",
+        "credit": "Doris Topmann, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2818)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidboundlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "He has struck for you Set, (he being) bound.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvpyramidbounden",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "He has struck Set for you, so that he is bound.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḥ(w)i̯.n",
+        "form": "ḥwi̯",
+        "lemma": "854530",
+        "gloss": "schlagen",
+        "pos": "verb",
+        "verb": "suffix conjugation, n-form"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "für (jmd.)",
+        "pos": "preposition"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Stš",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "qꜣs",
+        "form": "qꜣs",
+        "lemma": "159470",
+        "gloss": "binden; fesseln",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine"
+       }
+      ],
+      "language": [
+       {
+        "id": "rlipyramidbound0",
+        "topic": "grammar",
+        "at": "qꜣs",
+        "text": "Taken by the editors as a stative, “being bound”. It describes the state that follows the blow.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmpyramidbound0",
+        "text": "Horus is the one who strikes. The king is here Osiris.",
+        "kind": "textual",
+        "origin": "demo"
+       },
+       {
+        "id": "rlmpyramidbound1",
+        "text": "Both spells stand in one pyramid. The king needed the ladder of the god whom another spell shows in bonds.",
+        "kind": "interpretation",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
     "provenance": "Described from Breasted (1912) and from the abstracts of Peterková Hlouchová and Krejčí (2025) and Campagno (2026).",
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
@@ -6733,6 +7076,1459 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlonubook",
+    "projectId": "prldemo",
+    "title": "Book of the Dead of Nu",
+    "aliases": [
+     "pNu",
+     "pLondon BM EA 10477"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pLondon BM EA 10477",
+    "language": "Middle Egyptian",
+    "script": "Cursive hieroglyphs",
+    "genre": "Funerary texts",
+    "findspot": "Thebes",
+    "holding": "British Museum, London",
+    "dynasty": "18",
+    "reign": "Amenhotep II",
+    "dateLabel": "Reign of Amenhotep II",
+    "dateNotBefore": -1425,
+    "dateNotAfter": -1397,
+    "description": "One of the fullest copies of the New Kingdom. It is set here beside a copy more than a thousand years later.",
+    "ids": {
+     "oraec": "oraec715",
+     "tla": "63CTJOSBLFGS7FKJODQOR7A2DA"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgnubookeye",
+      "label": "Spell 112, line 6",
+      "versions": [
+       {
+        "id": "rlvnubookeyeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "m=k jr,t=j mj sqr pf jri̯.n Swtj r jr,t=j",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec715)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnubookeyela",
+        "kind": "translation",
+        "language": "German",
+        "text": "\"Siehe, mein Auge (fühlt sich an) wie jene Wunde, die Seth meinem Auge beigebracht hat\".",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec715)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnubookeyelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Look you, my eye (is) like that wound that Set did against my eye.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnubookeyeen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "See, my eye is like that wound which Set gave to my eye.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "siehe!",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du [pron. suff. 2. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr,t",
+        "form": "jr.t",
+        "lemma": "28250",
+        "gloss": "Auge",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "sqr",
+        "form": "sqr",
+        "lemma": "146210",
+        "gloss": "Verletzung",
+        "pos": "noun"
+       },
+       {
+        "w": "pf",
+        "form": "pf",
+        "lemma": "59880",
+        "gloss": "jener, [pron. dem. masc.sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen, tun, fertigen",
+        "pos": "verb"
+       },
+       {
+        "w": "Swtj",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "GN/Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "gegen (Personen), zum (Lohn) [Richtg., Zweck]",
+        "pos": "preposition"
+       },
+       {
+        "w": "jr,t",
+        "form": "jr.t",
+        "lemma": "28250",
+        "gloss": "Auge",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "ich [pron. suff. 1. sg.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "rlinubookeye0",
+        "topic": "grammar",
+        "at": "jri̯.n Swtj",
+        "text": "Relative form of the past: “that Set did”.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmnubookeye0",
+        "text": "Horus is speaking.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "rlgnubookbowl",
+      "label": "Spell 134, line 14",
+      "versions": [
+       {
+        "id": "rlvnubookbowlli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd-mdw ḥr bjk ꜥḥꜥ ḥḏ,t m tp=f Jtm,w Šw Tfn,t Gbb Nw,t Wsjr Ꜣs,t Swtj Nb,t-ḥw,t zẖꜣ(.w) m ztj ḥr mḥ,t mꜣu̯i̯.t rḏi̯(.w) m wjꜣ pn ḥnꜥ twt n ꜣḫ pn mri̯.y=k sjqr=f wrḥ.w m ḥkn,w",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1005)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnubookbowlla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Über einen Falken zu rezitieren, auf dessen Kopf die weiße Krone steht, (außerdem) Atum, Schu, Tefnut, Geb, Nut, Osiris, Isis, Seth und Nephthys, mit Ocker auf eine neue Schale gemalt und in diese Barke gelegt, zusammen mit einem Bild dieses \"Verklärten\", dessen Auszeichnung du wünschen wirst, gesalbt mit Hekenu-Öl.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1005)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvnubookbowlen",
+        "kind": "translation",
+        "language": "English",
+        "text": "To be recited over a falcon that stands with the White Crown on its head, with Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Set and Nephthys drawn in ochre on a new bowl and put into this boat, together with an image of this transfigured one whose excellence you wish, anointed with heknu oil.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḏd-mdw",
+        "form": "ḏd-mdw",
+        "lemma": "186050",
+        "gloss": "Worte sprechen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf, über, vor, hinter [lok.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "bjk",
+        "form": "bjk",
+        "lemma": "54680",
+        "gloss": "Falke",
+        "pos": "noun"
+       },
+       {
+        "w": "ꜥḥꜥ",
+        "form": "ꜥḥꜥ",
+        "lemma": "851887",
+        "gloss": "stehen, aufstehen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥḏ,t",
+        "form": "ḥḏ.t",
+        "lemma": "112440",
+        "gloss": "[weiße, oberägyptische Krone]",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tp",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Kopf, vorderes/oberes Ende",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Jtm,w",
+        "form": "Jtm.w",
+        "lemma": "33040",
+        "gloss": "GN/Atum",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Šw",
+        "form": "Šw",
+        "lemma": "152710",
+        "gloss": "GN/Schu",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Tfn,t",
+        "form": "Tfn.t",
+        "lemma": "171880",
+        "gloss": "GN/Tefnut",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Gbb",
+        "form": "Gbb",
+        "lemma": "167010",
+        "gloss": "GN/Geb",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Nw,t",
+        "form": "Nw.t",
+        "lemma": "80940",
+        "gloss": "GN/Nut",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Wsjr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "GN/Osiris",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Ꜣs,t",
+        "form": "Ꜣs.t",
+        "lemma": "271",
+        "gloss": "Isis",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Swtj",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "GN/Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Nb,t-ḥw,t",
+        "form": "Nb.t-ḥw.t",
+        "lemma": "82260",
+        "gloss": "GN/Nephthys",
+        "pos": "god’s name"
+       },
+       {
+        "w": "zẖꜣ(.w)",
+        "form": "zẖꜣ",
+        "lemma": "600375",
+        "gloss": "schreiben, malen, als Schreiber arbeiten",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels, durch [instr.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ztj",
+        "form": "ztj",
+        "lemma": "147520",
+        "gloss": "Ocker",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf, über, vor, hinter [lok.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḥ,t",
+        "form": "mḥ.t",
+        "lemma": "73530",
+        "gloss": "Schale, Napf",
+        "pos": "noun"
+       },
+       {
+        "w": "mꜣu̯i̯.t",
+        "form": "mꜣw",
+        "lemma": "66150",
+        "gloss": "neu",
+        "pos": "adjective"
+       },
+       {
+        "w": "rḏi̯(.w)",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "legen, setzen",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wjꜣ",
+        "form": "wjꜣ",
+        "lemma": "44020",
+        "gloss": "Schiff, Prozessionsbarke",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "twt",
+        "form": "twt",
+        "lemma": "170470",
+        "gloss": "Statue, Bild",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜣḫ",
+        "form": "ꜣḫ",
+        "lemma": "203",
+        "gloss": "Verklärter (seliger Toter)",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mri̯.y",
+        "form": "mri̯",
+        "lemma": "72470",
+        "gloss": "wünschen",
+        "pos": "verb"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du [pron. suff. 2. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "sjqr",
+        "form": "sjqr",
+        "lemma": "128590",
+        "gloss": "jemanden auszeichnen, befördern",
+        "pos": "verb"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "wrḥ.w",
+        "form": "wrḥ",
+        "lemma": "48030",
+        "gloss": "aufstreichen, salben",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels, durch [instr.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥkn,w",
+        "form": "ḥkn.w",
+        "lemma": "110870",
+        "gloss": "[heiliges Öl]",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmnubookbowl0",
+        "text": "An instruction for a rite. Set has his place among the nine gods of Heliopolis.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rloturinbook",
+    "projectId": "prldemo",
+    "title": "Book of the Dead of Iufankh",
+    "aliases": [
+     "pTurin 1791"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pTurin Museo Egizio 1791",
+    "language": "Middle Egyptian",
+    "script": "Hieroglyphic",
+    "genre": "Funerary texts",
+    "findspot": "Thebes",
+    "holding": "Museo Egizio, Turin",
+    "dynasty": "Ptolemaic",
+    "dateLabel": "Ptolemaic Period",
+    "dateNotBefore": -332,
+    "dateNotAfter": -30,
+    "description": "The long copy from which modern scholars took the numbers of the spells. It exchanges the name of Set in some places and keeps it in many more.",
+    "ids": {
+     "oraec": "oraec1037",
+     "tla": "H2HW7WDYJFAVXJULW7TIT66J4M"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgturinbookeye",
+      "label": "Spell 112, line 4",
+      "versions": [
+       {
+        "id": "rlvturinbookeyeli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "m=k jr,t=j mj sqr pw jri̯.tn Jnp,w r jr,t=j",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1037)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookeyela",
+        "kind": "translation",
+        "language": "German",
+        "text": "\"Siehe, mein Auge entspricht diesem Schlag, den Anubis gegen mein Auge getan hat.\"",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec1037)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookeyelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Look you, my eye (is) like this wound that Anubis did against my eye.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookeyeen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "See, my eye is like this blow that Anubis gave to my eye.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64440",
+        "gloss": "siehe!",
+        "pos": "particle"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "du",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jr,t",
+        "form": "jr.t",
+        "lemma": "28290",
+        "gloss": "Auge (einer Gottheit)",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "mein [Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "mj",
+        "form": "mj",
+        "lemma": "850796",
+        "gloss": "wie",
+        "pos": "preposition"
+       },
+       {
+        "w": "sqr",
+        "form": "sqr",
+        "lemma": "854551",
+        "gloss": "schlagen",
+        "pos": "verb"
+       },
+       {
+        "w": "pw",
+        "form": "pw",
+        "lemma": "851517",
+        "gloss": "dieser [Dem. Pron. sg.m.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "jri̯.tn",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "machen",
+        "pos": "verb"
+       },
+       {
+        "w": "Jnp,w",
+        "form": "Jnp.w",
+        "lemma": "27360",
+        "gloss": "Anubis",
+        "pos": "god’s name"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "gegen (Personen)",
+        "pos": "preposition"
+       },
+       {
+        "w": "jr,t",
+        "form": "jr.t",
+        "lemma": "28290",
+        "gloss": "Auge (einer Gottheit)",
+        "pos": "noun"
+       },
+       {
+        "w": "=j",
+        "form": "=j",
+        "lemma": "10030",
+        "gloss": "mein [Suffix Pron. sg.1.c.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "rliturinbookeye0",
+        "topic": "grammar",
+        "at": "jri̯.tn",
+        "text": "Late spelling of the same relative form. The verb has not changed. Only its subject has.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmturinbookeye0",
+        "text": "The wound is the same and the culprit is another.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": [
+       {
+        "id": "rlxturinbookeye0",
+        "kind": "interpretation",
+        "at": "Jnp,w",
+        "question": "Why does Anubis stand where the older copy has Set?",
+        "certainty": "uncertain",
+        "settled": false,
+        "origin": "demo",
+        "options": [
+         {
+          "id": "rlxturinbookeye0o0",
+          "text": "The scribe avoided the name of an enemy",
+          "argument": "In spell 134 and spell 96 of the same papyrus the name is also missing where the copy of Nu has it."
+         },
+         {
+          "id": "rlxturinbookeye0o1",
+          "text": "A slip, or a different model",
+          "argument": "Four sentences later the older copy has Set turn into a pig. A scribe who wished to avoid him would have to rewrite the story."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rlgturinbookbowl",
+      "label": "Spell 134, line 8",
+      "versions": [
+       {
+        "id": "rlvturinbookbowlli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "ḏd-mdw ḥr bjk m wjꜣ ḥḏ,t m tp=f twt n Jtm,w Šw Tfnw,t Gbb Nw,t Wsjr Ḥr,w ꜣs,t Nb,t-ḥw,t zẖꜣ.pl m ztj ḥr mḥ,t n-mꜣwj rḏi̯(.w) m wjꜣ pn ḥnꜥ twt n ꜣḫ pn ḏ,t=f m ꜥš mrḥ.w m mrḥ(,t) n.t ḥꜥ-nṯr m ḥkn,jw rḏi̯(.w) r pḥ,tw nn n nṯr.pl",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2352)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookbowlla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Über einem Falken in der Barke zu sprechen, mit der Weißen Krone auf seinem Kopf, und einem Bild von Atum, Schu und Tefnut, Geb und Nut, Osiris und Horus sowie Isis und Nephthys, aufgemalt mit nubischem Ocker auf eine neue Schale und in diese Barke gelegt, zusammen mit einem Bild dieses \"Verklärten\", dessen Gestalt aus Zedernholz (gefertigt) ist, gesalbt mit Salböl des Gottesleibs und mit Hekenu-Öl, indem es ans Ende dieser Götter plaziert ist.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec2352)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookbowlen",
+        "kind": "translation",
+        "language": "English",
+        "text": "To be recited over a falcon in the boat, with the White Crown on its head, and an image of Atum, Shu, Tefnut, Geb, Nut, Osiris, Horus, Isis and Nephthys, drawn in Nubian ochre on a new bowl and put into this boat, together with an image of this transfigured one, whose body is of cedar wood, anointed with ointment of the god’s flesh and with heknu oil. It is put at the back of these gods.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "ḏd-mdw",
+        "form": "ḏd-mdw",
+        "lemma": "186050",
+        "gloss": "Worte sprechen",
+        "pos": "verb"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf, über, vor, hinter [lok.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "bjk",
+        "form": "bjk",
+        "lemma": "54680",
+        "gloss": "Falke",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wjꜣ",
+        "form": "wjꜣ",
+        "lemma": "44020",
+        "gloss": "Schiff, Prozessionsbarke",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥḏ,t",
+        "form": "ḥḏ.t",
+        "lemma": "112440",
+        "gloss": "[weiße, oberägyptische Krone]",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "tp",
+        "form": "tp",
+        "lemma": "854577",
+        "gloss": "Kopf, vorderes/oberes Ende",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "twt",
+        "form": "twt",
+        "lemma": "170470",
+        "gloss": "Statue, Bild",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Jtm,w",
+        "form": "Jtm.w",
+        "lemma": "33040",
+        "gloss": "GN/Atum",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Šw",
+        "form": "Šw",
+        "lemma": "152710",
+        "gloss": "GN/Schu",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Tfnw,t",
+        "form": "Tfn.t",
+        "lemma": "171880",
+        "gloss": "GN/Tefnut",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Gbb",
+        "form": "Gbb",
+        "lemma": "167010",
+        "gloss": "GN/Geb",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Nw,t",
+        "form": "Nw.t",
+        "lemma": "80940",
+        "gloss": "GN/Nut",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Wsjr",
+        "form": "Wsjr",
+        "lemma": "49460",
+        "gloss": "GN/Osiris",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Ḥr,w",
+        "form": "Ḥr.w",
+        "lemma": "107500",
+        "gloss": "GN/Horus",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ꜣs,t",
+        "form": "Ꜣs.t",
+        "lemma": "271",
+        "gloss": "Isis",
+        "pos": "god’s name"
+       },
+       {
+        "w": "Nb,t-ḥw,t",
+        "form": "Nb.t-ḥw.t",
+        "lemma": "82260",
+        "gloss": "GN/Nephthys",
+        "pos": "god’s name"
+       },
+       {
+        "w": "zẖꜣ.pl",
+        "form": "zẖꜣ",
+        "lemma": "600375",
+        "gloss": "schreiben, malen, als Schreiber arbeiten",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in (der Art), als, von (Holz) [Eigenschaft, Material]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ztj",
+        "form": "ztj",
+        "lemma": "147520",
+        "gloss": "Ocker",
+        "pos": "noun"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "auf, über, vor, hinter [lok.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mḥ,t",
+        "form": "mḥ.t",
+        "lemma": "73530",
+        "gloss": "Schale, Napf",
+        "pos": "noun"
+       },
+       {
+        "w": "n-mꜣwj",
+        "form": "n-mꜣw.t",
+        "lemma": "79180",
+        "gloss": "neu",
+        "pos": "adjective"
+       },
+       {
+        "w": "rḏi̯(.w)",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "legen, setzen",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in, zu, an, aus [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "wjꜣ",
+        "form": "wjꜣ",
+        "lemma": "44020",
+        "gloss": "Schiff, Prozessionsbarke",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḥnꜥ",
+        "form": "ḥnꜥ",
+        "lemma": "850800",
+        "gloss": "zusammen mit",
+        "pos": "preposition"
+       },
+       {
+        "w": "twt",
+        "form": "twt",
+        "lemma": "170470",
+        "gloss": "Statue, Bild",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ꜣḫ",
+        "form": "ꜣḫ",
+        "lemma": "203",
+        "gloss": "Ach-Geist, Verklärter",
+        "pos": "noun"
+       },
+       {
+        "w": "pn",
+        "form": "pn",
+        "lemma": "59920",
+        "gloss": "dieser, [pron. dem. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "ḏ,t",
+        "form": "ḏ.t",
+        "lemma": "181350",
+        "gloss": "Gestalt",
+        "pos": "noun"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "er [pron. suff. 3. masc. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "in (der Art), als, von (Holz) [Eigenschaft, Material]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ꜥš",
+        "form": "ꜥš",
+        "lemma": "40940",
+        "gloss": "Konifere, 'Zeder'",
+        "pos": "noun"
+       },
+       {
+        "w": "mrḥ.w",
+        "form": "mrḥ",
+        "lemma": "72790",
+        "gloss": "salben",
+        "pos": "verb"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels, durch [instr.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "mrḥ(,t)",
+        "form": "mrḥ.t",
+        "lemma": "72840",
+        "gloss": "Salböl, Fett (allg. Bez.)",
+        "pos": "noun"
+       },
+       {
+        "w": "n.t",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "gehörig zu; [Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "ḥꜥ-nṯr",
+        "form": "ḥꜥ.w-nṯr",
+        "lemma": "102030",
+        "gloss": "Gottesleib",
+        "pos": "noun"
+       },
+       {
+        "w": "m",
+        "form": "m",
+        "lemma": "64360",
+        "gloss": "mittels, durch [instr.]",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḥkn,jw",
+        "form": "ḥkn.w",
+        "lemma": "110870",
+        "gloss": "[heiliges Öl]",
+        "pos": "noun"
+       },
+       {
+        "w": "rḏi̯(.w)",
+        "form": "rḏi̯",
+        "lemma": "851711",
+        "gloss": "legen, setzen",
+        "pos": "verb"
+       },
+       {
+        "w": "r",
+        "form": "r",
+        "lemma": "91900",
+        "gloss": "zu, bis, an, in [lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "pḥ,tw",
+        "form": "pḥ.wj",
+        "lemma": "61490",
+        "gloss": "das Ende",
+        "pos": "noun"
+       },
+       {
+        "w": "nn",
+        "form": "nn",
+        "lemma": "851523",
+        "gloss": "Dieses, [pron. dem.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Gen.]",
+        "pos": "adjective"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmturinbookbowl0",
+        "text": "Horus fills the empty place, and there are nine again. Three sentences earlier the same spell still speaks of the “gang of Set”.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "rlgturinbookiam",
+      "label": "Spell 8, line 3",
+      "versions": [
+       {
+        "id": "rlvturinbookiamli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "jnk Swtj (j)m(,j) nṯr.pl",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec12974)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookiamla",
+        "kind": "translation",
+        "language": "German",
+        "text": "Ich bin Seth, der zu den Göttern gehört.",
+        "credit": "Burkhard Backes, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec12974)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookiamlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "I (am) Set who-is-in (the) gods.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvturinbookiamen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "I am Set, who is among the gods.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "jnk",
+        "form": "jnk",
+        "lemma": "27940",
+        "gloss": "ich, [pron. abs. 1. sg.]",
+        "pos": "pronoun"
+       },
+       {
+        "w": "Swtj",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "GN/Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "(j)m(,j)",
+        "form": "jm.j",
+        "lemma": "25130",
+        "gloss": "zugehörig",
+        "pos": "adjective"
+       },
+       {
+        "w": "nṯr.pl",
+        "form": "nṯr",
+        "lemma": "90260",
+        "gloss": "Gott",
+        "pos": "noun"
+       }
+      ],
+      "language": [
+       {
+        "id": "rliturinbookiam0",
+        "topic": "grammar",
+        "at": "(j)m(,j)",
+        "text": "Adjective from the preposition m, “being in”. Read by the editors. The group could also be the plain preposition, “I am Set among the gods”.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmturinbookiam0",
+        "text": "The dead man speaks. The New Kingdom copy ORAEC 4004 has the same sentence.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlobremner",
+    "projectId": "prldemo",
+    "title": "Papyrus Bremner-Rhind",
+    "aliases": [
+     "pBM EA 10188"
+    ],
+    "category": "papyrus",
+    "evidence": [
+     "textual"
+    ],
+    "siglum": "pBM EA 10188",
+    "language": "Middle Egyptian",
+    "script": "Hieratic",
+    "genre": "Temple rituals",
+    "findspot": "Thebes",
+    "holding": "British Museum, London",
+    "dateLabel": "Last quarter of the 4th century BCE",
+    "dateNotBefore": -325,
+    "dateNotAfter": -300,
+    "description": "One roll with songs for Osiris and rites against the serpent Apophis. Set is an enemy in the first and a weapon in the second.",
+    "ids": {
+     "oraec": "oraec11",
+     "tla": "45APBFH7ENHZVHELL64L5XSRBY"
+    },
+    "events": [],
+    "passages": [
+     {
+      "id": "rlgbremnerpunished",
+      "label": "Songs of Isis and Nephthys, 2,19",
+      "signs": "𓋴𓏏𓈙𓀏 𓅓 𓈋𓅱𓅪 𓎟𓏏 𓁹𓈖 𓆑",
+      "versions": [
+       {
+        "id": "rlvbremnerpunishedli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "Stš ⟨⸮ḫsf?⟩ m ḏw nb jri̯.n=f",
+        "credit": "Frank Feder, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec11)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerpunishedla",
+        "kind": "translation",
+        "language": "German",
+        "text": "\"Seth ⟨ist bestraft worden⟩ für all das Böse, das er angerichtet hat!\"",
+        "credit": "Frank Feder, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec11)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerpunishedlit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "Set ⟨is punished (?)⟩ as (for) every evil that he did.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerpunisheden",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "Set ⟨is punished (?)⟩ for all the evil that he has done.",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "Stš",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "⟨⸮ḫsf?⟩",
+        "form": "ḫsf",
+        "lemma": "854535",
+        "gloss": "bestrafen",
+        "pos": "verb",
+        "verb": "old perfective (stative), masculine",
+        "state": "added"
+       },
+       {
+        "w": "m",
+        "form": "n",
+        "lemma": "78870",
+        "gloss": "wegen (Grund, Zweck)",
+        "pos": "preposition"
+       },
+       {
+        "w": "ḏw",
+        "form": "ḏw",
+        "lemma": "182860",
+        "gloss": "Böses",
+        "pos": "noun"
+       },
+       {
+        "w": "nb",
+        "form": "nb",
+        "lemma": "81660",
+        "gloss": "jeder",
+        "pos": "adjective"
+       },
+       {
+        "w": "jri̯.n",
+        "form": "jri̯",
+        "lemma": "851809",
+        "gloss": "[verbunden mit speziellem Objekt (allg.)]",
+        "pos": "verb",
+        "verb": "relative form, masculine"
+       },
+       {
+        "w": "=f",
+        "form": "=f",
+        "lemma": "10050",
+        "gloss": "[Suffix Pron. sg.3.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmbremnerpunished0",
+        "text": "The verb is supplied by the editors.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     },
+     {
+      "id": "rlgbremnerlance",
+      "label": "Book of overthrowing Apophis, 23,22",
+      "signs": "𓅓𓂝𓏏𓍔𓄿𓂡 𓈖 𓊃𓏏𓊌𓀏 𓁷𓏤 𓅘𓎛𓃀𓏏𓄹 𓎡",
+      "versions": [
+       {
+        "id": "rlvbremnerlanceli",
+        "kind": "transliteration",
+        "language": "Egyptian",
+        "text": "mtꜣ n Stš ḥr nḥb,t=k",
+        "credit": "Frank Feder, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerlancela",
+        "kind": "translation",
+        "language": "German",
+        "text": "\"Die Lanze des Seth steckt (\"ist\") in deinem Nacken!\"",
+        "credit": "Frank Feder, in the Thesaurus Linguae Aegyptiae, by way of ORAEC (oraec3)",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerlancelit",
+        "kind": "translation",
+        "style": "literal",
+        "language": "English",
+        "text": "(The) lance of Set (is) upon your neck.",
+        "credit": "Word-for-word rendering made for this demonstration from the analysis in the corpus. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       },
+       {
+        "id": "rlvbremnerlanceen",
+        "kind": "translation",
+        "style": "contextual",
+        "language": "English",
+        "text": "The lance of Set is in your neck!",
+        "credit": "Rendering of the German translation into English, made for this demonstration. Not a published translation",
+        "licence": "CC BY-SA 4.0",
+        "origin": "demo"
+       }
+      ],
+      "words": [
+       {
+        "w": "mtꜣ",
+        "form": "mtꜣy.t",
+        "lemma": "77400",
+        "gloss": "[ein Spieß]",
+        "pos": "noun"
+       },
+       {
+        "w": "n",
+        "form": "n.j",
+        "lemma": "850787",
+        "gloss": "[Genitiv (invariabel)]",
+        "pos": "adjective"
+       },
+       {
+        "w": "Stš",
+        "form": "Stẖ",
+        "lemma": "148520",
+        "gloss": "Seth",
+        "pos": "god’s name"
+       },
+       {
+        "w": "ḥr",
+        "form": "ḥr",
+        "lemma": "107520",
+        "gloss": "[lokal]",
+        "pos": "preposition"
+       },
+       {
+        "w": "nḥb,t",
+        "form": "nḥb.t",
+        "lemma": "86210",
+        "gloss": "Nacken",
+        "pos": "noun"
+       },
+       {
+        "w": "=k",
+        "form": "=k",
+        "lemma": "10110",
+        "gloss": "[Suffix Pron. sg.2.m.]",
+        "pos": "pronoun"
+       }
+      ],
+      "language": [
+       {
+        "id": "rlibremnerlance0",
+        "topic": "lexicon",
+        "at": "mtꜣ",
+        "text": "A lance. It is the weapon with which Set stands at the prow of the sun boat.",
+        "origin": "demo"
+       }
+      ],
+      "commentary": [
+       {
+        "id": "rlmbremnerlance0",
+        "text": "The words are spoken to Apophis. Set fights on the side of the sun.",
+        "kind": "textual",
+        "origin": "demo"
+       }
+      ],
+      "cruxes": []
+     }
+    ],
+    "provenance": "Transliteration from the corpus. English after its German translation.",
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "names": [
@@ -8103,6 +9899,548 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlb3",
+    "projectId": "prldemo",
+    "title": "When did Set become an enemy?",
+    "question": "Was Set once a respected god who fell, or was he dangerous and useful from the beginning?",
+    "background": "Set kills Osiris and wounds the eye of Horus. He also gives strength to kings and defends the boat of the sun. Older histories set these sides one after the other and looked for the moment of his fall. Breasted wrote in 1912 that the sources do not disclose it.",
+    "hypotheses": [
+     {
+      "id": "rlb3h0",
+      "label": "He fell once, early",
+      "summary": "Set stood level with Horus until he was drawn into the myth of Osiris.",
+      "heldBy": "Breasted, and in part Petrie",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 41"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc05",
+       "rlc06"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb3h0s1",
+         "text": "Some Pyramid Texts let Set help the king, and others treat him as an enemy.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h0s2",
+         "text": "The friendly ones are older.",
+         "from": [],
+         "standing": "inferred",
+         "evidenceIds": [
+          "rlb3e1"
+         ],
+         "restsOn": [
+          "rljsetlayers"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h0s3",
+         "text": "Set became an enemy before the pyramids were inscribed.",
+         "from": [
+          "rlgb3h0s1",
+          "rlgb3h0s2"
+         ],
+         "strength": "possible",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb3h0o0",
+         "text": "All were carved at the same time, and no dated text shows the supposed earlier state.",
+         "against": "rlgb3h0s2",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rlopyramid",
+           "passageId": "rlgpyramidladder"
+          },
+          {
+           "sourceId": "rlopyramid",
+           "passageId": "rlgpyramidbound"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The age of a spell is judged from the view of Set that it is then used to prove."
+       ]
+      }
+     },
+     {
+      "id": "rlb3h1",
+      "label": "Both sides were there throughout",
+      "summary": "The occasion decides. In a rite for Osiris he is the murderer, in a fight against chaos he is wanted.",
+      "heldBy": "Arp-Neumann (2021) for the late images",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc21"
+      ],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb3h1s1",
+         "text": "Helper and enemy stand together in one pyramid.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb3e0"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h1s2",
+         "text": "They stand together in one roll of about 300 BCE.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb3e6"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h1s3",
+         "text": "Between them he is honoured in war and judged in tales.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb3e2",
+          "rlb3e3"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h1s4",
+         "text": "His part depends on the occasion and not on the date.",
+         "from": [
+          "rlgb3h1s1",
+          "rlgb3h1s2",
+          "rlgb3h1s3"
+         ],
+         "strength": "probable",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb3h1o0",
+         "text": "A god can keep old roles in copied rituals after people have ceased to worship him.",
+         "against": "rlgb3h1s4",
+         "reply": "True, and so temple and private documents are needed. They were not studied here.",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rlobremner",
+           "passageId": "rlgbremnerlance"
+          }
+         ]
+        }
+       ],
+       "weaknesses": [
+        "The texts are nearly all religious. They show what could be recited and not what people felt."
+       ]
+      }
+     },
+     {
+      "id": "rlb3h2",
+      "label": "The first millennium turned against him",
+      "summary": "His name and images were suppressed when he had come to stand for foreign enemies.",
+      "heldBy": "The older account of a “proscription”, as reported by Arp-Neumann",
+      "refs": [
+       {
+        "publicationId": "rlpnegating",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "argument": {
+       "steps": [
+        {
+         "id": "rlgb3h2s1",
+         "text": "Three Ptolemaic spells have another god in his place.",
+         "from": [],
+         "standing": "attested",
+         "evidenceIds": [
+          "rlb3e4"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h2s2",
+         "text": "The scribe or his age made the change.",
+         "from": [],
+         "standing": "hypothetical",
+         "evidenceIds": [],
+         "restsOn": [
+          "rljturinmodel"
+         ],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h2s3",
+         "text": "His images were damaged.",
+         "from": [],
+         "standing": "supported",
+         "evidenceIds": [
+          "rlb3e7"
+         ],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        },
+        {
+         "id": "rlgb3h2s4",
+         "text": "The first millennium turned against him as a whole.",
+         "from": [
+          "rlgb3h2s1",
+          "rlgb3h2s2",
+          "rlgb3h2s3"
+         ],
+         "strength": "leap",
+         "evidenceIds": [],
+         "restsOn": [],
+         "sourceRefs": [],
+         "refs": []
+        }
+       ],
+       "objections": [
+        {
+         "id": "rlgb3h2o0",
+         "text": "The same papyrus writes his name in twenty-four other spells.",
+         "against": "rlgb3h2s4",
+         "refs": [],
+         "sourceRefs": [
+          {
+           "sourceId": "rloturinbook",
+           "passageId": "rlgturinbookiam"
+          }
+         ],
+         "findingIds": [
+          "rlfsetcopies"
+         ]
+        },
+        {
+         "id": "rlgb3h2o1",
+         "text": "Damage can have a purpose within the rite.",
+         "against": "rlgb3h2s3",
+         "refs": [],
+         "sourceRefs": [],
+         "claimIds": [
+          "rlc21"
+         ]
+        }
+       ],
+       "weaknesses": [
+        "Three places in one papyrus are too few for a movement."
+       ]
+      }
+     }
+    ],
+    "evidence": [
+     {
+      "id": "rlb3e0",
+      "text": "In the pyramid of Pepi I one spell greets the ladder of Set and another shows him bound.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlopyramid",
+        "passageId": "rlgpyramidladder"
+       },
+       {
+        "sourceId": "rlopyramid",
+        "passageId": "rlgpyramidbound"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h0": "against",
+       "rlb3h1": "favours",
+       "rlb3h2": "against"
+      },
+      "why": "The two attitudes stand in one monument of about 2300 BCE. If there was a fall, it lies before the first long texts.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e1",
+      "text": "The Pyramid Texts contain sentences in which he and Horus act together for the king.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlopyramid",
+        "passageId": "rlgpyramidladder"
+       }
+      ],
+      "claimIds": [
+       "rlc05",
+       "rlc06"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h0": "favours",
+       "rlb3h1": "compatible"
+      },
+      "why": "Breasted took them for the older layer. That one is older is his inference, for both kinds were cut at the same time.",
+      "restsOn": [
+       "rljsetlayers"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e2",
+      "text": "In the tale of Horus and Set the sun god wants to give him the office of Osiris.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlocontendings",
+        "passageId": "rlgcontendingsoffice"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h0": "against",
+       "rlb3h1": "favours",
+       "rlb3h2": "compatible"
+      },
+      "why": "He is strong, comic and in the wrong, and he remains one of the gods.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e3",
+      "text": "Poets of Ramesses II address the king with the words “You are Set, Baal in person”.",
+      "kind": "textual",
+      "refs": [
+       {
+        "locator": "ORAEC 112, Poem of the Battle of Qadesh, § 298"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h0": "against",
+       "rlb3h1": "favours",
+       "rlb3h2": "compatible"
+      },
+      "why": "No one flatters a king with the name of an outlaw. The occasion is war (ORAEC 112, sentence 239).",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e4",
+      "text": "In a Ptolemaic Book of the Dead three spells have another god where a copy of the New Kingdom has Set.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rloturinbook",
+        "passageId": "rlgturinbookeye"
+       },
+       {
+        "sourceId": "rloturinbook",
+        "passageId": "rlgturinbookbowl"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "rlfsetcopies"
+      ],
+      "ratings": {
+       "rlb3h1": "compatible",
+       "rlb3h2": "favours"
+      },
+      "why": "This is what suppression would look like. It touches three places.",
+      "restsOn": [
+       "rljturinmodel"
+      ],
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e5",
+      "text": "The same papyrus keeps his name in twenty-four spells, also where the dead man says “I am Set”.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rloturinbook",
+        "passageId": "rlgturinbookiam"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [
+       "rlfsetcopies"
+      ],
+      "ratings": {
+       "rlb3h1": "favours",
+       "rlb3h2": "against"
+      },
+      "why": "A scribe with orders to remove him would have begun here.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e6",
+      "text": "A roll of about 300 BCE punishes Set in one text and uses his lance against Apophis in the next.",
+      "kind": "textual",
+      "refs": [],
+      "sourceRefs": [
+       {
+        "sourceId": "rlobremner",
+        "passageId": "rlgbremnerpunished"
+       },
+       {
+        "sourceId": "rlobremner",
+        "passageId": "rlgbremnerlance"
+       }
+      ],
+      "claimIds": [],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h0": "against",
+       "rlb3h1": "favours",
+       "rlb3h2": "against"
+      },
+      "why": "The double role is as clear at the end as it was in the pyramids.",
+      "origin": "demo"
+     },
+     {
+      "id": "rlb3e7",
+      "text": "Many of his images and names were damaged.",
+      "kind": "archaeological",
+      "refs": [
+       {
+        "publicationId": "rlpnegating",
+        "locator": "Abstract"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc21"
+      ],
+      "findingIds": [],
+      "ratings": {
+       "rlb3h1": "compatible",
+       "rlb3h2": "favours"
+      },
+      "why": "The damage is a fact. Hatred is one explanation, and marking his part in the scene is another.",
+      "origin": "demo"
+     }
+    ],
+    "history": [
+     {
+      "id": "rlb3s0",
+      "year": 1912,
+      "yearLabel": "1912",
+      "view": "Breasted separates a solar Set, equal to Horus, from the murderer of Osiris.",
+      "cause": "framing",
+      "why": "He reads the Pyramid Texts as layers of two religions.",
+      "refs": [
+       {
+        "publicationId": "rlpdevelopment",
+        "locator": "p. 41"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc05"
+      ]
+     },
+     {
+      "id": "rlb3s1",
+      "year": 1967,
+      "yearLabel": "1967",
+      "view": "Herman te Velde publishes the standard monograph, Seth, God of Confusion.",
+      "cause": "rereading",
+      "why": "Its argument is not reported here, because it was not read.",
+      "refs": [
+       {
+        "locator": "H. te Velde, Seth, God of Confusion, 1967, not read"
+       }
+      ],
+      "sourceRefs": [],
+      "claimIds": []
+     },
+     {
+      "id": "rlb3s2",
+      "year": 2021,
+      "yearLabel": "2021",
+      "view": "Arp-Neumann denies that damage to his images shows malice.",
+      "cause": "criticism",
+      "why": "The author asks how an intention can be read from a damaged surface.",
+      "refs": [],
+      "sourceRefs": [],
+      "claimIds": [
+       "rlc21"
+      ]
+     }
+    ],
+    "assessment": "The question looks for a date and the texts do not give one. In the pyramid of Pepi I and in a papyrus two thousand years younger, Set is enemy and helper in the same collection. What changed is the share of the two and the care taken with his name. The Turin papyrus shows such care in three places and none in twenty-four. An early fall, as Breasted supposed, cannot be excluded, but it would lie before the first long texts and nothing read here requires it.",
+    "unresolved": [
+     "Whether the exchanges in the Turin papyrus were made by its scribe or were already in his model.",
+     "How the cult of Set fared in his own towns in the first millennium. Funerary papyri do not say.",
+     "Whether damage to his images can be dated at all."
+    ],
+    "steps": [
+     {
+      "id": "rlb3t0",
+      "text": "Read spells 112 and 134 in the copies of Nu and of Turin side by side."
+     },
+     {
+      "id": "rlb3t1",
+      "text": "Search the corpus for Set and sort the texts by kind, before looking at their dates."
+     },
+     {
+      "id": "rlb3t2",
+      "text": "For each hostile sentence, note who speaks and on what occasion."
+     }
+    ],
+    "decisive": [
+     "Several dated papyri between Nu and Turin that show when a name was exchanged.",
+     "A decree or temple account that ends a cult of Set."
+    ],
+    "inaccessible": [
+     "Te Velde (1967) was not available. Arp-Neumann (2021) was read in the abstract only."
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "findings": [
@@ -8611,6 +10949,145 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rlfsetcopies",
+    "projectId": "prldemo",
+    "title": "Does a late copy leave out the name of Set?",
+    "question": "Was Set removed from the Book of the Dead when he became an enemy?",
+    "queries": [
+     {
+      "id": "rlfsetcopiesq0",
+      "label": "Set by period",
+      "all": [
+       [
+        "148520"
+       ]
+      ],
+      "counts": [
+       238,
+       1,
+       3,
+       1,
+       89,
+       15,
+       48,
+       20
+      ]
+     }
+    ],
+    "table": {
+     "columns": [
+      "Spells",
+      "Numbers in the Book of the Dead"
+     ],
+     "rows": [
+      {
+       "label": "Set is named in a New Kingdom copy and in the Turin papyrus",
+       "cells": [
+        "24",
+        "8, 9, 17, 18, 23, 28, 39, 42, 50, 54, 60, 62, 78, 80, 83, 86, 90, 94, 99, 108, 110, 113, 134, 149"
+       ]
+      },
+      {
+       "label": "Named in a New Kingdom copy, not in the Turin papyrus",
+       "cells": [
+        "6",
+        "65, 96, 112, 137, 151, 153"
+       ]
+      },
+      {
+       "label": "Named in the Turin papyrus only",
+       "cells": [
+        "2",
+        "32, 145"
+       ]
+      },
+      {
+       "label": "Named in neither",
+       "cells": [
+        "106",
+        "–"
+       ]
+      }
+     ],
+     "method": "Spells of the Book of the Dead that the corpus has both from the New Kingdom (240 entries) and from the Ptolemaic papyrus Turin Museo Egizio 1791 (181 entries). A spell counts as naming Set if one of its copies has the name (lemma 148520). Spells are matched by number only. The same number can stand for a longer and a shorter version, so an absence has to be read in the text before it is called an omission."
+    },
+    "reading": "No. Twenty-four spells have the name in both ages. Of the six that have it only in the older copies, two show another god in the same sentence: Anubis in spell 112 and Thoth in spell 96. The other four, 65, 137, 151 and 153, are shorter or different versions in Turin, so the missing name proves nothing there. A third exchange is hidden among the twenty-four: in the list of spell 134 Horus stands where Set stood, while the name is kept elsewhere in the spell. In spell 42 “variant: Thoth” is added and Set is kept.",
+    "limits": "One late papyrus stands for a whole age. Its model is unknown, and an exchange may be much older than the copy.",
+    "known": "The proscription of Set in the first millennium is an old subject of research. Arp-Neumann (2021) disputes what it means. Whether these three places have been discussed was not established.",
+    "weight": "supported",
+    "procedure": {
+     "steps": [
+      "Take the spells that the corpus has both from the New Kingdom and from the papyrus Turin 1791.",
+      "Mark each copy that has the name.",
+      "Read the two versions of every spell in which only one has it.",
+      "Keep apart a name that was exchanged and a spell that is simply shorter."
+     ],
+     "parameters": [
+      {
+       "label": "Name",
+       "value": "all spellings of Set, one lemma"
+      },
+      {
+       "label": "Copies",
+       "value": "one Ptolemaic papyrus against all New Kingdom copies"
+      }
+     ],
+     "coverage": "138 spells.",
+     "script": "scripts/corpus-tables.mjs, table “setcopies”; the readings were made by hand",
+     "sensitivity": "The table alone would suggest six omissions. Reading leaves two of them, and finds a third in a spell that the table counts as unchanged."
+    },
+    "examples": [
+     {
+      "oraec": "1037",
+      "note": "Spell 112 with Anubis."
+     },
+     {
+      "oraec": "3976",
+      "note": "Spell 96 with Thoth, and “variant: the king”."
+     },
+     {
+      "oraec": "816",
+      "note": "Spell 42: “Set, variant: Thoth”."
+     },
+     {
+      "oraec": "455",
+      "note": "Spell 39: “I am Set”, unchanged."
+     }
+    ],
+    "refs": [
+     {
+      "publicationId": "rlpnegating",
+      "locator": "Abstract"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlonubook",
+      "passageId": "rlgnubookeye"
+     },
+     {
+      "sourceId": "rloturinbook",
+      "passageId": "rlgturinbookeye"
+     },
+     {
+      "sourceId": "rlonubook",
+      "passageId": "rlgnubookbowl"
+     },
+     {
+      "sourceId": "rloturinbook",
+      "passageId": "rlgturinbookbowl"
+     },
+     {
+      "sourceId": "rloturinbook",
+      "passageId": "rlgturinbookiam"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ],
   "connections": [
@@ -8788,6 +11265,75 @@
      "rlc11",
      "rlc12"
     ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly7",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "source",
+     "id": "rloturinbook"
+    },
+    "to": {
+     "kind": "source",
+     "id": "rlonubook"
+    },
+    "label": "has other gods where Set stood in",
+    "standing": "attested",
+    "argument": "Spells 112 and 134 differ in this point (ORAEC 715 and 1037, 1005 and 2352).",
+    "against": "The Turin papyrus was not copied from that of Nu. Many hands lie between them.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlonubook",
+      "passageId": "rlgnubookeye"
+     },
+     {
+      "sourceId": "rloturinbook",
+      "passageId": "rlgturinbookeye"
+     },
+     {
+      "sourceId": "rlonubook",
+      "passageId": "rlgnubookbowl"
+     },
+     {
+      "sourceId": "rloturinbook",
+      "passageId": "rlgturinbookbowl"
+     }
+    ],
+    "claimIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rly8",
+    "projectId": "prldemo",
+    "from": {
+     "kind": "source",
+     "id": "rlobremner"
+    },
+    "to": {
+     "kind": "name",
+     "id": "rlnseth"
+    },
+    "label": "keeps both roles of",
+    "standing": "attested",
+    "argument": "He is punished in one text of the roll and fights Apophis in another.",
+    "refs": [],
+    "sourceRefs": [
+     {
+      "sourceId": "rlobremner",
+      "passageId": "rlgbremnerpunished"
+     },
+     {
+      "sourceId": "rlobremner",
+      "passageId": "rlgbremnerlance"
+     }
+    ],
+    "claimIds": [],
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
@@ -9159,6 +11705,70 @@
     "origin": "demo",
     "createdAt": "2026-12-22T09:00:00.000Z",
     "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rljsetlayers",
+    "projectId": "prldemo",
+    "kind": "assumption",
+    "title": "The friendly spells are the older ones",
+    "statement": "Pyramid Texts that honour Set come from a time before the myth of Osiris took him in.",
+    "standing": "inferred",
+    "alternatives": [
+     {
+      "id": "rljsetlayersa0",
+      "text": "Both kinds belong to one time and to different rites.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "There is no trace of a fall.",
+    "restsOn": [],
+    "refs": [
+     {
+      "publicationId": "rlpdevelopment",
+      "locator": "p. 41"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "rlopyramid",
+      "passageId": "rlgpyramidladder"
+     },
+     {
+      "sourceId": "rlopyramid",
+      "passageId": "rlgpyramidbound"
+     }
+    ],
+    "claimIds": [],
+    "findingIds": [],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
+   },
+   {
+    "id": "rljturinmodel",
+    "projectId": "prldemo",
+    "kind": "assumption",
+    "title": "The Ptolemaic scribe changed the name himself",
+    "statement": "Where Turin 1791 has another god, the change belongs to its own age.",
+    "standing": "hypothetical",
+    "alternatives": [
+     {
+      "id": "rljturinmodela0",
+      "text": "He copied an older roll that already had the other name.",
+      "refs": []
+     }
+    ],
+    "ifWrong": "The three exchanges say nothing about the Ptolemaic Period.",
+    "restsOn": [],
+    "refs": [],
+    "sourceRefs": [],
+    "claimIds": [],
+    "findingIds": [
+     "rlfsetcopies"
+    ],
+    "origin": "demo",
+    "createdAt": "2026-12-22T09:00:00.000Z",
+    "updatedAt": "2026-12-22T09:00:00.000Z"
    }
   ]
  },
@@ -9328,6 +11938,16 @@
     {
      "label": "62",
      "text": "The beautiful doctrines of the religion with which this Pharaoh’s name is identified were productions of his later days; and until he was at least seventeen years of age neither his exalted monotheism nor any of his future principles were really apparent. Some time after the eighth year of his reign one finds that he had evolved a religion so pure that one must compare it with Christianity in order to discover its faults; and the reader will presently see that this superb theology was not derived from his education. One of the first acts of the king’s reign, undertaken at the desire of Queen Tiy or of the royal advisers, was the erection of a temple to Ra-Horakhti"
+    }
+   ]
+  },
+  {
+   "id": "rlsnegating",
+   "projectId": "prldemo",
+   "pages": [
+    {
+     "label": "Abstract",
+     "text": "It will be argued that “negating” the image of the “negative” god was not done with malicious intent, but to highlight this god’s role, which was important for the context of the image."
     }
    ]
   }
